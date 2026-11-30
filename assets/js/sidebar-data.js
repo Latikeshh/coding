@@ -1242,7 +1242,7 @@ window.SIDEBAR_DATA = {
   },
   "HTML": {
     "title": "HTML5 Curriculum",
-    "badge": "32 Modules",
+    "badge": "33 Modules",
     "lessons": [
       {
         "title": "Curriculum Overview",
@@ -1450,7 +1450,7 @@ window.SIDEBAR_DATA = {
   },
   "JS": {
     "title": "JavaScript Curriculum",
-    "badge": "25 Modules",
+    "badge": "20 Modules",
     "lessons": [
       {
         "title": "Curriculum Overview",
@@ -1782,7 +1782,7 @@ window.SIDEBAR_DATA = {
   },
   "Python": {
     "title": "Python 3 Curriculum",
-    "badge": "32 Modules",
+    "badge": "40 Modules",
     "lessons": [
       {
         "title": "Curriculum Overview",
@@ -1817,10 +1817,6 @@ window.SIDEBAR_DATA = {
             "href": "03-variables-and-data-types/04-references-and-copying.html"
           }
         ]
-      },
-      {
-        "title": "03. Variables And Data Types",
-        "href": "03-variables-and-data-types.html"
       },
       {
         "title": "04. Input Output",
@@ -2021,6 +2017,10 @@ window.SIDEBAR_DATA = {
         "href": "14-list-comprehensions.html"
       },
       {
+        "title": "15. Lambda Map Filter Reduce",
+        "href": "15-lambda-map-filter-reduce.html"
+      },
+      {
         "title": "16. Modules And Packages",
         "href": "16-modules-and-packages/index.html",
         "subItems": [
@@ -2103,20 +2103,12 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "21. Decorators",
-        "href": "21-decorators.html"
-      },
-      {
         "title": "21. Enums",
         "href": "21-enums.html"
       },
       {
         "title": "22. Context Managers",
         "href": "22-context-managers.html"
-      },
-      {
-        "title": "22. Lambda Map Filter Reduce",
-        "href": "22-lambda-map-filter-reduce.html"
       },
       {
         "title": "23. Regular Expressions",
@@ -2218,7 +2210,7 @@ window.SIDEBAR_DATA = {
   },
   "Java": {
     "title": "Java SE Curriculum",
-    "badge": "24 Modules",
+    "badge": "19 Modules",
     "lessons": [
       {
         "title": "Curriculum Overview",
@@ -2584,7 +2576,7 @@ window.SIDEBAR_DATA = {
   },
   "SQL": {
     "title": "SQL Database Curriculum",
-    "badge": "30 Modules",
+    "badge": "26 Modules",
     "lessons": [
       {
         "title": "Curriculum Overview",

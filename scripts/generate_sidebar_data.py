@@ -10,7 +10,7 @@ COURSES = {
     "CPP": { "title": "C++ Curriculum", "badge": "23 Modules" },
     "HTML": { "title": "HTML5 Curriculum", "badge": "32 Modules" },
     "JS": { "title": "JavaScript Curriculum", "badge": "25 Modules" },
-    "Python": { "title": "Python 3 Curriculum", "badge": "32 Modules" },
+    "Python": { "title": "Python 3 Curriculum", "badge": "40 Modules" },
     "Java": { "title": "Java SE Curriculum", "badge": "24 Modules" },
     "SQL": { "title": "SQL Database Curriculum", "badge": "30 Modules" },
     "Git-and-GitHub": { "title": "Git & GitHub Curriculum", "badge": "30 Modules" }
@@ -88,9 +88,10 @@ def generate_sidebar_data_js():
     data_out = {}
     for course_dir, meta in COURSES.items():
         lessons = scan_course_directory(course_dir)
+        badge = f"{len(lessons) - 1} Modules" if len(lessons) > 1 else meta["badge"]
         data_out[course_dir] = {
             "title": meta["title"],
-            "badge": meta["badge"],
+            "badge": badge,
             "lessons": lessons
         }
 
