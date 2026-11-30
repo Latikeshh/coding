@@ -51,13 +51,13 @@
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>Construct</th><th>Syntax</th><th>Memory Consumption</th></tr>
+            <tr><th>Construct</th><th>Syntax</th><th>Description &amp; Memory Consumption</th></tr>
           </thead>
           <tbody>
-            <tr><td>Generator Function</td><td>def gen(): yield x</td><td>O(1) Memory</td></tr>
-<tr><td>Generator Expression</td><td>(x*x for x in range(N))</td><td>O(1) Memory</td></tr>
-<tr><td>List Comprehension</td><td>[x*x for x in range(N)]</td><td>O(N) Memory</td></tr>
-
+            <tr><td>Generator Function</td><td><code>def gen(): yield x</code></td><td>Pauses execution; O(1) auxiliary memory</td></tr>
+            <tr><td>Sub-generator Delegation</td><td><code>yield from iterable</code></td><td>Delegates iteration directly to a sub-generator or iterable</td></tr>
+            <tr><td>Generator Expression</td><td><code>(x*x for x in range(N))</code></td><td>Inline anonymous generator producing stream; O(1) memory</td></tr>
+            <tr><td>List Comprehension</td><td><code>[x*x for x in range(N)]</code></td><td>Eagerly creates full list in RAM; O(N) memory</td></tr>
           </tbody>
         </table>
 
@@ -77,22 +77,47 @@ print(next(g))</code></pre>
 print(list(fib_gen(6)))</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>8. Advanced Production Example</h2>
+        <h2>8. Advanced Production Example: Sub-Generator Delegation (`yield from`) &amp; Memory Benchmark</h2>
         <pre><code class="language-python">import sys
-gen = (x*x for x in range(1000000))
-lst = [x*x for x in range(1000000)]
+
+# Sub-generators
+def get_odd_numbers(limit):
+    for i in range(1, limit, 2):
+        yield i
+
+def get_even_numbers(limit):
+    for i in range(0, limit, 2):
+        yield i
+
+# Master generator delegating iteration using yield from
+def combined_sequence(limit):
+    print("--- Yielding Evens ---")
+    yield from get_even_numbers(limit)  # Delegates directly to sub-generator!
+    print("--- Yielding Odds ---")
+    yield from get_odd_numbers(limit)   # Delegates directly to sub-generator!
+
+for num in combined_sequence(6):
+    print(num, end=" ")
+print()
+
+# Memory Benchmark
+gen = (x * x for x in range(1000000))
+lst = [x * x for x in range(1000000)]
 print(f'Gen Size: {sys.getsizeof(gen)} bytes | List Size: {sys.getsizeof(lst)} bytes')</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li>`sys.getsizeof(gen)`: Demonstrates generator consumes only 112 bytes for 1,000,000 items!</li>
-
+          <li><code>yield from get_even_numbers(limit)</code>: Transparently delegates iteration and bidirectional values to the sub-generator without needing an explicit outer <code>for item in sub_gen: yield item</code> loop.</li>
+          <li><code>sys.getsizeof(gen)</code>: Demonstrates generator consumes only 112 bytes for 1,000,000 items!</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">Gen Size: 112 bytes | List Size: 8448728 bytes</code></pre>
+        <pre><code class="language-text">--- Yielding Evens ---
+0 2 4 --- Yielding Odds ---
+1 3 5
+Gen Size: 112 bytes | List Size: 8448728 bytes</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

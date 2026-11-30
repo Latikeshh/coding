@@ -51,49 +51,99 @@ y = 20</code></pre>
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>pdb Command</th><th>Action</th></tr>
+            <tr><th>Tool / Command</th><th>Syntax / Key</th><th>Description</th></tr>
           </thead>
           <tbody>
-            <tr><td>n (next)</td><td>Executes current line and steps to next line</td></tr>
-<tr><td>s (step)</td><td>Steps inside function call</td></tr>
-<tr><td>c (continue)</td><td>Resumes execution until next breakpoint</td></tr>
-<tr><td>p var</td><td>Prints variable value</td></tr>
-
+            <tr><td>Built-in Breakpoint</td><td><code>breakpoint()</code></td><td>Triggers <code>sys.breakpointhook()</code> (Python 3.7+) to open <code>pdb</code> prompt</td></tr>
+            <tr><td>Disable Breakpoints</td><td><code>PYTHONBREAKPOINT=0</code></td><td>Environment variable to ignore all <code>breakpoint()</code> calls in production</td></tr>
+            <tr><td>pdb: Next Line</td><td><code>n</code> (next)</td><td>Executes current line and steps to next line in same function</td></tr>
+            <tr><td>pdb: Step Into</td><td><code>s</code> (step)</td><td>Steps inside the function being called on current line</td></tr>
+            <tr><td>pdb: Continue</td><td><code>c</code> (continue)</td><td>Resumes normal execution until next breakpoint or program exit</td></tr>
+            <tr><td>pdb: Print Variable</td><td><code>p var</code> / <code>pp var</code></td><td>Prints standard or pretty-printed value of variable</td></tr>
+            <tr><td>Modern pytest</td><td><code>pytest test_file.py</code></td><td>Runs test suite using clean <code>assert</code> statements and fixtures</td></tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>6. Beginner Example</h2>
-        <pre><code class="language-python">a = 5
-breakpoint()
-b = a * 2</code></pre>
+        <h2>6. Beginner Example: Using `breakpoint()` Interactive Debugger</h2>
+        <pre><code class="language-python">def calculate_discount(price, discount_pct):
+    # Pause execution dynamically to inspect local variables
+    breakpoint()
+    discount_amount = price * (discount_pct / 100)
+    final_price = price - discount_amount
+    return final_price
+
+result = calculate_discount(1500, 20)
+print(f"Final Price: ₹{result:.2f}")</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>7. Intermediate Example</h2>
-        <pre><code class="language-python">def compute(data):
+        <h2>7. Intermediate Example: Debugging Loops &amp; Call Stacks</h2>
+        <pre><code class="language-python">def compute_average_scores(student_scores):
     total = 0
-    for item in data:
-        total += item
-        breakpoint() # inspect total
-    return total</code></pre>
+    for student, score in student_scores.items():
+        if score < 0:
+            breakpoint()  # Inspect negative score anomaly
+        total += score
+    return total / len(student_scores)
+
+data = {"Rahul": 85, "Priya": 92, "Amit": -10}
+# Run with breakpoint() enabled or disable using env: PYTHONBREAKPOINT=0 python script.py</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>8. Advanced Production Example</h2>
-        <pre><code class="language-python">def process(x, y):
-    res = x / y
-    return res
-# Launch via terminal: python3 -m pdb script.py</code></pre>
+        <h2>8. Advanced Production Example: Modern `pytest` Framework &amp; Fixtures</h2>
+        <pre><code class="language-python"># test_bank_account.py - Example pytest test file with fixtures
+import pytest
+
+class BankAccount:
+    def __init__(self, balance=0.0):
+        self.balance = balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("Deposit must be positive")
+        self.balance += amount
+
+# Pytest fixture for reusable test setup
+@pytest.fixture
+def empty_account():
+    return BankAccount(0.0)
+
+# Pytest test function using standard assert statements
+def test_initial_balance(empty_account):
+    assert empty_account.balance == 0.0
+
+def test_deposit(empty_account):
+    empty_account.deposit(500.0)
+    assert empty_account.balance == 500.0
+
+def test_invalid_deposit(empty_account):
+    with pytest.raises(ValueError, match="Deposit must be positive"):
+        empty_account.deposit(-50.0)
+
+# Run test suite from terminal: pytest test_bank_account.py</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li>`python3 -m pdb script.py`: Launches interactive debugger without editing source code.</li>
-
+          <li><code>breakpoint()</code>: Invokes Python's interactive debugger shell at runtime.</li>
+          <li><code>PYTHONBREAKPOINT=0</code>: Environment flag to cleanly bypass breakpoints without code modifications.</li>
+          <li><code>@pytest.fixture</code>: Provides modular, reusable test data objects across test cases.</li>
+          <li><code>with pytest.raises(ValueError)</code>: Asserts that expected exceptions are raised during execution.</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">Interactive pdb prompt ready.</code></pre>
+        <pre><code class="language-text">--Return--
+> script.py(3)calculate_discount()->None
+-> breakpoint()
+(Pdb) p price
+1500
+(Pdb) c
+Final Price: ₹1200.00
+
+=== pytest output ===
+test_bank_account.py ...                                        [100%]
+3 passed in 0.02s</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

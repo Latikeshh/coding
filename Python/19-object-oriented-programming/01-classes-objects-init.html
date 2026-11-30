@@ -51,13 +51,13 @@
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>Term</th><th>Description</th></tr>
+            <tr><th>Term / Decorator</th><th>First Parameter</th><th>Description</th><th>Usage / Example</th></tr>
           </thead>
           <tbody>
-            <tr><td>class</td><td>User-defined object blueprint</td></tr>
-<tr><td>__init__</td><td>Instance initialization constructor</td></tr>
-<tr><td>self</td><td>Explicit reference to the current object instance</td></tr>
-
+            <tr><td>Instance Method</td><td><code>self</code></td><td>Binds to specific object instance; accesses instance data</td><td><code>def drive(self)</code></td></tr>
+            <tr><td><code>@classmethod</code></td><td><code>cls</code></td><td>Binds to the class object; used for factory constructors</td><td><code>@classmethod def from_str(cls, s)</code></td></tr>
+            <tr><td><code>@staticmethod</code></td><td>None</td><td>Independent utility function grouped logically inside class</td><td><code>@staticmethod def is_valid(code)</code></td></tr>
+            <tr><td>Class Variable</td><td>N/A</td><td>Shared across all instances of the class</td><td><code>bank_name = 'Central Bank'</code></td></tr>
           </tbody>
         </table>
 
@@ -66,16 +66,44 @@
         <pre><code class="language-python">class Dog:
     def __init__(self, name):
         self.name = name
+
 d = Dog('Buddy')
 print(d.name)</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>7. Intermediate Example</h2>
-        <pre><code class="language-python">class Account:
-    bank = 'Central Bank' # Class variable
-    def __init__(self, owner, balance=0):
-        self.owner = owner
-        self.balance = balance</code></pre>
+        <h2>7. Intermediate Example: Instance vs Class vs Static Methods</h2>
+        <pre><code class="language-python">class Employee:
+    company = "Tech Corp"  # Class Variable
+
+    def __init__(self, name, salary):
+        self.name = name        # Instance Variable
+        self.salary = salary
+
+    # Instance Method (accesses self)
+    def display_profile(self):
+        return f"{self.name} ({Employee.company}): ₹{self.salary:,.2f}"
+
+    # Class Method (factory constructor using cls)
+    @classmethod
+    def from_string(cls, emp_str):
+        name, salary = emp_str.split("-")
+        return cls(name, float(salary))
+
+    # Static Method (utility calculation without self or cls)
+    @staticmethod
+    def calculate_tax(salary):
+        return salary * 0.10
+
+# Creating instance via standard __init__
+e1 = Employee("Rahul", 85000)
+print(e1.display_profile())
+
+# Creating instance via @classmethod factory constructor
+e2 = Employee.from_string("Priya-95000")
+print(e2.display_profile())
+
+# Calling @staticmethod utility function
+print(f"Tax for Rahul: ₹{Employee.calculate_tax(e1.salary):,.2f}")</code></pre>
 
         <!-- 9. Advanced Example -->
         <h2>8. Advanced Production Example</h2>

@@ -39,7 +39,20 @@
           <li><strong>Preserving Tracebacks (`from`):</strong> Wrap low-level database or network exceptions inside custom API errors while maintaining full original debugging tracebacks.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Exception Subclassing</h2>
+        <h2>⚙️ How It Works: Exception Subclassing &amp; Hierarchy</h2>
+        <p>All standard exceptions in Python form a class hierarchy rooted at <code>BaseException</code>:</p>
+        <pre><code class="language-text">BaseException
+ ├── SystemExit
+ ├── KeyboardInterrupt
+ └── Exception (Base class for user-defined and standard errors)
+      ├── ArithmeticError (ZeroDivisionError, OverflowError)
+      ├── LookupError (IndexError, KeyError)
+      ├── TypeError
+      ├── ValueError
+      └── OSError (FileNotFoundError, PermissionError)</code></pre>
+
+        <p>When subclassing to create domain-specific exceptions, always inherit from <code>Exception</code> (or a subclass like <code>ValueError</code>). To suppress the context traceback during chaining, use <code>raise CustomError(...) from None</code>.</p>
+
         <pre><code class="language-python"># Base Application Exception
 class ApplicationError(Exception):
     """Base class for all custom application exceptions."""

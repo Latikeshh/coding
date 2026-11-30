@@ -40,7 +40,7 @@
         </ul>
 
         <h2>⚙️ How It Works: Argument Binding Order</h2>
-        <p>When calling a function, arguments are evaluated and bound to parameters in strict order: Positional Arguments $\rightarrow$ Default Parameters $\rightarrow$ Variable Positional <code>*args</code> $\rightarrow$ Keyword-Only Parameters $\rightarrow$ Variable Keyword <code>**kwargs</code>.</p>
+        <p>When calling a function, arguments are evaluated and bound to parameters in strict order: Positional-Only Parameters (before <code>/</code>) $\rightarrow$ Standard Positional/Keyword Parameters $\rightarrow$ Variable Positional <code>*args</code> $\rightarrow$ Keyword-Only Parameters (after <code>*</code> or <code>*args</code>) $\rightarrow$ Variable Keyword <code>**kwargs</code>.</p>
 
         <h2>📝 Argument Types Summary Table</h2>
         <table>
@@ -54,6 +54,8 @@
           </thead>
           <tbody>
             <tr><td>Positional</td><td><code>def f(a, b)</code></td><td>Bound by relative order position</td><td><code>f(10, 20)</code></td></tr>
+            <tr><td>Positional-Only (Python 3.8+)</td><td><code>def f(a, /, b)</code></td><td>Parameters before <code>/</code> CANNOT be passed as keyword args</td><td><code>f(10, b=20)</code></td></tr>
+            <tr><td>Keyword-Only</td><td><code>def f(a, *, b)</code></td><td>Parameters after <code>*</code> MUST be passed by keyword name</td><td><code>f(10, b=20)</code></td></tr>
             <tr><td>Keyword</td><td><code>f(b=20, a=10)</code></td><td>Bound explicitly by parameter name</td><td><code>f(name="Rahul")</code></td></tr>
             <tr><td>Default</td><td><code>def f(tax=0.05)</code></td><td>Fallback value used if omitted</td><td><code>f() -> tax=0.05</code></td></tr>
             <tr><td>Variadic Positional</td><td><code>*args</code></td><td>Packs excess positional args into tuple</td><td><code>def f(*args)</code></td></tr>
@@ -72,8 +74,32 @@ def calculate_invoice(price: float, tax_rate: float = 0.05, discount: float = 0.
 print(f"Standard Total: ₹{calculate_invoice(1000.0):.2f}")
 print(f"Custom Total  : ₹{calculate_invoice(1000.0, tax_rate=0.18, discount=100.0):.2f}")</code></pre>
 
-        <h2>🌼 Intermediate Example: Variadic `*args` and `**kwargs`</h2>
-        <pre><code class="language-python"># Universal Logger utilizing *args and **kwargs
+        <h2>🌼 Intermediate Example: Positional-Only (`/`), Keyword-Only (`*`), `*args` and `**kwargs`</h2>
+        <pre><code class="language-python"># Function combining Positional-Only (/), Keyword-Only (*), *args and **kwargs
+def create_user_profile(user_id: int, /, name: str, *, role: str = "Member", **metadata):
+    """
+    user_id : Positional-only parameter (before '/')
+    name    : Positional or Keyword parameter
+    role    : Keyword-only parameter (after '*')
+    metadata: Extra keyword arguments packed into dictionary
+    """
+    profile = {
+        "user_id": user_id,
+        "name": name,
+        "role": role,
+        "extra": metadata
+    }
+    return profile
+
+# Correct invocation
+user1 = create_user_profile(101, "Alice", role="Admin", department="Engineering", level=5)
+print("User 1 Profile:", user1)
+
+# Calling with name as keyword parameter also works
+user2 = create_user_profile(102, name="Bob", role="Manager")
+print("User 2 Profile:", user2)
+
+# Universal Logger utilizing *args and **kwargs
 def flexible_logger(event_name, *args, **kwargs):
     print(f"📌 EVENT: {event_name}")
     if args:
@@ -107,7 +133,7 @@ print(f"Unpacked Call Total: ₹{final_cost:.2f}")</code></pre>
 
         <h2>🔍 Line-by-Line Explanation</h2>
         <ul>
-          <li><code>def calculate_invoice(price, tax_rate=0.05, ...)</code>: Declares function signature with default parameters.</li>
+          <li><code>def create_user_profile(user_id, /, name, *, role="Member", ...)</code>: Declares <code>user_id</code> as positional-only (before <code>/</code>) and <code>role</code> as keyword-only (after <code>*</code>).</li>
           <li><code>*args</code>: Collects extra positional arguments into an immutable tuple object inside the function.</li>
           <li><code>**kwargs</code>: Collects extra keyword arguments into a standard dictionary object inside the function.</li>
           <li><code>min_s, max_s, avg_s = compute_stats(...)</code>: Unpacks the returned tuple into three distinct local variables.</li>
@@ -116,6 +142,8 @@ print(f"Unpacked Call Total: ₹{final_cost:.2f}")</code></pre>
         <h2>💻 Expected Terminal Output</h2>
         <pre><code class="language-text">Standard Total: ₹1050.00
 Custom Total  : ₹1062.00
+User 1 Profile: {'user_id': 101, 'name': 'Alice', 'role': 'Admin', 'extra': {'department': 'Engineering', 'level': 5}}
+User 2 Profile: {'user_id': 102, 'name': 'Bob', 'role': 'Manager', 'extra': {}}
 📌 EVENT: USER_LOGIN
   Positional Details: ('IP: 192.168.1.1', 'Browser: Chrome')
   Metadata Settings : {'user_id': 101, 'status': 'SUCCESS'}
@@ -125,12 +153,15 @@ Unpacked Call Total: ₹504.00</code></pre>
         <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Mutable Default Arguments Bug:</strong> Using a mutable object (like <code>def add(item, target=[])</code>) reuses the same list across calls! Use <code>target=None</code> instead.</li>
+          <li><strong>Passing Positional-Only Arguments by Keyword:</strong> Writing <code>create_user_profile(user_id=101, name="Alice")</code> raises <code>TypeError: create_user_profile() got some positional-only arguments passed as keyword arguments: 'user_id'</code>.</li>
+          <li><strong>Omitting Keyword Names for Keyword-Only Arguments:</strong> Calling <code>create_user_profile(101, "Alice", "Admin")</code> raises <code>TypeError: create_user_profile() takes 2 positional arguments but 3 were given</code>.</li>
           <li><strong>Positional Arguments After Keyword Arguments:</strong> Writing <code>func(a=10, 20)</code> raises <code>SyntaxError: positional argument follows keyword argument</code>.</li>
         </ul>
 
         <h2>📌 Important Rules &amp; Limitations</h2>
         <ul>
-          <li>In Python, all parameters are passed by <strong>object reference</strong>. Mutating a passed mutable object inside a function affects the caller's object.</li>
+          <li>In Python, parameters before <code>/</code> are strictly positional-only. Parameters after <code>*</code> are strictly keyword-only.</li>
+          <li>All parameters are passed by <strong>object reference</strong>. Mutating a passed mutable object inside a function affects the caller's object.</li>
         </ul>
 
         <h2>🌐 Multilingual Explanation: English</h2>

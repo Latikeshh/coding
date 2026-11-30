@@ -92,7 +92,32 @@ try:
 finally:
     client_socket.close()</code></pre>
 
-        <h2>🌲 Advanced Production Example: Multi-Threaded Echo Server</h2>
+        <h2>🌼 Intermediate Example: High-Level HTTP Requests (`urllib.request` &amp; `json`)</h2>
+        <pre><code class="language-python">import urllib.request
+import json
+
+# Fetching JSON API Data over HTTP/HTTPS using Standard Library
+def fetch_api_data(url):
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Python3-Script/1.0"}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=5) as response:
+            status_code = response.status
+            body_bytes = response.read()
+            data = json.loads(body_bytes.decode("utf-8"))
+
+            print(f"✅ HTTP Status: {status_code}")
+            print("  Response JSON Data:", data)
+    except urllib.error.HTTPError as err:
+        print(f"❌ HTTP Error ({err.code}): {err.reason}")
+    except urllib.error.URLError as err:
+        print(f"❌ URL Error: {err.reason}")
+
+fetch_api_data("https://httpbin.org/get")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Low-Level Multi-Threaded TCP Echo Server</h2>
         <pre><code class="language-python">import socket
 import threading
 

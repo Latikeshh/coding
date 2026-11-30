@@ -60,25 +60,34 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Overloading `__str__` and `__eq__`</h2>
-        <pre><code class="language-python"># Simple Custom Book Class
+        <h2>🌱 Beginner Example: Overloading `__str__` vs `__repr__` and `__eq__`</h2>
+        <p>In Python, <code>__str__</code> provides a friendly, human-readable string representation (used by <code>print()</code> and <code>str()</code>), while <code>__repr__</code> provides an unambiguous, detailed representation for developers (used in REPL/debugging and <code>repr()</code>).</p>
+        <pre><code class="language-python"># Custom Book Class implementing __str__, __repr__, and __eq__
 class Book:
-    def __init__(self, title, author):
+    def __init__(self, title, author, isbn):
         self.title = title
         self.author = author
+        self.isbn = isbn
 
+    # User-friendly string (used by print and str)
     def __str__(self):
         return f"📖 '{self.title}' by {self.author}"
 
+    # Developer-focused string (used in lists, REPL, repr)
+    def __repr__(self):
+        return f"Book(title={self.title!r}, author={self.author!r}, isbn={self.isbn!r})"
+
+    # Equality comparison operator overloading
     def __eq__(self, other):
         if isinstance(other, Book):
-            return self.title == other.title and self.author == other.author
+            return self.isbn == other.isbn
         return False
 
-b1 = Book("Python 3 Guide", "Rahul")
-b2 = Book("Python 3 Guide", "Rahul")
+b1 = Book("Python 3 Guide", "Rahul", "978-0134685991")
+b2 = Book("Python 3 Guide", "Rahul", "978-0134685991")
 
-print(b1)  # Triggers __str__
+print(str(b1))   # Triggers __str__  -> 📖 'Python 3 Guide' by Rahul
+print(repr(b1))  # Triggers __repr__ -> Book(title='Python 3 Guide', author='Rahul', isbn='978-0134685991')
 print("b1 == b2:", b1 == b2)  # Triggers __eq__ -> True!</code></pre>
 
         <h2>🌼 Intermediate Example: Operator Overloading (`__add__` Vector)</h2>

@@ -85,26 +85,48 @@ txt_file.write_text("Pathlib simplifies file I/O operations!", encoding="utf-8")
 content = txt_file.read_text(encoding="utf-8")
 print("Read Content:", content)</code></pre>
 
-        <h2>🌲 Advanced Production Example: Directory Globbing &amp; Filtering</h2>
-        <pre><code class="language-python">from pathlib import Path
+        <h2>🌲 Advanced Production Example: Directory Globbing &amp; High-Level File Operations (`shutil` &amp; `glob`)</h2>
+        <pre><code class="language-python">import shutil
+import glob
+from pathlib import Path
 
-# Searching for all Python files recursively
-def inspect_project_files(dir_path):
-    root = Path(dir_path)
-    print(f"=== SEARCHING IN {root.resolve()} ===")
+# High-Level File & Directory Operations using shutil & glob
+def backup_and_manage_files(source_dir, backup_dir):
+    src = Path(source_dir)
+    bkp = Path(backup_dir)
+    bkp.mkdir(parents=True, exist_ok=True)
 
-    for py_file in root.rglob("*.py"): # Recursive globbing
-        file_size = py_file.stat().st_size
-        print(f"  📄 {py_file.name:<25} ({file_size} bytes)")
+    print(f"=== SEARCHING & BACKING UP FILES IN {src.resolve()} ===")
+
+    # Pattern matching using standard glob module
+    matching_files = glob.glob(str(src / "*.txt"))
+    print(f"Found {len(matching_files)} matching .txt files via glob.glob()")
+
+    # Copying files and directory structures with shutil
+    for file_path in src.glob("*.txt"):
+        dest_file = bkp / file_path.name
+        shutil.copy2(file_path, dest_file)  # Copy file preserving metadata (timestamps/permissions)
+        print(f"  📦 Copied {file_path.name} -> {dest_file}")
+
+    # Recursive directory tree archiving using shutil
+    archive_path = shutil.make_archive("backup_archive", "zip", bkp)
+    print("  📁 Created ZIP Archive:", archive_path)
 
 if __name__ == "__main__":
-    inspect_project_files(".")</code></pre>
+    # Create sample directory structure
+    Path("sample_docs").mkdir(exist_ok=True)
+    (Path("sample_docs") / "report1.txt").write_text("Report 1 Data", encoding="utf-8")
+    (Path("sample_docs") / "report2.txt").write_text("Report 2 Data", encoding="utf-8")
+
+    backup_and_manage_files("sample_docs", "backup_docs")</code></pre>
 
         <h2>🔍 Line-by-Line Explanation</h2>
         <ul>
           <li><code>Path("workspace") / "reports" / "summary.csv"</code>: Overloads slash operator to build cross-platform path objects.</li>
           <li><code>output_dir.mkdir(parents=True, exist_ok=True)</code>: Creates parent directories as needed without failing if directory already exists.</li>
-          <li><code>root.rglob("*.py")</code>: Recursively matches all <code>.py</code> files in current directory and subdirectories.</li>
+          <li><code>glob.glob(str(src / "*.txt"))</code>: Finds file paths matching wildcard string patterns.</li>
+          <li><code>shutil.copy2(src, dest)</code>: Copies file content while preserving original file metadata (access/modified timestamps).</li>
+          <li><code>shutil.make_archive(...)</code>: Creates compressed archive files (ZIP/TAR) from directory trees.</li>
         </ul>
 
         <h2>💻 Expected Terminal Output</h2>
@@ -114,9 +136,11 @@ File Stem (stem): summary
 Extension (suffix): .csv
 Parent Directory: workspace/reports
 Read Content: Pathlib simplifies file I/O operations!
-=== SEARCHING IN /Users/user/projects/coding/Python ===
-  📄 app.py                    (245 bytes)
-  📄 test_script.py            (1020 bytes)</code></pre>
+=== SEARCHING & BACKING UP FILES IN /workspace/sample_docs ===
+Found 2 matching .txt files via glob.glob()
+  📦 Copied report1.txt -> backup_docs/report1.txt
+  📦 Copied report2.txt -> backup_docs/report2.txt
+  📁 Created ZIP Archive: /workspace/backup_archive.zip</code></pre>
 
         <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
         <ul>
