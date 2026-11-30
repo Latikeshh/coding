@@ -1,9 +1,3 @@
----
-layout: default
-title: "Contributors Hall of Fame"
-permalink: /CONTRIBUTORS.html
----
-
 # 🌟 Contributors Hall of Fame
 
 [![GitHub Contributors](https://img.shields.io/github/contributors/Latikeshh/coding?style=for-the-badge&color=2563eb&logo=github)](https://github.com/Latikeshh/coding/graphs/contributors)

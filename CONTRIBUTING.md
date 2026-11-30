@@ -1,9 +1,3 @@
----
-layout: default
-title: "Comprehensive Contribution Guide"
-permalink: /CONTRIBUTING.html
----
-
 # 🤝 How to Contribute & Push Changes to Coding Repository
 
 Thank you for your interest in contributing to **Coding**! 🎉
