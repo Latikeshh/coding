@@ -41,4 +41,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto-update sidebar-data.js via GitHub Actions workflow"
-          file_pattern: "assets/js/sidebar-data.js"
+          file_pattern: "assets/js/sidebar-data.js assets/js/sidebar-data/*.js"

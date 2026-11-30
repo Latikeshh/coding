@@ -46,6 +46,13 @@
       renderSidebarContent(sidebarEl, courseKey, courseRegistry, staticData, pageRelPath, prefix, rootPrefix);
     } else {
       sidebarEl.innerHTML = renderSkeleton(rootPrefix, courseRegistry);
+      // Attempt loading modular course navigation JS (e.g. assets/js/sidebar-data/python.js)
+      loadModularCourseData(courseKey, rootPrefix).then(function (modularData) {
+        staticData = modularData;
+        renderSidebarContent(sidebarEl, courseKey, courseRegistry, staticData, pageRelPath, prefix, rootPrefix);
+      }).catch(function (err) {
+        // Fallback handled by RepositoryScanner or error state
+      });
     }
 
     // 2. Dynamic Upgrade via Live GitHub API RepositoryScanner
@@ -61,6 +68,27 @@
         }
       });
     }
+  }
+
+  function loadModularCourseData(courseKey, rootPrefix) {
+    return new Promise(function (resolve, reject) {
+      var courseFile = courseKey.toLowerCase() + '.js';
+      var scriptUrl = rootPrefix + 'assets/js/sidebar-data/' + courseFile;
+
+      var script = document.createElement('script');
+      script.src = scriptUrl;
+      script.onload = function () {
+        if (window.SIDEBAR_DATA && window.SIDEBAR_DATA[courseKey]) {
+          resolve(window.SIDEBAR_DATA[courseKey]);
+        } else {
+          reject(new Error('Course data not found in ' + courseFile));
+        }
+      };
+      script.onerror = function () {
+        reject(new Error('Failed to load ' + scriptUrl));
+      };
+      document.head.appendChild(script);
+    });
   }
 
   function renderSkeleton(rootPrefix, courseRegistry) {
