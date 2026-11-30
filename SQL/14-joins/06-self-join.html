@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>06. SELF JOIN Clause - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>06. The <code>SELF JOIN</code> Pattern in SQL</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Hierarchical Self-Referential Table Queries</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong><code>SELF JOIN</code></strong> is a regular join in which a table is joined with itself. It is essential for querying hierarchical data stored within a single table, such as employee-manager relationships or organizational structures. Distinct table aliases (e.g. <code>emp</code> and <code>mgr</code>) are required to differentiate the two roles.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Querying Employee and Manager names from the same 'employees' table
+SELECT e.employee_name AS Employee, m.employee_name AS Manager
+FROM employees e
+LEFT JOIN employees m
+  ON e.manager_id = m.employee_id;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+----------+---------+
+| Employee | Manager |
++----------+---------+
+| Rahul    | Priya   |
+| Amit     | Priya   |
+| Priya    | NULL    |
++----------+---------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>A <code>SELF JOIN</code> joins a table to itself using distinct aliases to query self-referential relationship hierarchies like employee managers.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Jab ek hi table ko apne aap se join kiya jata hai toh use <code>SELF JOIN</code> kehte hain. Distinct table aliases (<code>e</code> aur <code>m</code>) lagana zaroori hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Ekach table la swataha sobat join karnyasathi distinct aliases (<code>e</code>, <code>m</code>) waprun <code>SELF JOIN</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why are distinct table aliases mandatory when writing a <code>SELF JOIN</code> query?</li>
+          <li>How does <code>LEFT JOIN</code> ensure that top-level executives (who have no manager) are still included in a employee-manager self join?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a <code>SELF JOIN</code> query on a <code>categories</code> table (having <code>category_id</code> and <code>parent_id</code>) to display subcategories alongside their parent category names.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="05-cross-join.html" class="nav-btn">&larr; Previous: 05. CROSS JOIN</a>
+          <a href="index.html" class="nav-btn">Module 14 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

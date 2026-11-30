@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Relational Schema Design &amp; Denormalization - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Relational Schema Design Best Practices &amp; Controlled Denormalization</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Schema Design Patterns, Data Type Optimization &amp; Read/Write Trade-offs</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Relational Schema Design</strong> involves structuring tables, column data types, key relationships, and integrity rules to balance data consistency against read/write performance. While Third Normal Form (3NF) is standard for transactional OLTP systems, high-throughput reporting systems often employ <strong>Controlled Denormalization</strong> to reduce expensive JOIN costs.</p>
+
+        <h2>🌱 Code Example: Transactional vs Reporting Schema Design</h2>
+        <pre><code class="language-sql">-- Highly Normalized OLTP Schema (3NF)
+CREATE TABLE customers (
+    customer_id INT PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL
+);
+
+-- Controlled Denormalization for OLAP Reporting (Adding pre-calculated total_orders summary)
+CREATE TABLE customer_analytics_summary (
+    customer_id INT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    total_orders_placed INT DEFAULT 0,
+    lifetime_spending DECIMAL(12,2) DEFAULT 0.00,
+    last_order_date DATE
+);</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Schemas 'customers' (3NF) and 'customer_analytics_summary' (Denormalized OLAP) initialized.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Schema design optimizes column data types and foreign key relationships. Controlled denormalization reduces JOIN overhead in read-heavy reporting systems.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>OLTP applications ke liye Normalized schema 3NF best hoti hai. Fast read reporting ke liye controlled denormalization se multiple JOINs ka overhead kam ho jata hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Read performance vadhvnyasathi Controlled Denormalization vapara, ani write safety sathi 3NF Normalized schema vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What are the trade-offs of controlled denormalization? (Faster read queries vs potential data redundancy and update anomalies)</li>
+          <li>Why is choosing appropriate data type sizes (e.g. <code>INT</code> vs <code>BIGINT</code>, <code>VARCHAR(50)</code> vs <code>TEXT</code>) critical for disk I/O optimization?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Design a normalized database schema for a blog engine (users, posts, comments, tags) using optimal data types and foreign key integrity rules.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-er-modeling-entities-relationships.html" class="nav-btn">&larr; Previous: 01. E-R Modeling</a>
+          <a href="index.html" class="nav-btn">Module 25 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

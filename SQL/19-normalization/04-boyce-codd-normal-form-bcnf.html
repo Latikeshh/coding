@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Boyce-Codd Normal Form (BCNF) - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Boyce-Codd Normal Form (BCNF / 3.5NF)</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Superkey Constraints &amp; Overlapping Candidate Keys</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Boyce-Codd Normal Form (BCNF)</strong>, also called 3.5NF, is a stricter version of 3NF. A table is in BCNF if and only if for every non-trivial functional dependency $X \rightarrow Y$, $X$ must be a <strong>Superkey</strong>. It resolves edge-case anomalies in tables with multiple overlapping candidate keys.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- BCNF Decomposition resolving non-superkey determinant
+CREATE TABLE advisor_department (
+    advisor_id INT PRIMARY KEY,
+    department_name VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE student_advisors (
+    student_id INT,
+    advisor_id INT,
+    PRIMARY KEY (student_id, advisor_id),
+    FOREIGN KEY (advisor_id) REFERENCES advisor_department(advisor_id)
+);</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">BCNF schema decomposition complete! Every functional dependency determinant is a Superkey.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>BCNF requires that for every functional dependency $X \rightarrow Y$, $X$ must be a superkey of the table.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>BCNF (3.5NF) 3NF ka stricter version hai. Isme har functional dependency $X \rightarrow Y$ mein $X$ ka Superkey hona zaroori hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Marathi Script / Roman)</h2>
+        <p>BCNF madhye pratyek determinant $X \rightarrow Y$ sathi $X$ ha Superkey asla pahije.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>When can a table be in 3NF but fail BCNF?</li>
+          <li>What is a Superkey in relational database design?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Analyze functional dependencies in <code>course_advisor(student_id, course, advisor)</code> and decompose it into BCNF tables.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="03-third-normal-form-3nf.html" class="nav-btn">&larr; Previous: 03. Third Normal Form</a>
+          <a href="05-fourth-normal-form-4nf-and-denormalization.html" class="nav-btn">Next: 05. 4NF &amp; Denormalization &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. SQL Column Constraints (NOT NULL, UNIQUE, CHECK, DEFAULT) - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Enforcing Domain Integrity, Validation Rules &amp; Default Fallbacks</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>SQL Constraints</strong> are declarative rules enforced by the database engine on table columns to prevent invalid or inconsistent data from being inserted or updated. The core column constraints include <code>NOT NULL</code>, <code>UNIQUE</code>, <code>CHECK</code>, and <code>DEFAULT</code>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Domain Data Integrity:</strong> Guarantee that essential fields (like email addresses or prices) satisfy strict application business rules at the database layer.</li>
+          <li><strong>Automated Defaults:</strong> Fall back to automatic default values (like current timestamps or default statuses) when values are omitted during <code>INSERT</code> statements.</li>
+        </ul>
+
+        <h2>⚙️ Constraint Types Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Constraint</th>
+              <th>Enforced Rule</th>
+              <th>Example Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>NOT NULL</code></td><td>Prevents column from storing <code>NULL</code> missing values</td><td><code>username VARCHAR(50) NOT NULL</code></td></tr>
+            <tr><td><code>UNIQUE</code></td><td>Ensures all values in the column are distinct across rows</td><td><code>email VARCHAR(100) UNIQUE</code></td></tr>
+            <tr><td><code>CHECK</code></td><td>Validates that inserted values satisfy a boolean logical expression</td><td><code>CHECK (age &gt;= 18 AND balance &gt;= 0)</code></td></tr>
+            <tr><td><code>DEFAULT</code></td><td>Provides a fallback constant or expression if value is omitted</td><td><code>created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Table creation enforcing domain constraints
+CREATE TABLE accounts (
+    account_id INT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    age INT CHECK (age >= 18),
+    balance DECIMAL(10,2) DEFAULT 0.00 CHECK (balance >= 0.00),
+    status VARCHAR(20) DEFAULT 'ACTIVE'
+);
+
+-- Successful insert matching all constraints
+INSERT INTO accounts (account_id, username, email, age)
+VALUES (101, 'Rahul', 'rahul@example.com', 22);
+
+SELECT * FROM accounts;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+------------+----------+-------------------+-----+---------+--------+
+| account_id | username | email             | age | balance | status |
++------------+----------+-------------------+-----+---------+--------+
+|        101 | Rahul    | rahul@example.com |  22 |    0.00 | ACTIVE |
++------------+----------+-------------------+-----+---------+--------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Constraints automatically reject invalid queries at the database layer. <code>CHECK</code> enforces logical boolean range rules, <code>UNIQUE</code> prevents duplicates, and <code>DEFAULT</code> fills missing attributes.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Database table mein galat data se bachne ke liye constraints (<code>NOT NULL</code>, <code>UNIQUE</code>, <code>CHECK</code>, <code>DEFAULT</code>) lagaye jaate hain. Rule break hone par database query fail ho jati hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Invalid data rokhnyasathi <code>NOT NULL</code>, <code>UNIQUE</code>, <code>CHECK</code>, ani <code>DEFAULT</code> constraints table var lavale jatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What happens if an <code>INSERT</code> query attempts to insert a negative balance into a column with <code>CHECK (balance &gt;= 0.00)</code>?</li>
+          <li>Can a column have both <code>NOT NULL</code> and <code>UNIQUE</code> constraints applied simultaneously?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a <code>CREATE TABLE employees</code> statement enforcing <code>NOT NULL</code> on <code>name</code>, <code>UNIQUE</code> on <code>employee_code</code>, <code>CHECK (salary &gt;= 15000)</code>, and <code>DEFAULT 'PENDING'</code> on <code>status</code>.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 18 Index</a>
+          <a href="02-referential-integrity-cascading.html" class="nav-btn">Next: 02. Referential Integrity &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

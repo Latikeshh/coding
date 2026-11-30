@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Materialized Views - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Physical Query Result Persistence, Refresh Mechanics &amp; Indexing Views</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Materialized View</strong> (supported in databases like PostgreSQL and Oracle) physically stores and caches the result set of a complex query on disk like a standard table. Querying a materialized view reads cached disk rows instantly without executing complex underlying JOINs, but requires periodic updates via <code>REFRESH MATERIALIZED VIEW</code>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Massive OLAP Speedup:</strong> Turn heavy multi-million row aggregation queries taking minutes into sub-millisecond table reads.</li>
+          <li><strong>Index Support:</strong> Unlike standard virtual views, materialized views support secondary B-Tree indexes created directly on cached view columns.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Creating a Materialized View physically caching heavy customer sales metrics
+CREATE MATERIALIZED VIEW mv_customer_sales_summary AS
+SELECT c.customer_id, c.customer_name, COUNT(o.order_id) AS total_orders, SUM(o.order_total) AS total_spent
+FROM customers c
+JOIN orders o ON c.customer_id = o.customer_id
+GROUP BY c.customer_id, c.customer_name;
+
+-- Creating a B-Tree index directly on the materialized view
+CREATE INDEX idx_mv_cust_sales ON mv_customer_sales_summary(total_spent DESC);
+
+-- Refreshing the cached data on disk asynchronously
+REFRESH MATERIALIZED VIEW CONCURRENTLY mv_customer_sales_summary;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Materialized View 'mv_customer_sales_summary' created and disk cache populated.
+Index 'idx_mv_cust_sales' built on materialized view.
+Disk cache refreshed concurrently without blocking read locks.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Materialized views physically persist query output on disk for instant reading, updated explicitly via <code>REFRESH MATERIALIZED VIEW</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Materialized View query results ko physically disk par save karta hai taaki heavy analytical queries ka output instant mil sake. Data refresh karne ke liye <code>REFRESH MATERIALIZED VIEW</code> run karte hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Heavy aggregation queries disk var cache karun fast response milvnyasathi Materialized Views vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does a Materialized View differ from a Standard Virtual View in terms of disk storage and execution speed?</li>
+          <li>What is the purpose of the <code>CONCURRENTLY</code> option in <code>REFRESH MATERIALIZED VIEW CONCURRENTLY</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script creating a materialized view <code>mv_monthly_revenue</code> aggregating order totals by month and creating an index on <code>year_month</code>.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-updatable-views.html" class="nav-btn">&larr; Previous: 02. Updatable Views</a>
+          <a href="index.html" class="nav-btn">Module 20 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

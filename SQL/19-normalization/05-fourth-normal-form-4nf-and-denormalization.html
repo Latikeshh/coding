@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05. 4NF &amp; Controlled Denormalization - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Multi-Valued Dependencies (MVDs) &amp; OLAP Denormalization</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A table is in <strong>Fourth Normal Form (4NF)</strong> if it is in BCNF and contains no <strong>multi-valued dependencies (MVD)</strong> ($A \twoheadrightarrow B$). Conversely, <strong>Controlled Denormalization</strong> intentionally introduces redundant attributes into normalized schemas to reduce JOIN costs and accelerate high-throughput read operations in analytical (OLAP) reporting databases.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- 4NF Decomposition resolving Multi-Valued Dependency (MVD)
+-- A restaurant offering multiple independent cuisines AND multiple independent delivery regions
+
+CREATE TABLE restaurant_cuisines (
+    restaurant_id INT,
+    cuisine_type VARCHAR(50),
+    PRIMARY KEY (restaurant_id, cuisine_type)
+);
+
+CREATE TABLE restaurant_delivery_regions (
+    restaurant_id INT,
+    region_code VARCHAR(20),
+    PRIMARY KEY (restaurant_id, region_code)
+);</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Multi-valued dependency resolved into independent 4NF tables.
+Anomalies and duplicate Cartesian product permutations eliminated.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>4NF eliminates independent multi-valued facts. Controlled denormalization trades write anomaly safety for faster read query speeds in reporting data marts.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>4NF independent multi-valued dependencies ko separate karta hai. Reporting analytics ke liye Controlled Denormalization se query speed badhayi jaati hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>4NF mhanje multi-valued dependencies baher kadhne. Fast read sathi Controlled Denormalization vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is a multi-valued dependency (MVD) in relational database theory?</li>
+          <li>When is controlled denormalization justified in production software architectures?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Design a 4NF schema for a developer profile managing multiple independent programming skills and multiple independent certifications.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="04-boyce-codd-normal-form-bcnf.html" class="nav-btn">&larr; Previous: 04. BCNF</a>
+          <a href="index.html" class="nav-btn">Module 19 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

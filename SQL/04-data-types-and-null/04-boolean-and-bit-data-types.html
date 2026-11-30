@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Boolean &amp; Bit SQL Data Types - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | True/False Boolean Flags &amp; Bitwise Mask Storage</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Boolean &amp; Bit Data Types</strong> store binary state flags in SQL. Standard SQL supports <code>BOOLEAN</code> (storing <code>TRUE</code>, <code>FALSE</code>, or <code>NULL</code>), while databases like MySQL represent booleans internally as <code>TINYINT(1)</code> (1 for True, 0 for False). <code>BIT(N)</code> stores bit-field values up to $N$ bits.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">CREATE TABLE user_settings (
+    user_id INT PRIMARY KEY,
+    is_active BOOLEAN DEFAULT TRUE,
+    email_verified BOOLEAN DEFAULT FALSE,
+    permissions BIT(8) DEFAULT b'00000001'
+);
+
+INSERT INTO user_settings (user_id, is_active, email_verified)
+VALUES (101, TRUE, TRUE);
+
+SELECT user_id, is_active, email_verified FROM user_settings WHERE is_active = TRUE;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+---------+-----------+----------------+
+| user_id | is_active | email_verified |
++---------+-----------+----------------+
+|     101 |         1 |              1 |
++---------+-----------+----------------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>BOOLEAN</code> for binary True/False flags. In MySQL, <code>BOOLEAN</code> is an alias for <code>TINYINT(1)</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>True/False status flags ke liye <code>BOOLEAN</code> use hota hai. MySQL mein <code>TRUE</code> = 1 aur <code>FALSE</code> = 0 hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Yes/No kinva True/False flags sathi <code>BOOLEAN</code> type vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why can a <code>BOOLEAN</code> column in SQL hold 3 distinct state values instead of 2? (Hint: <code>TRUE</code>, <code>FALSE</code>, <code>NULL</code>)</li>
+          <li>How does MySQL represent boolean literals internally?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a query creating a <code>tasks</code> table with <code>is_completed BOOLEAN DEFAULT FALSE</code> and filter completed tasks.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="03-date-and-time-data-types.html" class="nav-btn">&larr; Previous: 03. Date &amp; Time Types</a>
+          <a href="05-null-value-mechanics-and-coalesce.html" class="nav-btn">Next: 05. NULL Mechanics &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

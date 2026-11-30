@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. String &amp; Character SQL Data Types - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Fixed-Length vs Variable-Length Text Storage &amp; Character Collations</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>String &amp; Character Data Types</strong> store textual information in relational databases. The primary text types are fixed-length <code>CHAR(N)</code>, variable-length <code>VARCHAR(N)</code>, and large text objects (<code>TEXT</code> / <code>CLOB</code>) or binary objects (<code>BLOB</code>).</p>
+
+        <h2>⚙️ String Types Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Length Behavior</th>
+              <th>Storage Mechanism</th>
+              <th>Best Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>CHAR(N)</code></td><td>Fixed $N$ characters</td><td>Right-padded with spaces to length $N$</td><td>Fixed codes (e.g. ISO Country 'US', Zip codes)</td></tr>
+            <tr><td><code>VARCHAR(N)</code></td><td>Variable up to $N$ characters</td><td>Stores actual length + string bytes</td><td>User names, emails, addresses</td></tr>
+            <tr><td><code>TEXT</code></td><td>Large variable text</td><td>Stored off-page on disk pages</td><td>Blog posts, long descriptions, JSON text</td></tr>
+            <tr><td><code>BLOB</code></td><td>Binary Large Object</td><td>Raw byte data storage</td><td>Images, PDF documents, encrypted payloads</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">CREATE TABLE user_profiles (
+    user_id INT PRIMARY KEY,
+    country_code CHAR(2) NOT NULL,    -- Always 2 characters ('IN', 'US')
+    email VARCHAR(100) NOT NULL,      -- Dynamic length up to 100
+    bio TEXT                          -- Long text
+);
+
+INSERT INTO user_profiles VALUES (1, 'IN', 'rahul@example.com', 'Full-stack software developer.');
+
+SELECT country_code, email, LENGTH(bio) AS bio_char_count FROM user_profiles;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+--------------+-------------------+----------------+
+| country_code | email             | bio_char_count |
++--------------+-------------------+----------------+
+| IN           | rahul@example.com |             31 |
++--------------+-------------------+----------------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>CHAR(N)</code> for fixed-length codes and <code>VARCHAR(N)</code> for variable-length strings to optimize disk storage efficiency.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Fixed-length data (jaise country code 'IN') ke liye <code>CHAR</code> aur variable text (jaise name, email) ke liye <code>VARCHAR</code> best hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Fixed size sathi <code>CHAR</code> ani variable size sathi <code>VARCHAR</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does storing "USA" in a <code>CHAR(10)</code> column waste disk space compared to <code>VARCHAR(10)</code>?</li>
+          <li>What is the difference between <code>TEXT</code> and <code>BLOB</code> data types?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a query creating a <code>books</code> table with <code>isbn CHAR(13)</code>, <code>title VARCHAR(255)</code>, and <code>summary TEXT</code>.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-numeric-data-types.html" class="nav-btn">&larr; Previous: 01. Numeric Types</a>
+          <a href="03-date-and-time-data-types.html" class="nav-btn">Next: 03. Date &amp; Time Types &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. ACID Properties &amp; Transaction Control - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`)</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Transaction Boundaries, Atomic Execution &amp; Rollback Persistence</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>database transaction</strong> is a logical unit of work consisting of one or more SQL statements executed as a single atomic operation. SQL transaction control commands (TCL: <code>BEGIN TRANSACTION</code>, <code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code>) enforce the core <strong>ACID properties</strong> (Atomicity, Consistency, Isolation, Durability).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>All-or-Nothing Safety (Atomicity):</strong> Ensure financial transactions (e.g. debiting Account A and crediting Account B) either succeed completely or revert entirely if an error occurs.</li>
+          <li><strong>Partial Rollbacks:</strong> Create <code>SAVEPOINT</code> milestones within complex transactions to undo partial changes without canceling the entire batch.</li>
+        </ul>
+
+        <h2>⚙️ ACID Properties Summary Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Meaning</th>
+              <th>Enforcement Mechanism</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Atomicity</strong></td><td>All statements in transaction succeed, or all are reverted ("All-or-Nothing")</td><td><code>COMMIT</code> / <code>ROLLBACK</code> &amp; Undo Logs</td></tr>
+            <tr><td><strong>Consistency</strong></td><td>Database transitions strictly from one valid state to another valid state</td><td>Constraints &amp; Foreign Key Integrity</td></tr>
+            <tr><td><strong>Isolation</strong></td><td>Concurrent transactions do not interfere or observe partial uncommitted state</td><td>Locking &amp; Transaction Isolation Levels</td></tr>
+            <tr><td><strong>Durability</strong></td><td>Committed transaction results survive system crashes or power loss permanently</td><td>Write-Ahead Logs (WAL) &amp; Redo Logs</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Start explicit transaction block
+BEGIN TRANSACTION;
+
+-- Step 1: Deduct ₹2,000 from Account 101
+UPDATE accounts SET balance = balance - 2000.00 WHERE account_id = 101;
+
+-- Create savepoint milestone
+SAVEPOINT debit_done;
+
+-- Step 2: Credit ₹2,000 to Account 102
+UPDATE accounts SET balance = balance + 2000.00 WHERE account_id = 102;
+
+-- If all steps succeed, commit transaction permanently
+COMMIT;
+
+SELECT * FROM accounts WHERE account_id IN (101, 102);</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+------------+---------+
+| account_id | balance |
++------------+---------+
+|        101 | 8000.00 |
+|        102 | 7000.00 |
++------------+---------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Transactions guarantee ACID properties. <code>COMMIT</code> permanently writes pending modifications, while <code>ROLLBACK</code> undoes all uncommitted operations.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Bank transfer jaise multi-step tasks ke liye SQL transactions use hote hain. Agar beech mein koi error aaye, toh <code>ROLLBACK</code> se saara data purani sahi state mein vaapas chala jata hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Multiple queries ektrit safe execute karnyasathi <code>BEGIN TRANSACTION</code>, <code>COMMIT</code>, ani <code>ROLLBACK</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between <code>ROLLBACK</code> and <code>ROLLBACK TO SAVEPOINT savepoint_name</code>?</li>
+          <li>Which ACID property guarantees that committed financial transactions persist even after a power outage?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a transaction script simulating an inventory purchase: 1. Deduct stock from <code>inventory</code>, 2. Create <code>order_item</code> record, 3. Execute <code>ROLLBACK</code> if stock drops below zero.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 22 Index</a>
+          <a href="02-isolation-levels-and-locking.html" class="nav-btn">Next: 02. Isolation Levels &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

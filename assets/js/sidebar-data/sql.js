@@ -5,7 +5,7 @@
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {};
 window.SIDEBAR_DATA['SQL'] = {
   "title": "SQL Database Curriculum",
-  "badge": "26 Modules",
+  "badge": "30 Modules",
   "lessons": [
     {
       "title": "Curriculum Overview",
@@ -25,7 +25,29 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "04. Data Types And Null",
-      "href": "04-data-types-and-null.html"
+      "href": "04-data-types-and-null/index.html",
+      "subItems": [
+        {
+          "title": "01. Numeric Data Types",
+          "href": "04-data-types-and-null/01-numeric-data-types.html"
+        },
+        {
+          "title": "02. String And Character Data Types",
+          "href": "04-data-types-and-null/02-string-and-character-data-types.html"
+        },
+        {
+          "title": "03. Date And Time Data Types",
+          "href": "04-data-types-and-null/03-date-and-time-data-types.html"
+        },
+        {
+          "title": "04. Boolean And Bit Data Types",
+          "href": "04-data-types-and-null/04-boolean-and-bit-data-types.html"
+        },
+        {
+          "title": "05. Null Value Mechanics And Coalesce",
+          "href": "04-data-types-and-null/05-null-value-mechanics-and-coalesce.html"
+        }
+      ]
     },
     {
       "title": "05. Keys",
@@ -104,10 +126,6 @@ window.SIDEBAR_DATA['SQL'] = {
       ]
     },
     {
-      "title": "10. Order By And Limit",
-      "href": "10-order-by-and-limit.html"
-    },
-    {
       "title": "10. Sorting And Pagination",
       "href": "10-sorting-and-pagination/index.html",
       "subItems": [
@@ -138,28 +156,28 @@ window.SIDEBAR_DATA['SQL'] = {
       "href": "14-joins/index.html",
       "subItems": [
         {
-          "title": "01. Left Join",
-          "href": "14-joins/01-left-join.html"
+          "title": "01. Inner Join",
+          "href": "14-joins/01-inner-join.html"
         },
         {
-          "title": "02. Right Join",
-          "href": "14-joins/02-right-join.html"
+          "title": "02. Left Join",
+          "href": "14-joins/02-left-join.html"
         },
         {
-          "title": "03. Full Outer Join",
-          "href": "14-joins/03-full-outer-join.html"
+          "title": "03. Right Join",
+          "href": "14-joins/03-right-join.html"
         },
         {
-          "title": "Cross Join",
-          "href": "14-joins/cross-join.html"
+          "title": "04. Full Outer Join",
+          "href": "14-joins/04-full-outer-join.html"
         },
         {
-          "title": "Inner Join",
-          "href": "14-joins/inner-join.html"
+          "title": "05. Cross Join",
+          "href": "14-joins/05-cross-join.html"
         },
         {
-          "title": "Self Join",
-          "href": "14-joins/self-join.html"
+          "title": "06. Self Join",
+          "href": "14-joins/06-self-join.html"
         }
       ]
     },
@@ -186,12 +204,62 @@ window.SIDEBAR_DATA['SQL'] = {
       ]
     },
     {
+      "title": "18. Constraints And Data Integrity",
+      "href": "18-constraints-and-data-integrity/index.html",
+      "subItems": [
+        {
+          "title": "01. Not Null Unique Check Default",
+          "href": "18-constraints-and-data-integrity/01-not-null-unique-check-default.html"
+        },
+        {
+          "title": "02. Referential Integrity Cascading",
+          "href": "18-constraints-and-data-integrity/02-referential-integrity-cascading.html"
+        }
+      ]
+    },
+    {
       "title": "19. Normalization",
-      "href": "19-normalization.html"
+      "href": "19-normalization/index.html",
+      "subItems": [
+        {
+          "title": "01. First Normal Form 1nf",
+          "href": "19-normalization/01-first-normal-form-1nf.html"
+        },
+        {
+          "title": "02. Second Normal Form 2nf",
+          "href": "19-normalization/02-second-normal-form-2nf.html"
+        },
+        {
+          "title": "03. Third Normal Form 3nf",
+          "href": "19-normalization/03-third-normal-form-3nf.html"
+        },
+        {
+          "title": "04. Boyce Codd Normal Form Bcnf",
+          "href": "19-normalization/04-boyce-codd-normal-form-bcnf.html"
+        },
+        {
+          "title": "05. Fourth Normal Form 4nf And Denormalization",
+          "href": "19-normalization/05-fourth-normal-form-4nf-and-denormalization.html"
+        }
+      ]
     },
     {
       "title": "20. Views",
-      "href": "20-views.html"
+      "href": "20-views/index.html",
+      "subItems": [
+        {
+          "title": "01. Standard Views",
+          "href": "20-views/01-standard-views.html"
+        },
+        {
+          "title": "02. Updatable Views",
+          "href": "20-views/02-updatable-views.html"
+        },
+        {
+          "title": "03. Materialized Views",
+          "href": "20-views/03-materialized-views.html"
+        }
+      ]
     },
     {
       "title": "21. Db Administration",
@@ -204,6 +272,20 @@ window.SIDEBAR_DATA['SQL'] = {
         {
           "title": "02. Transactions",
           "href": "21-db-administration/02-transactions.html"
+        }
+      ]
+    },
+    {
+      "title": "22. Transactions And Concurrency",
+      "href": "22-transactions-and-concurrency/index.html",
+      "subItems": [
+        {
+          "title": "01. Acid Properties And Commit Rollback",
+          "href": "22-transactions-and-concurrency/01-acid-properties-and-commit-rollback.html"
+        },
+        {
+          "title": "02. Isolation Levels And Locking",
+          "href": "22-transactions-and-concurrency/02-isolation-levels-and-locking.html"
         }
       ]
     },
@@ -226,6 +308,34 @@ window.SIDEBAR_DATA['SQL'] = {
       ]
     },
     {
+      "title": "24. Indexing And Optimization",
+      "href": "24-indexing-and-optimization/index.html",
+      "subItems": [
+        {
+          "title": "01. Index Types B Tree Hash",
+          "href": "24-indexing-and-optimization/01-index-types-b-tree-hash.html"
+        },
+        {
+          "title": "02. Explain Execution Plans Query Tuning",
+          "href": "24-indexing-and-optimization/02-explain-execution-plans-query-tuning.html"
+        }
+      ]
+    },
+    {
+      "title": "25. Database Design And Er Diagrams",
+      "href": "25-database-design-and-er-diagrams/index.html",
+      "subItems": [
+        {
+          "title": "01. Er Modeling Entities Relationships",
+          "href": "25-database-design-and-er-diagrams/01-er-modeling-entities-relationships.html"
+        },
+        {
+          "title": "02. Schema Design Best Practices",
+          "href": "25-database-design-and-er-diagrams/02-schema-design-best-practices.html"
+        }
+      ]
+    },
+    {
       "title": "26. Programmable Sql",
       "href": "26-programmable-sql/index.html",
       "subItems": [
@@ -236,6 +346,20 @@ window.SIDEBAR_DATA['SQL'] = {
         {
           "title": "02. Triggers",
           "href": "26-programmable-sql/02-triggers.html"
+        }
+      ]
+    },
+    {
+      "title": "27. User Defined Functions",
+      "href": "27-user-defined-functions/index.html",
+      "subItems": [
+        {
+          "title": "01. Scalar And Table Valued Functions",
+          "href": "27-user-defined-functions/01-scalar-and-table-valued-functions.html"
+        },
+        {
+          "title": "02. Stored Procedures Vs Functions",
+          "href": "27-user-defined-functions/02-stored-procedures-vs-functions.html"
         }
       ]
     },

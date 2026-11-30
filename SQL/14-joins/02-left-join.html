@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. LEFT JOIN Clause - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. The <code>LEFT JOIN</code> (Outer Join) Clause in SQL</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Retaining All Left Table Rows &amp; NULL Preservation</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong><code>LEFT JOIN</code></strong> (or <code>LEFT OUTER JOIN</code>) returns ALL records from the left table (Table A), along with matching records from the right table (Table B). If no match exists in the right table, <code>NULL</code> values are populated for Table B's columns.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">SELECT users.user_name, orders.order_id, orders.order_total
+FROM users
+LEFT JOIN orders
+  ON users.user_id = orders.user_id;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+-----------+----------+-------------+
+| user_name | order_id | order_total |
++-----------+----------+-------------+
+| Rahul     |     1001 |     2500.00 |
+| Priya     |     1002 |     4500.00 |
+| Amit      |     NULL |        NULL |
++-----------+----------+-------------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>A <code>LEFT JOIN</code> guarantees that every row from the left table appears in the result set, filling right table attributes with <code>NULL</code> when no match occurs.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p><code>LEFT JOIN</code> left table ke saare records ko retain karta hai. Agar right table mein koi matching row nahi milti, toh right table ki jagah <code>NULL</code> fill ho jata hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Left table che sarv records dakhavnyasathi <code>LEFT JOIN</code> vapara. Match naslyas Right table che fields <code>NULL</code> yetat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How can a <code>LEFT JOIN</code> combined with <code>WHERE right_table.id IS NULL</code> be used to find orphan or unlinked records?</li>
+          <li>What is the difference between an <code>INNER JOIN</code> and a <code>LEFT JOIN</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a query using <code>LEFT JOIN</code> to find all customers who have placed 0 orders (checking where <code>orders.order_id IS NULL</code>).</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-inner-join.html" class="nav-btn">&larr; Previous: 01. INNER JOIN</a>
+          <a href="03-right-join.html" class="nav-btn">Next: 03. RIGHT JOIN &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

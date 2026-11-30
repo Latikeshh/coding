@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Numeric SQL Data Types - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Exact Fixed-Point vs Approximate Floating-Point Storage</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Numeric Data Types</strong> in SQL store integer and fractional numeric values. They are split into two categories: <strong>Exact Numeric Types</strong> (<code>INT</code>, <code>BIGINT</code>, <code>DECIMAL(P,S)</code> / <code>NUMERIC</code>) and <strong>Approximate Floating-Point Types</strong> (<code>FLOAT</code>, <code>REAL</code>, <code>DOUBLE PRECISION</code>).</p>
+
+        <h2>⚙️ Numeric Types Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Storage Size</th>
+              <th>Numeric Range / Precision</th>
+              <th>Best Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>TINYINT</code> / <code>SMALLINT</code></td><td>1 - 2 Bytes</td><td>-128 to 127 / -32,768 to 32,767</td><td>Small status flags, ages</td></tr>
+            <tr><td><code>INT</code> / <code>INTEGER</code></td><td>4 Bytes</td><td>-2,147,483,648 to 2,147,483,647</td><td>Standard primary keys, quantities</td></tr>
+            <tr><td><code>BIGINT</code></td><td>8 Bytes</td><td>$\pm 9 \times 10^{18}$</td><td>High-volume transaction IDs</td></tr>
+            <tr><td><code>DECIMAL(P, S)</code></td><td>Variable</td><td>Exact $P$ total digits, $S$ scale decimals</td><td>Financial balances, currency amounts</td></tr>
+            <tr><td><code>FLOAT</code> / <code>DOUBLE</code></td><td>4 - 8 Bytes</td><td>Approximate floating-point values</td><td>Scientific measurements, GIS coordinates</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">CREATE TABLE financial_ledger (
+    entry_id BIGINT PRIMARY KEY,
+    transaction_count INT NOT NULL,
+    amount DECIMAL(12, 2) NOT NULL, -- 12 total digits, 2 decimal places (Exact)
+    temperature_reading FLOAT       -- Approximate
+);
+
+INSERT INTO financial_ledger VALUES (1000000001, 5, 2450.75, 98.6);
+
+SELECT entry_id, amount, amount * 0.18 AS tax_amount FROM financial_ledger;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+------------+---------+------------+
+| entry_id   | amount  | tax_amount |
++------------+---------+------------+
+| 1000000001 | 2450.75 |   441.1350 |
++------------+---------+------------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Always use <code>DECIMAL(P,S)</code> for currency and financial calculations to avoid floating-point rounding errors associated with <code>FLOAT</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Paisa aur currency ke liye hamesha <code>DECIMAL</code> type use karein taaki floating-point rounding errors na ho. IDs ke liye <code>INT</code> ya <code>BIGINT</code> best hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Financial calculations sathi <code>DECIMAL</code> vapara. Standard Primary Key sathi <code>INT</code> kiva <code>BIGINT</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why should <code>FLOAT</code> never be used for storing financial currency values in SQL?</li>
+          <li>What do parameters $P$ and $S$ represent in <code>DECIMAL(P,S)</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a <code>CREATE TABLE products</code> query specifying <code>product_id BIGINT</code>, <code>stock_quantity INT</code>, and <code>price DECIMAL(10,2)</code>.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 04 Index</a>
+          <a href="02-string-and-character-data-types.html" class="nav-btn">Next: 02. String Data Types &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

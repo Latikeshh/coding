@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Updatable Views &amp; WITH CHECK OPTION - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Updatable Views &amp; `WITH CHECK OPTION` Clause</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Modifying Data Through Views &amp; Integrity Check Constraints</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>An <strong>Updatable View</strong> allows <code>INSERT</code>, <code>UPDATE</code>, and <code>DELETE</code> operations executed against the view to automatically propagate down into the underlying base table. The <code>WITH CHECK OPTION</code> clause guarantees that any row modified or inserted through the view satisfies the view's <code>WHERE</code> filtering criteria.</p>
+
+        <h2>⚙️ Rules for Updatable Views</h2>
+        <p>A view is updatable if its underlying <code>SELECT</code> query contains: 1. A single base table reference $\rightarrow$ 2. No <code>GROUP BY</code> or aggregate functions $\rightarrow$ 3. No <code>DISTINCT</code> clause $\rightarrow$ 4. No <code>UNION</code> set operations.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Creating updatable view enforcing WITH CHECK OPTION
+CREATE VIEW active_users_view AS
+SELECT user_id, user_name, status
+FROM users
+WHERE status = 'ACTIVE'
+WITH CHECK OPTION;
+
+-- Updating base table row through view
+UPDATE active_users_view SET user_name = 'Rahul Sharma' WHERE user_id = 101;
+
+-- Attempting insert that violates view WHERE condition fails!
+-- INSERT INTO active_users_view VALUES (105, 'Test', 'INACTIVE'); -- Fails with CHECK OPTION violation!</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Base table row updated through 'active_users_view'.
+INSERT with status = 'INACTIVE' rejected by WITH CHECK OPTION clause.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Updatable views pass modifications to the base table. <code>WITH CHECK OPTION</code> enforces that inserted or updated rows remain visible within the view.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Updatable Views se base table ka data UPDATE/INSERT ho sakta hai. <code>WITH CHECK OPTION</code> ensure karta hai ki inserted data view ke <code>WHERE</code> condition ko violate na kare.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>View madhun base table update kartana <code>WITH CHECK OPTION</code> ne condition violate honyasuno roka.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does including a <code>GROUP BY</code> clause in a view query make the view non-updatable?</li>
+          <li>What protection does the <code>WITH CHECK OPTION</code> clause provide during <code>INSERT</code> statements executed on a view?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Create an updatable view <code>high_salary_employees</code> filtering <code>salary &gt; 50000</code> with <code>WITH CHECK OPTION</code> and test an update operation.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-standard-views.html" class="nav-btn">&larr; Previous: 01. Standard Views</a>
+          <a href="03-materialized-views.html" class="nav-btn">Next: 03. Materialized Views &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

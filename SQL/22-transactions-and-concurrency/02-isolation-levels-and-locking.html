@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Isolation Levels &amp; Database Locking - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Dirty Reads, Non-Repeatable Reads, Phantom Reads &amp; Locking Strategies</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Transaction Isolation Levels</strong> define the degree to which concurrently executing database transactions are shielded from observing each other's uncommitted or modified data state. SQL standards define 4 isolation levels to balance data consistency against concurrency performance throughput.</p>
+
+        <h2>⚙️ Concurrency Anomalies &amp; Isolation Levels</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Isolation Level</th>
+              <th>Dirty Read Phenomenon</th>
+              <th>Non-Repeatable Read</th>
+              <th>Phantom Read</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>READ UNCOMMITTED</code></td><td>Possible</td><td>Possible</td><td>Possible</td></tr>
+            <tr><td><code>READ COMMITTED</code> (Default in PostgreSQL)</td><td>Prevented</td><td>Possible</td><td>Possible</td></tr>
+            <tr><td><code>REPEATABLE READ</code> (Default in MySQL)</td><td>Prevented</td><td>Prevented</td><td>Possible</td></tr>
+            <tr><td><code>SERIALIZABLE</code></td><td>Prevented</td><td>Prevented</td><td>Prevented</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example: Setting Isolation Level &amp; Explicit Row Locking (`FOR UPDATE`)</h2>
+        <pre><code class="language-sql">-- Set session transaction isolation level
+SET TRANSACTION ISOLATION LEVEL REPEATABLE READ;
+
+BEGIN TRANSACTION;
+
+-- Pessimistic Row Locking: FOR UPDATE prevents concurrent transactions from modifying selected row
+SELECT balance FROM accounts WHERE account_id = 101 FOR UPDATE;
+
+UPDATE accounts SET balance = balance - 500.00 WHERE account_id = 101;
+
+COMMIT;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Transaction isolation level set to REPEATABLE READ.
+Row account_id = 101 locked for UPDATE until COMMIT.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Isolation levels prevent concurrency anomalies (dirty reads, phantom reads). <code>FOR UPDATE</code> applies pessimistic locks to critical rows during transactions.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Concurrent transactions ke beech data conflict rokne ke liye isolation levels aur <code>FOR UPDATE</code> locks use hote hain. Higher isolation data safety badhati hai par query performance ko slow kar sakti hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Concurrency conflicts rokhnyasathi Isolation Levels (<code>READ COMMITTED</code>, <code>SERIALIZABLE</code>) ani <code>FOR UPDATE</code> locks vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is a "Dirty Read" in concurrent SQL transactions?</li>
+          <li>How does pessimistic row locking (<code>SELECT ... FOR UPDATE</code>) differ from optimistic locking with version columns?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a transaction query using <code>SELECT ... FOR UPDATE</code> to lock seat availability rows during an online airline booking transaction.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-acid-properties-and-commit-rollback.html" class="nav-btn">&larr; Previous: 01. ACID Properties</a>
+          <a href="index.html" class="nav-btn">Module 22 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

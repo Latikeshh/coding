@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Database Index Types (B-Tree, Hash, Clustered) - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary)</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | B-Tree Data Structures, Index Lookups, Clustered Indexes &amp; Write Trade-offs</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Database Index</strong> is a specialized data structure (most commonly a self-balancing <strong>B-Tree</strong> or <strong>Hash Table</strong>) maintained on table columns to accelerate row retrieval speed from $O(N)$ full table scans down to $O(\log N)$ logarithmic index lookups.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Query Acceleration:</strong> Retrieve matching rows instantly out of millions of database records without scanning the entire disk table.</li>
+          <li><strong>Unique Constraint Enforcement:</strong> Power <code>PRIMARY KEY</code> and <code>UNIQUE</code> constraints using unique index structures.</li>
+        </ul>
+
+        <h2>⚙️ Clustered vs Non-Clustered (Secondary) Indexes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Clustered Index</th>
+              <th>Non-Clustered (Secondary) Index</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Physical Storage</td><td>Dictates actual physical row storage order on disk</td><td>Separate data structure containing pointer to data row</td></tr>
+            <tr><td>Count Per Table</td><td>Exactly 1 per table (bound to Primary Key)</td><td>Multiple per table (on frequently queried columns)</td></tr>
+            <tr><td>Lookup Speed</td><td>Fastest (Data row stored directly in leaf node)</td><td>Requires 2-step lookup (Index leaf $\rightarrow$ Clustered Key $\rightarrow$ Data)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Creating single-column B-Tree index on email column
+CREATE INDEX idx_users_email ON users(email);
+
+-- Creating composite index on last_name and first_name for combined filtering
+CREATE INDEX idx_users_name ON users(last_name, first_name);
+
+-- Fast logarithmic O(log N) index lookup query
+SELECT user_id, email, status
+FROM users
+WHERE email = 'rahul@example.com';</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Index 'idx_users_email' created on users(email).
+Query executed using Index Scan on 'idx_users_email' (Execution Time: 0.8ms vs 450ms Full Scan).</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Indexes create logarithmic lookup structures on disk. Clustered indexes dictate physical row order, while B-Tree secondary indexes accelerate <code>WHERE</code> filtering.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Database Index ek book ke index ki tarah kaam karta hai. Millions of rows mein se specific record dhoondhne ke liye full table scan ki jagah fast $O(\log N)$ B-Tree lookup use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Query speed vadhvnyasathi B-Tree <code>CREATE INDEX</code> vapara. Clustered index physical disk order decide karto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does adding too many indexes onto a database table slow down <code>INSERT</code>, <code>UPDATE</code>, and <code>DELETE</code> operations?</li>
+          <li>What is a composite index and why does column order matter in composite indexes? (Leftmost Prefix Rule)</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write SQL statements to create a composite B-Tree index <code>idx_orders_customer_date</code> on <code>orders(customer_id, order_date)</code> and explain which queries benefit from it.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 24 Index</a>
+          <a href="02-explain-execution-plans-query-tuning.html" class="nav-btn">Next: 02. EXPLAIN &amp; Tuning &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

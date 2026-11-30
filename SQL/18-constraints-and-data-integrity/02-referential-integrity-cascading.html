@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Referential Integrity &amp; Cascading Foreign Keys - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Foreign Key Relationships, Orphan Rows &amp; Cascade Rules</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Referential Integrity</strong> is a relational database property ensuring that relationships between tables remain valid. Foreign key constraints enforce that every value in a child table's foreign key column must match an existing primary key value in the referenced parent table. Cascading rules (<code>ON DELETE CASCADE</code>, <code>ON UPDATE CASCADE</code>) specify automatic maintenance when parent rows are deleted or updated.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Prevent Orphan Records:</strong> Ensure deleting a user account automatically cleans up or handles associated child orders, preventing orphaned records in the database.</li>
+          <li><strong>Automated Referential Maintenance:</strong> Avoid writing manual step-by-step deletion code by configuring cascading rules at table definition time.</li>
+        </ul>
+
+        <h2>⚙️ Foreign Key Cascading Actions</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Action Clause</th>
+              <th>Behavior When Parent Row Is Deleted / Updated</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>ON DELETE CASCADE</code></td><td>Automatically deletes all matching child rows in the child table</td></tr>
+            <tr><td><code>ON DELETE SET NULL</code></td><td>Automatically sets child foreign key columns to <code>NULL</code></td></tr>
+            <tr><td><code>ON DELETE RESTRICT</code> / <code>NO ACTION</code></td><td>Rejects deletion of parent row if matching child rows exist (Default)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Parent Table
+CREATE TABLE departments (
+    dept_id INT PRIMARY KEY,
+    dept_name VARCHAR(50) NOT NULL
+);
+
+-- Child Table with ON DELETE CASCADE
+CREATE TABLE employees (
+    emp_id INT PRIMARY KEY,
+    emp_name VARCHAR(50) NOT NULL,
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
+        ON DELETE CASCADE
+        ON UPDATE CASCADE
+);
+
+INSERT INTO departments VALUES (1, 'Engineering'), (2, 'Marketing');
+INSERT INTO employees VALUES (101, 'Rahul', 1), (102, 'Priya', 1), (103, 'Amit', 2);
+
+-- Deleting parent department 'Engineering' (dept_id = 1)
+DELETE FROM departments WHERE dept_id = 1;
+
+-- Rahul and Priya are automatically deleted via ON DELETE CASCADE!
+SELECT * FROM employees;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+--------+----------+---------+
+| emp_id | emp_name | dept_id |
++--------+----------+---------+
+|    103 | Amit     |       2 |
++--------+----------+---------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Foreign keys maintain referential integrity. <code>ON DELETE CASCADE</code> automatically cleans up child rows when parent rows are removed.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Foreign key parent aur child tables ke beech relation maintain karti hai. <code>ON DELETE CASCADE</code> lagane se jab parent record delete hota hai, toh uske saare related child records bhi automatically delete ho jaate hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Parent row delete kelyas related child rows swatach delete honyasathi <code>ON DELETE CASCADE</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is an "orphan record" in relational database terms?</li>
+          <li>How does <code>ON DELETE SET NULL</code> differ from <code>ON DELETE CASCADE</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a SQL schema for <code>authors</code> and <code>books</code> where deleting an author automatically sets <code>author_id</code> in <code>books</code> to <code>NULL</code> using <code>ON DELETE SET NULL</code>.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-not-null-unique-check-default.html" class="nav-btn">&larr; Previous: 01. Column Constraints</a>
+          <a href="index.html" class="nav-btn">Module 18 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

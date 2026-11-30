@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Entity-Relationship (E-R) Modeling - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Conceptual Schemas, Entities, Attributes &amp; Cardinalities (1:1, 1:N, M:N)</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Entity-Relationship (E-R) Modeling</strong> is a conceptual framework used in database design to represent real-world domain objects as <strong>Entities</strong>, their properties as <strong>Attributes</strong>, and associations between them as <strong>Relationships</strong>. Cardinalities define numerical mapping constraints (One-to-One, One-to-Many, Many-to-Many).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Conceptual Blueprint:</strong> Plan database architecture visually before writing <code>CREATE TABLE</code> DDL statements.</li>
+          <li><strong>Resolving Many-to-Many Relationships:</strong> Identify where junction (bridge) tables with composite primary keys are required.</li>
+        </ul>
+
+        <h2>⚙️ Relationship Cardinality Types</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Cardinality</th>
+              <th>Real-World Example</th>
+              <th>Relational Schema Implementation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>One-to-One (1:1)</strong></td><td>User $\rightarrow$ UserProfile</td><td>Foreign Key with <code>UNIQUE</code> constraint in either table</td></tr>
+            <tr><td><strong>One-to-Many (1:N)</strong></td><td>Customer $\rightarrow$ Orders</td><td>Foreign Key placed on the "Many" side table (orders)</td></tr>
+            <tr><td><strong>Many-to-Many (M:N)</strong></td><td>Students $\leftrightarrow$ Courses</td><td>Junction/Bridge table with composite Foreign Keys</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example: Implementing M:N Junction Table</h2>
+        <pre><code class="language-sql">-- Entity 1: Students
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(50) NOT NULL
+);
+
+-- Entity 2: Courses
+CREATE TABLE courses (
+    course_id INT PRIMARY KEY,
+    course_title VARCHAR(100) NOT NULL
+);
+
+-- Junction Table resolving M:N Relationship
+CREATE TABLE student_courses (
+    student_id INT,
+    course_id INT,
+    enrolled_date DATE DEFAULT CURRENT_DATE,
+    PRIMARY KEY (student_id, course_id),
+    FOREIGN KEY (student_id) REFERENCES students(student_id) ON DELETE CASCADE,
+    FOREIGN KEY (course_id) REFERENCES courses(course_id) ON DELETE CASCADE
+);</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Tables 'students', 'courses', and junction table 'student_courses' created successfully.
+M:N relationship resolved via composite Primary Key (student_id, course_id).</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>E-R modeling maps entities and attributes. Many-to-Many (M:N) relationships require a junction bridge table with composite foreign keys.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>E-R diagram se database design model kiya jata hai. Many-to-Many (M:N) relationship ko relational database mein express karne ke liye junction table ka use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database schema design sathi E-R modeling (Entities, Attributes, Relationships) vapara. Many-to-Many sathi junction table banva.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why can relational databases not store Many-to-Many (M:N) relationships directly without a junction bridge table?</li>
+          <li>How does a 1:1 relationship foreign key implementation differ from a 1:N relationship implementation?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Design an E-R schema for an e-commerce store with <code>orders</code> and <code>products</code>, creating a junction table <code>order_items</code> with <code>quantity</code> and <code>unit_price</code> attributes.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 25 Index</a>
+          <a href="02-schema-design-best-practices.html" class="nav-btn">Next: 02. Schema Best Practices &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

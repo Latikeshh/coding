@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. First Normal Form (1NF) - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Relational Normalization, Atomic Cell Values &amp; Primary Key Integrity</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A relational database table is in <strong>First Normal Form (1NF)</strong> if every attribute cell contains a single, indivisible <strong>atomic value</strong>, and the table contains no repeating groups or multi-valued comma-separated lists. Additionally, every row must be uniquely identifiable by a primary key.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Eliminate Multi-Valued Strings:</strong> Storing values like <code>"Cricket, Football"</code> in a single column breaks indexing, exact matching, and filtering with <code>WHERE</code> clauses.</li>
+          <li><strong>Relational Structure:</strong> Ensure that every row-column intersection yields a singular data value.</li>
+        </ul>
+
+        <h2>🌱 Code Example: Un-normalized (Non-1NF) vs 1NF Schema</h2>
+        <pre><code class="language-sql">-- NON-1NF TABLE (Violates 1NF due to multi-valued 'phones' string!)
+-- CREATE TABLE users_bad (user_id INT, name VARCHAR(50), phones VARCHAR(100));
+
+-- 1NF COMPLIANT TABLES (Atomic single values + Foreign Key)
+CREATE TABLE users (
+    user_id INT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE user_phones (
+    phone_id INT PRIMARY KEY,
+    user_id INT,
+    phone_number VARCHAR(20) NOT NULL,
+    FOREIGN KEY (user_id) REFERENCES users(user_id)
+);
+
+INSERT INTO users VALUES (1, 'Rahul');
+INSERT INTO user_phones VALUES (101, 1, '9876543210'), (102, 1, '9123456789');
+
+SELECT u.name, p.phone_number FROM users u JOIN user_phones p ON u.user_id = p.user_id;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+-------+--------------+
+| name  | phone_number |
++-------+--------------+
+| Rahul | 9876543210   |
+| Rahul | 9123456789   |
++-------+--------------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>1NF requires atomic column values (no comma-separated lists) and unique primary key identification for every row.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>1NF ke mutabiq Har cell mein atomic (single) value honi chahiye. Ek column mein comma-separated multiple values (jaise <code>"phone1, phone2"</code>) nahi rakh sakte.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Pratyek cell madhye atomic single value pahije. Multi-valued lists baher kadhun navin table banva.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does storing multiple phone numbers as a comma-separated string in a single column violate 1NF?</li>
+          <li>How does decomposing a non-1NF table into parent-child tables improve query filtering?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Transform a non-1NF table <code>students(student_id, name, subjects_comma_list)</code> into 1NF compliant tables.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 19 Index</a>
+          <a href="02-second-normal-form-2nf.html" class="nav-btn">Next: 02. Second Normal Form (2NF) &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

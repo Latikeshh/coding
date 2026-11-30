@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Standard Database Views - SQL Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Virtual Table Views, Query Abstraction &amp; Column Access Control</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A **Standard View** in SQL is a virtual table whose contents are defined by a stored `SELECT` query. Unlike physical tables, standard views do not store data on disk; rather, the underlying query is executed dynamically whenever the view is queried.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Simplify Complex Queries:</strong> Encapsulate multi-table JOINs and aggregations into a clean, reusable virtual table.</li>
+          <li><strong>Data Security Abstraction:</strong> Restrict user access to sensitive columns (e.g. passwords or salaries) while granting access to a sanitized view.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-sql">-- Creating a virtual view hiding sensitive employee salary fields
+CREATE VIEW public_employee_directory AS
+SELECT emp_id, emp_name, dept_id
+FROM employees;
+
+-- Querying the virtual view like a standard table
+SELECT * FROM public_employee_directory WHERE dept_id = 2;</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">+--------+----------+---------+
+| emp_id | emp_name | dept_id |
++--------+----------+---------+
+|    103 | Amit     |       2 |
++--------+----------+---------+</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Standard views store a virtual query definition on disk without duplicating underlying table data, enabling security column masking.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Standard View ek virtual table hoti hai jo actual data disk par duplicate nahi karti. Yeh complex JOIN queries ko simplify aur sensitive columns ko hide karne ke liye use hoti hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Data duplicate na karta query simplify karnyasathi <code>CREATE VIEW</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Do standard views consume physical database table storage disk space for their row data?</li>
+          <li>How do views enhance database security role permissions?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Create a view <code>active_orders_view</code> projecting order ID, customer name, and total amount for orders placed in 2026.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 20 Index</a>
+          <a href="02-updatable-views.html" class="nav-btn">Next: 02. Updatable Views &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
