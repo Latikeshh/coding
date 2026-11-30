@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Polymorphism & Dunder Magic Methods in Python - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a> &gt; <a href="../index.html">Python</a> &gt; <a href="index.html">19 Object Oriented Programming</a> &gt; <span>Polymorphism & Dunder Magic Methods in Python</span>
+        </div>
+
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>04. Polymorphism & Dunder Magic Methods in Python</h1>
+        <p><span class="badge badge-beginner">🔴 Advanced</span></p>
+
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>Dunder (double underscore) magic methods (`__str__`, `__repr__`, `__eq__`, `__len__`, `__getitem__`) overload built-in operators and string representations.</p>
+
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Magic methods allow custom objects to integrate seamlessly with native Python operations like `len()`, `print()`, and `==`.</p>
+
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>CPython hooks into dunder methods when operators or built-in functions are called on objects.</p>
+
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">class Vector:
+    def __add__(self, other):
+        return Vector(self.x + other.x, self.y + other.y)</code></pre>
+
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Magic Method</th><th>Trigger Operation</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>__str__(self)</td><td>Readable `print()` / `str()` output</td></tr>
+<tr><td>__repr__(self)</td><td>Developer REPL representation</td></tr>
+<tr><td>__eq__(self, other)</td><td>Equality `==` operator</td></tr>
+<tr><td>__len__(self)</td><td>Length `len()` operator</td></tr>
+
+          </tbody>
+        </table>
+
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">class Book:
+    def __init__(self, title): self.title = title
+    def __str__(self): return f'Book: {self.title}'
+print(Book('Python 101'))</code></pre>
+
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">class Point:
+    def __init__(self, x, y): self.x, self.y = x, y
+    def __eq__(self, other):
+        return self.x == other.x and self.y == other.y
+print(Point(1, 2) == Point(1, 2))</code></pre>
+
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">class Vector:
+    def __init__(self, x, y):
+        self.x, self.y = x, y
+    def __add__(self, other):
+        return Vector(self.x + other.x, self.y + other.y)
+    def __repr__(self):
+        return f'Vector({self.x}, {self.y})'
+
+v1 = Vector(2, 4)
+v2 = Vector(1, 3)
+print(v1 + v2)</code></pre>
+
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`__add__(self, other)`: Overloads `+` operator to perform 2D vector addition.</li>
+
+        </ul>
+
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">Vector(3, 7)</code></pre>
+
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Omitting `__repr__` when `__str__` is defined.</li>
+
+        </ul>
+
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>`__repr__` should return an unambiguous string that looks like valid Python code.</li>
+
+        </ul>
+
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>Dunder magic methods allow custom objects to overload built-in Python operators.</p>
+
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Dunder methods (`__str__`, `__eq__`) se built-in operators overload hote hain.</p>
+
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Magic methods mule custom objects native operations support kartat.</p>
+
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>What is the difference between `__str__` and `__repr__`?</li>
+
+        </ol>
+
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Build a custom `Deck` class implementing `__len__` and `__getitem__`.</p>
+
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="../20-iterators-and-generators/index.html">20. Iterators & Generators</a></li>
+
+        </ul>
+
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="03-encapsulation-property.html" class="nav-btn">&larr; Previous</a>
+          <a href="../20-iterators-and-generators/index.html" class="nav-btn">Next &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01. Iterators & Iterable Protocol - Python 3</title>
+  <title>01. Iterators & Iterable Protocol in Python - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -12,13 +12,8 @@
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
-      <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo">&#128187;</span>
-        <span>Learn Coding</span>
-      </a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon">&#9776;</span> Menu
-      </button>
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
@@ -26,28 +21,140 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>01. Iterators &amp; Iterable Protocol in Python 3</h1>
-        <blockquote><p>🟢 Intermediate Level | `__iter__()` and `__next__()` Magic Methods</p></blockquote>
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a> &gt; <a href="../index.html">Python</a> &gt; <a href="index.html">20 Iterators And Generators</a> &gt; <span>Iterators & Iterable Protocol in Python</span>
+        </div>
 
-        <h2>📖 What is an Iterator?</h2>
-        <p>An <strong>Iterator</strong> is an object representing a stream of data. Objects implementing the <code>__iter__()</code> and <code>__next__()</code> special methods satisfy the Python iterator protocol.</p>
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>01. Iterators & Iterable Protocol in Python</h1>
+        <p><span class="badge badge-beginner">🔴 Advanced</span></p>
 
-        <h2>📝 Code Example</h2>
-        <pre><code class="language-python">class CountDown:
-    def __init__(self, start):
-        self.num = start
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>An iterable is an object implementing `__iter__()`. An iterator is a stateful stream producing items via `__next__()`, raising `StopIteration` when exhausted.</p>
 
-    def __iter__(self):
-        return self
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Iterators enable lazy evaluation, processing massive data streams one item at a time without loading entire datasets into memory.</p>
 
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>`for x in iterable:` calls `it = iter(iterable)` and repeatedly executes `next(it)` until `StopIteration` is caught.</p>
+
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">it = iter([1, 2])
+print(next(it))
+print(next(it))</code></pre>
+
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Term</th><th>Protocol Method</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Iterable</td><td>__iter__()</td><td>Returns new iterator object</td></tr>
+<tr><td>Iterator</td><td>__next__()</td><td>Returns next item or raises StopIteration</td></tr>
+
+          </tbody>
+        </table>
+
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">nums = [10, 20]
+it = iter(nums)
+print(next(it))</code></pre>
+
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">class Counter:
+    def __init__(self, low, high):
+        self.current = low
+        self.high = high
+    def __iter__(self): return self
     def __next__(self):
-        if self.num &lt;= 0:
+        if self.current > self.high:
             raise StopIteration
-        self.num -= 1
-        return self.num + 1
+        self.current += 1
+        return self.current - 1
+for n in Counter(1, 3): print(n)</code></pre>
 
-for i in CountDown(3):
-    print(i) # Outputs: 3, 2, 1</code></pre>
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">class FibIter:
+    def __init__(self, limit):
+        self.limit = limit
+        self.a, self.b = 0, 1
+        self.count = 0
+    def __iter__(self): return self
+    def __next__(self):
+        if self.count >= self.limit: raise StopIteration
+        self.a, self.b = self.b, self.a + self.b
+        self.count += 1
+        return self.a
+print(list(FibIter(5)))</code></pre>
+
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`raise StopIteration`: Signals CPython loop constructs to terminate iteration.</li>
+
+        </ul>
+
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">[1, 1, 2, 3, 5]</code></pre>
+
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Reusing exhausted iterators (iterators are single-pass!).</li>
+
+        </ul>
+
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Iterables can produce multiple iterators; iterators are single-pass streams.</li>
+
+        </ul>
+
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>Iterators process items one by one lazily using `__next__()`.</p>
+
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Iterators items ko lazily `next()` se fetch karte hain.</p>
+
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Iterators memory saver mhanun kaam kartat.</p>
+
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>How does a `for` loop handle `StopIteration` internally?</li>
+
+        </ol>
+
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Build an iterator class that yields even numbers up to N.</p>
+
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="02-generators-yield-expressions.html">02. Generators & yield</a></li>
+
+        </ul>
+
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Previous</a>
+          <a href="02-generators-yield-expressions.html" class="nav-btn">Next &rarr;</a>
+        </div>
       </div>
     </main>
   </div>

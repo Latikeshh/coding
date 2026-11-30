@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01. Python Modules - Python 3</title>
+  <title>01. Python Modules & Imports - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -12,13 +12,8 @@
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
-      <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo">&#128187;</span>
-        <span>Learn Coding</span>
-      </a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon">&#9776;</span> Menu
-      </button>
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
@@ -26,19 +21,120 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>01. Python Modules</h1>
-        <blockquote><p>🟢 Intermediate Level | Single-file Code Reuse &amp; Execution Guards</p></blockquote>
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a> &gt; <a href="../index.html">Python</a> &gt; <a href="index.html">16 Modules And Packages</a> &gt; <span>Python Modules & Imports</span>
+        </div>
 
-        <h2>📖 What is a Python Module?</h2>
-        <p>A <strong>Module</strong> is a file containing Python definitions and statements ending in <code>.py</code>. Modules encapsulate reusable functions, classes, and global variables.</p>
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>01. Python Modules & Imports</h1>
+        <p><span class="badge badge-beginner">🟡 Intermediate</span></p>
 
-        <h2>📝 Code Example</h2>
-        <pre><code class="language-python"># math_utils.py
-def add(a, b):
-    return a + b
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>A Python module is a `.py` file containing functions, classes, and variables. `import` loads module objects into current namespace.</p>
 
-if __name__ == '__main__':
-    print("Running self-test:", add(2, 3))</code></pre>
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Modules organize code logically into maintainable, reusable files.</p>
+
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>CPython searches `sys.path` directories for matching `.py` files, compiles them to bytecode in `__pycache__`, and executes top-level code.</p>
+
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">import math
+from math import sqrt</code></pre>
+
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Import Syntax</th><th>Namespace Result</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>import math</td><td>Access via `math.sqrt()`</td></tr>
+<tr><td>from math import sqrt</td><td>Access directly via `sqrt()`</td></tr>
+<tr><td>import math as m</td><td>Access via alias `m.sqrt()`</td></tr>
+
+          </tbody>
+        </table>
+
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">import math
+print(math.pi)</code></pre>
+
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">import sys
+print(f'Module Search Paths: {sys.path[:2]}')</code></pre>
+
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">if __name__ == '__main__':
+    print('Executed directly as standalone script!')</code></pre>
+
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`if __name__ == '__main__':`: Guards script execution code from running during module imports.</li>
+
+        </ul>
+
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">Executed directly as standalone script!</code></pre>
+
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Using `from module import *` which pollutes namespace and causes name collisions.</li>
+
+        </ul>
+
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Always use `if __name__ == '__main__':` for runnable scripts.</li>
+
+        </ul>
+
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>Modules organize code into reusable `.py` files.</p>
+
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Modules code reusability badhate hain. `if __name__ == '__main__'` entry point ke liye use karein.</p>
+
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Modules reusability sathi essential aastat.</p>
+
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>Why is wildcard `from module import *` discouraged in production?</li>
+
+        </ol>
+
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Create a custom helper module `math_utils.py` and import it.</p>
+
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="02-python-packages.html">02. Packages</a></li>
+
+        </ul>
+
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Previous</a>
+          <a href="02-python-packages.html" class="nav-btn">Next &rarr;</a>
+        </div>
       </div>
     </main>
   </div>

@@ -10,7 +10,7 @@
 ehthumbs.db
 Thumbs.db
 desktop.ini
-
+.py
 # IDE and Editor directories & settings
 .idea/
 .vscode/
@@ -20,7 +20,7 @@ desktop.ini
 *.sln.docstates
 *.userprefs
 *.workspace
-
+/scratch
 # Compiled C / C++ binaries and object files
 *.exe
 *.out

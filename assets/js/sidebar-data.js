@@ -1894,7 +1894,39 @@ window.SIDEBAR_DATA = {
       },
       {
         "title": "10. Tuples",
+        "href": "10-tuples/index.html",
+        "subItems": [
+          {
+            "title": "01. Tuple Basics And Immutability",
+            "href": "10-tuples/01-tuple-basics-and-immutability.html"
+          },
+          {
+            "title": "02. Tuple Packing Unpacking",
+            "href": "10-tuples/02-tuple-packing-unpacking.html"
+          },
+          {
+            "title": "03. Namedtuples",
+            "href": "10-tuples/03-namedtuples.html"
+          }
+        ]
+      },
+      {
+        "title": "10. Tuples",
         "href": "10-tuples.html"
+      },
+      {
+        "title": "11. Sets",
+        "href": "11-sets/index.html",
+        "subItems": [
+          {
+            "title": "01. Set Basics And Hashability",
+            "href": "11-sets/01-set-basics-and-hashability.html"
+          },
+          {
+            "title": "02. Set Mathematical Operations",
+            "href": "11-sets/02-set-mathematical-operations.html"
+          }
+        ]
       },
       {
         "title": "11. Sets",
@@ -1902,7 +1934,43 @@ window.SIDEBAR_DATA = {
       },
       {
         "title": "12. Dictionaries",
+        "href": "12-dictionaries/index.html",
+        "subItems": [
+          {
+            "title": "01. Dict Basics And Key Access",
+            "href": "12-dictionaries/01-dict-basics-and-key-access.html"
+          },
+          {
+            "title": "02. Dict Methods And Views",
+            "href": "12-dictionaries/02-dict-methods-and-views.html"
+          },
+          {
+            "title": "03. Defaultdict And Counter",
+            "href": "12-dictionaries/03-defaultdict-and-counter.html"
+          }
+        ]
+      },
+      {
+        "title": "12. Dictionaries",
         "href": "12-dictionaries.html"
+      },
+      {
+        "title": "13. Strings",
+        "href": "13-strings/index.html",
+        "subItems": [
+          {
+            "title": "01. String Basics And Slicing",
+            "href": "13-strings/01-string-basics-and-slicing.html"
+          },
+          {
+            "title": "02. String Methods And Formatting",
+            "href": "13-strings/02-string-methods-and-formatting.html"
+          },
+          {
+            "title": "03. Unicode And Character Encoding",
+            "href": "13-strings/03-unicode-and-character-encoding.html"
+          }
+        ]
       },
       {
         "title": "13. Strings",
@@ -1931,16 +1999,34 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "16. Modules And Packages",
-        "href": "16-modules-and-packages.html"
-      },
-      {
         "title": "17. File Handling",
         "href": "17-file-handling.html"
       },
       {
         "title": "18. Exception Handling",
         "href": "18-exception-handling.html"
+      },
+      {
+        "title": "19. Object Oriented Programming",
+        "href": "19-object-oriented-programming/index.html",
+        "subItems": [
+          {
+            "title": "01. Classes Objects Init",
+            "href": "19-object-oriented-programming/01-classes-objects-init.html"
+          },
+          {
+            "title": "02. Inheritance Mro Super",
+            "href": "19-object-oriented-programming/02-inheritance-mro-super.html"
+          },
+          {
+            "title": "03. Encapsulation Property",
+            "href": "19-object-oriented-programming/03-encapsulation-property.html"
+          },
+          {
+            "title": "04. Polymorphism Magic Methods",
+            "href": "19-object-oriented-programming/04-polymorphism-magic-methods.html"
+          }
+        ]
       },
       {
         "title": "19. Object Oriented Programming",
@@ -1959,10 +2045,6 @@ window.SIDEBAR_DATA = {
             "href": "20-iterators-and-generators/02-generators-yield-expressions.html"
           }
         ]
-      },
-      {
-        "title": "20. Iterators And Generators",
-        "href": "20-iterators-and-generators.html"
       },
       {
         "title": "21. Decorators",
@@ -1994,6 +2076,20 @@ window.SIDEBAR_DATA = {
       },
       {
         "title": "28. Testing And Debugging",
+        "href": "28-testing-and-debugging/index.html",
+        "subItems": [
+          {
+            "title": "01. Unittest Framework",
+            "href": "28-testing-and-debugging/01-unittest-framework.html"
+          },
+          {
+            "title": "02. Debugging With Pdb",
+            "href": "28-testing-and-debugging/02-debugging-with-pdb.html"
+          }
+        ]
+      },
+      {
+        "title": "28. Testing And Debugging",
         "href": "28-testing-and-debugging.html"
       },
       {
@@ -2003,6 +2099,24 @@ window.SIDEBAR_DATA = {
       {
         "title": "30. Project Structure And Best Practices",
         "href": "30-project-structure-and-best-practices.html"
+      },
+      {
+        "title": "31. Mini Projects",
+        "href": "31-mini-projects/index.html",
+        "subItems": [
+          {
+            "title": "01. Cli Task Manager",
+            "href": "31-mini-projects/01-cli-task-manager.html"
+          },
+          {
+            "title": "02. Weather Api Fetcher",
+            "href": "31-mini-projects/02-weather-api-fetcher.html"
+          },
+          {
+            "title": "03. Expense Tracker",
+            "href": "31-mini-projects/03-expense-tracker.html"
+          }
+        ]
       },
       {
         "title": "31. Mini Projects",

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02. Generators & yield Expressions - Python 3</title>
+  <title>02. Generators & yield Expressions in Python - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -12,13 +12,8 @@
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
-      <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo">&#128187;</span>
-        <span>Learn Coding</span>
-      </a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon">&#9776;</span> Menu
-      </button>
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
@@ -26,21 +21,128 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>02. Generators &amp; `yield` Expressions in Python 3</h1>
-        <blockquote><p>🟢 Intermediate Level | Lazy Evaluation &amp; Stream Processing</p></blockquote>
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a> &gt; <a href="../index.html">Python</a> &gt; <a href="index.html">20 Iterators And Generators</a> &gt; <span>Generators & yield Expressions in Python</span>
+        </div>
 
-        <h2>📖 What is a Generator Function?</h2>
-        <p>A <strong>Generator Function</strong> uses the <code>yield</code> keyword instead of <code>return</code>. When called, it returns a generator object that produces items lazily on demand, preserving internal execution state between calls.</p>
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>02. Generators & yield Expressions in Python</h1>
+        <p><span class="badge badge-beginner">🔴 Advanced</span></p>
 
-        <h2>📝 Code Example</h2>
-        <pre><code class="language-python">def fibonacci(limit):
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>A generator is a function containing `yield` statements that pauses execution and yields values lazily, preserving execution frame state.</p>
+
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Generators process multi-gigabyte log files and infinite streams with O(1) auxiliary memory.</p>
+
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>`yield` suspends function frame state on CPython stack. Calling `next()` resumes execution immediately after `yield`.</p>
+
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">def count():
+    yield 1
+    yield 2</code></pre>
+
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Construct</th><th>Syntax</th><th>Memory Consumption</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Generator Function</td><td>def gen(): yield x</td><td>O(1) Memory</td></tr>
+<tr><td>Generator Expression</td><td>(x*x for x in range(N))</td><td>O(1) Memory</td></tr>
+<tr><td>List Comprehension</td><td>[x*x for x in range(N)]</td><td>O(N) Memory</td></tr>
+
+          </tbody>
+        </table>
+
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">def simple(): yield 'A'
+g = simple()
+print(next(g))</code></pre>
+
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">def fib_gen(n):
     a, b = 0, 1
-    while a &lt; limit:
+    for _ in range(n):
         yield a
         a, b = b, a + b
+print(list(fib_gen(6)))</code></pre>
 
-for val in fibonacci(50):
-    print(val, end=" ") # 0 1 1 2 3 5 8 13 21 34</code></pre>
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">import sys
+gen = (x*x for x in range(1000000))
+lst = [x*x for x in range(1000000)]
+print(f'Gen Size: {sys.getsizeof(gen)} bytes | List Size: {sys.getsizeof(lst)} bytes')</code></pre>
+
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`sys.getsizeof(gen)`: Demonstrates generator consumes only 112 bytes for 1,000,000 items!</li>
+
+        </ul>
+
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">Gen Size: 112 bytes | List Size: 8448728 bytes</code></pre>
+
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Calling a generator function without iterating over its returned generator object.</li>
+
+        </ul>
+
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Generators are single-pass iterators.</li>
+
+        </ul>
+
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>Generators yield values lazily using O(1) memory.</p>
+
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Generators `yield` se memory-efficient streams banate hain.</p>
+
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Generators memory efficient streaming sathi vapara.</p>
+
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>Why do generators consume constant O(1) RAM?</li>
+
+        </ol>
+
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Write a generator `read_large_file(filepath)` that yields lines one by one.</p>
+
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="../21-decorators.html">21. Decorators Module</a></li>
+
+        </ul>
+
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="01-iterators-iterable-protocol.html" class="nav-btn">&larr; Previous</a>
+          <a href="../21-decorators.html" class="nav-btn">Next &rarr;</a>
+        </div>
       </div>
     </main>
   </div>

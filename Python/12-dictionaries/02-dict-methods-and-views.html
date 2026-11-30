@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Dict Methods & Views in Python - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a> &gt; <a href="../index.html">Python</a> &gt; <a href="index.html">12 Dictionaries</a> &gt; <span>Dict Methods & Views in Python</span>
+        </div>
+
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>02. Dict Methods & Views in Python</h1>
+        <p><span class="badge badge-beginner">🟢 Beginner</span></p>
+
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>Dict view objects (`keys()`, `values()`, `items()`) reflect dynamic, real-time views of dictionary keys and values.</p>
+
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Dict methods (`pop()`, `update()`, `setdefault()`) manipulate dictionary structures efficiently.</p>
+
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>Dict views maintain dynamic references to the underlying hash map, updating automatically when the dict changes.</p>
+
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">d = {'a': 1}
+for k, v in d.items(): print(k, v)</code></pre>
+
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method</th><th>Operation</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>items()</td><td>Returns dynamic view of (key, value) pairs</td></tr>
+<tr><td>pop(key)</td><td>Removes key and returns value</td></tr>
+<tr><td>setdefault(k, d)</td><td>Gets value or inserts default if missing</td></tr>
+
+          </tbody>
+        </table>
+
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">data = {'a': 1, 'b': 2}
+print(data.keys())</code></pre>
+
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">user = {'name': 'Alice'}
+user.update({'age': 30, 'role': 'Admin'})
+print(user)</code></pre>
+
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">counts = {}
+for char in 'banana':
+    counts[char] = counts.get(char, 0) + 1
+print(counts)</code></pre>
+
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`counts.get(char, 0) + 1`: Increments character frequency count safely.</li>
+
+        </ul>
+
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">counts: {'b': 1, 'a': 3, 'n': 2}</code></pre>
+
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Mutating dictionary keys while iterating over `dict.keys()` raises RuntimeError.</li>
+
+        </ul>
+
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Dict views reflect live updates.</li>
+
+        </ul>
+
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>Dict view objects iterate over key-value pairs dynamically.</p>
+
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Dict iteration ke liye `.items()` ka use karein.</p>
+
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Dict items iterate karnyasathi `.items()` vapara.</p>
+
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>How do dict views reflect live dictionary modifications?</li>
+
+        </ol>
+
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Count word frequencies in a paragraph using `dict.get()`.</p>
+
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="03-defaultdict-and-counter.html">03. defaultdict & Counter</a></li>
+
+        </ul>
+
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="01-dict-basics-and-key-access.html" class="nav-btn">&larr; Previous</a>
+          <a href="03-defaultdict-and-counter.html" class="nav-btn">Next &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

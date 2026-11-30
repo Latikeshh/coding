@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02. Python Packages - Python 3</title>
+  <title>02. Python Packages & __init__.py - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -12,13 +12,8 @@
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
-      <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo">&#128187;</span>
-        <span>Learn Coding</span>
-      </a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon">&#9776;</span> Menu
-      </button>
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
@@ -26,17 +21,121 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>02. Python Packages &amp; `__init__.py`</h1>
-        <blockquote><p>🟢 Intermediate Level | Hierarchical Package Namespaces</p></blockquote>
+        <div class="breadcrumb">
+          <a href="../../index.html">Home</a> &gt; <a href="../index.html">Python</a> &gt; <a href="index.html">16 Modules And Packages</a> &gt; <span>Python Packages & __init__.py</span>
+        </div>
 
-        <h2>📖 What is a Python Package?</h2>
-        <p>A <strong>Package</strong> is a directory containing Python modules and an <code>__init__.py</code> initializer file. Packages allow structuring multi-file libraries using dot-notation namespaces (e.g. <code>mypackage.submodule</code>).</p>
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>02. Python Packages & __init__.py</h1>
+        <p><span class="badge badge-beginner">🟡 Intermediate</span></p>
 
-        <h2>📝 Directory Layout &amp; Code Example</h2>
-        <pre><code class="language-text">mypackage/
-├── __init__.py
-├── string_utils.py
-└── math_utils.py</code></pre>
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>A Python package is a directory containing multiple modules and an optional `__init__.py` file.</p>
+
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Packages structure large codebase architectures into hierarchical namespaces (e.g. `mypackage.utils.helpers`).</p>
+
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>`__init__.py` marks directory as a package and initializes package-level variables or exports.</p>
+
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">import mypackage.module
+from mypackage.utils import helper</code></pre>
+
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Concept</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Package</td><td>Directory containing `.py` module files</td></tr>
+<tr><td>__init__.py</td><td>Package initialization script</td></tr>
+<tr><td>__all__</td><td>Defines exported submodules for wildcard imports</td></tr>
+
+          </tbody>
+        </table>
+
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">import os
+print(os.path.basename('/a/b/c.txt'))</code></pre>
+
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">from pathlib import Path
+p = Path('.').resolve()
+print(f'Current Dir: {p}')</code></pre>
+
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">import pkgutil
+print('Package lookup initialized.')</code></pre>
+
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`Path('.').resolve()`: Object-oriented filesystem path manipulation.</li>
+
+        </ul>
+
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">Package lookup initialized.</code></pre>
+
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Circular imports between sibling modules in a package.</li>
+
+        </ul>
+
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Use relative imports (`from . import sibling`) inside packages.</li>
+
+        </ul>
+
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>Packages structure directories of modules into hierarchical namespaces.</p>
+
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Packages se modular directory layout banta hai.</p>
+
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Packages hierarchy manage kartat.</p>
+
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>What is the role of `__init__.py` in Python packages?</li>
+
+        </ol>
+
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Create a `geometry` package with `circle.py` and `square.py` modules.</p>
+
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="../17-file-handling.html">17. File Handling</a></li>
+
+        </ul>
+
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="01-python-modules.html" class="nav-btn">&larr; Previous</a>
+          <a href="../17-file-handling.html" class="nav-btn">Next &rarr;</a>
+        </div>
       </div>
     </main>
   </div>

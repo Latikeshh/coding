@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lambda, Map, Filter, and Reduce - Python 3</title>
+  <title>22. Lambda, Map, Filter, and Reduce in Python - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../assets/css/custom.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -11,240 +11,137 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
-      <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo">&#128187;</span>
-        <span>Learn Coding</span>
-      </a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon">&#9776;</span> Menu
-      </button>
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-<h1>Functional Programming: Lambda, Map, Filter, and Reduce
-</h1>
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a> &gt; <a href="index.html">Python</a> &gt; <span>Lambda, Map, Filter, and Reduce in Python</span>
+        </div>
 
-<blockquote><p>🔴 Advanced
-</p></blockquote>
+        <!-- 1. Title & Difficulty Badge -->
+        <h1>22. Lambda, Map, Filter, and Reduce in Python</h1>
+        <p><span class="badge badge-beginner">🔴 Advanced</span></p>
 
-<h2>📖 Definition
-</h2>
+        <!-- 2. Definition -->
+        <h2>1. Definition</h2>
+        <p>`lambda` creates anonymous inline functions. `map()`, `filter()`, and `functools.reduce()` execute functional transformations over data iterables.</p>
 
-<p>Functional programming in Python involves using <strong>Lambda Expressions</strong> (anonymous inline single-expression functions) alongside higher-order built-in functional tools:</p>
-<ul>
-<p>  <li><strong><code>map()</code>:</strong> Applies a function transformation to every element in an iterable.</li></p>
-<p>  <li><strong><code>filter()</code>:</strong> Selects elements from an iterable that satisfy a boolean predicate condition.</li></p>
-<p>  <li><strong><code>functools.reduce()</code>:</strong> Repeatedly applies a binary function to aggregate a sequence into a single cumulative value.</li></p>
-<p></ul></p>
+        <!-- 3. Why It Is Used -->
+        <h2>2. Why It Is Used</h2>
+        <p>Functional data pipelines process data streams without mutable side-effects.</p>
 
-<h2>🇮🇳 Hindi
-</h2>
+        <!-- 4. How It Works -->
+        <h2>3. How It Works</h2>
+        <p>`map()` and `filter()` return lazy iterator objects. `reduce()` applies a rolling two-argument computation iteratively.</p>
 
-<p>Lambda anonymous single-line functions hote hain: <code>lambda args: expression</code>. Data list ko transform karne ke liye <code>map()</code>, condition ke aadhar par filter karne ke liye <code>filter()</code>, aur single total value (jaise sum ya product) calculate karne ke liye <code>reduce()</code> ka use hota hai.</p>
+        <!-- 5. Syntax -->
+        <h2>4. Syntax</h2>
+        <pre><code class="language-python">from functools import reduce
+squares = list(map(lambda x: x**2, [1, 2, 3]))</code></pre>
 
-<h2>🚩 Marathi
-</h2>
+        <!-- 6. Different Variations -->
+        <h2>5. Variants &amp; Options Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Functional Tool</th><th>Operation</th><th>Return Type</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>lambda</td><td>Anonymous inline function</td><td>Function object</td></tr>
+<tr><td>map(fn, iter)</td><td>Applies fn to every element</td><td>Lazy Iterator</td></tr>
+<tr><td>filter(fn, iter)</td><td>Retains elements where fn(x) is True</td><td>Lazy Iterator</td></tr>
+<tr><td>reduce(fn, iter)</td><td>Cumulative rolling aggregation</td><td>Single Value</td></tr>
 
-<p>Lambda mhanje ekach oolit lihilele anonymous function. Data rupantar sathi <code>map()</code>, gaalnyasathi (filter) <code>filter()</code>, aani eka value madhye combine karnyasathi <code>reduce()</code> vaparatat.</p>
+          </tbody>
+        </table>
 
-<h2>📝 1. Anonymous Lambda Functions (<code>lambda args: expr</code>)
-</h2>
+        <!-- 7. Beginner Example -->
+        <h2>6. Beginner Example</h2>
+        <pre><code class="language-python">add = lambda a, b: a + b
+print(add(5, 3))</code></pre>
 
-<p>Syntax: <code>lambda arg1, arg2: expression</code> (implicitly returns the expression result!).</p>
+        <!-- 8. Intermediate Example -->
+        <h2>7. Intermediate Example</h2>
+        <pre><code class="language-python">nums = [1, 2, 3, 4, 5]
+evencube = list(map(lambda x: x**3, filter(lambda x: x % 2 == 0, nums)))
+print(evencube)</code></pre>
 
-<pre><code class="language-python"># Standard function
-<p>def square(x): return x <strong> 2</p>
+        <!-- 9. Advanced Example -->
+        <h2>8. Advanced Production Example</h2>
+        <pre><code class="language-python">from functools import reduce
+nums = [1, 2, 3, 4, 5]
+product = reduce(lambda acc, x: acc * x, nums)
+print(f'Factorial 5!: {product}')</code></pre>
 
-<h1>Equivalent Lambda function
-</h1>
-<p>square_lambda = lambda x: x </strong> 2</p>
-<p>print(square_lambda(5)) # 25</code></pre></p>
+        <!-- 10. Line-by-Line Code Explanation -->
+        <h2>9. Line-by-Line Code Explanation</h2>
+        <ul>
+          <li>`reduce(lambda acc, x: acc * x, nums)`: Computes cumulative rolling product `((((1*2)*3)*4)*5)`.</li>
 
-<h2>📝 2. <code>map()</code>, <code>filter()</code>, and <code>functools.reduce()</code>
-</h2>
+        </ul>
 
-<pre><code class="language-python">from functools import reduce
+        <!-- 11. Expected Output -->
+        <h2>10. Expected Terminal Output</h2>
+        <pre><code class="language-text">Factorial 5!: 120</code></pre>
 
-<p>numbers = [1, 2, 3, 4, 5, 6]</p>
+        <!-- 12. Common Mistakes -->
+        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li>Overusing `lambda` where standard named functions or list comprehensions are cleaner.</li>
 
-<h1>1. map(): Double each number -&gt; [2, 4, 6, 8, 10, 12]
-</h1>
-<p>doubled = list(map(lambda x: x * 2, numbers))</p>
+        </ul>
 
-<h1>2. filter(): Keep only even numbers -&gt; [2, 4, 6]
-</h1>
-<p>evens = list(filter(lambda x: x % 2 == 0, numbers))</p>
+        <!-- 13. Important Rules and Limitations -->
+        <h2>12. Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>`reduce()` requires importing from `functools` module in Python 3.</li>
 
-<h1>3. reduce(): Accumulate sum of all numbers -&gt; 21
-</h1>
-<p>total_sum = reduce(lambda acc, num: acc + num, numbers, 0)</code></pre></p>
+        </ul>
 
-<h2>🧠 Readability Comparison: Loops vs Comprehensions vs Map/Filter
-</h2>
+        <!-- 14. English Explanation -->
+        <h2>13. Multilingual Explanation: English</h2>
+        <p>`map()` and `filter()` return lazy iterators; `reduce()` aggregates values cumulatively.</p>
 
-<blockquote><p>💡 <strong>Pythonic Readability Rule:</strong> In modern Python, <strong>List Comprehensions</strong> are usually preferred over <code>map()</code> and <code>filter()</code> because they are easier to read!
-</p></blockquote>
+        <!-- 15. Hindi Explanation -->
+        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>`map()` aur `filter()` lazy iterators return karte hain; `reduce()` single aggregated value deta hai.</p>
 
-<pre><code class="language-python"># List Comprehension (Preferred for readability in Python!)
-<p>doubled_comp = [x * 2 for x in numbers if x % 2 == 0]</p>
+        <!-- 16. Marathi Explanation -->
+        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Functional tools (`map`, `filter`, `reduce`) stream transformations handle kartat.</p>
 
-<h1>Equivalent map() + filter()
-</h1>
-<p>doubled_map = list(map(lambda x: x * 2, filter(lambda x: x % 2 == 0, numbers)))</code></pre></p>
+        <!-- 17. Practice Questions -->
+        <h2>16. Practice Questions</h2>
+        <ol>
+          <li>Why are list comprehensions generally preferred over `map()` + `lambda` in Python?</li>
 
-<h2>💡 Complete Example: E-Commerce Product Data Processing
-</h2>
+        </ol>
 
-<pre><code class="language-python">from functools import reduce
+        <!-- 18. Practical Coding Challenge -->
+        <h2>17. Practical Coding Challenge</h2>
+        <p>Compute the product of all odd numbers in a list using `filter()` and `reduce()`.</p>
 
-<h1>Product Dataset
-</h1>
-<p>products = [</p>
-<p>    {&quot;name&quot;: &quot;Gaming Laptop&quot;, &quot;price&quot;: 75000.00, &quot;category&quot;: &quot;Tech&quot;},</p>
-<p>    {&quot;name&quot;: &quot;Wireless Mouse&quot;, &quot;price&quot;: 1200.00, &quot;category&quot;: &quot;Tech&quot;},</p>
-<p>    {&quot;name&quot;: &quot;Coffee Mug&quot;, &quot;price&quot;: 350.00, &quot;category&quot;: &quot;Home&quot;},</p>
-<p>    {&quot;name&quot;: &quot;Mechanical Keyboard&quot;, &quot;price&quot;: 4500.00, &quot;category&quot;: &quot;Tech&quot;}</p>
-<p>]</p>
+        <!-- 19. Related Topics -->
+        <h2>18. Related Topics</h2>
+        <ul>
+          <li><a href="23-regular-expressions.html">23. Regular Expressions</a></li>
 
-<p>print(&quot;=== FUNCTIONAL DATA PROCESSING PIPELINE ===&quot;)</p>
+        </ul>
 
-<h1>1. filter(): Get Tech category products
-</h1>
-<p>tech_products = list(filter(lambda p: p[&quot;category&quot;] == &quot;Tech&quot;, products))</p>
-
-<h1>2. map(): Extract prices of Tech products
-</h1>
-<p>tech_prices = list(map(lambda p: p[&quot;price&quot;], tech_products))</p>
-
-<h1>3. reduce(): Calculate total value of Tech inventory
-</h1>
-<p>total_tech_value = reduce(lambda acc, price: acc + price, tech_prices, 0.0)</p>
-
-<p>print(f&quot;Filtered Tech Products Count : {len(tech_products)}&quot;)</p>
-<p>print(f&quot;Tech Prices List             : {tech_prices}&quot;)</p>
-<p>print(f&quot;Total Tech Inventory Value   : ₹{total_tech_value:.2f}&quot;)</p>
-
-<h1>Sorting with Lambda Key
-</h1>
-<p>sorted_by_price = sorted(products, key=lambda p: p[&quot;price&quot;], reverse=True)</p>
-<p>print(&quot;\nHighest Price First:&quot;, sorted_by_price[0][&quot;name&quot;])</code></pre></p>
-
-<h2>👀 Output
-</h2>
-
-<pre><code class="language-text">=== FUNCTIONAL DATA PROCESSING PIPELINE ===
-<p>Filtered Tech Products Count : 3</p>
-<p>Tech Prices List             : [75000.0, 1200.0, 4500.0]</p>
-<p>Total Tech Inventory Value   : ₹80700.00</p>
-
-<p>Highest Price First: Gaming Laptop</code></pre></p>
-
-<h2>⚠️ Common Mistakes
-</h2>
-
-<ul>
-<p>  <li>Forgetting that <code>map()</code> and <code>filter()</code> return <strong>lazy iterator objects</strong> in Python 3! You must pass them to <code>list()</code> or iterate over them to view elements!</li></p>
-<p>  <li>Using complex multi-statement lambdas (Lambdas in Python are strictly restricted to a <strong>single expression</strong>!).</li></p>
-<p>  <li>Over-using nested <code>map()</code> and <code>filter()</code> where a clean list comprehension or <code>for</code> loop is much easier to read.</li></p>
-<p></ul></p>
-
-<h2>🛡️ Safety / Important Notes
-</h2>
-
-<p>Always provide an explicit initial value parameter (e.g. <code>0</code> or <code>0.0</code>) as the 3rd argument to <code>functools.reduce()</code> to prevent a <code>TypeError</code> if the input sequence is empty.</p>
-
-<h2>🌍 Real-World Usage
-</h2>
-
-<p>Data transformation in PySpark / Pandas pipelines, custom sorting keys in <code>sorted(key=lambda x: ...)</code> / <code>list.sort()</code>, and data aggregation.</p>
-
-<h2>🧪 Try It Yourself
-</h2>
-
-<p>1. Given <code>numbers = [5, 12, 8, 20, 15]</code>, use <code>filter()</code> to select numbers greater than <code>10</code>.</p>
-<p>2. Given a list of words <code>["apple", "banana", "kiwi"]</code>, use <code>sorted(words, key=lambda w: len(w))</code> to sort words by length.</p>
-
-<h2>🎯 Mini Challenge
-</h2>
-
-<p>Write a program that uses <code>reduce()</code> to find the maximum number in a list <code>[14, 82, 35, 91, 56]</code> without using the built-in <code>max()</code> function.</p>
-
-<h2>🔗 Related Topics
-</h2>
-
-<ul>
-<p>  <li><a href="14-list-comprehensions.html">List Comprehensions</a></li></p>
-<p>  <li><a href="21-decorators.html">Decorators</a></li></p>
-<p></ul></p>
-
-<h2>🧭 Navigation
-</h2>
-
-<p><a href="./">← Python Home</a> | <a href="21-decorators.html">← Previous: Decorators</a> | <a href="23-regular-expressions.html">Next: Regular Expressions →</a></p>
-
-
+        <!-- 20. Navigation -->
+        <div class="navigation-footer">
+          <a href="21-decorators.html" class="nav-btn">&larr; Previous</a>
+          <a href="23-regular-expressions.html" class="nav-btn">Next &rarr;</a>
+        </div>
       </div>
     </main>
   </div>
-
-  <!-- Mobile Sidebar & Search Scripts -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var toggleBtn = document.getElementById('sidebar-toggle');
-      var sidebar = document.getElementById('sidebar');
-      var overlay = document.getElementById('sidebar-overlay');
-
-      function openSidebar() {
-        sidebar.classList.add('active');
-        overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeSidebar() {
-        sidebar.classList.remove('active');
-        overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      function toggleSidebar() {
-        if (sidebar.classList.contains('active')) {
-          closeSidebar();
-        } else {
-          openSidebar();
-        }
-      }
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', toggleSidebar);
-      }
-      if (overlay) {
-        overlay.addEventListener('click', closeSidebar);
-      }
-
-      var navLinks = sidebar ? sidebar.querySelectorAll('a') : [];
-      navLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (window.innerWidth <= 868) {
-            closeSidebar();
-          }
-        });
-      });
-
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('active')) {
-          closeSidebar();
-        }
-      });
-    });
-  </script>
   <script src="../assets/js/repository-scanner.js"></script>
   <script src="../assets/js/course-registry.js"></script>
   <script src="../assets/js/navigation-snapshot.js"></script>
