@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. `try`, `except`, `else` &amp; `finally` Blocks - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Exception Handling with `try`, `except`, `else` &amp; `finally`</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Defensive Programming, Specific Exception Catching &amp; Guaranteed Resource Cleanup</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>An <strong>Exception</strong> is an event or error that disrupts normal program execution flow at runtime. Python manages runtime errors using the <strong><code>try-except-else-finally</code> structure</strong>: test risky code inside <code>try</code>, catch specific errors inside <code>except</code>, run code only when no errors occur inside <code>else</code>, and execute guaranteed cleanup instructions inside <code>finally</code>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Prevent Crashes:</strong> Gracefully intercept runtime errors (e.g. division by zero, invalid user input, missing files) without abruptly terminating the application.</li>
+          <li><strong>Clean Success Handling (`else`):</strong> Keep the <code>try</code> block small by moving code that should run only when no exception occurred into <code>else</code>.</li>
+          <li><strong>Guaranteed Cleanup (`finally`):</strong> Ensure network sockets, database connections, and file handles are closed regardless of whether exceptions occur or <code>return</code> statements execute.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Execution Flow</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Block</th>
+              <th>Execution Rule</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>try:</code></td><td>Always executes first</td><td>Encapsulates code that might raise an exception</td></tr>
+            <tr><td><code>except SpecificError as e:</code></td><td>Executes ONLY if matching error occurs in <code>try</code></td><td>Handles error gracefully</td></tr>
+            <tr><td><code>else:</code></td><td>Executes ONLY if NO exception occurred in <code>try</code></td><td>Runs post-success logic</td></tr>
+            <tr><td><code>finally:</code></td><td><strong>ALWAYS executes</strong> (even after return or unhandled error)</td><td>Resource cleanup (closing handles/sockets)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Catching Multiple Specific Exceptions</h2>
+        <pre><code class="language-python"># Safe Numeric Division Function
+def safe_divide(num_str, denom_str):
+    try:
+        num = float(num_str)
+        denom = float(denom_str)
+        result = num / denom
+    except ValueError:
+        print("❌ Error: Inputs must be valid numeric strings!")
+    except ZeroDivisionError:
+        print("❌ Error: Division by zero is undefined!")
+    else:
+        print(f"✅ Success: {num_str} / {denom_str} = {result:.2f}")
+    finally:
+        print("🧹 Cleanup: Division attempt complete.\n")
+
+safe_divide("10", "2")
+safe_divide("10", "0")
+safe_divide("ten", "2")</code></pre>
+
+        <h2>🌼 Intermediate Example: File Reader with `else` and `finally`</h2>
+        <pre><code class="language-python"># Safe File Reading with Full Exception Lifecycle
+def read_config_file(filename):
+    file_handle = None
+    try:
+        file_handle = open(filename, "r", encoding="utf-8")
+    except FileNotFoundError:
+        print(f"⚠️ Error: Config file '{filename}' not found!")
+    except IOError as err:
+        print(f"⚠️ I/O Error: {err}")
+    else:
+        content = file_handle.read()
+        print(f"📖 Config loaded ({len(content)} chars)")
+    finally:
+        if file_handle:
+            file_handle.close()
+            print("🔒 File handle explicitly closed.")
+
+read_config_file("non_existent_config.json")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Retrying Operations with Graceful Fallback</h2>
+        <pre><code class="language-python"># Robust Network Call Simulator with Retry Logic
+def fetch_data_with_retry(max_attempts=3):
+    attempts = 0
+    while attempts < max_attempts:
+        attempts += 1
+        try:
+            print(f"Attempt #{attempts}: Connecting to server...")
+            if attempts < 3:
+                raise ConnectionError("Timeout connection error")
+            print("Connected successfully!")
+            return {"status": 200, "data": "OK"}
+        except ConnectionError as e:
+            print(f"  Attempt #{attempts} failed: {e}")
+            if attempts == max_attempts:
+                print("❌ All retry attempts exhausted!")
+                raise
+
+fetch_data_with_retry(max_attempts=3)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>except ValueError:</code>: Catches specific string conversion errors (e.g. <code>float("abc")</code>).</li>
+          <li><code>else:</code>: Executes <code>print(result)</code> only when both conversions and division succeed in <code>try</code>.</li>
+          <li><code>finally:</code>: Guarantees execution of <code>file_handle.close()</code> regardless of execution outcome.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">✅ Success: 10 / 2 = 5.00
+🧹 Cleanup: Division attempt complete.
+
+❌ Error: Division by zero is undefined!
+🧹 Cleanup: Division attempt complete.
+
+❌ Error: Inputs must be valid numeric strings!
+🧹 Cleanup: Division attempt complete.
+
+⚠️ Error: Config file 'non_existent_config.json' not found!
+Attempt #1: Connecting to server...
+  Attempt #1 failed: Timeout connection error
+Attempt #2: Connecting to server...
+  Attempt #2 failed: Timeout connection error
+Attempt #3: Connecting to server...
+Connected successfully!</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Bare `except:` Clause:</strong> Writing bare <code>except:</code> catches system exits (<code>SystemExit</code>) and keyboard interrupts (<code>KeyboardInterrupt</code> / Ctrl+C), making scripts impossible to stop! Catch <code>except Exception:</code> or specific error classes instead.</li>
+          <li><strong>Over-broad Exception Handling:</strong> Hiding bug details by catching all exceptions and swallowing error messages. Always log or print exception messages (<code>except Exception as e:</code>).</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Standard built-in exceptions inherit from the base <code>Exception</code> class (which inherits from <code>BaseException</code>).</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>try</code> for risky code, <code>except SpecificError</code> for handling errors, <code>else</code> for success, and <code>finally</code> for guaranteed cleanup.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein error handling ke liye <code>try-except-else-finally</code> ka use hota hai. Bare <code>except:</code> avoid karein aur hamesha specific exception (jaise <code>ValueError</code>) catch karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Error handling sathi <code>try-except</code> block vapara. <code>finally</code> block nemhi run hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is using a bare <code>except:</code> block considered bad practice in Python?</li>
+          <li>What is the difference between code placed in the <code>else:</code> block versus the <code>finally:</code> block?</li>
+          <li>Does a <code>finally:</code> block execute if a <code>return</code> statement is encountered inside the <code>try:</code> block?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>calculator_safe.py</code> that repeatedly prompts the user for two numbers and an operator, uses <code>try-except</code> to handle <code>ValueError</code> and <code>ZeroDivisionError</code>, and loops until valid calculation succeeds.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 18 Index</a> | <a href="02-custom-exceptions-and-raising.html">Next: 02. Custom Exceptions &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

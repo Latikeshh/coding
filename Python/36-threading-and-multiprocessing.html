@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>36. Threading &amp; Multiprocessing - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>36. Concurrent Execution: `threading`, `multiprocessing` &amp; the GIL</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | I/O-Bound Threading, CPU-Bound Parallel Processes &amp; Global Interpreter Lock (GIL)</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Python offers two primary concurrency modules: <strong><code>threading</code></strong> (concurrent thread execution within a single OS process sharing memory) and <strong><code>multiprocessing</code></strong> (parallel process execution across multiple CPU cores with separate memory spaces). CPython's <strong>Global Interpreter Lock (GIL)</strong> allows only one OS thread to execute Python bytecodes at a time within a single process.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>I/O-Bound Task Concurrency (`threading`):</strong> Overlap waiting time during file downloads, network requests, and database queries across threads.</li>
+          <li><strong>CPU-Bound Parallel Processing (`multiprocessing`):</strong> Bypass the GIL to achieve true multi-core parallel speedups for heavy math computations, image processing, and AI training.</li>
+          <li><strong>Executor Pools (`concurrent.futures`):</strong> Manage worker thread/process pools cleanly using high-level <code>ThreadPoolExecutor</code> and <code>ProcessPoolExecutor</code> context managers.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Threading vs Multiprocessing</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>`threading` Module</th>
+              <th>`multiprocessing` Module</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Target Task Type</td><td>I/O-Bound tasks (Network, Disk, Web APIs)</td><td>CPU-Bound tasks (Math, Encoding, AI)</td></tr>
+            <tr><td>Memory Model</td><td>Shared Memory Space</td><td>Separate Isolated Process Memory</td></tr>
+            <tr><td>Impact of CPython GIL</td><td>Limited by GIL (No true CPU parallelism)</td><td><strong>Bypasses GIL</strong> (True multi-core execution)</td></tr>
+            <tr><td>Overhead</td><td>Low memory &amp; creation overhead</td><td>Higher process spawning/forking overhead</td></tr>
+            <tr><td>Synchronization Tools</td><td><code>Lock</code>, <code>RLock</code>, <code>Event</code>, <code>Queue</code></td><td><code>Queue</code>, <code>Pipe</code>, <code>Value</code>, <code>Array</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Multithreaded I/O Downloads</h2>
+        <pre><code class="language-python">import threading
+import time
+
+def download_file(url, duration):
+    print(f"⬇️ Starting download: {url}")
+    time.sleep(duration)  # Simulating network I/O wait
+    print(f"✅ Completed download: {url}")
+
+start = time.perf_counter()
+
+# Creating & Starting Threads for Concurrent I/O
+t1 = threading.Thread(target=download_file, args=("file_1.png", 2))
+t2 = threading.Thread(target=download_file, args=("file_2.png", 2))
+
+t1.start()
+t2.start()
+
+t1.join()  # Wait for t1 to complete
+t2.join()  # Wait for t2 to complete
+
+print(f"Total Time: {time.perf_counter() - start:.2f} seconds (Concurrent!)")</code></pre>
+
+        <h2>🌼 Intermediate Example: Parallel CPU Computing with `multiprocessing`</h2>
+        <pre><code class="language-python">import multiprocessing
+import time
+
+def compute_heavy_factorials(n):
+    return sum(i * i for i in range(n))
+
+if __name__ == "__main__":
+    numbers = [8_000_000, 8_000_000, 8_000_000, 8_000_000]
+
+    start = time.perf_counter()
+    # Utilizing Multi-Core Process Pool
+    with multiprocessing.Pool() as pool:
+        results = pool.map(compute_heavy_factorials, numbers)
+
+    elapsed = time.perf_counter() - start
+    print("Results Computed:", len(results))
+    print(f"Parallel Execution Time: {elapsed:.2f} seconds across CPU cores!")</code></pre>
+
+        <h2>🌲 Advanced Production Example: High-Level `ThreadPoolExecutor`</h2>
+        <pre><code class="language-python">from concurrent.futures import ThreadPoolExecutor, as_completed
+import time
+
+def fetch_url(url_id):
+    time.sleep(1)  # Simulate I/O latency
+    return f"Response for URL #{url_id}"
+
+# High-Level Worker Pool Execution
+urls = [101, 102, 103, 104, 105]
+
+with ThreadPoolExecutor(max_workers=3) as executor:
+    # Submit tasks to worker pool
+    future_to_url = {executor.submit(fetch_url, url): url for url in urls}
+
+    for future in as_completed(future_to_url):
+        url = future_to_url[future]
+        try:
+            data = future.result()
+            print(f"Fetched: {data}")
+        except Exception as exc:
+            print(f"URL {url} generated exception: {exc}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>t.start()</code> &amp; <code>t.join()</code>: <code>start()</code> spawns thread execution; <code>join()</code> blocks main thread until worker finishes.</li>
+          <li><code>if __name__ == "__main__":</code>: **Mandatory** when using <code>multiprocessing</code> to prevent recursive process spawning loops on Windows/macOS.</li>
+          <li><code>ThreadPoolExecutor(max_workers=3)</code>: High-level pool managing thread creation and task queues automatically.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">⬇️ Starting download: file_1.png
+⬇️ Starting download: file_2.png
+✅ Completed download: file_1.png
+✅ Completed download: file_2.png
+Total Time: 2.01 seconds (Concurrent!)
+Results Computed: 4
+Parallel Execution Time: 0.85 seconds across CPU cores!
+Fetched: Response for URL #101
+Fetched: Response for URL #102
+Fetched: Response for URL #103
+Fetched: Response for URL #104
+Fetched: Response for URL #105</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Using `threading` for Heavy CPU Calculations:</strong> Because of the GIL, multi-threading CPU-bound tasks in Python does NOT speed up execution (and adds thread context-switching overhead!). Use <code>multiprocessing</code> for CPU tasks.</li>
+          <li><strong>Omitting `if __name__ == "__main__":` in Multiprocessing:</strong> Forgetting this guard block causes process spawning crashes on Windows and macOS.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Use <code>threading.Lock()</code> to synchronize shared mutable state access across threads and prevent race conditions.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>threading</code> for I/O-bound tasks and <code>multiprocessing</code> to bypass CPython's GIL for CPU-bound multi-core parallel tasks.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>I/O-bound tasks (network, file downloads) ke liye <code>threading</code> use karein. CPU-bound heavy math tasks ke liye GIL bypass karke <code>multiprocessing</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>I/O tasks sathi <code>threading</code> ani CPU tasks sathi <code>multiprocessing</code> vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is CPython's Global Interpreter Lock (GIL) and why does it affect multi-threaded CPU tasks?</li>
+          <li>When should you choose the <code>threading</code> module over the <code>multiprocessing</code> module?</li>
+          <li>Why is <code>if __name__ == "__main__":</code> required when using <code>multiprocessing</code> on Windows and macOS?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>parallel_downloader.py</code> that uses <code>ThreadPoolExecutor</code> to fetch 5 simulated URLs concurrently in under 2 seconds total.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="35-logging-framework.html">&larr; Previous: 35. Logging Framework</a> | <a href="index.html">Python Home</a> | <a href="37-subprocess-management.html">Next: 37. Subprocess Management &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

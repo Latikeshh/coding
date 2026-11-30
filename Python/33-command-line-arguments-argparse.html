@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>33. Command-Line Arguments &amp; Argparse - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | CLI Parsing, Positional &amp; Optional Flags, Type Validation &amp; Help Menus</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Command-Line Argument Parsing</strong> allows Python scripts to accept input options and configuration flags directly from terminal execution commands. Simple arguments are accessed via <code>sys.argv</code>, while complex CLI applications use the standard <strong><code>argparse</code> module</strong> to define positional arguments, optional flags, automatic type conversions, default values, and professional <code>--help</code> menus.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Production Automation:</strong> Run scripts inside CI/CD pipelines, cron jobs, and terminal automation tools with dynamic CLI flags.</li>
+          <li><strong>Automatic Help Menus:</strong> Automatically generate detailed <code>--help</code> CLI user manuals and error validation messages.</li>
+          <li><strong>Type Casting &amp; Defaults:</strong> Automatically convert CLI input strings into integers, floats, file handles, or booleans.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: `argparse.ArgumentParser`</h2>
+        <p>You instantiate <code>parser = argparse.ArgumentParser()</code>, configure arguments using <code>parser.add_argument()</code>, and parse terminal commands via <code>args = parser.parse_args()</code>, returning a namespace object containing parsed attributes.</p>
+
+        <h2>📝 Argparse Option Configuration Reference</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Argument Method Parameter</th>
+              <th>Example</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Positional Argument</td><td><code>add_argument("filename")</code></td><td>Mandatory argument supplied by position</td></tr>
+            <tr><td>Optional Flag</td><td><code>add_argument("-v", "--verbose")</code></td><td>Optional flag starting with <code>-</code> or <code>--</code></td></tr>
+            <tr><td>Type Conversion</td><td><code>type=int</code></td><td>Automatically casts raw string input to <code>int</code></td></tr>
+            <tr><td>Action Flag</td><td><code>action="store_true"</code></td><td>Sets flag to <code>True</code> if present, else <code>False</code></td></tr>
+            <tr><td>Default Value</td><td><code>default=8080</code></td><td>Fallback value if flag is omitted</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Simple Low-Level `sys.argv`</h2>
+        <pre><code class="language-python"># Low-level command line argument parsing with sys.argv
+import sys
+
+print("Script Name :", sys.argv[0])
+print("Argument Count:", len(sys.argv) - 1)
+
+if len(sys.argv) > 1:
+    print("Passed Arguments:", sys.argv[1:])
+else:
+    print("No additional command-line arguments provided.")</code></pre>
+
+        <h2>🌼 Intermediate Example: Basic `argparse` Script</h2>
+        <pre><code class="language-python">import argparse
+
+# Configuring Argparse CLI Interface
+parser = argparse.ArgumentParser(description="Professional CLI User Welcomer Tool")
+
+# Adding Positional & Optional Arguments
+parser.add_argument("name", type=str, help="Full name of user")
+parser.add_argument("-a", "--age", type=int, default=18, help="Age of user (Default: 18)")
+parser.add_argument("-v", "--verbose", action="store_true", help="Enable verbose log mode")
+
+args = parser.parse_args()
+
+print(f"Hello, {args.name}!")
+if args.verbose:
+    print(f"Verbose Mode Active: User is {args.age} years old.")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Full-Featured File Processing Tool</h2>
+        <pre><code class="language-python">import argparse
+import sys
+from pathlib import Path
+
+def build_cli():
+    parser = argparse.ArgumentParser(
+        prog="file_tool",
+        description="Production Batch File Utility",
+        epilog="Example: python file_tool.py input.txt -l 50 -o out.txt"
+    )
+
+    parser.add_argument("source", type=Path, help="Path to input text file")
+    parser.add_argument("-o", "--output", type=Path, help="Path to output file")
+    parser.add_argument("-l", "--lines", type=int, default=10, help="Number of lines to read")
+    parser.add_argument("-u", "--uppercase", action="store_true", help="Convert output to uppercase")
+
+    return parser
+
+def main():
+    parser = build_cli()
+    args = parser.parse_args()
+
+    if not args.source.exists():
+        print(f"❌ Error: Input file '{args.source}' does not exist!", file=sys.stderr)
+        sys.exit(1)
+
+    text = args.source.read_text(encoding="utf-8")
+    lines = text.splitlines()[:args.lines]
+    result = "\n".join(lines)
+
+    if args.uppercase:
+        result = result.upper()
+
+    if args.output:
+        args.output.write_text(result, encoding="utf-8")
+        print(f"✅ Processed {len(lines)} lines -> Saved to {args.output}")
+    else:
+        print("=== PROCESSED OUTPUT ===")
+        print(result)
+
+if __name__ == "__main__":
+    main()</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>sys.argv</code>: List of command line arguments where <code>sys.argv[0]</code> is the script name.</li>
+          <li><code>parser.add_argument("-a", "--age", type=int)</code>: Configures optional flag with short (<code>-a</code>) and long (<code>--age</code>) forms and <code>int</code> casting.</li>
+          <li><code>action="store_true"</code>: Creates a boolean flag that defaults to <code>False</code> unless supplied on the command line.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">$ python script.py --help
+usage: file_tool [-h] [-o OUTPUT] [-l LINES] [-u] source
+
+Production Batch File Utility
+
+positional arguments:
+  source                Path to input text file
+
+options:
+  -h, --help            show this help message and exit
+  -o, --output OUTPUT   Path to output file
+  -l, --lines LINES     Number of lines to read
+  -u, --uppercase       Convert output to uppercase</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Assuming `sys.argv` Elements Are Typed:</strong> <code>sys.argv</code> elements are ALWAYS strings (e.g. <code>sys.argv[1] == "10"</code>). Cast explicitly or use <code>argparse</code> with <code>type=int</code>.</li>
+          <li><strong>Confusing Positional and Optional Arguments:</strong> Arguments starting without <code>-</code> are mandatory positional arguments; arguments starting with <code>-</code> or <code>--</code> are optional flags.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Running a script with <code>-h</code> or <code>--help</code> automatically triggers <code>argparse</code> to display the help menu and exit with code 0.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>sys.argv</code> for raw arguments and <code>argparse</code> for production CLI argument parsing, flags, and help menus.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Command line arguments ke liye <code>argparse</code> module use karein. Yeh automatic <code>--help</code> menu, type validation, aur flags (<code>--verbose</code>) manage karta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>CLI application sathi <code>argparse</code> module vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does <code>sys.argv</code> differ from <code>argparse.ArgumentParser</code>?</li>
+          <li>What is the difference between positional arguments and optional flags in <code>argparse</code>?</li>
+          <li>What does <code>action="store_true"</code> do when defining a command-line argument?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>calc_cli.py</code> using <code>argparse</code> that accepts two numbers and an <code>--operation</code> flag (<code>add</code>, <code>sub</code>, <code>mul</code>, <code>div</code>) and outputs the calculated math result.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="32-asynchronous-programming-asyncio.html">&larr; Previous: 32. Asyncio</a> | <a href="index.html">Python Home</a> | <a href="34-collections-itertools-functools.html">Next: 34. Collections &amp; Itertools &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

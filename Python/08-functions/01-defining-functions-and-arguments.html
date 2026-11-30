@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Defining Functions &amp; Arguments - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Defining Functions, Parameters &amp; Argument Mechanics (`def`, `*args`, `**kwargs`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Reusable Logic, Default Parameters, Variadic Arguments &amp; Return Tuples</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Python function</strong> is a reusable block of code defined using the <code>def</code> keyword. Functions accept input <strong>parameters</strong> (positional, keyword, default, variable-length <code>*args</code>, and keyword-variadic <code>**kwargs</code>) and return results using the <code>return</code> statement. Functions without an explicit <code>return</code> statement implicitly return <code>None</code>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Code Reusability &amp; DRY Principle:</strong> Eliminate repetitive code blocks by encapsulating logic in named functions.</li>
+          <li><strong>Flexible Function Signatures:</strong> Accept arbitrary numbers of positional arguments (<code>*args</code>) and named keyword options (<code>**kwargs</code>).</li>
+          <li><strong>Multiple Return Values:</strong> Return multiple values from a single function using tuple packing.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Argument Binding Order</h2>
+        <p>When calling a function, arguments are evaluated and bound to parameters in strict order: Positional Arguments $\rightarrow$ Default Parameters $\rightarrow$ Variable Positional <code>*args</code> $\rightarrow$ Keyword-Only Parameters $\rightarrow$ Variable Keyword <code>**kwargs</code>.</p>
+
+        <h2>📝 Argument Types Summary Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Argument Type</th>
+              <th>Syntax</th>
+              <th>Description</th>
+              <th>Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Positional</td><td><code>def f(a, b)</code></td><td>Bound by relative order position</td><td><code>f(10, 20)</code></td></tr>
+            <tr><td>Keyword</td><td><code>f(b=20, a=10)</code></td><td>Bound explicitly by parameter name</td><td><code>f(name="Rahul")</code></td></tr>
+            <tr><td>Default</td><td><code>def f(tax=0.05)</code></td><td>Fallback value used if omitted</td><td><code>f() -> tax=0.05</code></td></tr>
+            <tr><td>Variadic Positional</td><td><code>*args</code></td><td>Packs excess positional args into tuple</td><td><code>def f(*args)</code></td></tr>
+            <tr><td>Variadic Keyword</td><td><code>**kwargs</code></td><td>Packs excess keyword args into dict</td><td><code>def f(**kwargs)</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Simple Function with Defaults</h2>
+        <pre><code class="language-python"># Function with Positional & Default Parameters
+def calculate_invoice(price: float, tax_rate: float = 0.05, discount: float = 0.0) -> float:
+    """Calculates final price after applying tax and discount."""
+    subtotal = price - discount
+    total = subtotal * (1 + tax_rate)
+    return total
+
+print(f"Standard Total: ₹{calculate_invoice(1000.0):.2f}")
+print(f"Custom Total  : ₹{calculate_invoice(1000.0, tax_rate=0.18, discount=100.0):.2f}")</code></pre>
+
+        <h2>🌼 Intermediate Example: Variadic `*args` and `**kwargs`</h2>
+        <pre><code class="language-python"># Universal Logger utilizing *args and **kwargs
+def flexible_logger(event_name, *args, **kwargs):
+    print(f"📌 EVENT: {event_name}")
+    if args:
+        print("  Positional Details:", args)
+    if kwargs:
+        print("  Metadata Settings :", kwargs)
+
+flexible_logger("USER_LOGIN", "IP: 192.168.1.1", "Browser: Chrome", user_id=101, status="SUCCESS")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Returning Multiple Values &amp; Argument Unpacking</h2>
+        <pre><code class="language-python"># Statistical Analysis returning multiple values via tuple
+def compute_stats(numbers):
+    if not numbers:
+        return 0, 0, 0.0  # Tuple return
+
+    total_sum = sum(numbers)
+    min_val = min(numbers)
+    max_val = max(numbers)
+    avg_val = total_sum / len(numbers)
+    return min_val, max_val, avg_val
+
+scores = [88, 92, 75, 98, 82]
+min_s, max_s, avg_s = compute_stats(scores)  # Tuple unpacking
+print(f"Min: {min_s} | Max: {max_s} | Avg: {avg_s:.2f}")
+
+# Unpacking list into *args and dict into **kwargs
+args_list = [500.0]
+kwargs_dict = {"tax_rate": 0.12, "discount": 50.0}
+final_cost = calculate_invoice(*args_list, **kwargs_dict)
+print(f"Unpacked Call Total: ₹{final_cost:.2f}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>def calculate_invoice(price, tax_rate=0.05, ...)</code>: Declares function signature with default parameters.</li>
+          <li><code>*args</code>: Collects extra positional arguments into an immutable tuple object inside the function.</li>
+          <li><code>**kwargs</code>: Collects extra keyword arguments into a standard dictionary object inside the function.</li>
+          <li><code>min_s, max_s, avg_s = compute_stats(...)</code>: Unpacks the returned tuple into three distinct local variables.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Standard Total: ₹1050.00
+Custom Total  : ₹1062.00
+📌 EVENT: USER_LOGIN
+  Positional Details: ('IP: 192.168.1.1', 'Browser: Chrome')
+  Metadata Settings : {'user_id': 101, 'status': 'SUCCESS'}
+Min: 75 | Max: 98 | Avg: 87.00
+Unpacked Call Total: ₹504.00</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Mutable Default Arguments Bug:</strong> Using a mutable object (like <code>def add(item, target=[])</code>) reuses the same list across calls! Use <code>target=None</code> instead.</li>
+          <li><strong>Positional Arguments After Keyword Arguments:</strong> Writing <code>func(a=10, 20)</code> raises <code>SyntaxError: positional argument follows keyword argument</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>In Python, all parameters are passed by <strong>object reference</strong>. Mutating a passed mutable object inside a function affects the caller's object.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Functions defined via <code>def</code> take positional, default, <code>*args</code>, and <code>**kwargs</code> parameters, returning values or tuples.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein <code>def</code> se function banta hai. Multiple positional inputs ke liye <code>*args</code> (tuple) aur named options ke liye <code>**kwargs</code> (dict) ka use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Function sathi <code>def</code> keyword vapara. Extra arguments sathi <code>*args</code> ani <code>**kwargs</code> cha vapar hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is using a mutable list as a default parameter value (e.g. <code>def f(lst=[])</code>) dangerous in Python?</li>
+          <li>What is the difference between <code>*args</code> (tuple packing) and <code>**kwargs</code> (dictionary packing)?</li>
+          <li>How does tuple unpacking allow a Python function to return multiple values?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>shopping_cart.py</code> that defines a function <code>build_cart(*items, **discounts)</code> which sums item prices in <code>*args</code> and applies named percentage discounts in <code>**kwargs</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 08 Index</a> | <a href="02-scope-namespaces-and-legb.html">Next: 02. Scope &amp; LEGB Rule &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

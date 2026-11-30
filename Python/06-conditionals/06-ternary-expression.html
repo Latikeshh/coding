@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>06 Ternary Expression in Python - Python</title>
+  <title>06. Ternary Expression &amp; Conditional Assignments - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,25 +22,108 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Ternary Expression in Python in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>06. Conditional Expressions (Ternary Operator) in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Inline Conditional Assignments &amp; Expression Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Python uses conditional expressions: <code>val1 if condition else val2</code>.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">age = 20
-status = "Adult" if age >= 18 else "Minor"
-print(status)</code></pre>
+        <p>A <strong>Conditional Expression</strong> (frequently referred to as the <strong>Ternary Operator</strong>) evaluates a condition inline and returns one of two values. Unlike traditional <code>if-else</code> statements which are control statements, a ternary expression is an <strong>expression</strong> that returns a value and can be embedded inside variable assignments, f-strings, return statements, and list comprehensions.</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="05-nested-conditionals.html">&larr; 05. Nested Conditionals in Python</a> | <a href="index.html">Module Index</a> | <a href="index.html">Module Hub &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>One-Line Assignments:</strong> Replace 4-line <code>if-else</code> assignment blocks with concise 1-line conditional expressions.</li>
+          <li><strong>Inline Interpolation:</strong> Embed dynamic formatting logic inside f-strings or function call arguments directly.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Pythonic Syntax vs C-Style Syntax</h2>
+        <p>Unlike C/C++/Java which use question mark-colon syntax (<code>condition ? true_val : false_val</code>), Python uses readable English-like syntax: <code>true_val if condition else false_val</code>.</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python"># Syntax: value_if_true if condition else value_if_false
+result = "Eligible" if age >= 18 else "Minor"</code></pre>
+
+        <h2>🌱 Beginner Example: Simple Minimum &amp; Status Check</h2>
+        <pre><code class="language-python"># Simple Conditional Assignment
+age = 20
+status = "Adult" if age >= 18 else "Minor"
+print(f"Age {age} Status: {status}")
+
+# Finding Minimum of Two Numbers
+a, b = 45, 28
+min_val = a if a < b else b
+print(f"Minimum of {a} and {b} is: {min_val}")</code></pre>
+
+        <h2>🌼 Intermediate Example: Inline f-String &amp; Return Formatting</h2>
+        <pre><code class="language-python"># Embedding Ternary Expression in f-string
+is_online = True
+print(f"User Status: {'🟢 Online' if is_online else '🔴 Offline'}")
+
+# Dynamic Discount Rate Helper
+def get_discount_rate(is_vip):
+    return 0.20 if is_vip else 0.05
+
+print("VIP Discount Rate:", get_discount_rate(True))</code></pre>
+
+        <h2>🌲 Advanced Production Example: Nested Ternary &amp; Tuple Alternative</h2>
+        <pre><code class="language-python"># Chained / Nested Ternary Expressions
+score = 85
+grade = "A" if score >= 90 else ("B" if score >= 80 else "C")
+print(f"Score {score} -> Grade: {grade}")
+
+# Tuple Indexing Alternative: (false_val, true_val)[bool(condition)]
+is_admin = True
+access = ("Standard User", "Admin User")[is_admin]
+print("Access Level:", access)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>status = "Adult" if age >= 18 else "Minor"</code>: Evaluates <code>age >= 18</code>; returns <code>"Adult"</code> if true, else <code>"Minor"</code>.</li>
+          <li><code>f"User Status: {'🟢 Online' if is_online else '🔴 Offline'}"</code>: Evaluates ternary expression directly inside f-string interpolation braces.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Age 20 Status: Adult
+Minimum of 45 and 28 is: 28
+User Status: 🟢 Online
+VIP Discount Rate: 0.2
+Score 85 -> Grade: B
+Access Level: Admin User</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Over-Chaining Ternary Expressions:</strong> Chaining more than 2 ternary expressions makes code unreadable. Use an <code>if-elif-else</code> ladder instead.</li>
+          <li><strong>Forgetting the `else` Branch:</strong> In Python, the <code>else</code> branch is mandatory in conditional expressions (writing <code>x = 10 if cond</code> is a syntax error).</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Both <code>true_value</code> and <code>false_value</code> expressions are lazily evaluated (only the chosen branch is executed).</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Python ternary syntax <code>x if cond else y</code> returns <code>x</code> if condition is true, otherwise <code>y</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein ternary operator ka syntax <code>true_val if condition else false_val</code> hota hai. Yeh 1-line assignment ke liye perfect hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>1-line conditional assignment sathi <code>true_val if condition else false_val</code> hyancha vapar hota.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does Python's ternary syntax (<code>a if cond else b</code>) differ from C's <code>cond ? a : b</code>?</li>
+          <li>Why is chaining multiple ternary operators discouraged in PEP 8?</li>
+          <li>Why is the <code>else</code> clause compulsory in a Python conditional expression?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>shipping_calc.py</code> that prompts for order amount and uses a ternary expression to calculate shipping cost (₹0 if order >= ₹1000, else ₹150) and displays final total.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="05-nested-conditionals.html">&larr; Previous: 05. Nested Conditionals</a> | <a href="index.html">Module 06 Index</a> | <a href="../07-loops/index.html">Next: Module 07 Loops &rarr;</a></p>
       </div>
     </main>
   </div>

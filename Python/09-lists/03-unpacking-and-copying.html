@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Unpacking &amp; Memory Copying - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Iterable Unpacking (`*`), Aliasing, Shallow &amp; Deep Copying</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Asterisk Unpacking, Reference Aliasing, Shallow vs Deep Copying</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Iterable Unpacking</strong> (using the asterisk <code>*</code> operator) extracts individual elements from a list or collection into separate variables or function call arguments. <strong>Aliasing</strong> (<code>b = a</code>) assigns a new variable name pointing to the exact same list in heap memory. To duplicate list data independently, Python provides <strong>shallow copying</strong> (<code>a.copy()</code>) and <strong>deep copying</strong> (<code>copy.deepcopy(a)</code>).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Flexible Extended Unpacking:</strong> Extract first, last, or middle elements from lists cleanly using <code>first, *middle, last = numbers</code>.</li>
+          <li><strong>List Concatenation with Asterisk:</strong> Combine multiple lists or literals inline: <code>merged = [*list1, *list2, 99]</code>.</li>
+          <li><strong>Avoiding Mutation Bugs:</strong> Differentiate between direct aliasing (which causes side-effects) and copying (which provides data isolation).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Aliasing vs Shallow vs Deep Copying</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Operation</th>
+              <th>Syntax</th>
+              <th>Memory Behavior</th>
+              <th>Nested Element Safety</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Aliasing</strong></td><td><code>b = a</code></td><td>Shared variable reference to same list ID</td><td>❌ Shared nested objects</td></tr>
+            <tr><td><strong>Shallow Copy</strong></td><td><code>b = a.copy()</code> or <code>b = a[:]</code></td><td>New outer list ID created</td><td>❌ Shared nested objects</td></tr>
+            <tr><td><strong>Deep Copy</strong></td><td><code>b = copy.deepcopy(a)</code></td><td>New outer list ID created</td><td>✅ Recursively copied nested objects</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Extended Iterable Unpacking (`*`)</h2>
+        <pre><code class="language-python"># Extended List Unpacking with Asterisk (*)
+scores = [98, 85, 72, 64, 90]
+
+# Extracting first, last, and middle scores
+first, *middle, last = scores
+
+print("First Score  :", first)   # 98
+print("Middle Scores:", middle)  # [85, 72, 64]
+print("Last Score   :", last)    # 90
+
+# Merging Lists with Asterisk Unpacking
+list1 = [1, 2]
+list2 = [3, 4]
+combined = [*list1, 99, *list2]
+print("Combined List:", combined) # [1, 2, 99, 3, 4]</code></pre>
+
+        <h2>🌼 Intermediate Example: Aliasing vs Shallow Copy Pitfall</h2>
+        <pre><code class="language-python"># Direct Aliasing vs Shallow Copying
+original = [10, 20, 30]
+
+alias = original       # Alias tag (Same memory reference!)
+shallow = original.copy() # Shallow copy (New outer list!)
+
+alias.append(99)
+print("Original after alias mutation:", original) # [10, 20, 30, 99] (MUTATED!)
+print("Shallow Copy after mutation :", shallow)  # [10, 20, 30]    (PROTECTED!)</code></pre>
+
+        <h2>🌲 Advanced Production Example: Deep Copying 2D Nested Matrices</h2>
+        <pre><code class="language-python">import copy
+
+# 2D Nested List Matrix
+matrix = [[1, 2], [3, 4]]
+
+# Shallow Copy vs Deep Copy
+shallow_matrix = matrix.copy()
+deep_matrix = copy.deepcopy(matrix)
+
+# Modifying Nested Element in Shallow Copy
+shallow_matrix[0][0] = 999
+
+print("Original Matrix (Mutated by Shallow!):", matrix)     # [[999, 2], [3, 4]]
+print("Deep Copy Matrix (Fully Isolated!)   :", deep_matrix) # [[1, 2], [3, 4]]</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>first, *middle, last = scores</code>: Binds <code>first</code> to <code>scores[0]</code>, <code>last</code> to <code>scores[-1]</code>, and packs all remaining items into list <code>middle</code>.</li>
+          <li><code>[*list1, 99, *list2]</code>: Unrolls items of <code>list1</code> and <code>list2</code> inline into a new combined list.</li>
+          <li><code>copy.deepcopy(matrix)</code>: Recursively duplicates <code>matrix</code> and all child nested lists in memory.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">First Score  : 98
+Middle Scores: [85, 72, 64]
+Last Score   : 90
+Combined List: [1, 2, 99, 3, 4]
+Original after alias mutation: [10, 20, 30, 99]
+Shallow Copy after mutation : [10, 20, 30]
+Original Matrix (Mutated by Shallow!): [[999, 2], [3, 4]]
+Deep Copy Matrix (Fully Isolated!)   : [[1, 2], [3, 4]]</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Assuming `b = a` Creates a Copy:</strong> Writing <code>b = a</code> does NOT copy the list. Modifying <code>b</code> mutates <code>a</code>!</li>
+          <li><strong>Assuming Shallow Copy Protects Nested Lists:</strong> Methods like <code>a.copy()</code> or <code>a[:]</code> do NOT isolate nested sublists (e.g. <code>[[1, 2], [3, 4]]</code>). Use <code>copy.deepcopy()</code> for nested structures.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>You can use only one starred variable (<code>*var</code>) in a single assignment target expression.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Asterisk <code>*</code> unpacks iterables. <code>b = a</code> creates an alias; <code>a.copy()</code> creates a shallow copy; <code>copy.deepcopy(a)</code> recursively copies nested structures.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Asterisk <code>*</code> se list elements unpack hote hain. <code>b = a</code> sriname/alias hota hai (same memory). Nested lists ko duplicate karne ke liye <code>copy.deepcopy()</code> zaroori hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Unpacking sathi <code>*</code> operator vaparatat. Nested lists saathi <code>copy.deepcopy()</code> zaroori ahe.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What happens when you write <code>first, *rest = [10, 20, 30, 40]</code>? What are the values of <code>first</code> and <code>rest</code>?</li>
+          <li>Why does shallow copy <code>a.copy()</code> fail to protect nested sublists inside 2D matrices?</li>
+          <li>What is the difference between direct assignment <code>b = a</code> and shallow copy <code>b = a.copy()</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>data_duplicator.py</code> that defines a nested configuration list <code>[["db", "active"], ["cache", "enabled"]]</code>, creates shallow and deep copies, modifies a nested setting in the shallow copy, and verifies that the deep copy remains pristine.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-list-methods-and-operations.html">&larr; Previous: 02. List Methods</a> | <a href="index.html">Module 09 Index</a> | <a href="../10-tuples/index.html">Next: Module 10 Tuples &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

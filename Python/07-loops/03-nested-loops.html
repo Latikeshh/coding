@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Nested Loops &amp; 2D Matrix Traversal - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Nested Loops &amp; Multi-Dimensional Matrix Iteration</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Outer/Inner Loop Coordination, Pattern Printing &amp; Matrix Processing</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>nested loop</strong> occurs when a loop (<code>for</code> or <code>while</code>) is placed inside the body of another loop. For every single iteration of the <strong>outer loop</strong>, the <strong>inner loop</strong> runs through its complete execution cycle from start to finish.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>2D Grid &amp; Matrix Operations:</strong> Iterate through rows and columns of 2D grids, matrices, pixels, and tables.</li>
+          <li><strong>Pattern &amp; Table Generation:</strong> Render geometric ASCII patterns, truth tables, and coordinate pairs.</li>
+          <li><strong>All-Pairs Combinations:</strong> Compare every item in a collection against every other item (e.g. Cartesian product).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Time Complexity Impact</h2>
+        <p>If the outer loop runs $M$ times and the inner loop runs $N$ times, the inner loop body executes a total of $M \times N$ times. Deeply nested loops increase computational time complexity exponentially ($O(N^2)$ for 2 levels, $O(N^3)$ for 3 levels).</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">for row in outer_iterable:
+    # Executed M times
+    for col in inner_iterable:
+        # Executed M x N times
+        statement</code></pre>
+
+        <h2>🌱 Beginner Example: Printing ASCII Triangle Patterns</h2>
+        <pre><code class="language-python"># Rendering Right-Angled Star Triangle
+rows = 5
+
+for i in range(1, rows + 1):
+    for j in range(i):
+        print("*", end="")
+    print()  # Newline after each row</code></pre>
+
+        <h2>🌼 Intermediate Example: 2D Matrix Traversal</h2>
+        <pre><code class="language-python"># Iterating over 2D Matrix
+matrix = [
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
+]
+
+print("=== 2D MATRIX GRID ===")
+for r_idx, row in enumerate(matrix):
+    for c_idx, val in enumerate(row):
+        print(f"[{r_idx}][{c_idx}] = {val:2}", end=" | ")
+    print()</code></pre>
+
+        <h2>🌲 Advanced Production Example: All-Pairs Duplicate Identification</h2>
+        <pre><code class="language-python"># Finding Coordinate Pairs whose Sum Equals Target
+def find_pairs(nums, target_sum):
+    pairs = []
+    n = len(nums)
+    for i in range(n):
+        for j in range(i + 1, n):  # Avoid self-pairing and duplicates
+            if nums[i] + nums[j] == target_sum:
+                pairs.append((nums[i], nums[j]))
+    return pairs
+
+numbers = [2, 7, 11, 15, 3, 6]
+target = 9
+print(f"Pairs adding up to {target}: {find_pairs(numbers, target)}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>for j in range(i):</code>: The inner loop count depends dynamically on the current value of outer loop index <code>i</code>.</li>
+          <li><code>for j in range(i + 1, n):</code>: Ensures inner loop inspects only elements following index <code>i</code> to prevent duplicate pair checks.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">*
+**
+***
+****
+*****
+=== 2D MATRIX GRID ===
+[0][0] = 10 | [0][1] = 20 | [0][2] = 30 |
+[1][0] = 40 | [1][1] = 50 | [1][2] = 60 |
+[2][0] = 70 | [2][1] = 80 | [2][2] = 90 |
+Pairs adding up to 9: [(2, 7), (3, 6)]</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Reusing Loop Index Variables:</strong> Accidentally using the same variable name for both outer and inner loops (e.g. <code>for i ... for i ...</code>) overwrites the outer counter!</li>
+          <li><strong>Performance Degradation ($O(N^2)$):</strong> Running nested loops on large datasets (e.g. 100,000 items) causes millions of operations. Use sets or hash maps for $O(N)$ optimization.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>A <code>break</code> statement inside an inner loop breaks ONLY out of the inner loop, returning control to the outer loop.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>In nested loops, the inner loop completes all its iterations for every single iteration of the outer loop.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Nested loops mein outer loop ke har ek iteration ke liye inner loop poora run hota hai. 2D grid aur matrix processing ke liye iska use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Nested loop madhye outer loop chya pratyek iteration sathi inner loop purna run hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>If an outer loop runs 10 times and an inner loop runs 20 times, how many total times does the inner loop body execute?</li>
+          <li>What happens when a <code>break</code> statement executes inside a nested inner loop?</li>
+          <li>How can you avoid duplicate pair checks when using nested loops over a list?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>multiplication_grid.py</code> that uses nested <code>for</code> loops to print a formatted 1 to 10 multiplication table matrix grid.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-while-loop-and-else.html">&larr; Previous: 02. `while` Loop &amp; `else`</a> | <a href="index.html">Module 07 Index</a> | <a href="04-break-continue-pass.html">Next: 04. `break`, `continue` &amp; `pass` &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

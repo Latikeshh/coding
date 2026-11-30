@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. `while` Loop &amp; `for-else` Clause - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. The `while` Loop &amp; Unique Loop `else` Clause in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Indefinite Iteration, Sentinel Conditions &amp; Loop Completion Handlers</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong><code>while</code> loop</strong> performs <strong>indefinite iteration</strong>, repeatedly executing its body as long as a test condition remains <code>True</code>. Python also provides a unique <strong>loop <code>else</code> clause</strong> on both <code>while</code> and <code>for</code> loops. The <code>else</code> block executes only when the loop completes naturally (when condition becomes <code>False</code> or sequence is exhausted) and was <strong>NOT terminated by a <code>break</code> statement</strong>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Indefinite Interactive Loops:</strong> Repeat prompts until the user enters a specific sentinel command (e.g., <code>"quit"</code>, <code>"exit"</code>).</li>
+          <li><strong>Search Completion Handling (`else`):</strong> Execute success/completion code after a loop finishes searching without needing boolean flag variables.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: The `loop-else` Mechanics</h2>
+        <p>In a <code>while condition: ... else: ...</code> structure, Python tests the condition before each iteration. When the condition evaluates to <code>False</code>, control moves to the <code>else</code> block. However, if execution hits a <code>break</code> statement inside the loop, the entire loop (including the <code>else</code> block) is immediately aborted.</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">while condition:
+    # Loop body
+    statement
+else:
+    # Executed ONLY if loop ends normally without encountering 'break'
+    loop_completion_statement</code></pre>
+
+        <h2>🌱 Beginner Example: Simple Counter &amp; Countdown</h2>
+        <pre><code class="language-python"># Simple Indefinite Counter Loop
+count = 3
+
+while count > 0:
+    print(f"Countdown: {count}...")
+    count -= 1
+else:
+    print("🚀 Blastoff!")</code></pre>
+
+        <h2>🌼 Intermediate Example: Interactive Sentinel Menu Loop</h2>
+        <pre><code class="language-python"># Interactive Terminal Menu Loop
+running = True
+
+while running:
+    cmd = input("Enter command ('help', 'run', 'exit'): ").strip().lower()
+    if cmd == "exit":
+        print("Goodbye!")
+        running = False
+    elif cmd == "help":
+        print("Available options: 'run' to execute, 'exit' to quit.")
+    elif cmd == "run":
+        print("Executing background task...")
+    else:
+        print("Unknown command!")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Prime Number Search with `for-else`</h2>
+        <pre><code class="language-python"># Search for Primes using for-else loop completion handler
+def find_prime(num):
+    if num < 2:
+        return False
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            print(f"{num} is divisible by {i} (Not Prime).")
+            break  # Exits loop & skips else block!
+    else:
+        # Executed ONLY if no divisor was found (loop completed naturally!)
+        print(f"✅ {num} is a PRIME number!")
+
+find_prime(17)
+find_prime(25)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>while count > 0:</code>: Evaluates condition before each iteration; executes body while condition is truthy.</li>
+          <li><code>break</code>: Immediately terminates loop execution, suppressing execution of the <code>else</code> block.</li>
+          <li><code>else:</code> attached to loop: Runs after loop condition becomes false without encountering a <code>break</code>.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Countdown: 3...
+Countdown: 2...
+Countdown: 1...
+🚀 Blastoff!
+✅ 17 is a PRIME number!
+25 is divisible by 5 (Not Prime).</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Infinite Loops:</strong> Forgetting to update loop variables inside the body (e.g. omitting <code>count -= 1</code>) causes 100% CPU usage infinite loops.</li>
+          <li><strong>Misinterpreting Loop `else`:</strong> Expecting the loop <code>else</code> block to run when a <code>break</code> occurs. Remember: <code>break</code> bypasses <code>else</code>!</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Press <code>Ctrl + C</code> in terminal to interrupt and abort an infinite Python loop.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>while</code> loop iterates while condition is true; the loop <code>else</code> block executes upon natural loop completion without <code>break</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p><code>while</code> loop condition True hone tak chalta rehta hai. Loop ka <code>else</code> block tabhi chalta hai jab loop bina <code>break</code> ke naturally poora ho jaye.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Condition True asel tovar <code>while</code> loop chalat rahto. Bina <code>break</code> saathi loop sampla ki <code>else</code> chalto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Under what specific condition does a loop's <code>else</code> block NOT execute?</li>
+          <li>How do sentinel loops differ from definite count-based loops?</li>
+          <li>What causes an infinite loop in a <code>while</code> statement?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>guess_number.py</code> that sets a secret number (e.g. 7), gives the user 3 attempts in a <code>while</code> loop to guess the number, breaks on correct guess, and uses loop <code>else</code> to display "Game Over!" if all attempts fail.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-for-loop-and-range.html">&larr; Previous: 01. `for` Loop</a> | <a href="index.html">Module 07 Index</a> | <a href="03-nested-loops.html">Next: 03. Nested Loops &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>34. Collections, Itertools &amp; Functools - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>34. Advanced Standard Library: `collections`, `itertools` &amp; `functools`</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Specialized Data Structures, Infinite Iterators &amp; Functional Higher-Order Utilities</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Python's standard library includes three essential power modules: <strong><code>collections</code></strong> (specialized container data types like <code>Counter</code>, <code>defaultdict</code>, <code>deque</code>, <code>namedtuple</code>), <strong><code>itertools</code></strong> (fast, memory-efficient iterator algebra functions like <code>chain</code>, <code>cycle</code>, <code>permutations</code>, <code>combinations</code>), and <strong><code>functools</code></strong> (higher-order functional tools like <code>lru_cache</code>, <code>partial</code>, <code>reduce</code>, and <code>wraps</code>).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Optimized Container Performance:</strong> Double-ended queues (<code>deque</code>) provide $O(1)$ fast appends/pops at both ends compared to $O(N)$ list pops.</li>
+          <li><strong>Memory-Efficient Combinatorics:</strong> Generate permutations and combinations lazily on-the-fly without allocating massive memory arrays.</li>
+          <li><strong>Function Caching &amp; Partial Application:</strong> Speed up recursive functions using <code>@lru_cache</code> and pre-bind function arguments using <code>partial()</code>.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Key Standard Library Utilities</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Module</th>
+              <th>Tool</th>
+              <th>Primary Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>collections</code></td><td><code>Counter</code></td><td>Frequency dictionary counter for hashable items</td></tr>
+            <tr><td><code>collections</code></td><td><code>defaultdict</code></td><td>Dictionary providing automatic default values for missing keys</td></tr>
+            <tr><td><code>collections</code></td><td><code>deque</code></td><td>Double-ended queue with $O(1)$ push/pop at both ends</td></tr>
+            <tr><td><code>itertools</code></td><td><code>chain(*iterables)</code></td><td>Chains multiple iterables sequentially into one stream</td></tr>
+            <tr><td><code>itertools</code></td><td><code>permutations(iterable, r)</code></td><td>Generates all $r$-length ordered permutations</td></tr>
+            <tr><td><code>functools</code></td><td><code>@lru_cache(maxsize=128)</code></td><td>Least Recently Used (LRU) memoization cache decorator</td></tr>
+            <tr><td><code>functools</code></td><td><code>partial(func, *args)</code></td><td>Freezes a portion of function arguments to create a simpler callable</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: `collections.Counter` &amp; `defaultdict`</h2>
+        <pre><code class="language-python">from collections import Counter, defaultdict
+
+# Frequency Counting with Counter
+words = ["apple", "banana", "apple", "cherry", "banana", "apple"]
+word_counts = Counter(words)
+
+print("Top 2 Most Common Words:", word_counts.most_common(2)) # [('apple', 3), ('banana', 2)]
+
+# Grouping items with defaultdict
+grouped_scores = defaultdict(list)
+data = [("Group A", 90), ("Group B", 85), ("Group A", 95)]
+
+for group, score in data:
+    grouped_scores[group].append(score)
+
+print("Grouped Scores Dict:", dict(grouped_scores))</code></pre>
+
+        <h2>🌼 Intermediate Example: Combinatorics with `itertools`</h2>
+        <pre><code class="language-python">import itertools
+
+# Chaining multiple iterables
+letters = ['A', 'B']
+numbers = [1, 2]
+combined = list(itertools.chain(letters, numbers))
+print("Chained Stream:", combined) # ['A', 'B', 1, 2]
+
+# Permutations & Combinations
+items = ['X', 'Y', 'Z']
+perms = list(itertools.permutations(items, 2))
+combs = list(itertools.combinations(items, 2))
+
+print("Permutations (2 of 3):", perms) # [('X', 'Y'), ('X', 'Z'), ...]
+print("Combinations (2 of 3):", combs) # [('X', 'Y'), ('X', 'Z'), ('Y', 'Z')]</code></pre>
+
+        <h2>🌲 Advanced Production Example: Performance Optimization with `functools`</h2>
+        <pre><code class="language-python">from functools import lru_cache, partial, reduce
+
+# 1. LRU Cache Memoization for Fibonacci
+@lru_cache(maxsize=None)
+def fib(n):
+    if n < 2:
+        return n
+    return fib(n - 1) + fib(n - 2)
+
+print("Fibonacci(100):", fib(100)) # Instant computation via lru_cache!
+
+# 2. Argument Pre-binding with partial()
+def power(base, exponent):
+    return base ** exponent
+
+square = partial(power, exponent=2)
+cube = partial(power, exponent=3)
+
+print("Square of 5:", square(5)) # 25
+print("Cube of 5  :", cube(5))   # 125
+
+# 3. Product Aggregation with reduce()
+nums = [1, 2, 3, 4, 5]
+product = reduce(lambda x, y: x * y, nums)
+print("Product sum:", product) # 120</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>Counter(words).most_common(2)</code>: Counts frequencies and returns the top $N$ most frequent elements.</li>
+          <li><code>defaultdict(list)</code>: Automatically initializes a new empty list <code>[]</code> whenever a missing key is accessed.</li>
+          <li><code>@lru_cache(maxsize=None)</code>: Automatically caches function return values based on input arguments, turning $O(2^N)$ exponential recursion into $O(N)$ linear time.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Top 2 Most Common Words: [('apple', 3), ('banana', 2)]
+Grouped Scores Dict: {'Group A': [90, 95], 'Group B': [85]}
+Chained Stream: ['A', 'B', 1, 2]
+Permutations (2 of 3): [('X', 'Y'), ('X', 'Z'), ('Y', 'X'), ('Y', 'Z'), ('Z', 'X'), ('Z', 'Y')]
+Combinations (2 of 3): [('X', 'Y'), ('X', 'Z'), ('Y', 'Z')]
+Fibonacci(100): 354224848179261915075
+Square of 5: 25
+Cube of 5  : 125
+Product sum: 120</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Popping from Left on Standard Lists:</strong> Using <code>list.pop(0)</code> takes $O(N)$ linear time per operation. Use <code>collections.deque.popleft()</code> for $O(1)$ fast queue pops.</li>
+          <li><strong>Exhausting `itertools` Generators:</strong> Generators produced by <code>itertools</code> are single-use iterators. Once consumed, convert to a list if reuse is required.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Function arguments passed to <code>@lru_cache</code> decorated functions must be <strong>hashable</strong> (e.g. ints, strings, tuples; NOT lists or dicts).</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>collections</code> for specialized containers, <code>itertools</code> for fast iterator operations, and <code>functools</code> for memoization and higher-order functional utilities.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python standard library mein <code>collections</code> (Counter, defaultdict, deque), <code>itertools</code> (permutations, chain), aur <code>functools</code> (lru_cache, partial) performance aur functional code ke liye zaroori modules hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Performance optimization sathi <code>collections</code>, <code>itertools</code>, ani <code>functools</code> cha vapar kara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does <code>collections.deque</code> achieve $O(1)$ performance for left pop operations compared to a standard Python list?</li>
+          <li>How does <code>@functools.lru_cache</code> optimize recursive function calculations?</li>
+          <li>What is the difference between <code>itertools.permutations()</code> and <code>itertools.combinations()</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>text_analyzer.py</code> that accepts a large paragraph, uses <code>collections.Counter</code> to find the top 5 most frequent words, and uses <code>functools.reduce()</code> to compute average word length.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="33-command-line-arguments-argparse.html">&larr; Previous: 33. Argparse</a> | <a href="index.html">Python Home</a> | <a href="35-logging-framework.html">Next: 35. Logging Framework &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

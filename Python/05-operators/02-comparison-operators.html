@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02 Comparison Operators - Python</title>
+  <title>02. Comparison &amp; Relational Operators - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,25 +22,135 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Comparison Operators in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>02. Comparison &amp; Relational Operators in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Value Equality, Inequality, Chained Comparisons &amp; Lexicographical Ordering</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Python supports standard comparison operators and <strong>chained comparisons</strong> (e.g. <code>1 &lt; x &lt; 10</code>).</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">x = 5
-if 1 < x < 10:
-    print("x is between 1 and 10")</code></pre>
+        <p><strong>Comparison (Relational) operators</strong> compare two operands and return a boolean result (<code>True</code> or <code>False</code>). Python provides 6 standard comparison operators: <code>==</code> (equal to), <code>!=</code> (not equal to), <code>&gt;</code> (greater than), <code>&lt;</code> (less than), <code>&gt;=</code> (greater than or equal to), and <code>&lt;=</code> (less than or equal to).</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="01-arithmetic-operators.html">&larr; 01. Arithmetic & Floor Division</a> | <a href="index.html">Operators Hub</a> | <a href="03-logical-operators.html">03. Logical Operators &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Control Flow Decisions:</strong> Evaluate conditional expressions in <code>if</code>, <code>elif</code>, and <code>while</code> statements.</li>
+          <li><strong>Chained Comparisons:</strong> Express mathematical range checks directly like <code>18 &lt;= age &lt;= 65</code> without needing explicit <code>and</code> operators.</li>
+          <li><strong>String Lexicographical Comparisons:</strong> Compare string characters alphabetically using their Unicode ordinal values (<code>ord()</code>).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Chained Comparison Mechanics</h2>
+        <p>Unlike languages like C/Java where writing <code>1 &lt; x &lt; 10</code> evaluates as <code>(1 &lt; x) &lt; 10</code> (which causes bugs), Python translates <code>1 &lt; x &lt; 10</code> into <code>(1 &lt; x) and (x &lt; 10)</code> with short-circuit evaluation of <code>x</code>.</p>
+
+        <h2>📝 Syntax &amp; Comparison Operators Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Operator</th>
+              <th>Meaning</th>
+              <th>Example Expression</th>
+              <th>Evaluated Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>==</code></td><td>Equal to</td><td><code>10 == 10</code></td><td><code>True</code></td></tr>
+            <tr><td><code>!=</code></td><td>Not equal to</td><td><code>10 != 5</code></td><td><code>True</code></td></tr>
+            <tr><td><code>&gt;</code></td><td>Greater than</td><td><code>15 &gt; 20</code></td><td><code>False</code></td></tr>
+            <tr><td><code>&lt;</code></td><td>Less than</td><td><code>5 &lt; 10</code></td><td><code>True</code></td></tr>
+            <tr><td><code>&gt;=</code></td><td>Greater than or equal to</td><td><code>10 &gt;= 10</code></td><td><code>True</code></td></tr>
+            <tr><td><code>&lt;=</code></td><td>Less than or equal to</td><td><code>7 &lt;= 3</code></td><td><code>False</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Basic Comparison Checks</h2>
+        <pre><code class="language-python"># Basic Numerical Comparisons
+score = 85
+passing_score = 40
+
+print("score == 85:", score == 85)   # True
+print("score != passing_score:", score != passing_score) # True
+print("score > 90 :", score > 90)    # False
+print("score >= 85:", score >= 85)   # True</code></pre>
+
+        <h2>🌼 Intermediate Example: Chained Range Checks &amp; String Ordering</h2>
+        <pre><code class="language-python"># Chained Range Comparisons in Python
+user_age = 25
+is_eligible = 18 <= user_age <= 60
+print(f"Is age {user_age} between 18 and 60? {is_eligible}")
+
+# Lexicographical String Comparisons
+print("'apple' < 'banana'  :", "apple" < "banana")   # True ('a' comes before 'b')
+print("'Apple' < 'apple'   :", "Apple" < "apple")    # True (Uppercase 'A' ascii 65 < 'a' ascii 97)</code></pre>
+
+        <h2>🌲 Advanced Production Example: Object Ordering with Custom `__lt__`</h2>
+        <pre><code class="language-python"># Implementing Comparison Magic Methods in Custom Classes
+class Student:
+    def __init__(self, name, score):
+        self.name = name
+        self.score = score
+
+    def __lt__(self, other):
+        return self.score < other.score
+
+    def __eq__(self, other):
+        return self.score == other.score
+
+s1 = Student("Rahul", 88)
+s2 = Student("Priya", 95)
+
+print(f"{s1.name} < {s2.name} : {s1 < s2}")  # True
+print(f"{s1.name} == {s2.name}: {s1 == s2}") # False</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>18 <= user_age <= 60</code>: Evaluates as <code>(18 <= user_age) and (user_age <= 60)</code> cleanly and idiomatically.</li>
+          <li><code>"Apple" < "apple"</code>: Compares character code points (ASCII 65 for 'A' vs ASCII 97 for 'a').</li>
+          <li><code>def __lt__(self, other)</code>: Custom dunder method enabling the <code><</code> operator for custom objects.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">score == 85: True
+score != passing_score: True
+score > 90 : False
+score >= 85: True
+Is age 25 between 18 and 60? True
+'apple' < 'banana'  : True
+'Apple' < 'apple'   : True
+Rahul < Priya : True
+Rahul == Priya: False</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Confusing Assignment `=` with Equality `==`:</strong> Writing <code>if x = 10:</code> is a syntax error in Python (Python forbids assignment inside expressions).</li>
+          <li><strong>Comparing Incompatible Types:</strong> Writing <code>"10" > 5</code> raises <code>TypeError: '>' not supported between instances of 'str' and 'int'</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>In Python 3, comparing un-orderable complex types (like comparing a list to an integer) raises <code>TypeError</code>.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Comparison operators compare values and return boolean True or False. Python supports chained comparisons like <code>a < b < c</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Comparison operators values ko compare karke boolean <code>True</code> ya <code>False</code> return karte hain. Python mein <code>18 <= age <= 60</code> jaise chained syntax directly work karta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Comparison operators values chi tulna karun <code>True</code> kiwa <code>False</code> detat. Python madhye <code>a < b < c</code> chained condition lihita yete.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does <code>"100" < "20"</code> evaluate to <code>True</code> in Python string comparisons?</li>
+          <li>How does Python evaluate chained comparison expressions like <code>a < b < c</code>?</li>
+          <li>What is the difference between <code>==</code> and <code>is</code> when comparing two separate lists <code>[1, 2]</code> and <code>[1, 2]</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>grade_checker.py</code> that prompts for a student score, uses chained comparisons to classify the score into grades (A: 90-100, B: 80-89, C: 70-79, F: <70), and outputs the assigned grade.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-arithmetic-operators.html">&larr; Previous: 01. Arithmetic Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="03-logical-operators.html">Next: 03. Logical Operators &rarr;</a></p>
       </div>
     </main>
   </div>

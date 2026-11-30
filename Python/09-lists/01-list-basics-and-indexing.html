@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. List Basics, Indexing &amp; Slicing - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. List Basics, Zero-Based &amp; Negative Indexing, and Slicing</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Ordered Mutable Collections, Index Access &amp; Sublist Extraction</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>List</strong> in Python is an ordered, <strong>mutable</strong> (modifiable) sequence of heterogeneous elements enclosed in square brackets <code>[]</code>. Lists allow duplicate values and support element access via 0-based positive indexing, negative indexing (counting from the end), and sublist slicing using the <code>[start:stop:step]</code> extended syntax.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Versatile Collection:</strong> Store heterogeneous objects (numbers, strings, sublists, objects) in a single linear array structure.</li>
+          <li><strong>Negative Indexing:</strong> Access the last element (<code>lst[-1]</code>) or second to last (<code>lst[-2]</code>) without computing <code>len(lst) - 1</code>.</li>
+          <li><strong>Powerful Slicing:</strong> Extract sublists or reverse lists in a single operation using <code>lst[::-1]</code>.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Memory Array of References</h2>
+        <p>In CPython, a list is implemented as a dynamic array of 8-byte pointer references pointing to heap objects. Slicing <code>lst[start:stop:step]</code> creates a new shallow-copied list containing references to elements from index <code>start</code> up to (but excluding) <code>stop</code> in increments of <code>step</code>.</p>
+
+        <h2>📝 Slicing Syntax Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Syntax Pattern</th>
+              <th>Meaning</th>
+              <th>Example (`colors = ['R', 'G', 'B', 'Y', 'O']`)</th>
+              <th>Resulting Sublist</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>lst[i]</code></td><td>Element at index <code>i</code></td><td><code>colors[0]</code></td><td><code>'R'</code></td></tr>
+            <tr><td><code>lst[-1]</code></td><td>Last element</td><td><code>colors[-1]</code></td><td><code>'O'</code></td></tr>
+            <tr><td><code>lst[1:4]</code></td><td>Elements from index 1 up to 3</td><td><code>colors[1:4]</code></td><td><code>['G', 'B', 'Y']</code></td></tr>
+            <tr><td><code>lst[:3]</code></td><td>First 3 elements</td><td><code>colors[:3]</code></td><td><code>['R', 'G', 'B']</code></td></tr>
+            <tr><td><code>lst[2:]</code></td><td>Elements from index 2 to end</td><td><code>colors[2:]</code></td><td><code>['B', 'Y', 'O']</code></td></tr>
+            <tr><td><code>lst[::2]</code></td><td>Every 2nd element (step 2)</td><td><code>colors[::2]</code></td><td><code>['R', 'B', 'O']</code></td></tr>
+            <tr><td><code>lst[::-1]</code></td><td>Reverses the list</td><td><code>colors[::-1]</code></td><td><code>['O', 'Y', 'B', 'G', 'R']</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Creating &amp; Indexing Lists</h2>
+        <pre><code class="language-python"># Creating List & Accessing Elements
+languages = ["Python", "Java", "C++", "JavaScript", "Rust"]
+
+print("First Language :", languages[0])   # "Python"
+print("Last Language  :", languages[-1])  # "Rust"
+print("Second Last    :", languages[-2])  # "JavaScript"
+
+# Modifying List Elements
+languages[1] = "Go"
+print("Updated List   :", languages)</code></pre>
+
+        <h2>🌼 Intermediate Example: Advanced Slicing Operations</h2>
+        <pre><code class="language-python"># List Slicing Examples
+numbers = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90]
+
+print("Original      :", numbers)
+print("Middle Slice  :", numbers[2:7])    # [20, 30, 40, 50, 60]
+print("First 4 items :", numbers[:4])     # [0, 10, 20, 30]
+print("Every 2nd item:", numbers[::2])    # [0, 20, 40, 60, 80]
+print("Reversed List :", numbers[::-1])   # [90, 80, 70, 60, 50, 40, 30, 20, 10, 0]</code></pre>
+
+        <h2>🌲 Advanced Production Example: Batch Processing with Slices</h2>
+        <pre><code class="language-python"># Batch Chunking Utility using Slicing
+def process_batches(data, batch_size=3):
+    print(f"=== BATCH PROCESSING ({len(data)} ITEMS) ===")
+    for i in range(0, len(data), batch_size):
+        batch = data[i : i + batch_size]
+        print(f"Batch {i // batch_size + 1}: {batch}")
+
+tasks = ["task1", "task2", "task3", "task4", "task5", "task7", "task8"]
+process_batches(tasks, batch_size=3)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>languages[-1]</code>: Negative index -1 points directly to the final list item.</li>
+          <li><code>numbers[2:7]</code>: Extracts sublist starting at index 2 up to index 6 (upper index 7 is exclusive).</li>
+          <li><code>numbers[::-1]</code>: Uses negative step -1 to produce a reversed sublist slice.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">First Language : Python
+Last Language  : Rust
+Second Last    : JavaScript
+Updated List   : ['Python', 'Go', 'C++', 'JavaScript', 'Rust']
+Original      : [0, 10, 20, 30, 40, 50, 60, 70, 80, 90]
+Middle Slice  : [20, 30, 40, 50, 60]
+First 4 items : [0, 10, 20, 30]
+Every 2nd item: [0, 20, 40, 60, 80]
+Reversed List : [90, 80, 70, 60, 50, 40, 30, 20, 10, 0]
+=== BATCH PROCESSING (7 ITEMS) ===
+Batch 1: ['task1', 'task2', 'task3']
+Batch 2: ['task4', 'task5', 'task7']
+Batch 3: ['task8']</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>`IndexError: list index out of range`:</strong> Accessing a non-existent index (e.g. <code>lst[len(lst)]</code>). Slicing, however, never raises <code>IndexError</code> (it handles out-of-bounds indices gracefully).</li>
+          <li><strong>Confusing `lst.reverse()` with `lst[::-1]`:</strong> <code>lst.reverse()</code> modifies the list in-place and returns <code>None</code>, whereas <code>lst[::-1]</code> returns a new reversed list.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>In Python slicing, the <code>stop</code> boundary is always exclusive.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Lists are ordered, mutable sequences. Access elements via 0-based or negative indexing, and sublists via <code>[start:stop:step]</code> slicing.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python List mutable hoti hai. Indexing 0 se start hoti hai, negative indexing -1 last element deti hai, aur slicing <code>[start:stop:step]</code> se sublist banti hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>List madhye negative indexing <code>-1</code> shevatcha item deto. Sublist ghenyasathi <code>[start:stop:step]</code> slicing vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does accessing <code>lst[100]</code> raise an <code>IndexError</code> while <code>lst[100:200]</code> returns an empty list <code>[]</code>?</li>
+          <li>How do you reverse a list using slicing syntax?</li>
+          <li>What is the difference between positive indexing and negative indexing?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>playlist_manager.py</code> that defines a list of 6 song titles, uses slicing to display the first 3 songs, the last 2 songs, and a reversed playlist.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 09 Index</a> | <a href="02-list-methods-and-operations.html">Next: 02. List Methods &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

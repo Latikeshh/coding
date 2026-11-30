@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>04. Input & Output in Python (print, input, f-strings) - Python 3 Curriculum</title>
+  <title>04. Input &amp; Output Operations - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../assets/css/custom.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -12,8 +12,13 @@
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
-      <a href="../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
@@ -21,122 +26,142 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <div class="breadcrumb">
-          <a href="../index.html">Home</a> &gt; <a href="index.html">Python</a> &gt; <span>Input & Output in Python (print, input, f-strings)</span>
-        </div>
+        <h1>04. Input &amp; Output Operations in Python (`print`, `input`, f-strings)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Terminal I/O, Stream Buffers, f-strings &amp; Format Specifiers</p></blockquote>
 
-        <!-- 1. Title & Difficulty Badge -->
-        <h1>04. Input & Output in Python (print, input, f-strings)</h1>
-        <p><span class="badge badge-beginner">🟢 Beginner</span></p>
+        <h2>📖 Definition</h2>
+        <p><strong>Input and Output (I/O)</strong> in Python manages interaction with standard terminal streams. Interactive input is handled by <code>input()</code> (reading UTF-8 strings from <code>sys.stdin</code>), while formatted output is produced using <code>print()</code> (writing to <code>sys.stdout</code>), formatted string literals (<strong>f-strings</strong>), and <code>str.format()</code>.</p>
 
-        <!-- 2. Definition -->
-        <h2>1. Definition</h2>
-        <p>Input and Output in Python handle interactive user text entry (`input()`) and terminal output formatting (`print()`, f-strings).</p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Interactive CLI Apps:</strong> Prompt users for commands, inputs, and operational parameters.</li>
+          <li><strong>Data Alignment:</strong> Format tables, floating-point numbers, padding, and alignment for terminal reports.</li>
+          <li><strong>Stream Control:</strong> Control terminal output buffer flushing (<code>flush=True</code>), line endings (<code>end=""</code>), and field separators (<code>sep=","</code>).</li>
+        </ul>
 
-        <!-- 3. Why It Is Used -->
-        <h2>2. Why It Is Used</h2>
-        <p>I/O capabilities enable building interactive command-line interfaces, logging application state, and formatting data tables.</p>
+        <h2>⚙️ How It Works: `sys.stdin` and `sys.stdout` Streams</h2>
+        <p><code>input(prompt)</code> displays an optional prompt string, pauses execution until the user presses Enter, reads input from standard input buffer (<code>sys.stdin</code>), strips trailing newlines, and returns the line as a <strong>string object</strong>. <code>print(*objects, sep=' ', end='\n', file=sys.stdout, flush=False)</code> converts objects to strings and writes them to standard output.</p>
 
-        <!-- 4. How It Works -->
-        <h2>3. How It Works</h2>
-        <p>`input()` pauses execution, reads a UTF-8 string from `sys.stdin`, and returns it. `print()` writes formatted strings to `sys.stdout`.</p>
-
-        <!-- 5. Syntax -->
-        <h2>4. Syntax</h2>
-        <pre><code class="language-python">name = input('Enter name: ')
-print(f'Hello, {name}!')</code></pre>
-
-        <!-- 6. Different Variations -->
-        <h2>5. Variants &amp; Options Reference Table</h2>
+        <h2>📝 Syntax &amp; Parameters Reference</h2>
         <table>
           <thead>
-            <tr><th>Method</th><th>Description</th><th>Example</th></tr>
+            <tr>
+              <th>Function / Syntax</th>
+              <th>Key Parameters / Formats</th>
+              <th>Description</th>
+            </tr>
           </thead>
           <tbody>
-            <tr><td>print()</td><td>Outputs text to terminal</td><td>print('Hi', end='')</td></tr>
-<tr><td>input()</td><td>Reads user input string</td><td>val = input('Age: ')</td></tr>
-<tr><td>f-string</td><td>Inline variable interpolation</td><td>f'Val: {val}'</td></tr>
-
+            <tr><td><code>input(prompt)</code></td><td><code>prompt</code> (optional str)</td><td>Reads user text input as a string</td></tr>
+            <tr><td><code>print(...)</code></td><td><code>sep</code>, <code>end</code>, <code>file</code>, <code>flush</code></td><td>Writes items to output stream</td></tr>
+            <tr><td>f-string: <code>f"{var:.2f}"</code></td><td><code>:.2f</code></td><td>Formats float to 2 decimal places</td></tr>
+            <tr><td>f-string: <code>f"{val:&gt;10}"</code></td><td><code>:&gt;10</code>, <code>:&lt;10</code>, <code>:^10</code></td><td>Right, left, or center alignment in 10-char width</td></tr>
+            <tr><td>f-string: <code>f"{num:,}"</code></td><td><code>:,</code></td><td>Formats integer with comma thousand separators</td></tr>
           </tbody>
         </table>
 
-        <!-- 7. Beginner Example -->
-        <h2>6. Beginner Example</h2>
-        <pre><code class="language-python">print('Hello, Python 3!')</code></pre>
+        <h2>🌱 Beginner Example: Simple Greeting CLI</h2>
+        <pre><code class="language-python"># Simple Input & Output Script
+user_name = input("Enter your full name: ")
+user_age_str = input("Enter your age: ")
 
-        <!-- 8. Intermediate Example -->
-        <h2>7. Intermediate Example</h2>
-        <pre><code class="language-python">name = input('Name: ')
-age = int(input('Age: '))
-print(f'User {name} is {age} years old.')</code></pre>
+# Casting string input to integer
+user_age = int(user_age_str)
+next_age = user_age + 1
 
-        <!-- 9. Advanced Example -->
-        <h2>8. Advanced Production Example</h2>
+print("Hello,", user_name, "!")
+print(f"Next year, you will be {next_age} years old.")</code></pre>
+
+        <h2>🌼 Intermediate Example: Formatted Financial Report Table</h2>
+        <pre><code class="language-python"># Professional Invoice Generator using f-string specifiers
+items = [
+    ("Wireless Keyboard", 1, 2499.50),
+    ("Optical Mouse", 2, 799.00),
+    ("USB-C Hub", 1, 1499.75)
+]
+
+print(f"{'ITEM NAME':&lt;20} | {'QTY':^5} | {'PRICE':&gt;10} | {'TOTAL':&gt;10}")
+print("-" * 53)
+
+subtotal = 0.0
+for name, qty, price in items:
+    total = qty * price
+    subtotal += total
+    print(f"{name:&lt;20} | {qty:^5} | ₹{price:&gt;9.2f} | ₹{total:&gt;9.2f}")
+
+print("-" * 53)
+print(f"{'GRAND TOTAL':&lt;30} : ₹{subtotal:&gt;19,.2f}")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Stream Buffering &amp; Terminal Progress Bar</h2>
         <pre><code class="language-python">import sys
-print('Processing...', end='', flush=True)
-sys.stdout.write('\rDone!      \n')</code></pre>
+import time
 
-        <!-- 10. Line-by-Line Code Explanation -->
-        <h2>9. Line-by-Line Code Explanation</h2>
+def simulate_download(total_files=5):
+    print("=== STARTING BATCH DOWNLOAD ===")
+    for i in range(1, total_files + 1):
+        percent = (i / total_files) * 100
+        # Overwrite current line using carriage return \r and flush buffer
+        sys.stdout.write(f"\rDownloading file {i}/{total_files} [{'=' * i}{' ' * (total_files - i)}] {percent:.0f}%")
+        sys.stdout.flush()
+        time.sleep(0.3)
+    print("\n✅ Download completed successfully.")
+
+if __name__ == "__main__":
+    simulate_download()</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
         <ul>
-          <li>`sys.stdout.write()`: Direct low-level system stdout buffer manipulation.</li>
-
+          <li><code>input()</code>: Pauses script execution and reads text up to newline. Note: Input is <strong>always a string</strong>.</li>
+          <li><code>f"{price:>9.2f}"</code>: Specifier <code>>9</code> right-aligns in a field 9 characters wide; <code>.2f</code> limits decimal output to 2 places.</li>
+          <li><code>sys.stdout.write('\r...')</code>: Writes directly to stdout buffer; <code>\r</code> moves cursor to line start without newline.</li>
+          <li><code>sys.stdout.flush()</code>: Forces immediate rendering of buffered text to terminal display.</li>
         </ul>
 
-        <!-- 11. Expected Output -->
-        <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">Done!</code></pre>
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">ITEM NAME            |  QTY  |      PRICE |      TOTAL
+-----------------------------------------------------
+Wireless Keyboard    |   1   | ₹  2499.50 | ₹  2499.50
+Optical Mouse        |   2   | ₹   799.00 | ₹  1598.00
+USB-C Hub            |   1   | ₹  1499.75 | ₹  1499.75
+-----------------------------------------------------
+GRAND TOTAL                    : ₹           5,597.25
 
-        <!-- 12. Common Mistakes -->
-        <h2>11. Common Mistakes &amp; Pitfalls</h2>
+=== STARTING BATCH DOWNLOAD ===
+Downloading file 5/5 [=====] 100%
+✅ Download completed successfully.</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
         <ul>
-          <li>Forgetting that `input()` ALWAYS returns a string (must cast with `int()` or `float()`).</li>
-
+          <li><strong>Forgetting Input Return Type is Always String:</strong> Attempting <code>input("Age: ") + 5</code> causes <code>TypeError</code>. Wrap with <code>int(input(...))</code>.</li>
+          <li><strong>Expecting `print()` to Flush Instantly in Loops:</strong> Long calculations without <code>flush=True</code> may buffer outputs until execution completes.</li>
         </ul>
 
-        <!-- 13. Important Rules and Limitations -->
-        <h2>12. Important Rules &amp; Limitations</h2>
+        <h2>📌 Important Rules &amp; Limitations</h2>
         <ul>
-          <li>`input()` raises EOFError when reading EOF from stdin.</li>
-
+          <li>f-strings were introduced in Python 3.6 and evaluate expressions inside curly braces <code>{expr}</code> at runtime.</li>
         </ul>
 
-        <!-- 14. English Explanation -->
-        <h2>13. Multilingual Explanation: English</h2>
-        <p>f-strings offer concise text formatting; `input()` always returns strings.</p>
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p><code>input()</code> reads string input from stdin; <code>print()</code> writes formatted text to stdout. f-strings provide concise variable interpolation and number formatting.</p>
 
-        <!-- 15. Hindi Explanation -->
-        <h2>14. Multilingual Explanation: Hindi (Roman Script)</h2>
-        <p>`input()` humesha string return karta hai. Number ke liye `int()` mein cast karein.</p>
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p><code>input()</code> humesha string return karta hai. Terminal output ke liye <code>print()</code> aur formatting ke liye f-strings (<code>f"{val:.2f}"</code>) ka use hota hai.</p>
 
-        <!-- 16. Marathi Explanation -->
-        <h2>15. Multilingual Explanation: Marathi (Roman Script)</h2>
-        <p>`input()` nemhi string return karto. Cast karnyavina math karta yet nahi.</p>
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p><code>input()</code> nemhi string return karto. Text format karnyansathi f-strings <code>f"{var}"</code> vapara.</p>
 
-        <!-- 17. Practice Questions -->
-        <h2>16. Practice Questions</h2>
+        <h2>❓ Practice Questions</h2>
         <ol>
-          <li>Why does `input()` always return a string?</li>
-<li>How do f-strings format decimal float precision?</li>
-
+          <li>Why does <code>input()</code> always return a string object even if the user enters digits?</li>
+          <li>How do you format a floating-point number <code>1234.5678</code> as <code>$1,234.57</code> using f-strings?</li>
+          <li>What is the purpose of <code>end=""</code> and <code>flush=True</code> in <code>print()</code>?</li>
         </ol>
 
-        <!-- 18. Practical Coding Challenge -->
-        <h2>17. Practical Coding Challenge</h2>
-        <p>Build a CLI calculator taking two numbers via `input()` and printing their sum.</p>
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>student_card.py</code> that prompts for student name, roll number, and three test subject marks, calculates the average score, and displays a formatted report card table with aligned columns.</p>
 
-        <!-- 19. Related Topics -->
-        <h2>18. Related Topics</h2>
-        <ul>
-          <li><a href="05-operators/index.html">05. Operators Module</a></li>
-
-        </ul>
-
-        <!-- 20. Navigation -->
-        <div class="navigation-footer">
-          <a href="03-variables-and-data-types.html" class="nav-btn">&larr; Previous</a>
-          <a href="05-operators/index.html" class="nav-btn">Next &rarr;</a>
-        </div>
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="03-variables-and-data-types/index.html">&larr; Previous: Module 03 Variables &amp; Types</a> | <a href="index.html">Python Home</a> | <a href="05-operators/index.html">Next: Module 05 Operators &rarr;</a></p>
       </div>
     </main>
   </div>

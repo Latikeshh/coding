@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Decorators &amp; Function Annotations - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Decorators (`@decorator`), Parameterized Decorators &amp; `@functools.wraps`</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Metaprogramming, Wrapper Functions, Parameterized Decorators &amp; Function Annotations</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Decorator</strong> in Python is a design pattern used to modify or extend the behavior of a function or class without permanently altering its underlying source code. Represented by the <code>@decorator_name</code> syntactic sugar, a decorator is a higher-order callable that takes a function as an argument and returns a replacement wrapper function.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Cross-Cutting Concerns:</strong> Cleanly separate auxiliary logic (logging, execution timing, authentication, caching) from core business logic.</li>
+          <li><strong>Code Reusability:</strong> Wrap multiple endpoint handlers with authentication checks without duplicating code.</li>
+          <li><strong>Preserving Metadata:</strong> Use <code>@functools.wraps(func)</code> to preserve docstrings, function names, and annotations on wrapped functions.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Syntactic Sugar Breakdown</h2>
+        <p>Writing <code>@my_decorator</code> above a function definition is syntactically equivalent to passing the function object to the decorator manually: <code>my_func = my_decorator(my_func)</code>.</p>
+
+        <h2>📝 Decorator Structure Reference</h2>
+        <pre><code class="language-python">from functools import wraps
+
+def my_decorator(func):
+    @wraps(func)  # Preserves func.__name__ and func.__doc__
+    def wrapper(*args, **kwargs):
+        # Code executed BEFORE target function
+        result = func(*args, **kwargs)
+        # Code executed AFTER target function
+        return result
+    return wrapper</code></pre>
+
+        <h2>🌱 Beginner Example: Execution Timer Decorator</h2>
+        <pre><code class="language-python">import time
+from functools import wraps
+
+# Execution Time Measurement Decorator
+def timer_decorator(func):
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        start = time.perf_counter()
+        result = func(*args, **kwargs)
+        elapsed = (time.perf_counter() - start) * 1000
+        print(f"⏱️ [{func.__name__}] executed in {elapsed:.3f} ms")
+        return result
+    return wrapper
+
+@timer_decorator
+def compute_sum(n):
+    """Computes sum of numbers from 1 to n."""
+    return sum(range(1, n + 1))
+
+print("Result:", compute_sum(1000000))
+print("Docstring preserved:", compute_sum.__doc__)</code></pre>
+
+        <h2>🌼 Intermediate Example: Parameterized Decorator (Decorator with Arguments)</h2>
+        <pre><code class="language-python"># Parameterized Decorator Factory
+def repeat(num_times=2):
+    def decorator_repeat(func):
+        @wraps(func)
+        def wrapper(*args, **kwargs):
+            for _ in range(num_times):
+                result = func(*args, **kwargs)
+            return result
+        return wrapper
+    return decorator_repeat
+
+@repeat(num_times=3)
+def greet(name):
+    print(f"Hello, {name}!")
+
+greet("Rahul")  # Prints 3 times!</code></pre>
+
+        <h2>🌲 Advanced Production Example: Authentication &amp; Caching Decorator</h2>
+        <pre><code class="language-python"># Production Memoization (Caching) Decorator
+def memoize(func):
+    cache = {}
+    @wraps(func)
+    def wrapper(*args):
+        if args not in cache:
+            cache[args] = func(*args)
+        return cache[args]
+    return wrapper
+
+@memoize
+def fibonacci(n):
+    if n < 2:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+print("Fibonacci(35):", fibonacci(35)) # Instant calculation thanks to caching!</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>@wraps(func)</code>: Crucial decorator from <code>functools</code> that copies <code>__name__</code>, <code>__doc__</code>, and annotations from <code>func</code> to <code>wrapper</code>.</li>
+          <li><code>def repeat(num_times=2)</code>: Outer factory function accepting decorator parameters, returning the actual decorator function.</li>
+          <li><code>cache[args] = func(*args)</code>: Uses argument tuple as dictionary lookup key for memoized return value storage.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">⏱️ [compute_sum] executed in 18.500 ms
+Result: 500000500000
+Docstring preserved: Computes sum of numbers from 1 to n.
+Hello, Rahul!
+Hello, Rahul!
+Hello, Rahul!
+Fibonacci(35): 9227465</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Forgetting `@wraps(func)`:</strong> Omitting <code>@wraps</code> causes wrapped functions to report name as <code>wrapper</code> and lose docstrings and annotations.</li>
+          <li><strong>Forgetting `*args` and `**kwargs` in Wrapper:</strong> Defining <code>wrapper()</code> without parameters breaks when decorating functions with arguments.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Decorators are executed at **module import/definition time**, not when the decorated function is called.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Decorators modify function behavior using <code>@decorator</code> syntax. Always use <code>@functools.wraps</code> to preserve metadata.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Decorator (<code>@decorator</code>) ek higher-order function hai jo doosre function ki functionality extend karta hai. Function metadata preserve karne ke liye <code>@wraps(func)</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Decorator dwara function cha behavior extend hotat. Metadata retain karnyansathi <code>@wraps(func)</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the role of <code>@functools.wraps</code> when creating custom Python decorators?</li>
+          <li>How does a parameterized decorator differ structurally from a standard 1-tier decorator?</li>
+          <li>When are decorator wrapper functions executed relative to script loading vs function invocation?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>audit_decorator.py</code> that defines an <code>@admin_required</code> decorator checking if a user dictionary in arguments has <code>role == "admin"</code>, raising a <code>PermissionError</code> if unauthorized.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="03-closures-and-first-class-functions.html">&larr; Previous: 03. Closures</a> | <a href="index.html">Module 08 Index</a> | <a href="../09-lists/index.html">Next: Module 09 Lists &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

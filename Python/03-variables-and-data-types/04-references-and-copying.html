@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Object References &amp; Copying - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Object References, Aliasing, Shallow &amp; Deep Copying</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Pass-by-Object-Reference, Reference Counting, Shallow vs Deep Copying</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>In Python, variables store <strong>object references</strong> (pointers to memory heap locations). Assigning a variable (<code>b = a</code>) creates an <strong>alias</strong> pointing to the exact same object. To duplicate data independently, Python provides <strong>shallow copying</strong> (duplicating outer container references) and <strong>deep copying</strong> (recursively duplicating container and nested child objects) via the standard <code>copy</code> module.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Data Independence:</strong> Prevent accidental mutation of original data structures when processing data subsets.</li>
+          <li><strong>Nested Structure Duplication:</strong> Safely duplicate complex nested structures (JSON dictionaries, matrix lists) using <code>copy.deepcopy()</code>.</li>
+          <li><strong>Reference Tracking:</strong> Understand Python's parameter passing model ("pass-by-assignment" or "pass-by-object-reference").</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Aliasing vs Shallow vs Deep Copying</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Copying Method</th>
+              <th>Operation</th>
+              <th>Outer Container</th>
+              <th>Nested Child Elements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Aliasing</strong></td><td><code>b = a</code></td><td>Shared Memory ID</td><td>Shared Memory ID</td></tr>
+            <tr><td><strong>Shallow Copy</strong></td><td><code>b = a.copy()</code> or <code>copy.copy(a)</code></td><td>New Memory ID</td><td>Shared Nested References</td></tr>
+            <tr><td><strong>Deep Copy</strong></td><td><code>b = copy.deepcopy(a)</code></td><td>New Memory ID</td><td>Recursively Duplicated Objects</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Reference Aliasing Bug</h2>
+        <pre><code class="language-python"># Direct Assignment Aliasing Demonstration
+original_list = [10, 20, 30]
+alias_list = original_list  # Creates alias tag (Same heap reference!)
+
+alias_list.append(999)
+
+print("Original List:", original_list) # [10, 20, 30, 999] (Mutated!)
+print("Alias List   :", alias_list)    # [10, 20, 30, 999]
+print("Same Memory? :", original_list is alias_list) # True</code></pre>
+
+        <h2>🌼 Intermediate Example: Shallow Copy vs Deep Copy</h2>
+        <pre><code class="language-python">import copy
+
+# Nested List Structure
+matrix = [[1, 2], [3, 4]]
+
+# Creating Shallow & Deep Copies
+shallow_matrix = copy.copy(matrix)
+deep_matrix = copy.deepcopy(matrix)
+
+# Modifying Outer Container
+shallow_matrix.append([5, 6])
+print("Original outer len:", len(matrix))         # 2 (Unchanged)
+print("Shallow outer len :", len(shallow_matrix)) # 3
+
+# Modifying Nested Element!
+shallow_matrix[0][0] = 99
+print("Original nested [0][0]:", matrix[0][0])     # 99 (MUTATED by Shallow Copy!)
+print("Deep Copy nested [0][0]:", deep_matrix[0][0]) # 1  (Protected by Deep Copy!)</code></pre>
+
+        <h2>🌲 Advanced Production Example: Inspecting Reference Counts</h2>
+        <pre><code class="language-python">import sys
+import copy
+
+def audit_references():
+    print("=== CPYTHON REFERENCE COUNT DIAGNOSTICS ===")
+    sample = ["apple", "banana"]
+
+    # sys.getrefcount includes temporary ref passed to getrefcount function
+    ref_count = sys.getrefcount(sample) - 1
+    print(f"Sample List Ref Count: {ref_count}")
+
+    ref2 = sample
+    ref_count_after_alias = sys.getrefcount(sample) - 1
+    print(f"Ref Count after alias: {ref_count_after_alias}")
+
+    del ref2
+    ref_count_after_del = sys.getrefcount(sample) - 1
+    print(f"Ref Count after del  : {ref_count_after_del}")
+
+if __name__ == "__main__":
+    audit_references()</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>copy.copy(obj)</code>: Constructs a new collection object and populates it with references to child items contained in the original.</li>
+          <li><code>copy.deepcopy(obj)</code>: Recursively copies child objects, creating a completely independent copy graph.</li>
+          <li><code>sys.getrefcount(obj)</code>: Queries the CPython reference count field for an object.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Original List: [10, 20, 30, 999]
+Alias List   : [10, 20, 30, 999]
+Same Memory? : True
+Original outer len: 2
+Shallow outer len : 3
+Original nested [0][0]: 99
+Deep Copy nested [0][0]: 1
+=== CPYTHON REFERENCE COUNT DIAGNOSTICS ===
+Sample List Ref Count: 1
+Ref Count after alias: 2
+Ref Count after del  : 1</code></pre>
+
+        <h2>⚠️ Common Mistakes & Pitfalls</h2>
+        <ul>
+          <li><strong>Assuming Shallow Copy Protects Nested Structures:</strong> Methods like <code>list.copy()</code> or <code>dict.copy()</code> or slicing <code>lst[:]</code> only perform shallow copies! Nested lists/dicts remain shared.</li>
+          <li><strong>Modifying Objects Passed to Functions:</strong> Passing a mutable list to a function allows the function to mutate the original caller's data structure.</li>
+        </ul>
+
+        <h2>📌 Important Rules & Limitations</h2>
+        <ul>
+          <li>Python passes arguments by <strong>assignment (object reference)</strong>. Rebinding a parameter name inside a function does not affect the caller, but mutating a passed mutable object DOES affect the caller.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Variable assignment creates an alias. Shallow copy (<code>copy.copy</code>) duplicates the top container; deep copy (<code>copy.deepcopy</code>) recursively copies nested objects.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Assignment <code>b = a</code> alias banata hai. Shallow copy sirf outer list copy karti hai (nested objects shared rehte hain). Deep copy (<code>copy.deepcopy</code>) poore nested structure ko recursively copy karta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Assignment b = a mhanje alias. Shallow copy madhye nested elements shared rahtat. Completely independent copy sathi <code>copy.deepcopy()</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between shallow copy and deep copy in Python?</li>
+          <li>Why does <code>shallow_copy = list_a[:]</code> fail to isolate nested sublists?</li>
+          <li>How does CPython's reference counting algorithm handle garbage collection when reference count reaches 0?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>clone_tester.py</code> that defines a complex user configuration dictionary containing nested lists and dicts, creates alias, shallow, and deep copies, and verifies which operations affect the original dictionary.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="03-mutability-and-immutability.html">&larr; Previous: 03. Mutability &amp; Immutability</a> | <a href="index.html">Module 03 Index</a> | <a href="../04-input-output.html">Next: Module 04 Input &amp; Output &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

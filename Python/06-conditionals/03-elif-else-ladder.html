@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>03 Elif-Else Ladder in Python - Python</title>
+  <title>03. `elif` Else-If Ladder - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,26 +22,134 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Elif-Else Ladder in Python in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>03. Multi-Way Decision Making with `if-elif-else` Ladders</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Multi-Branch Evaluation, Sequential Testing &amp; Fallback Handlers</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>An <strong>elif ladder</strong> evaluates sequential conditions using <code>elif</code> in Python.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">score = 85
-if score >= 90: print("A")
-elif score >= 80: print("B")
-else: print("C")</code></pre>
+        <p>The <strong><code>if-elif-else</code> ladder</strong> (short for "else if") handles multi-way decision branching. Python tests conditions sequentially from top to bottom. The first condition that evaluates to <code>True</code> has its code block executed, and all remaining <code>elif</code> and <code>else</code> blocks are completely bypassed.</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="02-if-else-statement.html">&larr; 02. If-Else Statement in Python</a> | <a href="index.html">Module Index</a> | <a href="04-match-case-statement.html">04. Match-Case Statement (Python 3.10+) &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Multi-Branch Logic:</strong> Categorize data into multiple discrete ranges (e.g., Letter grades A/B/C/D/F, Tax brackets, HTTP status code handlers).</li>
+          <li><strong>Clean Alternative to Deep Nesting:</strong> Replaces deeply nested <code>if-else</code> structures with clean, un-indented sequential ladders.</li>
+        </ul>
+
+        <h2>⚙️ How It Works</h2>
+        <ol>
+          <li>Evaluates <code>if condition_1</code>. If <code>True</code>, executes its block and exits the ladder.</li>
+          <li>If <code>False</code>, proceeds sequentially to <code>elif condition_2</code>, <code>elif condition_3</code>, etc.</li>
+          <li>If all conditions evaluate to <code>False</code>, executes the final <code>else</code> fallback block (if present).</li>
+        </ol>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">if condition_1:
+    block_1
+elif condition_2:
+    block_2
+elif condition_3:
+    block_3
+else:
+    fallback_block</code></pre>
+
+        <h2>🌱 Beginner Example: Student Grade Assignment</h2>
+        <pre><code class="language-python"># Grading System using if-elif-else Ladder
+score = 83
+
+if score >= 90:
+    grade = "A+"
+elif score >= 80:
+    grade = "A"
+elif score >= 70:
+    grade = "B"
+elif score >= 60:
+    grade = "C"
+else:
+    grade = "F"
+
+print(f"Score: {score} -> Assigned Grade: {grade}")</code></pre>
+
+        <h2>🌼 Intermediate Example: HTTP Response Status Classifier</h2>
+        <pre><code class="language-python"># Categorizing HTTP Status Codes
+status_code = 404
+
+if 200 <= status_code < 300:
+    category = "2xx Success"
+elif 300 <= status_code < 400:
+    category = "3xx Redirection"
+elif 400 <= status_code < 500:
+    category = "4xx Client Error"
+elif 500 <= status_code < 600:
+    category = "5xx Server Error"
+else:
+    category = "Unknown Status Code"
+
+print(f"HTTP {status_code} Status: {category}")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Tiered Pricing &amp; Tax Calculator</h2>
+        <pre><code class="language-python"># Income Tax Bracket Calculation Script
+def calculate_tax(income):
+    if income <= 250000:
+        tax = 0.0
+    elif income <= 500000:
+        tax = (income - 250000) * 0.05
+    elif income <= 1000000:
+        tax = (250000 * 0.05) + ((income - 500000) * 0.20)
+    else:
+        tax = (250000 * 0.05) + (500000 * 0.20) + ((income - 1000000) * 0.30)
+
+    return tax
+
+taxable_income = 750000
+tax_due = calculate_tax(taxable_income)
+print(f"Income: ₹{taxable_income:,} | Tax Payable: ₹{tax_due:,.2f}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>elif score >= 80:</code>: Evaluated only if <code>score >= 90</code> was <code>False</code>. Order of conditions matters!</li>
+          <li><code>200 <= status_code < 300</code>: Uses Python's chained comparison in <code>elif</code> statements.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Score: 83 -> Assigned Grade: A
+HTTP 404 Status: 4xx Client Error
+Income: ₹750,000 | Tax Payable: ₹62,500.00</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Incorrect Order of Conditions:</strong> Placing broader conditions before specific ones (e.g. checking <code>score >= 60</code> before <code>score >= 90</code> will cause 95 to receive grade C!).</li>
+          <li><strong>Using Separate `if` Statements Instead of `elif`:</strong> Writing independent <code>if</code> statements evaluates every condition, potentially overwriting previous decisions.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>You can have zero or more <code>elif</code> statements, and the final <code>else</code> block is optional.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>if-elif-else</code> ladder tests multiple conditions sequentially and executes only the first matching branch.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p><code>if-elif-else</code> ladder mein conditions upar se neeche check hoti hain. Pehli matching True condition wala block chalta hai aur baki skip ho jaate hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p><code>if-elif-else</code> madhye conditions sequence madhye check hotat. Pahili <code>True</code> condition cha block challeli asate.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is condition order critical when designing an <code>if-elif-else</code> ladder?</li>
+          <li>What is the difference between multiple standalone <code>if</code> statements versus an <code>if-elif</code> chain?</li>
+          <li>Is the final <code>else</code> block mandatory in an <code>if-elif</code> structure?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>traffic_light.py</code> that prompts for a traffic signal color ("red", "yellow", "green"), uses an <code>if-elif-else</code> ladder to output corresponding driving instructions ("STOP", "SLOW DOWN", "GO"), and handles invalid color entries.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-if-else-statement.html">&larr; Previous: 02. `if-else` Statement</a> | <a href="index.html">Module 06 Index</a> | <a href="04-match-case-statement.html">Next: 04. `match-case` Statement &rarr;</a></p>
       </div>
     </main>
   </div>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>06 Membership & Identity Operators - Python</title>
+  <title>06. Membership &amp; Identity Operators - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,29 +22,148 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Membership & Identity Operators in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>06. Special Python Operators: Membership (`in`, `not in`) &amp; Identity (`is`, `is not`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Sequence Searching, Hash Lookup, Memory Address Comparison &amp; Singleton Inspections</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p><strong>Membership operators</strong> (<code>in</code>, <code>not in</code>) test sequence inclusion. <strong>Identity operators</strong> (<code>is</code>, <code>is not</code>) test if two variables reference the exact same memory object.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">nums = [1, 2, 3]
-print(2 in nums) # True
+        <p>Python provides two unique categories of operators: <strong>Membership operators</strong> (<code>in</code>, <code>not in</code>) which test whether a value exists inside a sequence or collection (strings, lists, tuples, sets, dictionaries), and <strong>Identity operators</strong> (<code>is</code>, <code>is not</code>) which evaluate whether two variable names point to the exact same object in heap memory (<code>id(a) == id(b)</code>).</p>
 
-a = [1]
-b = [1]
-print(a == b) # True (equal values)
-print(a is b) # False (distinct memory objects)</code></pre>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Clean Sequence Membership:</strong> Express item presence checks as <code>if item in list_obj:</code> instead of writing manual searching loops or <code>indexOf()</code> methods.</li>
+          <li><strong>Constant-Time Set/Dict Lookups:</strong> When used on sets or dictionaries, <code>in</code> operates in $O(1)$ average time complexity using hash tables.</li>
+          <li><strong>Idiomatic None Checking:</strong> Standard Python practice enforces testing for <code>None</code> using identity operators (<code>if val is None:</code>) rather than equality (<code>if val == None:</code>).</li>
+        </ul>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="05-assignment-operators.html">&larr; 05. Assignment & Walrus Operator</a> | <a href="index.html">Operators Hub</a> | <a href="index.html">Operators Hub &rarr;</a></p>
+        <h2>⚙️ How It Works: `in` vs `is` Mechanics</h2>
+        <p><strong>`x in collection`:</strong> Calls <code>collection.__contains__(x)</code>. For strings, checks substring containment. For dictionaries, checks if <code>x</code> is a <strong>key</strong>.</p>
+        <p><strong>`x is y`:</strong> Evaluates whether memory addresses match (<code>id(x) == id(y)</code>). It does NOT call <code>__eq__()</code> value comparison methods.</p>
+
+        <h2>📝 Special Operators Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Operator</th>
+              <th>Description</th>
+              <th>Example Expression</th>
+              <th>Evaluated Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Membership</strong></td><td><code>in</code></td><td>Evaluates <code>True</code> if element is found in collection</td><td><code>"py" in "python"</code></td><td><code>True</code></td></tr>
+            <tr><td><strong>Membership</strong></td><td><code>not in</code></td><td>Evaluates <code>True</code> if element is NOT in collection</td><td><code>99 not in [1, 2, 3]</code></td><td><code>True</code></td></tr>
+            <tr><td><strong>Identity</strong></td><td><code>is</code></td><td>Evaluates <code>True</code> if variables point to same object ID</td><td><code>x is None</code></td><td><code>True</code> (if x refers to None)</td></tr>
+            <tr><td><strong>Identity</strong></td><td><code>is not</code></td><td>Evaluates <code>True</code> if variables point to different object IDs</td><td><code>a is not b</code></td><td><code>True</code> (if memory IDs differ)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Membership in Strings &amp; Lists</h2>
+        <pre><code class="language-python"># Membership Checks in Text & Lists
+allowed_roles = ["admin", "editor", "moderator"]
+user_role = "editor"
+
+print("Is 'editor' in allowed_roles? ", user_role in allowed_roles)     # True
+print("Is 'guest' not in allowed_roles?", "guest" not in allowed_roles) # True
+
+# Substring Search
+message = "Welcome to Python 3 Programming"
+print("'Python' in message:", "Python" in message) # True</code></pre>
+
+        <h2>🌼 Intermediate Example: Dictionary Key Lookup &amp; `is` vs `==`</h2>
+        <pre><code class="language-python"># Dictionary Membership operates on KEYS (not values!)
+user_data = {"id": 101, "name": "Rahul", "status": "active"}
+
+print("'name' in user_data  :", "name" in user_data)    # True (Key exists)
+print("'Rahul' in user_data :", "Rahul" in user_data)   # False (Values are not searched by default!)
+print("'Rahul' in user_data.values():", "Rahul" in user_data.values()) # True
+
+# Identity vs Equality Demonstration
+list1 = [1, 2, 3]
+list2 = [1, 2, 3]
+
+print("list1 == list2 (Equal Values?)    :", list1 == list2) # True
+print("list1 is list2 (Same Memory Object?):", list1 is list2) # False</code></pre>
+
+        <h2>🌲 Advanced Production Example: Singleton Guards &amp; Performance Comparison</h2>
+        <pre><code class="language-python">import time
+
+# Idiomatic None Guarding Function
+def process_data(data=None):
+    if data is None:  # Fast & Safe Singleton Identity Check
+        data = []
+    print(f"Processing dataset with {len(data)} records.")
+
+# O(1) Set Lookup vs O(N) List Lookup Benchmark
+large_list = list(range(1_000_000))
+large_set = set(large_list)
+target = 999_999
+
+start = time.perf_counter()
+found_list = target in large_list  # O(N) linear search
+list_time = (time.perf_counter() - start) * 1000
+
+start = time.perf_counter()
+found_set = target in large_set    # O(1) hash lookup
+set_time = (time.perf_counter() - start) * 1000
+
+print(f"List Search: {list_time:.4f} ms | Set Search: {set_time:.4f} ms")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>user_role in allowed_roles</code>: Evaluates if string element exists in list collection.</li>
+          <li><code>"Rahul" in user_data.values()</code>: Explicitly searches dictionary values view.</li>
+          <li><code>target in large_set</code>: Uses hash table lookup for constant-time $O(1)$ membership checking.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Is 'editor' in allowed_roles?  True
+Is 'guest' not in allowed_roles? True
+'Python' in message: True
+'name' in user_data  : True
+'Rahul' in user_data : False
+'Rahul' in user_data.values(): True
+list1 == list2 (Equal Values?)    : True
+list1 is list2 (Same Memory Object?): False
+Processing dataset with 0 records.
+List Search: 8.5000 ms | Set Search: 0.0020 ms</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Using `is` for Value Comparisons:</strong> Writing <code>if score is 100:</code> causes subtle bugs when integer values exceed CPython's small int cache (-5 to 256). Use <code>==</code> for values.</li>
+          <li><strong>Expecting `in` to Search Dict Values:</strong> Writing <code>"value" in dict_obj</code> checks keys, not values!</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Always use <code>is</code> or <code>is not</code> when testing for <code>None</code> or <code>True</code> / <code>False</code> singletons.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Membership operators (<code>in</code>, <code>not in</code>) check element presence in collections. Identity operators (<code>is</code>, <code>is not</code>) compare memory addresses.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Collection mein element check karne ke liye <code>in</code> operator use karein. Memory object ID compare karne ke liye <code>is</code> ka use hota hai (jaise <code>val is None</code>).</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Collection madhye item shodhnyasathi <code>in</code> vaparala jato. Memory address saarha ahe ki nahi he check karnyansathi <code>is</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is <code>"key" in dict_obj</code> significantly faster than <code>"item" in list_obj</code> for large collections?</li>
+          <li>Why is <code>if val is None:</code> preferred over <code>if val == None:</code> according to PEP 8?</li>
+          <li>What is the difference between <code>a is not b</code> and <code>not (a == b)</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>spam_detector.py</code> that accepts a user comment string, checks if any blacklisted keywords (e.g. <code>["win", "free", "cash", "crypto"]</code>) exist using <code>in</code>, and flags suspicious messages.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="05-assignment-operators.html">&larr; Previous: 05. Assignment Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="../06-conditionals/index.html">Next: Module 06 Conditionals &rarr;</a></p>
       </div>
     </main>
   </div>

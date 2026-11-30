@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Closures &amp; First-Class Functions - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. First-Class Functions, Higher-Order Functions &amp; Closures</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate to Advanced</strong> | Functional Abstraction, Function Objects, Encapsulation &amp; Stateful Closures</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>In Python, functions are <strong>First-Class Objects</strong> (first-class citizens), meaning they can be assigned to variables, passed as arguments to other functions, and returned from functions. A <strong>Closure</strong> is a nested inner function that retains access to variables from its outer enclosing scope (via the <code>__closure__</code> cell object) even after the outer enclosing function has finished execution.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Data Encapsulation:</strong> Attach persistent state to a function without using global variables or full object-oriented class definitions.</li>
+          <li><strong>Higher-Order Functions:</strong> Pass behavior dynamically as arguments (e.g. <code>map()</code>, <code>filter()</code>, <code>sorted(key=...)</code>).</li>
+          <li><strong>Foundation for Decorators:</strong> Closures serve as the foundational mechanism behind Python decorators (<code>@decorator</code>).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: The Three Closure Requirements</h2>
+        <ol>
+          <li>Must have a nested inner function.</li>
+          <li>The inner function must reference a variable declared in the outer enclosing scope.</li>
+          <li>The outer function must return the inner function object itself.</li>
+        </ol>
+
+        <h2>📝 First-Class Functions vs Closures Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Concept</th>
+              <th>Characteristics</th>
+              <th>Example Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>First-Class Function</td><td>Functions treated as standard data values</td><td>Assigning function to list: <code>funcs = [add, mul]</code></td></tr>
+            <tr><td>Higher-Order Function</td><td>Accepts function as argument or returns a function</td><td>Custom sorting key: <code>sorted(items, key=len)</code></td></tr>
+            <tr><td>Closure</td><td>Inner function binding enclosing scope environment</td><td>Factory functions: <code>make_multiplier(2)</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Assigning &amp; Passing Functions</h2>
+        <pre><code class="language-python"># First-Class Function Assignment
+def shout(text):
+    return text.upper() + "!"
+
+# Binding function object to another variable name
+screamer = shout
+print(screamer("hello python")) # "HELLO PYTHON!"
+
+# Passing function as argument to Higher-Order Function
+def apply_transformer(func, data_list):
+    return [func(item) for item in data_list]
+
+words = ["code", "script", "app"]
+print("Transformed:", apply_transformer(shout, words))</code></pre>
+
+        <h2>🌼 Intermediate Example: Creating Stateful Closure Factories</h2>
+        <pre><code class="language-python"># Closure Factory Pattern
+def make_multiplier(factor):
+    # Enclosing scope variable: 'factor'
+    def multiply(number):
+        return number * factor  # Remembers 'factor' from enclosing environment!
+    return multiply  # Returns function object
+
+double = make_multiplier(2)
+triple = make_multiplier(3)
+
+print("Double 10 :", double(10)) # 20
+print("Triple 10 :", triple(10)) # 30
+
+# Inspecting Closure Cell Contents
+print("Closure Cell Value:", double.__closure__[0].cell_contents) # 2</code></pre>
+
+        <h2>🌲 Advanced Production Example: Encapsulated Rate Limiter Closure</h2>
+        <pre><code class="language-python"># Stateful Rate-Limiting Closure
+import time
+
+def create_rate_limiter(max_calls, period_seconds):
+    calls = []
+
+    def allow_request():
+        nonlocal calls
+        now = time.time()
+        # Remove timestamps older than period window
+        calls = [t for t in calls if now - t < period_seconds]
+
+        if len(calls) < max_calls:
+            calls.append(now)
+            return True, f"✅ Allowed ({len(calls)}/{max_calls})"
+        else:
+            return False, "❌ Rate limit exceeded! Retry later."
+
+    return allow_request
+
+limiter = create_rate_limiter(max_calls=2, period_seconds=1.0)
+print(limiter()) # Allowed (1/2)
+print(limiter()) # Allowed (2/2)
+print(limiter()) # Rate limit exceeded!</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>screamer = shout</code>: Binds the function object to alias <code>screamer</code> without invoking it (no parentheses!).</li>
+          <li><code>return multiply</code>: Returns the inner function object reference to caller.</li>
+          <li><code>double.__closure__[0].cell_contents</code>: CPython inspection attribute containing closure bound variables.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">HELLO PYTHON!
+Transformed: ['CODE!', 'SCRIPT!', 'APP!']
+Double 10 : 20
+Triple 10 : 30
+Closure Cell Value: 2
+(True, '✅ Allowed (1/2)')
+(True, '✅ Allowed (2/2)')
+(False, '❌ Rate limit exceeded! Retry later.')</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Invoking Function Instead of Passing Reference:</strong> Writing <code>apply_transformer(shout(), words)</code> passes the result of calling <code>shout()</code> instead of the function object itself.</li>
+          <li><strong>Late Binding in Loops:</strong> Creating closures inside loops where inner functions reference loop variables can lead to shared state bugs. Use default arguments (<code>def inner(x=i):</code>) to bind current loop value.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>To modify enclosing primitive variables inside a closure, use the <code>nonlocal</code> keyword.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Functions are first-class objects in Python. Closures retain access to enclosing variables via <code>__closure__</code> cells even after outer function returns.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein functions first-class objects hote hain. Closure ek inner function hota hai jo outer function khatam hone ke baad bhi uske variables ko yaad rakhta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Closure mhanje asha inner function jo outer function cha state <code>__closure__</code> madhye save thevto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What are the 3 mandatory conditions required to form a Closure in Python?</li>
+          <li>How does Python store enclosing variables inside a closure's <code>__closure__</code> attribute?</li>
+          <li>What is a Higher-Order Function and how does it use first-class function objects?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>prefix_logger.py</code> that defines a closure factory <code>make_prefix_logger(prefix)</code> returning a function that prepends timestamps and custom prefixes (e.g. <code>[INFO]</code>, <code>[ERROR]</code>) to log messages.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-scope-namespaces-and-legb.html">&larr; Previous: 02. Scope &amp; LEGB Rule</a> | <a href="index.html">Module 08 Index</a> | <a href="04-function-annotations-and-decorators.html">Next: 04. Decorators &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

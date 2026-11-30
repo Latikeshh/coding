@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>05 Assignment & Walrus Operator - Python</title>
+  <title>05. Assignment &amp; Augmented Operators - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,24 +22,137 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Assignment & Walrus Operator in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>05. Assignment &amp; Augmented Assignment Operators in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | `=` Assignment, Augmented Shortcuts (`+=`, `-=`, `*=`) &amp; Walrus Operator (`:=`)</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Python includes assignment (<code>=</code>), compound math operators (<code>+=</code>, <code>//=</code>, <code>**=</code>), and Python 3.8+ <strong>Walrus Operator (<code>:=</code>)</strong>.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">if (n := len("Hello")) > 3:
-    print(f"Length is {n}")</code></pre>
+        <p><strong>Assignment operators</strong> bind a variable name to an object value. Python provides the simple assignment operator <code>=</code>, <strong>augmented assignment operators</strong> (combining arithmetic or bitwise operations with assignment, e.g. <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>//=</code>), and the <strong>Walrus operator (<code>:=</code>)</strong> introduced in Python 3.8 (assignment expression).</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="04-bitwise-operators.html">&larr; 04. Bitwise Operators</a> | <a href="index.html">Operators Hub</a> | <a href="06-membership-identity.html">06. Membership & Identity Operators &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Concise Code:</strong> Express <code>count = count + 1</code> cleanly as <code>count += 1</code>.</li>
+          <li><strong>In-Place Modification for Mutables:</strong> For mutable objects like lists, <code>lst += [4, 5]</code> calls <code>__iadd__()</code>, mutating the list in-place rather than allocating a new object.</li>
+          <li><strong>Inline Walrus Expression (`:=`):</strong> Assign values to variables inside expressions (such as <code>while</code> loops or <code>if</code> conditions) to reduce redundant code calls.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: `x += y` vs `x = x + y`</h2>
+        <p>For <strong>immutable objects</strong> (integers, strings, tuples), <code>x += y</code> creates a new object and rebinds <code>x</code>. For <strong>mutable objects</strong> (lists), <code>x += y</code> calls the in-place method <code>__iadd__()</code>, modifying the existing object at the same memory address.</p>
+
+        <h2>📝 Assignment Operators Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Operator</th>
+              <th>Equivalent Expression</th>
+              <th>Example (`x = 10`)</th>
+              <th>New Value of `x`</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>=</code></td><td>Simple Assignment</td><td><code>x = 10</code></td><td><code>10</code></td></tr>
+            <tr><td><code>+=</code></td><td><code>x = x + y</code></td><td><code>x += 5</code></td><td><code>15</code></td></tr>
+            <tr><td><code>-=</code></td><td><code>x = x - y</code></td><td><code>x -= 3</code></td><td><code>7</code></td></tr>
+            <tr><td><code>*=</code></td><td><code>x = x * y</code></td><td><code>x *= 2</code></td><td><code>20</code></td></tr>
+            <tr><td><code>/=</code></td><td><code>x = x / y</code></td><td><code>x /= 4</code></td><td><code>2.5</code> (float)</td></tr>
+            <tr><td><code>//=</code></td><td><code>x = x // y</code></td><td><code>x //= 3</code></td><td><code>3</code></td></tr>
+            <tr><td><code>%=</code></td><td><code>x = x % y</code></td><td><code>x %= 4</code></td><td><code>2</code></td></tr>
+            <tr><td><code>**=</code></td><td><code>x = x ** y</code></td><td><code>x **= 3</code></td><td><code>1000</code></td></tr>
+            <tr><td><code>:=</code></td><td>Walrus Assignment Expression</td><td><code>if (n := len(txt)) &gt; 5:</code></td><td>Assigns and returns <code>n</code> inline</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Basic Counter Increments</h2>
+        <pre><code class="language-python"># Simple & Augmented Assignment
+score = 0
+print("Initial score:", score)
+
+score += 10   # score = score + 10
+score *= 2    # score = score * 2
+score -= 5    # score = score - 5
+
+print("Final score  :", score)  # 15</code></pre>
+
+        <h2>🌼 Intermediate Example: In-Place List Mutation vs Rebinding</h2>
+        <pre><code class="language-python"># In-Place List Modification with +=
+list_a = [1, 2, 3]
+initial_id = id(list_a)
+
+list_a += [4, 5]  # Calls __iadd__(), modifies list in-place!
+print("Updated List:", list_a)
+print("Same Memory ID?", id(list_a) == initial_id) # True!
+
+# Contrast with + which creates a new list object
+list_b = [1, 2, 3]
+initial_b_id = id(list_b)
+list_b = list_b + [4, 5]  # Rebinds list_b to a brand new object!
+print("Same Memory ID?", id(list_b) == initial_b_id) # False!</code></pre>
+
+        <h2>🌲 Advanced Production Example: Walrus Operator (`:=`) in Stream Loops</h2>
+        <pre><code class="language-python"># Using the Walrus Operator (:=) in a Simulation Reading Loop
+data_stream = ["data_chunk_1", "data_chunk_2", "data_chunk_3", "END"]
+
+# Stream reader loop without repeating call to stream.pop(0)
+def get_next_chunk():
+    return data_stream.pop(0) if data_stream else "END"
+
+print("=== PROCESSING STREAM ===")
+while (chunk := get_next_chunk()) != "END":
+    print(f"Processed: {chunk} (Length: {len(chunk)})")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>score += 10</code>: Syntactic shortcut for adding 10 to <code>score</code> and storing the result back in <code>score</code>.</li>
+          <li><code>list_a += [4, 5]</code>: For lists, <code>+=</code> is equivalent to <code>list_a.extend([4, 5])</code>, preserving memory address.</li>
+          <li><code>while (chunk := get_next_chunk()) != "END":</code>: Walrus operator assigns function return value to <code>chunk</code> AND evaluates it in condition.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Initial score: 0
+Final score  : 15
+Updated List: [1, 2, 3, 4, 5]
+Same Memory ID? True
+Same Memory ID? False
+=== PROCESSING STREAM ===
+Processed: data_chunk_1 (Length: 12)
+Processed: data_chunk_2 (Length: 12)
+Processed: data_chunk_3 (Length: 12)</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>No Increment `++` or Decrement `--` in Python:</strong> Writing <code>x++</code> or <code>--x</code> causes syntax errors or unexpected behavior (<code>++x</code> is evaluated as positive unary <code>+(+x)</code>). Use <code>x += 1</code>.</li>
+          <li><strong>Misunderstanding Walrus Operator Precedence:</strong> Wrap Walrus expressions in parentheses in comparisons (e.g., <code>if (n := len(s)) > 5:</code>).</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Python does not support tuple assignment inside expressions like <code>(a = 5)</code>. Use the walrus operator <code>:=</code> when assignment inside an expression is needed.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Assignment operators (<code>=</code>, <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>:=</code>) bind variables to objects. <code>+=</code> mutates lists in-place.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein <code>++</code> ya <code>--</code> nahi hota. Increment ke liye <code>x += 1</code> use karein. Python 3.8+ mein <code>:=</code> (walrus operator) inline assignment ke liye use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Python madhye <code>++</code> nahi chalat; tyavajvi <code>x += 1</code> vapara. Walrus operator <code>:=</code> dware inline assignment hotat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does Python not support <code>x++</code> or <code>x--</code> increment/decrement operators?</li>
+          <li>How does <code>lst += [1]</code> differ from <code>lst = lst + [1]</code> in terms of memory identity?</li>
+          <li>What is the syntax and main benefit of the Walrus operator (<code>:=</code>)?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>accumulator.py</code> that prompts the user for numbers in a loop using the Walrus operator (<code>while (val := input("Enter number (or 'exit'): ")) != "exit":</code>) and uses <code>+=</code> to compute the running sum.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="04-bitwise-operators.html">&larr; Previous: 04. Bitwise Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="06-membership-identity.html">Next: 06. Membership &amp; Identity &rarr;</a></p>
       </div>
     </main>
   </div>

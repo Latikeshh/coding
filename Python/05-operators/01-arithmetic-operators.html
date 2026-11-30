@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01 Arithmetic & Floor Division - Python</title>
+  <title>01. Arithmetic &amp; Floor Division Operators - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,26 +22,141 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Arithmetic & Floor Division in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>01. Arithmetic Operators &amp; Floor Division in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Addition, Subtraction, Multiplication, Division, Floor Division, Modulo &amp; Exponentiation</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Python arithmetic operators include addition (<code>+</code>), subtraction (<code>-</code>), multiplication (<code>*</code>), float division (<code>/</code>), <strong>floor division (<code>//</code>)</strong>, modulo (<code>%</code>), and exponentiation (<code>**</code>).</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">a, b = 10, 3
-print(a / b)  # 3.333... (float division)
-print(a // b) # 3 (floor division)
-print(a ** b) # 1000 (10 to power 3)</code></pre>
+        <p><strong>Arithmetic operators</strong> in Python compute mathematical operations on numeric operands (<code>int</code>, <code>float</code>, <code>complex</code>). Python provides 7 arithmetic operators: <code>+</code> (addition), <code>-</code> (subtraction), <code>*</code> (multiplication), <code>/</code> (true float division), <code>//</code> (floor integer division), <code>%</code> (modulo remainder), and <code>**</code> (exponentiation / power).</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="index.html">&larr; Operators Hub</a> | <a href="index.html">Operators Hub</a> | <a href="02-comparison-operators.html">02. Comparison Operators &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>True vs Floor Division:</strong> Python distinguishes between true float division (<code>/</code> always returns a float) and floor division (<code>//</code> truncates toward negative infinity).</li>
+          <li><strong>Exponentiation:</strong> The <code>**</code> operator computes power operations directly without needing external math libraries (e.g. <code>2 ** 10 == 1024</code>).</li>
+          <li><strong>Cyclic Calculations:</strong> Modulo (<code>%</code>) is used to check even/odd numbers, cycle through lists, and extract digits.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Floor Division vs Modulo Rules</h2>
+        <p>In Python, floor division (<code>a // b</code>) rounds down toward negative infinity (floor of quotient). The modulo operator follows the mathematical identity: <code>a = (a // b) * b + (a % b)</code>. For negative numbers, <code>-7 // 3</code> equals <code>-3</code> and <code>-7 % 3</code> equals <code>2</code>.</p>
+
+        <h2>📝 Syntax &amp; Operator Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Operator</th>
+              <th>Operation</th>
+              <th>Example Expression</th>
+              <th>Resulting Value &amp; Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>+</code></td><td>Addition</td><td><code>10 + 4</code></td><td><code>14</code> (int)</td></tr>
+            <tr><td><code>-</code></td><td>Subtraction</td><td><code>10 - 4</code></td><td><code>6</code> (int)</td></tr>
+            <tr><td><code>*</code></td><td>Multiplication</td><td><code>10 * 4</code></td><td><code>40</code> (int)</td></tr>
+            <tr><td><code>/</code></td><td>True Float Division</td><td><code>10 / 4</code></td><td><code>2.5</code> (float - Always returns float!)</td></tr>
+            <tr><td><code>//</code></td><td>Floor Integer Division</td><td><code>10 // 4</code></td><td><code>2</code> (int)</td></tr>
+            <tr><td><code>%</code></td><td>Modulo Remainder</td><td><code>10 % 4</code></td><td><code>2</code> (int)</td></tr>
+            <tr><td><code>**</code></td><td>Exponentiation (Power)</td><td><code>2 ** 8</code></td><td><code>256</code> (int)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Basic Calculator Operations</h2>
+        <pre><code class="language-python"># Basic Arithmetic Operators
+a, b = 17, 5
+
+print(f"a + b  = {a + b}")    # 22
+print(f"a - b  = {a - b}")    # 12
+print(f"a * b  = {a * b}")    # 85
+print(f"a / b  = {a / b}")    # 3.4 (True float division)
+print(f"a // b = {a // b}")   # 3   (Floor division)
+print(f"a % b  = {a % b}")    # 2   (Remainder)
+print(f"a ** b = {a ** b}")   # 1419857 (17 to power 5)</code></pre>
+
+        <h2>🌼 Intermediate Example: Negative Floor Division &amp; Even/Odd Test</h2>
+        <pre><code class="language-python"># Negative Number Floor Division Behavior
+num = -17
+denom = 5
+
+print(f"-17 / 5  = {num / denom}")   # -3.4
+print(f"-17 // 5 = {num // denom}")  # -4 (Floored toward -infinity!)
+print(f"-17 % 5  = {num % denom}")   # 3  (Identity: -17 == (-4 * 5) + 3)
+
+# Even / Odd Check
+val = 42
+if val % 2 == 0:
+    print(f"{val} is EVEN.")
+else:
+    print(f"{val} is ODD.")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Time Formatting Decomposition (HH:MM:SS)</h2>
+        <pre><code class="language-python"># Time Decomposition Utility using Floor Division & Modulo
+def format_seconds(total_seconds):
+    hours = total_seconds // 3600
+    remaining_seconds = total_seconds % 3600
+    minutes = remaining_seconds // 60
+    seconds = remaining_seconds % 60
+    return f"{hours:02d}h:{minutes:02d}m:{seconds:02d}s"
+
+print("3665 Seconds =", format_seconds(3665))  # 01h:01m:05s
+print("86399 Seconds =", format_seconds(86399)) # 23h:59m:59s</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>hours = total_seconds // 3600</code>: Uses floor division to extract whole hours from total seconds.</li>
+          <li><code>remaining_seconds = total_seconds % 3600</code>: Uses modulo to extract leftover seconds.</li>
+          <li><code>minutes = remaining_seconds // 60</code>: Floor divides leftover seconds by 60 to compute whole minutes.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">a + b  = 22
+a - b  = 12
+a * b  = 85
+a / b  = 3.4
+a // b = 3
+a % b  = 2
+a ** b = 1419857
+-17 / 5  = -3.4
+-17 // 5 = -4
+-17 % 5  = 3
+42 is EVEN.
+3665 Seconds = 01h:01m:05s
+86399 Seconds = 23h:59m:59s</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Division by Zero:</strong> Dividing or modulo by zero (<code>x / 0</code> or <code>x // 0</code>) raises <code>ZeroDivisionError</code>.</li>
+          <li><strong>Expecting `/` to Return Integer:</strong> Unlike C/Java where <code>5 / 2 == 2</code>, in Python 3 <code>5 / 2 == 2.5</code>. Use <code>5 // 2</code> for integer quotient.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Exponentiation (<code>**</code>) has higher precedence than unary negation (e.g. <code>-3 ** 2 == -9</code>, while <code>(-3) ** 2 == 9</code>).</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Python arithmetic includes addition, subtraction, multiplication, true float division (<code>/</code>), floor division (<code>//</code>), modulo (<code>%</code>), and power (<code>**</code>).</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein <code>/</code> humesha float return karta hai. Floor division <code>//</code> decimal ko chhod kar integer deta hai. Exponentiation ke liye <code>**</code> ka use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Python madhye <code>/</code> divison sathi vaparataat jo float deto. <code>//</code> floor integer deto aani <code>**</code> power calculate karto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between <code>7 / 2</code> and <code>7 // 2</code> in Python 3?</li>
+          <li>Why does <code>-7 // 3</code> evaluate to <code>-4</code> instead of <code>-2</code>?</li>
+          <li>What is the evaluated result of <code>2 ** 3 ** 2</code> due to right-to-left exponentiation associativity?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>currency_breakdown.py</code> that takes an integer amount of money (e.g. ₹3880) and uses floor division (<code>//</code>) and modulo (<code>%</code>) to calculate the minimum count of ₹500, ₹200, ₹100, ₹50, and ₹10 currency notes.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 05 Index</a> | <a href="02-comparison-operators.html">Next: 02. Comparison Operators &rarr;</a></p>
       </div>
     </main>
   </div>

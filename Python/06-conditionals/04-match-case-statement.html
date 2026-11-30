@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>04 Match-Case Statement (Python 3.10+) - Python</title>
+  <title>04. Pattern Matching `match-case` - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,27 +22,128 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Match-Case Statement (Python 3.10+) in Python</h1>
-        <blockquote><p>🟡 Intermediate</p></blockquote>
+        <h1>04. Structural Pattern Matching with `match-case` in Python 3.10+</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Python's Modern Switch-Case, Pattern Guards &amp; Sequence Destructuring</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Python 3.10+ introduced <strong>Match-Case</strong> (Structural Pattern Matching) using <code>match</code> and <code>case</code> keywords.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">status = 200
-match status:
-    case 200: print("OK")
-    case 404: print("Not Found")
-    case _: print("Error")</code></pre>
+        <p>Introduced in Python 3.10 (PEP 634), the <strong><code>match-case</code> statement</strong> provides structural pattern matching. It matches a target subject value against a series of structural patterns, binding variables and executing the code block of the first matching pattern. The wildcard <code>case _</code> serves as the default fallback handler.</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="03-elif-else-ladder.html">&larr; 03. Elif-Else Ladder in Python</a> | <a href="index.html">Module Index</a> | <a href="05-nested-conditionals.html">05. Nested Conditionals in Python &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Python's Modern Switch:</strong> Replaces long <code>if-elif-else</code> chains comparing a single variable against multiple literal values or commands.</li>
+          <li><strong>Structural Destructuring:</strong> Match and extract elements directly from tuples, lists, and dictionaries in a single pattern matching line.</li>
+          <li><strong>Pattern Guards (`if`):</strong> Add conditional guards to individual case patterns for fine-grained matching logic.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: No Fall-Through Requirement</h2>
+        <p>Unlike <code>switch-case</code> in C/C++/Java which requires explicit <code>break</code> statements to prevent fall-through bugs, Python's <code>match-case</code> <strong>never falls through</strong>. Once a case matches, its block executes and control exits the <code>match</code> block automatically.</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">match subject:
+    case pattern_1:
+        block_1
+    case pattern_2 | pattern_3:  # OR pattern matching
+        block_2
+    case pattern_4 if condition: # Guard condition
+        block_3
+    case _:                     # Wildcard default catch-all
+        default_block</code></pre>
+
+        <h2>🌱 Beginner Example: CLI Command Dispatcher</h2>
+        <pre><code class="language-python"># Command Dispatcher using match-case
+command = "start"
+
+match command:
+    case "start":
+        print("🚀 System starting up...")
+    case "stop" | "quit":
+        print("🛑 System shutting down...")
+    case "pause":
+        print("⏸️ System paused.")
+    case _:
+        print(f"❌ Unknown command: {command}")</code></pre>
+
+        <h2>🌼 Intermediate Example: Tuple Destructuring &amp; Pattern Guards</h2>
+        <pre><code class="language-python"># Processing 2D Point Structures with Pattern Matching
+point = (0, 5)
+
+match point:
+    case (0, 0):
+        print("Point is at the Origin (0,0)")
+    case (0, y):
+        print(f"Point is on the Y-axis at y={y}")
+    case (x, 0):
+        print(f"Point is on the X-axis at x={x}")
+    case (x, y) if x == y:
+        print(f"Point is on the diagonal line x=y ({x},{y})")
+    case (x, y):
+        print(f"Point is at Cartesian coordinates ({x},{y})")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Parsing JSON Command Payloads</h2>
+        <pre><code class="language-python"># Parsing Structured API Messages
+def process_api_event(event):
+    match event:
+        case {"type": "user_signup", "user": {"name": name, "email": email}}:
+            print(f"👤 New User Signup: {name} ({email})")
+        case {"type": "payment", "amount": amount, "currency": curr} if amount > 1000:
+            print(f"💰 Large Payment Alert: {curr} {amount:,.2f}")
+        case {"type": "payment", "amount": amount, "currency": curr}:
+            print(f"💳 Standard Payment: {curr} {amount:,.2f}")
+        case _:
+            print("⚠️ Unrecognized or malformed API event structure.")
+
+process_api_event({"type": "user_signup", "user": {"name": "Rahul", "email": "rahul@example.com"}})
+process_api_event({"type": "payment", "amount": 5000.00, "currency": "INR"})</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>case "stop" | "quit":</code>: Uses OR pattern <code>|</code> to match multiple alternative literals.</li>
+          <li><code>case (0, y):</code>: Matches any 2-tuple whose first element is 0, binding the second element to variable <code>y</code>.</li>
+          <li><code>case {"type": "user_signup", ...}:</code>: Performs dictionary structural destructuring, extracting nested values directly into local variables.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">🚀 System starting up...
+Point is on the Y-axis at y=5
+👤 New User Signup: Rahul (rahul@example.com)
+💰 Large Payment Alert: INR 5,000.00</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Python Version Compatibility:</strong> <code>match-case</code> was added in Python 3.10. Running on Python 3.9 or earlier causes <code>SyntaxError</code>.</li>
+          <li><strong>Expecting Fall-Through:</strong> Writing <code>break</code> inside a case block is unnecessary and raises <code>SyntaxError</code> if outside a loop.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>The wildcard <code>case _</code> must always be the final case block in a <code>match</code> statement.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Python 3.10+ <code>match-case</code> provides structural pattern matching, tuple/dict destructuring, and pattern guards without fall-through.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python 3.10 mein <code>match-case</code> feature add hua hai jo traditional switch-case ka modern version hai. Isme <code>break</code> likhne ki zaroorat nahi hoti.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Python 3.10+ madhye <code>match-case</code> dwara structural pattern matching hotat. Deep destructuring saathi mhanun hyacha vapar hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does Python's <code>match-case</code> not require <code>break</code> statements unlike C or Java?</li>
+          <li>What is the purpose of the wildcard <code>case _</code> in a match statement?</li>
+          <li>How do pattern guards (e.g. <code>if amount > 1000</code>) extend pattern matching capabilities?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>calculator_match.py</code> that prompts for an operation tuple <code>(op, a, b)</code> (e.g. <code>("add", 10, 20)</code>) and uses <code>match-case</code> to perform addition, subtraction, multiplication, division (with zero guard), and handle unknown operations.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="03-elif-else-ladder.html">&larr; Previous: 03. `elif` Ladder</a> | <a href="index.html">Module 06 Index</a> | <a href="05-nested-conditionals.html">Next: 05. Nested Conditionals &rarr;</a></p>
       </div>
     </main>
   </div>

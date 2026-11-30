@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. `for` Loop &amp; `range()` Function - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. The `for` Loop, Iterables &amp; `range()` Function in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Definite Iteration, Sequence Traversal, Enumerate &amp; Zip Utilities</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong><code>for</code> loop</strong> in Python performs <strong>definite iteration</strong> by traversing through elements of an <strong>iterable object</strong> (lists, tuples, strings, dictionaries, sets, ranges). The <strong><code>range(start, stop, step)</code></strong> function generates an immutable sequence of integers on-demand without populating memory all at once.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Sequence Iteration:</strong> Process each item in a collection sequentially without manual index counter variables.</li>
+          <li><strong>Memory-Efficient Counter Sequences:</strong> <code>range()</code> produces integer sequences on-the-fly using constant $O(1)$ memory.</li>
+          <li><strong>Indexed Iteration (`enumerate()`):</strong> Track loop iteration index and item value simultaneously using <code>enumerate(iterable)</code>.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: The Iteration Protocol</h2>
+        <p>Unlike C/C++ index-based <code>for (int i=0; i&lt;N; i++)</code> loops, Python's <code>for</code> loop uses the <strong>Iterator Protocol</strong>. It automatically requests an iterator object (<code>iter()</code>) from the collection and calls <code>next()</code> repeatedly until a <code>StopIteration</code> signal is encountered.</p>
+
+        <h2>📝 `range()` Parameters Reference</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Syntax Form</th>
+              <th>Generated Sequence</th>
+              <th>Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>range(stop)</code></td><td>Integers from <code>0</code> up to <code>stop - 1</code></td><td><code>range(5) -> 0, 1, 2, 3, 4</code></td></tr>
+            <tr><td><code>range(start, stop)</code></td><td>Integers from <code>start</code> up to <code>stop - 1</code></td><td><code>range(2, 7) -> 2, 3, 4, 5, 6</code></td></tr>
+            <tr><td><code>range(start, stop, step)</code></td><td>Integers with step increments</td><td><code>range(10, 0, -2) -> 10, 8, 6, 4, 2</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Traversing Lists &amp; Ranges</h2>
+        <pre><code class="language-python"># Iterating over a list of fruits
+fruits = ["Apple", "Banana", "Cherry"]
+
+for fruit in fruits:
+    print("Fruit:", fruit)
+
+# Using range() for count-based iteration
+print("\n=== Counting 1 to 5 ===")
+for i in range(1, 6):
+    print(f"Count: {i}")</code></pre>
+
+        <h2>🌼 Intermediate Example: `enumerate()` &amp; `zip()` Functions</h2>
+        <pre><code class="language-python"># Indexed Iteration with enumerate()
+students = ["Rahul", "Priya", "Amit"]
+
+for idx, name in enumerate(students, start=1):
+    print(f"Rank #{idx}: {name}")
+
+# Parallel Iteration over Multiple Collections with zip()
+scores = [92, 88, 95]
+
+print("\n=== Student Report ===")
+for name, score in zip(students, scores):
+    print(f"{name:<10} : {score} marks")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Dictionary Iteration &amp; Unpacking</h2>
+        <pre><code class="language-python"># Iterating over Dictionary Keys, Values, and Items
+user_profile = {"username": "rahul_dev", "role": "admin", "status": "active"}
+
+print("=== USER PROFILE AUDIT ===")
+for key, value in user_profile.items():
+    print(f"{key:>10} -> {value}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>for fruit in fruits:</code>: Automatically retrieves next element from list until list is exhausted.</li>
+          <li><code>enumerate(students, start=1)</code>: Yields tuples containing current index (starting at 1) and value.</li>
+          <li><code>zip(students, scores)</code>: Pairs corresponding elements from multiple iterables into tuples.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Fruit: Apple
+Fruit: Banana
+Fruit: Cherry
+
+=== Counting 1 to 5 ===
+Count: 1
+Count: 2
+Count: 3
+Count: 4
+Count: 5
+Rank #1: Rahul
+Rank #2: Priya
+Rank #3: Amit
+
+=== Student Report ===
+Rahul      : 92 marks
+Priya      : 88 marks
+Amit       : 95 marks
+=== USER PROFILE AUDIT ===
+  username -> rahul_dev
+      role -> admin
+    status -> active</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Off-By-One with `range(start, stop)`:</strong> Forgetting that <code>range(1, 10)</code> stops at 9 (upper bound is exclusive!).</li>
+          <li><strong>Modifying Collection While Iterating:</strong> Appending or deleting elements from a list while looping over it causes skipping or infinite loops. Create a copy (<code>for x in lst.copy():</code>).</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li><code>range()</code> is an immutable sequence object, not a list. Convert with <code>list(range(5))</code> if a list is explicitly required.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>for</code> loop iterates over sequence elements directly; <code>range()</code> generates integer series on demand efficiently.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein <code>for</code> loop direct items par iterate karta hai. Index track karne ke liye <code>enumerate()</code> aur numbers generate karne ke liye <code>range()</code> use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p><code>for</code> loop sequence chya ghatakanvar iterate hoto. Index saathi <code>enumerate()</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does <code>range(1, 5)</code> generate integers 1, 2, 3, 4 instead of 1, 2, 3, 4, 5?</li>
+          <li>How does <code>enumerate()</code> simplify tracking iteration indices compared to manual counters?</li>
+          <li>What happens when you iterate over two lists of unequal length using <code>zip()</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>multiplication_table.py</code> that prompts for a number $N$, uses a <code>for</code> loop with <code>range(1, 11)</code>, and prints the multiplication table for $N$ formatted nicely.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 07 Index</a> | <a href="02-while-loop-and-else.html">Next: 02. `while` Loop &amp; `else` &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

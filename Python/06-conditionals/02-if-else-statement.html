@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02 If-Else Statement in Python - Python</title>
+  <title>02. `if-else` Statement - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,27 +22,114 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>If-Else Statement in Python in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>02. The `if-else` Dual Branch Statement in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Two-Way Branching &amp; Fallback Decision Logic</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>An <strong>if-else statement</strong> provides binary decision branches in Python.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">num = 7
-if num % 2 == 0:
-    print("Even")
-else:
-    print("Odd")</code></pre>
+        <p>The <strong><code>if-else</code> statement</strong> provides two-way conditional execution. If the tested condition is <code>True</code>, the <code>if</code> block executes; otherwise, when the condition evaluates to <code>False</code>, execution control falls back to the <code>else</code> block.</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="01-if-statement.html">&larr; 01. If Statement in Python</a> | <a href="index.html">Module Index</a> | <a href="03-elif-else-ladder.html">03. Elif-Else Ladder in Python &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Binary Alternatives:</strong> Handle mutually exclusive outcomes (e.g. Pass/Fail, Authorize/Reject, Even/Odd).</li>
+          <li><strong>Defensive Fallback:</strong> Provide default behavior when expected criteria are not satisfied.</li>
+        </ul>
+
+        <h2>⚙️ How It Works</h2>
+        <p>Python evaluates the boolean expression. If truthy, the <code>if</code> body executes and the <code>else</code> body is completely skipped. If falsy, the <code>if</code> body is skipped and the <code>else</code> body executes.</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">if condition:
+    # Code executed if condition is True
+    statement_if
+else:
+    # Code executed if condition is False
+    statement_else</code></pre>
+
+        <h2>🌱 Beginner Example: Pass/Fail Evaluation</h2>
+        <pre><code class="language-python"># Evaluating student test result
+score = 45
+
+if score >= 50:
+    print("🎉 Result: PASSED")
+    print("Congratulations on completing the module!")
+else:
+    print("❌ Result: FAILED")
+    print("Please review the materials and re-take the assessment.")</code></pre>
+
+        <h2>🌼 Intermediate Example: User Authentication Guard</h2>
+        <pre><code class="language-python"># Simulating Login Validation
+entered_password = "SecretPassword123"
+correct_password = "SecretPassword123"
+
+if entered_password == correct_password:
+    print("✅ Authentication successful! Redirecting to user dashboard...")
+else:
+    print("⛔ Invalid credentials. Access denied!")</code></pre>
+
+        <h2>🌲 Advanced Production Example: File Processing Fallback</h2>
+        <pre><code class="language-python"># Safe File Reader with Fallback Default Data
+import os
+
+def load_configuration(config_path):
+    if os.path.exists(config_path):
+        print(f"📖 Loading settings from config file: {config_path}")
+        return {"env": "production", "debug": False}
+    else:
+        print(f"⚠️ Warning: {config_path} not found. Loading fallback defaults!")
+        return {"env": "development", "debug": True}
+
+config = load_configuration("missing_config.json")
+print("Active Config:", config)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>if score >= 50: ... else: ...</code>: Exactly one of the two blocks is guaranteed to execute.</li>
+          <li><code>os.path.exists(path)</code>: Evaluates if file exists on disk, directing program flow to appropriate branch.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">❌ Result: FAILED
+Please review the materials and re-take the assessment.
+✅ Authentication successful! Redirecting to user dashboard...
+⚠️ Warning: missing_config.json not found. Loading fallback defaults!
+Active Config: {'env': 'development', 'debug': True}</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Putting Conditions on `else`:</strong> Writing <code>else condition:</code> raises <code>SyntaxError</code>. The <code>else</code> statement takes no condition. Use <code>elif</code> for additional conditions.</li>
+          <li><strong>Mismatched Indentation:</strong> Ensuring <code>if</code> and <code>else</code> keywords align at the exact same indentation column.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>An <code>else</code> block must immediately follow an <code>if</code> block (or <code>elif</code> block) at the same indentation level.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>if-else</code> statement handles two mutually exclusive code execution paths based on condition truthiness.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Jab condition True hoti hai to <code>if</code> block chalta hai, varna fallback ke taur par <code>else</code> block execute hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Condition True asel tar <code>if</code> execute hoto, nahitar <code>else</code> block execute hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What happens if both <code>if</code> and <code>else</code> blocks are placed at different indentation levels?</li>
+          <li>Why does the <code>else</code> keyword not accept a boolean condition expression?</li>
+          <li>How does <code>if-else</code> ensure mutually exclusive execution?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>even_odd_checker.py</code> that prompts the user for an integer, tests if the number is divisible by 2 using modulo (<code>%</code>), and prints whether the number is Even or Odd using <code>if-else</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-if-statement.html">&larr; Previous: 01. `if` Statement</a> | <a href="index.html">Module 06 Index</a> | <a href="03-elif-else-ladder.html">Next: 03. `elif` Ladder &rarr;</a></p>
       </div>
     </main>
   </div>

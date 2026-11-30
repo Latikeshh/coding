@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>05 Nested Conditionals in Python - Python</title>
+  <title>05. Nested Conditionals - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,27 +22,134 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Nested Conditionals in Python in Python</h1>
-        <blockquote><p>🟡 Intermediate</p></blockquote>
+        <h1>05. Nested Conditional Statements in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Multi-Tier Decision Trees &amp; Code Refactoring</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Nested <code>if</code> statements test hierarchical logic in Python.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">age = 20
-has_id = True
-if age >= 18:
-    if has_id:
-        print("Access Granted")</code></pre>
+        <p>A <strong>nested conditional</strong> occurs when an <code>if</code>, <code>if-else</code>, or <code>if-elif-else</code> block is placed inside another <code>if</code> or <code>else</code> block. This creates a multi-tier decision tree allowing fine-grained evaluation of complex hierarchical conditions.</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="04-match-case-statement.html">&larr; 04. Match-Case Statement (Python 3.10+)</a> | <a href="index.html">Module Index</a> | <a href="06-ternary-expression.html">06. Ternary Expression in Python &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Hierarchical Validation:</strong> Validate outer preconditions (e.g. User is logged in) before evaluating inner specific conditions (e.g. User has admin permissions).</li>
+          <li><strong>Staged Processing:</strong> Break down complex multi-step rules into readable sequential tiers.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Indentation-Based Scope Hierarchy</h2>
+        <p>Python determines nesting levels strictly by indentation (each inner tier is indented 4 spaces further than its parent statement). Clean code practices recommend avoiding nesting deeper than 2 or 3 levels by refactoring using logical <code>and</code> operators or early return guards.</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">if outer_condition:
+    # Outer Level 1 (4 spaces)
+    if inner_condition:
+        # Inner Level 2 (8 spaces)
+        statement_inner
+    else:
+        statement_inner_else
+else:
+    statement_outer_else</code></pre>
+
+        <h2>🌱 Beginner Example: Account Access &amp; Role Verification</h2>
+        <pre><code class="language-python"># Hierarchical User Access Check
+is_logged_in = True
+user_role = "admin"
+
+if is_logged_in:
+    print("User session is active.")
+    if user_role == "admin":
+        print("🔑 Access Granted: Full Administrative Privileges.")
+    else:
+        print("👤 Access Granted: Standard User Dashboard.")
+else:
+    print("🔒 Access Denied: Please log in first.")</code></pre>
+
+        <h2>🌼 Intermediate Example: Bank ATM Cash Withdrawal</h2>
+        <pre><code class="language-python"># ATM Cash Withdrawal Decision Tree
+card_inserted = True
+pin_correct = True
+balance = 10000.00
+amount_requested = 3000.00
+
+if card_inserted:
+    if pin_correct:
+        if balance >= amount_requested:
+            balance -= amount_requested
+            print(f"💵 Dispensing ₹{amount_requested:.2f}. New Balance: ₹{balance:.2f}")
+        else:
+            print("❌ Transaction Declined: Insufficient Account Balance.")
+    else:
+        print("❌ Transaction Declined: Invalid PIN Entered.")
+else:
+    print("⚠️ Please insert your ATM card.")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Refactoring Deep Nesting with Early Return Guards</h2>
+        <pre><code class="language-python"># Refactoring Deep Nesting using Early Return Guard Clauses
+def process_order(order):
+    # Guard 1: Order object presence
+    if not order:
+        return "Error: Empty order"
+
+    # Guard 2: Payment verification
+    if not order.get("is_paid"):
+        return "Error: Payment pending"
+
+    # Guard 3: Stock availability
+    if not order.get("in_stock"):
+        return "Error: Item out of stock"
+
+    # Main Processing Logic (Flattended & Un-nested!)
+    return f"✅ Order #{order['id']} processed successfully."
+
+sample_order = {"id": 8801, "is_paid": True, "in_stock": True}
+print(process_order(sample_order))</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>if is_logged_in: ... if user_role == "admin":</code>: The inner <code>if</code> executes only if the outer <code>is_logged_in</code> check passes.</li>
+          <li><code>if not order: return ...</code>: Early return guard clause flattens nested conditionals, improving code scannability.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">User session is active.
+🔑 Access Granted: Full Administrative Privileges.
+💵 Dispensing ₹3000.00. New Balance: ₹7000.00
+✅ Order #8801 processed successfully.</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>"Arrow Anti-Pattern" (Deep Nesting):</strong> Nesting code 5+ levels deep creates unreadable, brittle code. Refactor using logical <code>and</code> or early <code>return</code> statements.</li>
+          <li><strong>Indentation Mismatches:</strong> Misaligning <code>else</code> clauses causes them to bind to the wrong parent <code>if</code> block ("dangling else" bug).</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Every nested block must increase its indentation level consistently (standard: 4 spaces per nesting level).</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Nested conditionals place <code>if</code> statements inside other <code>if</code> blocks to handle multi-tiered decisions.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Ek <code>if</code> ke andar doosra <code>if</code> hone par isko nested conditional kehte hain. Indentation se level decide hota hai. Zyada nesting se bachne ke liye early <code>return</code> ya <code>and</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Eka <code>if</code> block chya aat dusra <code>if</code> block mhanje nested conditional. 4-space indentation sathi lakshya dya.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the "Arrow Anti-Pattern" and how does it harm code readability?</li>
+          <li>How can early return guard clauses help flatten deeply nested conditional code?</li>
+          <li>How does Python decide which <code>if</code> block an <code>else</code> statement belongs to?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>blood_donor.py</code> that checks donor eligibility using nested conditionals: Outer check age (>= 18), second tier weight (>= 50kg), third tier hemoglobin level (>= 12.5 g/dL), outputting specific rejection reasons for each tier.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="04-match-case-statement.html">&larr; Previous: 04. `match-case` Statement</a> | <a href="index.html">Module 06 Index</a> | <a href="06-ternary-expression.html">Next: 06. Ternary Expression &rarr;</a></p>
       </div>
     </main>
   </div>

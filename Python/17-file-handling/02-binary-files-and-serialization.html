@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Binary File I/O &amp; Pickle Serialization - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Binary Streams, Bytes Objects, Bytearray &amp; Object Pickling</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Binary File I/O</strong> processes raw byte streams (<code>bytes</code> and <code>bytearray</code>) rather than text strings, using binary modes like <code>'rb'</code> (read binary) and <code>'wb'</code> (write binary). <strong>Serialization</strong> (via the standard <code>pickle</code> module) converts arbitrary Python objects (dictionaries, custom class instances, functions) into byte streams for storage in binary files on disk.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Non-Text File Manipulation:</strong> Read and write images, audio, video, PDFs, and compiled binary data formats.</li>
+          <li><strong>Object State Persistence:</strong> Save complex Python data structures and ML model weights directly to disk using <code>pickle.dump()</code>.</li>
+          <li><strong>Fast Deserialization:</strong> Reload saved Python object states using <code>pickle.load()</code> without parsing text or JSON.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Bytes vs Pickle</h2>
+        <p>Mode <code>'rb'</code> reads raw <code>bytes</code> objects without applying Unicode decoding. The <code>pickle</code> module serializes objects using Python's pickling protocol into a binary format that represents the object hierarchy.</p>
+
+        <h2>📝 Binary Modes Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Mode</th>
+              <th>Description</th>
+              <th>Data Type Expected / Returned</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>'rb'</code></td><td>Read raw binary data</td><td>Returns <code>bytes</code> object</td></tr>
+            <tr><td><code>'wb'</code></td><td>Write raw binary data (Truncates file)</td><td>Requires <code>bytes</code> or <code>bytearray</code> object</td></tr>
+            <tr><td><code>'ab'</code></td><td>Append raw binary data</td><td>Requires <code>bytes</code> object</td></tr>
+            <tr><td><code>pickle.dump(obj, f)</code></td><td>Serializes object to binary file <code>f</code></td><td>Converts object to binary pickle format</td></tr>
+            <tr><td><code>pickle.load(f)</code></td><td>Deserializes object from binary file <code>f</code></td><td>Reconstructs original Python object in RAM</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Writing &amp; Reading Raw Bytes</h2>
+        <pre><code class="language-python"># Writing raw bytes to a binary file
+raw_data = bytes([0x48, 0x65, 0x6c, 0x6c, 0x6f, 0x20, 0x42, 0x79, 0x74, 0x65, 0x73])
+
+with open("data.bin", "wb") as f:
+    f.write(raw_data)
+
+# Reading raw bytes back from binary file
+with open("data.bin", "rb") as f:
+    binary_content = f.read()
+    print("Raw Bytes    :", binary_content)
+    print("Decoded Text :", binary_content.decode("utf-8"))</code></pre>
+
+        <h2>🌼 Intermediate Example: `pickle` Object Serialization</h2>
+        <pre><code class="language-python">import pickle
+
+# Complex Data Structure
+user_session = {
+    "user_id": 8801,
+    "username": "rahul_dev",
+    "roles": ["admin", "editor"],
+    "preferences": {"theme": "dark", "notifications": True}
+}
+
+# Serializing object to binary file
+with open("session.pkl", "wb") as f:
+    pickle.dump(user_session, f)
+print("✅ Object serialized to 'session.pkl'")
+
+# Deserializing object back from binary file
+with open("session.pkl", "rb") as f:
+    restored_session = pickle.load(f)
+
+print("Restored Object Username:", restored_session["username"])
+print("Restored Object Roles   :", restored_session["roles"])</code></pre>
+
+        <h2>🌲 Advanced Production Example: Image File Header Inspection</h2>
+        <pre><code class="language-python"># Checking Magic Bytes of Binary Images
+def inspect_image_header(file_path):
+    with open(file_path, "rb") as img_file:
+        header = img_file.read(8)  # Read first 8 bytes
+        print("Magic Header Bytes:", header.hex(" "))
+
+        if header.startswith(b"\x89PNG\r\n\x1a\n"):
+            print("✅ Valid PNG Image File")
+        elif header.startswith(b"\xff\xd8\xff"):
+            print("✅ Valid JPEG Image File")
+        else:
+            print("❓ Unknown Binary Header Format")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>open("data.bin", "wb")</code>: Opens file handle in binary write mode (no <code>encoding</code> parameter used!).</li>
+          <li><code>pickle.dump(obj, f)</code>: Serializes Python object <code>obj</code> directly into binary file handle <code>f</code>.</li>
+          <li><code>pickle.load(f)</code>: Reads pickled bytes from file handle <code>f</code> and reconstructs the object graph.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Raw Bytes    : b'Hello Bytes'
+Decoded Text : Hello Bytes
+✅ Object serialized to 'session.pkl'
+Restored Object Username: rahul_dev
+Restored Object Roles   : ['admin', 'editor']</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Security Risk with `pickle.load()` on Untrusted Data:</strong> Never unpickle data received from untrusted network sources! Pickled streams can execute arbitrary malicious code upon deserialization.</li>
+          <li><strong>Passing Text Strings to `'wb'` Mode:</strong> Writing <code>f.write("text")</code> in <code>'wb'</code> mode raises <code>TypeError: a bytes-like object is required, not 'str'</code>. Use <code>f.write("text".encode('utf-8'))</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Pickled binary files are specific to Python and are not human-readable or cross-language compatible (use JSON/CSV for cross-language data exchange).</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Binary modes (<code>'rb'</code>/<code>'wb'</code>) process raw bytes. The <code>pickle</code> module serializes complex Python objects to disk.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Binary files ke liye <code>'rb'</code> aur <code>'wb'</code> modes use hote hain. Python objects ko serialize karke disk par save karne ke liye <code>pickle.dump()</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Binary file operations <code>'rb'</code> ani <code>'wb'</code> mode madhye hotat. Python objects sathi <code>pickle</code> module vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why must you open files in binary modes (<code>'rb'</code>, <code>'wb'</code>) when using <code>pickle</code>?</li>
+          <li>What security risk is associated with executing <code>pickle.load()</code> on untrusted user data?</li>
+          <li>How does a <code>bytes</code> object differ from a standard UTF-8 <code>str</code> string object?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>model_persister.py</code> that defines a dictionary representing trained AI model parameters, serializes it to <code>model.pkl</code> using <code>pickle</code>, reloads it, and verifies parameter equality.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-text-file-io-and-context-managers.html">&larr; Previous: 01. Text File I/O</a> | <a href="index.html">Module 17 Index</a> | <a href="03-pathlib-os-and-sys.html">Next: 03. Pathlib &amp; OS &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

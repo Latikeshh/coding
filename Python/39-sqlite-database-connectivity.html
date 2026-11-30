@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>39. SQLite Database Connectivity - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>39. Embedded Relational Database Connectivity (`sqlite3` Module)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Embedded Relational Databases, SQL CRUD Queries, Parameterized Security &amp; Transactions</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The standard <strong><code>sqlite3</code> module</strong> provides a lightweight, serverless, zero-configuration embedded relational database engine. Stored in a single file on disk (or in RAM via <code>:memory:</code>), SQLite implements standard SQL syntax and transactions without requiring external database server installations.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Zero Configuration:</strong> Embedded directly into Python without needing to install, configure, or run MySQL or PostgreSQL services.</li>
+          <li><strong>Parameterized Security:</strong> Prevent dangerous <strong>SQL Injection attacks</strong> by binding variables using placeholder parameters (<code>?</code>).</li>
+          <li><strong>ACID Transactions:</strong> Guarantee atomic data persistence using explicit <code>conn.commit()</code> and <code>conn.rollback()</code>.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Python DB-API 2.0 Lifecycle</h2>
+        <p>You connect to a database file using <code>conn = sqlite3.connect("app.db")</code>, create an execution cursor <code>cur = conn.cursor()</code>, execute SQL queries <code>cur.execute(sql, params)</code>, commit mutations <code>conn.commit()</code>, and fetch result rows (<code>fetchall()</code>, <code>fetchone()</code>).</p>
+
+        <h2>📝 DB-API 2.0 Methods Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Description</th>
+              <th>Return Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>sqlite3.connect(db_path)</code></td><td>Opens connection to SQLite database file</td><td><code>Connection</code> object</td></tr>
+            <tr><td><code>conn.cursor()</code></td><td>Creates database execution cursor</td><td><code>Cursor</code> object</td></tr>
+            <tr><td><code>cur.execute(sql, params)</code></td><td>Executes single SQL query with <code>?</code> bindings</td><td><code>Cursor</code> object</td></tr>
+            <tr><td><code>cur.executemany(sql, list_of_params)</code></td><td>Executes SQL query across batch list of parameters</td><td><code>Cursor</code> object</td></tr>
+            <tr><td><code>cur.fetchall()</code> / <code>fetchone()</code></td><td>Fetches all or next matching result rows</td><td>List of tuples / Single tuple</td></tr>
+            <tr><td><code>conn.commit()</code> / <code>rollback()</code></td><td>Commits transaction / Rollbacks changes</td><td><code>None</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Creating Table &amp; Inserting Data</h2>
+        <pre><code class="language-python">import sqlite3
+
+# Connect to in-memory database
+conn = sqlite3.connect(":memory:")
+cursor = conn.cursor()
+
+# Create table
+cursor.execute("""
+CREATE TABLE users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    email TEXT UNIQUE NOT NULL,
+    balance REAL DEFAULT 0.0
+)
+""")
+
+# Insert row with parameterized placeholders (?)
+cursor.execute("INSERT INTO users (name, email, balance) VALUES (?, ?, ?)", ("Rahul", "rahul@example.com", 2500.50))
+conn.commit()
+
+print("✅ Created table and inserted 1 user record.")</code></pre>
+
+        <h2>🌼 Intermediate Example: Parameterized SQL CRUD Operations</h2>
+        <pre><code class="language-python">import sqlite3
+
+conn = sqlite3.connect(":memory:")
+cur = conn.cursor()
+cur.execute("CREATE TABLE products (id INT, name TEXT, price REAL)")
+
+# Batch Insert with executemany
+items = [
+    (101, "Laptop", 75000.0),
+    (102, "Mouse", 800.0),
+    (103, "Keyboard", 2500.0)
+]
+cur.executemany("INSERT INTO products VALUES (?, ?, ?)", items)
+conn.commit()
+
+# SELECT Query with Row Fetching
+cur.execute("SELECT name, price FROM products WHERE price > ?", (1000.0,))
+rows = cur.fetchall()
+
+print("=== PRODUCTS OVER ₹1000 ===")
+for name, price in rows:
+    print(f"  Item: {name:<10} | Price: ₹{price:,.2f}")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Context Manager &amp; Custom Row Factory</h2>
+        <pre><code class="language-python">import sqlite3
+
+def get_user_dictionary(db_path):
+    # Enable dict-like column access using Row factory
+    with sqlite3.connect(db_path) as conn:
+        conn.row_factory = sqlite3.Row
+        cur = conn.cursor()
+
+        cur.execute("CREATE TABLE IF NOT EXISTS accounts (id INT, holder TEXT)")
+        cur.execute("INSERT INTO accounts VALUES (1, 'Priya')")
+
+        cur.execute("SELECT * FROM accounts WHERE id = ?", (1,))
+        row = cur.fetchone()
+
+        # Access columns by string key name!
+        print(f"Account ID: {row['id']} | Holder Name: {row['holder']}")
+
+if __name__ == "__main__":
+    get_user_dictionary(":memory:")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>sqlite3.connect(":memory:")</code>: Creates a fast, temporary in-memory database in RAM that vanishes when closed.</li>
+          <li><code>VALUES (?, ?, ?)</code>: Parameter placeholders that automatically escape input values, rendering SQL Injection impossible.</li>
+          <li><code>conn.row_factory = sqlite3.Row</code>: Configures cursor to return dictionary-like row objects with named column key access.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">✅ Created table and inserted 1 user record.
+=== PRODUCTS OVER ₹1000 ===
+  Item: Laptop     | Price: ₹75,000.00
+  Item: Keyboard   | Price: ₹2,500.00
+Account ID: 1 | Holder Name: Priya</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>SQL Injection via String Formatting:</strong> Writing <code>cur.execute(f"SELECT * FROM users WHERE name = '{user_input}'")</code> exposes the database to critical SQL injection attacks! ALWAYS use <code>?</code> placeholders: <code>cur.execute("SELECT * FROM users WHERE name = ?", (user_input,))</code>.</li>
+          <li><strong>Forgetting Single-Element Tuple Trailing Comma:</strong> Writing <code>cur.execute(sql, (val))</code> passes a string instead of a 1-tuple! Always include a trailing comma: <code>(val,)</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Always call <code>conn.commit()</code> after <code>INSERT</code>, <code>UPDATE</code>, or <code>DELETE</code> statements to write changes permanently to disk.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use Python's <code>sqlite3</code> module for embedded database CRUD operations, parameterized <code>?</code> placeholder bindings, and transactions.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python <code>sqlite3</code> module se embedded database connect hota hai. SQL Injection se bachne ke liye string formatting ki jagah <code>?</code> placeholders ka use zaroori hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database CRUD operations sathi <code>sqlite3</code> module vaparatat. SQL Injection pasun vachnyasathi <code>?</code> placeholders vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is parameter binding (<code>?</code>) critical for preventing SQL Injection vulnerabilities?</li>
+          <li>What is the purpose of setting <code>conn.row_factory = sqlite3.Row</code>?</li>
+          <li>How does connecting to <code>:memory:</code> differ from connecting to a file path like <code>app.db</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>student_db.py</code> that creates a <code>students</code> table in SQLite, inserts 3 records using <code>executemany()</code>, updates a score, and queries the database to display all records.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="38-networking-sockets.html">&larr; Previous: 38. Networking Sockets</a> | <a href="index.html">Python Home</a> | <a href="40-python-packaging-and-distribution.html">Next: 40. Python Packaging &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

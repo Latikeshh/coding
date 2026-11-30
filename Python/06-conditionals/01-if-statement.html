@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01 If Statement in Python - Python</title>
+  <title>01. `if` Statement &amp; Truthiness Rules - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,25 +22,119 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>If Statement in Python in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>01. The `if` Statement &amp; Truthiness Evaluation in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Conditional Branching, Block Scope Indentation &amp; Truthiness Rules</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>An <strong>if statement</strong> in Python relies on indentation blocks to define scope.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">age = 20
-if age >= 18:
-    print("Adult")</code></pre>
+        <p>The <strong><code>if</code> statement</strong> is Python's fundamental decision-making control structure. It evaluates a conditional expression for boolean truthfulness. If the condition evaluates to <code>True</code> (or a <strong>truthy</strong> object value), Python executes the indented block of code immediately following the colon (<code>:</code>).</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="index.html">&larr; Module Hub</a> | <a href="index.html">Module Index</a> | <a href="02-if-else-statement.html">02. If-Else Statement in Python &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Conditional Execution:</strong> Execute specific code blocks only when certain criteria are satisfied.</li>
+          <li><strong>Input Validation:</strong> Guard operations against invalid or missing input values.</li>
+          <li><strong>Implicit Truthiness:</strong> Test non-boolean objects (strings, lists, numbers) directly without explicit comparison methods.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Truthiness Matrix</h2>
+        <p>In Python, every object has an implicit boolean value evaluated via <code>bool(obj)</code>. Objects are <strong>falsy</strong> if they are <code>None</code>, <code>False</code>, numeric zero (<code>0</code>, <code>0.0</code>, <code>0j</code>), or empty collections (<code>""</code>, <code>[]</code>, <code>()</code>, <code>{}</code>, <code>set()</code>). All other objects are <strong>truthy</strong>.</p>
+
+        <h2>📝 Syntax Reference</h2>
+        <pre><code class="language-python">if condition:
+    # Indented block (4 spaces)
+    statement_1
+    statement_2</code></pre>
+
+        <h2>🌱 Beginner Example: Simple Condition Check</h2>
+        <pre><code class="language-python"># Simple if statement checking account balance
+account_balance = 5000.00
+withdrawal_amount = 1200.00
+
+if account_balance >= withdrawal_amount:
+    account_balance -= withdrawal_amount
+    print("✅ Transaction Approved!")
+    print(f"Remaining Balance: ₹{account_balance:.2f}")</code></pre>
+
+        <h2>🌼 Intermediate Example: Implicit Truthiness Testing</h2>
+        <pre><code class="language-python"># Idiomatic Pythonic Truthiness Checks
+user_tags = ["python", "developer"]
+user_bio = ""
+
+# Idiomatic check for non-empty list (truthy)
+if user_tags:
+    print(f"User has {len(user_tags)} active tags.")
+
+# Check for empty string (falsy)
+if not user_bio:
+    print("⚠️ User bio is empty! Please complete your profile.")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Environmental Guard</h2>
+        <pre><code class="language-python"># Production Readiness Guarding Script
+import os
+
+def initialize_database():
+    db_url = os.getenv("DATABASE_URL")
+
+    if not db_url:
+        print("❌ CRITICAL: DATABASE_URL environment variable is missing!")
+        return False
+
+    print(f"✅ Connecting to Database: {db_url}")
+    return True
+
+if __name__ == "__main__":
+    initialize_database()</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>if account_balance >= withdrawal_amount:</code>: Evaluates boolean condition; trailing colon <code>:</code> signals start of indented code block.</li>
+          <li><code>if user_tags:</code>: Evaluates list truthiness directly—returns <code>True</code> if non-empty, avoiding verbose <code>len(user_tags) > 0</code>.</li>
+          <li><code>if not db_url:</code>: Evaluates to <code>True</code> if <code>db_url</code> is <code>None</code> or an empty string.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">✅ Transaction Approved!
+Remaining Balance: ₹3800.00
+User has 2 active tags.
+⚠️ User bio is empty! Please complete your profile.
+❌ CRITICAL: DATABASE_URL environment variable is missing!</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Indentation Errors:</strong> Mixing spaces and tabs or forgetting 4-space indentation raises <code>IndentationError: expected an indented block</code>.</li>
+          <li><strong>Forgetting the Colon `: `:</strong> Omitting the colon at the end of the <code>if</code> line raises <code>SyntaxError: invalid syntax</code>.</li>
+          <li><strong>Verbose Boolean Comparisons:</strong> Writing <code>if is_active == True:</code> instead of pythonic <code>if is_active:</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Python uses strict 4-space indentation to define code blocks instead of curly braces <code>{}</code> used in C/C++/Java.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>if</code> statement executes an indented code block if its condition or object evaluates to truthy.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p><code>if</code> condition true hone par indented block (4 spaces) run karta hai. Empty lists <code>[]</code> aur empty strings <code>""</code> falsy hote hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Condition <code>True</code> aslyas <code>if</code> chya aatil indented block execute hoto. List kumi kiwa empty string falsy astat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Which Python objects evaluate to <code>False</code> under truthiness rules?</li>
+          <li>Why is writing <code>if my_list:</code> preferred over <code>if len(my_list) > 0:</code> in Python?</li>
+          <li>What error occurs if you forget the trailing colon <code>:</code> on an <code>if</code> statement?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>discount_applier.py</code> that prompts for cart total amount, checks if cart qualifies for discount (total >= ₹2000), applies a 15% discount if true, and prints final payable amount.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 06 Index</a> | <a href="02-if-else-statement.html">Next: 02. `if-else` Statement &rarr;</a></p>
       </div>
     </main>
   </div>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>38. Networking Fundamentals &amp; Sockets - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module)</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | TCP/IP Communication, Socket Lifecycle, Server Bindings &amp; Client Connection Handshakes</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Networking in Python is enabled by the standard <strong><code>socket</code> module</strong>, providing a direct interface to BSD socket APIs. Sockets are endpoints for bidirectional communication over a network using transport layer protocols like <strong>TCP (Transmission Control Protocol)</strong> for reliable stream connections or <strong>UDP (User Datagram Protocol)</strong> for fast connectionless datagrams.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Custom Network Protocols:</strong> Build custom client-server architectures, chat systems, microservices, and game servers.</li>
+          <li><strong>Network Diagnostics:</strong> Perform port scanning, HTTP banner grabbing, and DNS host resolution (<code>socket.gethostbyname()</code>).</li>
+          <li><strong>Foundation of High-Level Frameworks:</strong> Low-level sockets power HTTP libraries (<code>requests</code>, <code>urllib</code>) and web servers (<code>gunicorn</code>, <code>uvicorn</code>).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: TCP Server &amp; Client Lifecycle</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Role</th>
+              <th>Socket API Lifecycle Sequence</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>TCP Server</strong></td><td><code>socket()</code> $\rightarrow$ <code>bind()</code> $\rightarrow$ <code>listen()</code> $\rightarrow$ <code>accept()</code></td><td>Binds to IP:Port, listens for incoming connections, accepts client handshake</td></tr>
+            <tr><td><strong>TCP Client</strong></td><td><code>socket()</code> $\rightarrow$ <code>connect()</code> $\rightarrow$ <code>sendall()</code> $\rightarrow$ <code>recv()</code></td><td>Initiates connection to server IP:Port, sends and receives byte streams</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Resolving Hostnames &amp; IPs</h2>
+        <pre><code class="language-python">import socket
+
+# Hostname Resolution
+hostname = "python.org"
+try:
+    ip_address = socket.gethostbyname(hostname)
+    print(f"Domain   : {hostname}")
+    print(f"IP Address: {ip_address}")
+except socket.gaierror as err:
+    print(f"❌ Host resolution error: {err}")</code></pre>
+
+        <h2>🌼 Intermediate Example: Simple TCP Client</h2>
+        <pre><code class="language-python">import socket
+
+# Simple TCP Client sending HTTP HEAD Request
+target_host = "example.com"
+target_port = 80
+
+# Create IPv4 (AF_INET), TCP (SOCK_STREAM) socket
+client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+client_socket.settimeout(3.0)
+
+try:
+    client_socket.connect((target_host, target_port))
+    print(f"✅ Connected to {target_host}:{target_port}")
+
+    # Send raw HTTP request bytes
+    request = f"HEAD / HTTP/1.1\r\nHost: {target_host}\r\nConnection: close\r\n\r\n"
+    client_socket.sendall(request.encode("utf-8"))
+
+    # Receive response bytes
+    response = client_socket.recv(1024)
+    print("=== HTTP HEAD RESPONSE ===")
+    print(response.decode("utf-8").splitlines()[0])
+finally:
+    client_socket.close()</code></pre>
+
+        <h2>🌲 Advanced Production Example: Multi-Threaded Echo Server</h2>
+        <pre><code class="language-python">import socket
+import threading
+
+def handle_client(conn, addr):
+    print(f"📱 New connection from: {addr}")
+    with conn:
+        while True:
+            data = conn.recv(1024)
+            if not data:
+                break
+            print(f"  Received from {addr}: {data.decode('utf-8').strip()}")
+            conn.sendall(b"ECHO: " + data) # Echo back data
+    print(f"🔒 Connection closed for: {addr}")
+
+def start_server(host="127.0.0.1", port=8888):
+    server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    server.bind((host, port))
+    server.listen(5)
+    print(f"🚀 TCP Echo Server listening on {host}:{port}")
+
+    try:
+        while True:
+            conn, addr = server.accept()
+            thread = threading.Thread(target=handle_client, args=(conn, addr))
+            thread.daemon = True
+            thread.start()
+    except KeyboardInterrupt:
+        print("\n🛑 Shutting down Echo Server.")
+    finally:
+        server.close()
+
+if __name__ == "__main__":
+    # Server demo (Uncomment to execute in dedicated terminal)
+    # start_server()
+    pass</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>socket.socket(socket.AF_INET, socket.SOCK_STREAM)</code>: Creates an IPv4 (<code>AF_INET</code>), TCP stream socket (<code>SOCK_STREAM</code>).</li>
+          <li><code>server.bind((host, port))</code>: Binds the socket endpoint to a specific network interface IP and port number.</li>
+          <li><code>conn.recv(1024)</code>: Receives up to 1024 bytes of data from the connected socket stream.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Domain   : python.org
+IP Address: 151.101.128.223
+✅ Connected to example.com:80
+=== HTTP HEAD RESPONSE ===
+HTTP/1.1 200 OK
+🚀 TCP Echo Server listening on 127.0.0.1:8888
+📱 New connection from: ('127.0.0.1', 54321)
+  Received from ('127.0.0.1', 54321): Hello Server
+🔒 Connection closed for: ('127.0.0.1', 54321)</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Sending Strings Instead of Bytes:</strong> Socket <code>send()</code> methods require <code>bytes</code> (e.g. <code>b"message"</code> or <code>msg.encode('utf-8')</code>). Passing strings raises <code>TypeError</code>.</li>
+          <li><strong>Address Already in Use Error:</strong> Restarting servers quickly without setting <code>SO_REUSEADDR</code> socket option raises <code>OSError: [Errno 98] Address already in use</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Always set explicit timeouts (<code>client_socket.settimeout(seconds)</code>) to prevent sockets from hanging indefinitely on network loss.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use Python's <code>socket</code> module to construct low-level TCP/UDP clients and multi-threaded servers using byte streams.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python <code>socket</code> module se TCP/IP client-server applications banai jati hain. Network par hamesha byte streams (<code>b"data"</code>) send/receive hote hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Network communication sathi <code>socket</code> module vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between TCP (<code>SOCK_STREAM</code>) and UDP (<code>SOCK_DGRAM</code>) sockets?</li>
+          <li>Why must socket data be encoded into <code>bytes</code> before transmission across a network?</li>
+          <li>What is the purpose of setting <code>socket.SO_REUSEADDR</code> before calling <code>server.bind()</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>port_scanner.py</code> that accepts a target hostname and attempts socket connections across ports 21, 22, 80, 443, and 8080 to check open ports.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="37-subprocess-management.html">&larr; Previous: 37. Subprocess Management</a> | <a href="index.html">Python Home</a> | <a href="39-sqlite-database-connectivity.html">Next: 39. SQLite Database &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Data Types &amp; Type Casting - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Primitive Data Types &amp; Type Conversion in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Built-in Primitives, Implicit Promotion &amp; Explicit Casting Functions</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Python provides standard built-in data types categorized into numbers (<code>int</code>, <code>float</code>, <code>complex</code>), sequence text (<code>str</code>), truth values (<code>bool</code>), and singleton non-values (<code>NoneType</code>). <strong>Type casting</strong> is the process of converting an object from one data type to another using explicit constructor functions or automatic implicit type coercion.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Data Sanitization:</strong> Convert string inputs from command line (<code>input()</code>) into numeric values (<code>int</code>, <code>float</code>) for math operations.</li>
+          <li><strong>Precision Control:</strong> Convert between integers and floating-point precision for financial calculations.</li>
+          <li><strong>Type Validation:</strong> Ensure runtime arguments conform to expected types using <code>isinstance()</code>.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Implicit Coercion vs Explicit Casting</h2>
+        <p><strong>Implicit Conversion:</strong> Python automatically promotes smaller types (e.g., <code>int</code>) to wider types (e.g., <code>float</code>) during arithmetic operations to prevent data loss (e.g., <code>5 + 2.0 -> 7.0</code>).</p>
+        <p><strong>Explicit Conversion:</strong> Developers use built-in functions (<code>int()</code>, <code>float()</code>, <code>str()</code>, <code>bool()</code>) to convert data types explicitly.</p>
+
+        <h2>📝 Core Primitive Types &amp; Casting Functions</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Category</th>
+              <th>Description</th>
+              <th>Constructor Function</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>int</code></td><td>Numeric Integer</td><td>Arbitrary-precision whole numbers</td><td><code>int("123") -> 123</code></td></tr>
+            <tr><td><code>float</code></td><td>Numeric Float</td><td>64-bit IEEE 754 floating-point numbers</td><td><code>float("45.67") -> 45.67</code></td></tr>
+            <tr><td><code>bool</code></td><td>Boolean</td><td>Logical <code>True</code> (1) or <code>False</code> (0)</td><td><code>bool(1) -> True</code></td></tr>
+            <tr><td><code>str</code></td><td>Text Sequence</td><td>Immutable Unicode text strings</td><td><code>str(99) -> "99"</code></td></tr>
+            <tr><td><code>NoneType</code></td><td>Absence Value</td><td>Represents null/void state (<code>None</code>)</td><td>N/A (Singleton)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Parsing User Input</h2>
+        <pre><code class="language-python"># Simulating user text input parsing
+age_input = "25"
+price_input = "499.99"
+
+# Converting strings to numeric types
+age = int(age_input)
+price = float(price_input)
+
+next_year_age = age + 1
+total_with_tax = price * 1.18
+
+print(f"Age next year : {next_year_age} (Type: {type(next_year_age).__name__})")
+print(f"Total with Tax : ₹{total_with_tax:.2f} (Type: {type(total_with_tax).__name__})")</code></pre>
+
+        <h2>🌼 Intermediate Example: Implicit Promotion &amp; Truthiness Testing</h2>
+        <pre><code class="language-python"># Implicit Promotion Example
+int_val = 10
+float_val = 5.5
+result = int_val + float_val  # Result promoted to float 15.5
+print(f"10 + 5.5 = {result} (Type: {type(result).__name__})")
+
+# Truthiness Testing with bool()
+print("=== TRUTHINESS MATRIX ===")
+print("bool(0)        :", bool(0))
+print("bool(42)       :", bool(42))
+print("bool('')       :", bool(''))
+print("bool('Hello')  :", bool('Hello'))
+print("bool([])       :", bool([]))
+print("bool(None)     :", bool(None))</code></pre>
+
+        <h2>🌲 Advanced Production Example: Safe Casting Utility</h2>
+        <pre><code class="language-python"># Safe Type Converter Utility Function
+def safe_cast(val, target_type, default=None):
+    try:
+        return target_type(val)
+    except (ValueError, TypeError):
+        return default
+
+# Testing safe casting across edge cases
+inputs = ["100", "3.14159", "invalid_number", None, "42px"]
+
+for item in inputs:
+    as_int = safe_cast(item, int, default=-1)
+    as_float = safe_cast(item, float, default=0.0)
+    print(f"Input: {item!r:16} -> as_int: {as_int:4} | as_float: {as_float}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>result = int_val + float_val</code>: Python automatically promotes <code>int_val</code> to a float before performing addition.</li>
+          <li><code>bool('')</code> vs <code>bool('Hello')</code>: Empty sequences, 0, and <code>None</code> evaluate to <code>False</code> (falsy); non-empty objects evaluate to <code>True</code> (truthy).</li>
+          <li><code>safe_cast(...)</code>: Uses <code>try-except</code> blocks to safely handle conversion exceptions like <code>ValueError</code>.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Age next year : 26 (Type: int)
+Total with Tax : ₹589.99 (Type: float)
+10 + 5.5 = 15.5 (Type: float)
+=== TRUTHINESS MATRIX ===
+bool(0)        : False
+bool(42)       : True
+bool('')       : False
+bool('Hello')  : True
+bool([])       : False
+bool(None)     : False
+Input: '100'            -> as_int:  100 | as_float: 100.0
+Input: '3.14159'        -> as_int:   -1 | as_float: 3.14159
+Input: 'invalid_number' -> as_int:   -1 | as_float: 0.0
+Input: None             -> as_int:   -1 | as_float: 0.0
+Input: '42px'           -> as_int:   -1 | as_float: 0.0</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Casting Non-Numeric Strings to int:</strong> Writing <code>int("12.34")</code> raises <code>ValueError</code>. Convert to float first: <code>int(float("12.34"))</code>.</li>
+          <li><strong>Direct String Concatenation with Int:</strong> Writing <code>"Age: " + 25</code> raises <code>TypeError</code>. Use <code>f"Age: {25}"</code> or <code>str(25)</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>In Python 3, integers have <strong>arbitrary precision</strong>—they can expand to fill available RAM without integer overflow errors!</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Python primitives include int, float, bool, str, and NoneType. Explicit type conversion uses constructor functions like <code>int()</code>, <code>float()</code>, and <code>str()</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python primitive datatypes: int, float, bool, str, aur NoneType. Type cast karne ke liye <code>int()</code>, <code>float()</code>, <code>str()</code> constructors ka use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Python primitve data types: int, float, bool, str, ani NoneType. Explicitly conversion sathi <code>int()</code>, <code>float()</code> constructors vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does <code>int("45.67")</code> fail with a <code>ValueError</code> while <code>float("45.67")</code> succeeds?</li>
+          <li>What values in Python evaluate to <code>False</code> under <code>bool()</code> truthiness rules?</li>
+          <li>How does Python handle arbitrary-precision integers compared to 32-bit integers in C?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>type_converter.py</code> that accepts raw input strings, attempts conversion to <code>int</code>, <code>float</code>, or <code>bool</code>, and prints the resolved data type without crashing on invalid inputs.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-variables-and-dynamic-typing.html">&larr; Previous: 01. Variables</a> | <a href="index.html">Module 03 Index</a> | <a href="03-mutability-and-immutability.html">Next: 03. Mutability &amp; Immutability &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

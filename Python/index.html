@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Python Master Syllabus - Python 3</title>
+  <title>Python Master Syllabus - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../assets/css/custom.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -29,170 +29,104 @@
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-<h1>🐍 Learn Python 3 Programming
-</h1>
+        <h1>🐍 Learn Python 3 Programming: Master Syllabus</h1>
+        <blockquote><p>🟢 <strong>Beginner to Advanced:</strong> Complete 40-Module ISO Python 3.11+ Curriculum &amp; System Architecture</p></blockquote>
 
-<p>Python is a high-level, dynamically-typed, general-purpose programming language celebrated for its readable syntax, powerful standard library, and massive ecosystem across web development, backend APIs, data science, machine learning, and automation.</p>
+        <p>Python is a high-level, dynamically-typed, general-purpose programming language celebrated for its readable syntax, powerful standard library, and massive ecosystem across web backend APIs, data science, machine learning, system automation, and cloud engineering.</p>
 
-<blockquote><p>🟢 <strong>Beginner to Advanced:</strong> Start with Python 3 setup, master dynamic typing, data structures (Lists, Tuples, Sets, Dicts), functions, list comprehensions, OOP, decorators, generators, Exception handling, File I/O, JSON, CSV, Type Hints, Dataclasses, testing (<code>unittest</code>), virtual environments (<code>venv</code>), and capstone mini projects.
-</p></blockquote>
+        <h2>📖 What You Will Learn</h2>
+        <ul>
+          <li>Setting up Python 3 interpreters, REPL interactive shell, bytecode compilation (PVM), and virtual environments (<code>venv</code>).</li>
+          <li>Dynamic typing, variable scope (LEGB), mutability/immutability, object identity (<code>id()</code>), and shallow vs deep memory copying.</li>
+          <li>Buffer-safe stream input/output (<code>print</code>, <code>input</code>, f-string specifiers, <code>sys.stdin</code>/<code>sys.stdout</code>).</li>
+          <li>Arithmetic, comparison, logical short-circuiting, bitwise operations, augmented assignment, walrus operator (<code>:=</code>), and membership/identity operators.</li>
+          <li>Complete control structures: <code>if-elif-else</code> ladders, Python 3.10+ structural pattern matching (<code>match-case</code>), and ternary expressions.</li>
+          <li>Definite iteration (<code>for</code>, <code>range</code>, <code>enumerate</code>, <code>zip</code>), indefinite <code>while</code> loops, loop <code>else</code> clauses, and control statements (<code>break</code>, <code>continue</code>, <code>pass</code>).</li>
+          <li>Functions, positional/keyword arguments, <code>*args</code>, <code>**kwargs</code>, first-class functions, higher-order functions, stateful closures, decorators, and <code>@functools.wraps</code>.</li>
+          <li>Core Data Structures: Lists (slicing, operations, unpacking), Tuples (immutability, namedtuples), Sets (hashability, mathematical operations), and Dictionaries (methods, defaultdict, Counter).</li>
+          <li>Comprehensions (List, Dict, Set) and memory-efficient Generator Expressions.</li>
+          <li>Modules, packages, import mechanics (<code>sys.path</code>, <code>__name__ == "__main__"</code>), and namespace architecture.</li>
+          <li>File handling: text streams, <code>with open()</code> context managers, binary files (<code>rb</code>/<code>wb</code>), <code>pickle</code> serialization, <code>pathlib.Path</code>, <code>os</code>, and <code>sys</code>.</li>
+          <li>Defensive programming &amp; Exception handling (<code>try-except-else-finally</code>, custom exceptions, <code>raise ... from</code>).</li>
+          <li>Object-Oriented Programming (OOP): Classes, <code>__init__</code>, <code>self</code>, Single &amp; Multiple Inheritance, MRO C3 linearization, <code>super()</code>, Encapsulation, <code>@property</code>, Polymorphism, Dunder magic methods, and Abstract Base Classes (<code>abc.ABC</code>).</li>
+          <li>Iterators &amp; Generators: Iterable protocol (<code>__iter__</code>, <code>__next__</code>), <code>yield</code> expressions, and <code>yield from</code> pipeline streams.</li>
+          <li>Advanced Standard Library: Enumerations (<code>enum.Enum</code>), Context Managers (<code>__enter__</code>/<code>__exit__</code>, <code>@contextmanager</code>), Regular Expressions (<code>re</code>), Datetime, JSON, CSV, Type Hints, Dataclasses, <code>collections</code>, <code>itertools</code>, and <code>functools</code>.</li>
+          <li>Automated unit testing (<code>unittest</code>), debugging (<code>pdb</code>/<code>breakpoint()</code>), PEP 8 style, logging, <code>threading</code>, <code>multiprocessing</code>, <code>subprocess</code>, low-level network <code>socket</code> programming, <code>sqlite3</code> relational databases, <code>asyncio</code>, CLI parsing (<code>argparse</code>), and PyPI packaging (<code>pyproject.toml</code>, <code>build</code>, <code>twine</code>).</li>
+        </ul>
 
-<h2>📖 What You Will Learn
-</h2>
+        <h2>📚 Complete 40-Module Course Syllabus Index</h2>
 
-<ul>
-<p>  <li>Setting up Python 3 interpreters, REPL interactive shell, and executing <code>.py</code> scripts</li></p>
-<p>  <li>Dynamic typing, variable scope, f-string formatting, and I/O (<code>input()</code> and <code>print()</code>)</li></p>
-<p>  <li>Control flow, modern Truthiness rules, <code>if...elif...else</code>, loops (<code>for</code>, <code>while</code>), and <code>for...else</code></li></p>
-<p>  <li>Functions, positional vs keyword arguments, <code>*args</code>, <code>**kwargs</code>, closures, and LEGB scope rules</li></p>
-<p>  <li>Data structures: Lists, Tuples, Sets, Dictionaries, String methods, and List Comprehensions</li></p>
-<p>  <li>Modules, packages, imports, standard library (<code>math</code>, <code>random</code>, <code>sys</code>, <code>os</code>), and <code>if __name__ == "__main__":</code></li></p>
-<p>  <li>Context managers (<code>with open(...)</code>), File I/O, JSON serialization, and CSV processing</li></p>
-<p>  <li>Exception handling (<code>try</code>, <code>except</code>, <code>else</code>, <code>finally</code>), custom exception classes</li></p>
-<p>  <li>Object-Oriented Programming (OOP): Classes, <code>__init__</code>, <code>self</code>, Inheritance, Encapsulation, and Duck Typing</li></p>
-<p>  <li>Iterators, Memory-efficient Generators (<code>yield</code>), and Decorators (<code>@functools.wraps</code>)</li></p>
-<p>  <li>Functional programming with <code>lambda</code>, <code>map()</code>, <code>filter()</code>, and <code>functools.reduce()</code></li></p>
-<p>  <li>Regular Expressions (<code>re</code>), Datetime API (<code>datetime</code>), Type Hints, and Dataclasses (<code>@dataclass</code>)</li></p>
-<p>  <li>Automated unit testing (<code>unittest</code>), debugging (<code>breakpoint()</code> / <code>pdb</code>), <code>venv</code>, <code>pip</code>, and PEP 8 best practices</li></p>
-<p></ul></p>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Topic Module</th>
+              <th>Difficulty Level</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>01</td><td>Set Up Python 3 Development Environment</td><td>🟢 Beginner</td><td><a href="01-setup-python.html">Explore Module</a></td></tr>
+            <tr><td>02</td><td>Introduction to Python 3 &amp; Execution Model</td><td>🟢 Beginner</td><td><a href="02-introduction-to-python.html">Explore Module</a></td></tr>
+            <tr><td>03</td><td>Variables, Data Types, Mutability &amp; References</td><td>🟢 Beginner</td><td><a href="03-variables-and-data-types/index.html">Explore Module</a></td></tr>
+            <tr><td>04</td><td>Input and Output in Python (print, input, f-strings)</td><td>🟢 Beginner</td><td><a href="04-input-output.html">Explore Module</a></td></tr>
+            <tr><td>05</td><td>Operators and Expressions</td><td>🟢 Beginner</td><td><a href="05-operators/index.html">Explore Module</a></td></tr>
+            <tr><td>06</td><td>Conditional Decision Making in Python</td><td>🟢 Beginner</td><td><a href="06-conditionals/index.html">Explore Module</a></td></tr>
+            <tr><td>07</td><td>Loops and Iteration Control Structures</td><td>🟢 Beginner</td><td><a href="07-loops/index.html">Explore Module</a></td></tr>
+            <tr><td>08</td><td>Functions, Scope (LEGB) &amp; Decorators</td><td>🟢 Beginner</td><td><a href="08-functions/index.html">Explore Module</a></td></tr>
+            <tr><td>09</td><td>Lists &amp; Sequence Operations</td><td>🟢 Beginner</td><td><a href="09-lists/index.html">Explore Module</a></td></tr>
+            <tr><td>10</td><td>Tuples and Immutable Sequences</td><td>🟢 Beginner</td><td><a href="10-tuples/index.html">Explore Module</a></td></tr>
+            <tr><td>11</td><td>Sets &amp; Mathematical Operations</td><td>🟢 Beginner</td><td><a href="11-sets/index.html">Explore Module</a></td></tr>
+            <tr><td>12</td><td>Dictionaries and Key-Value Collections</td><td>🟢 Beginner</td><td><a href="12-dictionaries/index.html">Explore Module</a></td></tr>
+            <tr><td>13</td><td>Strings and Unicode Text Processing</td><td>🟢 Beginner</td><td><a href="13-strings/index.html">Explore Module</a></td></tr>
+            <tr><td>14</td><td>Comprehensions in Python (List, Dict, Set &amp; GenExpr)</td><td>🟡 Intermediate</td><td><a href="14-list-comprehensions.html">Explore Module</a></td></tr>
+            <tr><td>15</td><td>Functional Programming (Lambda, Map, Filter, Reduce)</td><td>🔴 Advanced</td><td><a href="22-lambda-map-filter-reduce.html">Explore Module</a></td></tr>
+            <tr><td>16</td><td>Modules and Packages in Python</td><td>🟡 Intermediate</td><td><a href="16-modules-and-packages/index.html">Explore Module</a></td></tr>
+            <tr><td>17</td><td>File Handling, Binary Streams &amp; Pathlib</td><td>🟡 Intermediate</td><td><a href="17-file-handling/index.html">Explore Module</a></td></tr>
+            <tr><td>18</td><td>Exception Handling &amp; Defensive Programming</td><td>🟡 Intermediate</td><td><a href="18-exception-handling/index.html">Explore Module</a></td></tr>
+            <tr><td>19</td><td>Object-Oriented Programming (OOP)</td><td>🔴 Advanced</td><td><a href="19-object-oriented-programming/index.html">Explore Module</a></td></tr>
+            <tr><td>20</td><td>Iterators and Generators</td><td>🔴 Advanced</td><td><a href="20-iterators-and-generators/index.html">Explore Module</a></td></tr>
+            <tr><td>21</td><td>Enumerations in Python (enum Module)</td><td>🟡 Intermediate</td><td><a href="21-enums.html">Explore Module</a></td></tr>
+            <tr><td>22</td><td>Context Managers &amp; `with` Protocol</td><td>🟡 Intermediate</td><td><a href="22-context-managers.html">Explore Module</a></td></tr>
+            <tr><td>23</td><td>Regular Expressions (re Module)</td><td>🟡 Intermediate</td><td><a href="23-regular-expressions.html">Explore Module</a></td></tr>
+            <tr><td>24</td><td>Working with Dates and Time</td><td>🟡 Intermediate</td><td><a href="24-datetime.html">Explore Module</a></td></tr>
+            <tr><td>25</td><td>JSON and Data Serialization</td><td>🟡 Intermediate</td><td><a href="25-json-and-data-serialization.html">Explore Module</a></td></tr>
+            <tr><td>26</td><td>Working with CSV Files</td><td>🟡 Intermediate</td><td><a href="26-working-with-csv.html">Explore Module</a></td></tr>
+            <tr><td>27</td><td>Type Hints and Dataclasses</td><td>🟡 Intermediate</td><td><a href="27-type-hints-and-dataclasses.html">Explore Module</a></td></tr>
+            <tr><td>28</td><td>Testing and Debugging in Python</td><td>🟡 Intermediate</td><td><a href="28-testing-and-debugging/index.html">Explore Module</a></td></tr>
+            <tr><td>29</td><td>Virtual Environments and Package Management</td><td>🟡 Intermediate</td><td><a href="29-virtual-environments-and-pip.html">Explore Module</a></td></tr>
+            <tr><td>30</td><td>Project Structure and PEP 8 Guidelines</td><td>🟡 Intermediate</td><td><a href="30-project-structure-and-best-practices.html">Explore Module</a></td></tr>
+            <tr><td>31</td><td>Capstone Python Mini Projects</td><td>🔴 Advanced</td><td><a href="31-mini-projects/index.html">Explore Module</a></td></tr>
+            <tr><td>32</td><td>Asynchronous Programming (asyncio)</td><td>🔴 Advanced</td><td><a href="32-asynchronous-programming-asyncio.html">Explore Module</a></td></tr>
+            <tr><td>33</td><td>Command-Line Parsing (sys.argv &amp; argparse)</td><td>🟡 Intermediate</td><td><a href="33-command-line-arguments-argparse.html">Explore Module</a></td></tr>
+            <tr><td>34</td><td>Advanced Stdlib (collections, itertools, functools)</td><td>🔴 Advanced</td><td><a href="34-collections-itertools-functools.html">Explore Module</a></td></tr>
+            <tr><td>35</td><td>Application Logging Framework (logging Module)</td><td>🟡 Intermediate</td><td><a href="35-logging-framework.html">Explore Module</a></td></tr>
+            <tr><td>36</td><td>Concurrent Execution (threading &amp; multiprocessing)</td><td>🔴 Advanced</td><td><a href="36-threading-and-multiprocessing.html">Explore Module</a></td></tr>
+            <tr><td>37</td><td>System Subprocess Management (subprocess Module)</td><td>🟡 Intermediate</td><td><a href="37-subprocess-management.html">Explore Module</a></td></tr>
+            <tr><td>38</td><td>Networking Fundamentals &amp; Sockets</td><td>🔴 Advanced</td><td><a href="38-networking-sockets.html">Explore Module</a></td></tr>
+            <tr><td>39</td><td>Embedded Database Connectivity (sqlite3 Module)</td><td>🟡 Intermediate</td><td><a href="39-sqlite-database-connectivity.html">Explore Module</a></td></tr>
+            <tr><td>40</td><td>Python Packaging and PyPI Distribution</td><td>🔴 Advanced</td><td><a href="40-python-packaging-and-distribution.html">Explore Module</a></td></tr>
+          </tbody>
+        </table>
 
-<h2>📚 Lessons & Syllabus
-</h2>
+        <h2>🎯 Recommended Learning Roadmap</h2>
+        <p><code>01–07 Fundamentals</code> &rarr; <code>08–13 Data Structures &amp; Functions</code> &rarr; <code>14–18 Comprehensions, Modules, Files &amp; Exceptions</code> &rarr; <code>19–22 OOP, Iterators, Enums &amp; Context Managers</code> &rarr; <code>23–30 Data Processing, Testing &amp; Best Practices</code> &rarr; <code>31–40 Capstone Projects, Async, Concurrency, Networking, Databases &amp; PyPI Packaging</code></p>
 
-<table>
-<p>  <thead><tr><th>#</th><th>Topic</th><th>Level</th><th>Link</th></tr></thead></p>
-<p>  <tbody></p>
-<p>    <tr><td>01</td><td>Set Up Python Development Environment</td><td>🟢 Beginner</td><td><a href="01-setup-python.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>02</td><td>Introduction to Python 3</td><td>🟢 Beginner</td><td><a href="02-introduction-to-python.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>03</td><td>Variables and Data Types</td><td>🟢 Beginner</td><td><a href="03-variables-and-data-types.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>04</td><td>Input and Output in Python</td><td>🟢 Beginner</td><td><a href="04-input-output.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>05</td><td>Operators and Expressions</td><td>🟢 Beginner</td><td><a href="05-operators/index.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>06</td><td>Conditional Decision Making in Python</td><td>🟢 Beginner</td><td><a href="06-conditionals/index.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>07</td><td>Loops in Python (<code>for</code>, <code>while</code>, <code>range</code>, <code>else</code>)</td><td>🟢 Beginner</td><td><a href="07-loops/index.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>08</td><td>Functions in Python</td><td>🟢 Beginner</td><td><a href="08-functions/index.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>09</td><td>Lists in Python</td><td>🟢 Beginner</td><td><a href="09-lists.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>10</td><td>Tuples in Python</td><td>🟢 Beginner</td><td><a href="10-tuples.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>11</td><td>Sets in Python</td><td>🟢 Beginner</td><td><a href="11-sets.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>12</td><td>Dictionaries in Python</td><td>🟢 Beginner</td><td><a href="12-dictionaries.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>13</td><td>Strings and Text Processing</td><td>🟢 Beginner</td><td><a href="13-strings.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>14</td><td>List Comprehensions in Python</td><td>🟡 Intermediate</td><td><a href="14-list-comprehensions.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>15</td><td>Advanced Functions (<code>*args</code>, <code><strong>kwargs</code>, Closures)</td><td>🟡 Intermediate</td><td><a href="15-functions-advanced.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>16</td><td>Modules and Packages in Python</td><td>🟡 Intermediate</td><td><a href="16-modules-and-packages/index.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>17</td><td>File Handling in Python</td><td>🟡 Intermediate</td><td><a href="17-file-handling.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>18</td><td>Exception Handling in Python</td><td>🟡 Intermediate</td><td><a href="18-exception-handling.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>19</td><td>Object-Oriented Programming (OOP)</td><td>🔴 Advanced</td><td><a href="19-object-oriented-programming.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>20</td><td>Iterators and Generators</td><td>🔴 Advanced</td><td><a href="20-iterators-and-generators/index.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>21</td><td>Decorators in Python</td><td>🔴 Advanced</td><td><a href="21-decorators.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>22</td><td>Lambda, Map, Filter, and Reduce</td><td>🔴 Advanced</td><td><a href="22-lambda-map-filter-reduce.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>23</td><td>Regular Expressions (<code>re</code> Module)</td><td>🟡 Intermediate</td><td><a href="23-regular-expressions.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>24</td><td>Working with Dates and Time</td><td>🟡 Intermediate</td><td><a href="24-datetime.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>25</td><td>JSON and Data Serialization</td><td>🟡 Intermediate</td><td><a href="25-json-and-data-serialization.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>26</td><td>Working with CSV Files</td><td>🟡 Intermediate</td><td><a href="26-working-with-csv.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>27</td><td>Type Hints and Dataclasses</td><td>🟡 Intermediate</td><td><a href="27-type-hints-and-dataclasses.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>28</td><td>Testing and Debugging in Python</td><td>🟡 Intermediate</td><td><a href="28-testing-and-debugging.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>29</td><td>Virtual Environments and Package Management</td><td>🟡 Intermediate</td><td><a href="29-virtual-environments-and-pip.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>30</td><td>Project Structure and PEP 8 Best Practices</td><td>🟡 Intermediate</td><td><a href="30-project-structure-and-best-practices.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>31</td><td>Capstone Python Mini Projects</td><td>🔴 Advanced</td><td><a href="31-mini-projects.html">Open lesson</a></td></tr></p>
-<p>    <tr><td>32</td><td>Asynchronous Programming (<code>asyncio</code>, <code>async</code> & <code>await</code>)</td><td>🔴 Advanced</td><td><a href="32-asynchronous-programming-asyncio.html">Open lesson</a></td></tr></p>
-<p>  </tbody></p>
-<p></table></p>
+        <h2>🧪 Recommended Practice Routine</h2>
+        <ol>
+          <li>Read the detailed 19-section lesson breakdown.</li>
+          <li>Run Python code examples using <code>python script.py</code> or terminal REPL.</li>
+          <li>Experiment by tweaking parameters, testing falsy values, and observing runtime errors.</li>
+          <li>Complete the end-of-lesson coding challenges.</li>
+          <li>Build capstone CLI mini projects inside virtual environments.</li>
+        </ol>
 
-<h2>🎯 Suggested Learning Flow
-</h2>
-
-<p><code>01–08 Python Fundamentals</code> → <code>09–14 Data Structures & Comprehensions</code> → <code>15–18 Advanced Functions, Modules & Files</code> → <code>19–22 OOP, Generators, Decorators & Functional Tools</code> → <code>23–27 Data Processing, Regex, JSON, CSV & Dataclasses</code> → <code>28–31 Testing, Virtual Environments, PEP 8 & Mini Projects</code></p>
-
-<h2>🧪 Practice Routine
-</h2>
-
-<p>1. Read the lesson explanation, study the analogy, and analyze the Python code example.</p>
-<p>2. Run every code example using <code>python3 script.py</code> or <code>py script.py</code>.</p>
-<p>3. Experiment by tweaking parameters, testing null/falsy inputs, and observing errors.</p>
-<p>4. Solve the </strong>Try It Yourself<strong> and </strong>Mini Challenge** exercises.</p>
-<p>5. Build capstone CLI projects using virtual environments (<code>venv</code>).</p>
-
-<h2>✅ Progress Checklist
-</h2>
-
-<ul>
-<p>  <li>[ ] I can write and execute Python scripts in REPL and terminal.</li></p>
-<p>  <li>[ ] I understand dynamic typing, variable scope, f-strings, and type casting.</li></p>
-<p>  <li>[ ] I can use <code>if...elif...else</code>, truthiness, loops (<code>for</code>, <code>while</code>), and <code>for...else</code>.</li></p>
-<p>  <li>[ ] I can write functions with default args, <code>*args</code>, <code>**kwargs</code>, and closures.</li></p>
-<p>  <li>[ ] I can manipulate Lists, Tuples, Sets, Dictionaries, Strings, and List Comprehensions.</li></p>
-<p>  <li>[ ] I can organize code into Modules, Packages, and use standard library tools.</li></p>
-<p>  <li>[ ] I can handle files safely using <code>with open()</code>, process JSON, and write CSV files.</li></p>
-<p>  <li>[ ] I can handle exceptions using <code>try...except...else...finally</code> and custom exceptions.</li></p>
-<p>  <li>[ ] I understand OOP principles: Classes, <code>__init__</code>, <code>self</code>, Inheritance, Encapsulation, and Duck Typing.</li></p>
-<p>  <li>[ ] I can write memory-efficient Generators (<code>yield</code>) and Decorators (<code>@functools.wraps</code>).</li></p>
-<p>  <li>[ ] I can use <code>lambda</code>, <code>map()</code>, <code>filter()</code>, and <code>reduce()</code> for functional data transformations.</li></p>
-<p>  <li>[ ] I can validate text using Regular Expressions (<code>re</code>) and track dates using <code>datetime</code>.</li></p>
-<p>  <li>[ ] I can write Type Hints and concise Dataclasses (<code>@dataclass</code>).</li></p>
-<p>  <li>[ ] I can write automated unit tests using <code>unittest</code> and debug with <code>breakpoint()</code>.</li></p>
-<p>  <li>[ ] I can manage isolated project dependencies using <code>venv</code>, <code>pip</code>, and <code>requirements.txt</code>.</li></p>
-<p>  <li>[ ] I follow PEP 8 style guidelines and clean modular project structures.</li></p>
-<p></ul></p>
-
-<h2>🧭 Navigation
-</h2>
-
-<p><a href="../">← Repository Home</a> | <a href="01-setup-python.html">Start with Lesson 01 →</a></p>
-
-
+        <h2>🧭 Navigation</h2>
+        <p><a href="../index.html">&larr; Repository Home</a> | <a href="01-setup-python.html">Start Lesson 01: Setup Python &rarr;</a></p>
       </div>
     </main>
   </div>
 
-  <!-- Mobile Sidebar & Search Scripts -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var toggleBtn = document.getElementById('sidebar-toggle');
-      var sidebar = document.getElementById('sidebar');
-      var overlay = document.getElementById('sidebar-overlay');
-
-      function openSidebar() {
-        sidebar.classList.add('active');
-        overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeSidebar() {
-        sidebar.classList.remove('active');
-        overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      function toggleSidebar() {
-        if (sidebar.classList.contains('active')) {
-          closeSidebar();
-        } else {
-          openSidebar();
-        }
-      }
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', toggleSidebar);
-      }
-      if (overlay) {
-        overlay.addEventListener('click', closeSidebar);
-      }
-
-      var navLinks = sidebar ? sidebar.querySelectorAll('a') : [];
-      navLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (window.innerWidth <= 868) {
-            closeSidebar();
-          }
-        });
-      });
-
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('active')) {
-          closeSidebar();
-        }
-      });
-    });
-  </script>
   <script src="../assets/js/repository-scanner.js"></script>
   <script src="../assets/js/course-registry.js"></script>
   <script src="../assets/js/navigation-snapshot.js"></script>

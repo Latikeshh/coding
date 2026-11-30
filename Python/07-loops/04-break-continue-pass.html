@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Loop Control: `break`, `continue` &amp; `pass` - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Loop Control Statements: `break`, `continue` &amp; `pass`</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Early Termination, Iteration Skipping &amp; Syntactic Placeholders</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Python provides 3 loop control statements to alter normal iteration flow: <strong><code>break</code></strong> immediately terminates the loop and exits, <strong><code>continue</code></strong> skips the remainder of the current iteration and jumps to the next cycle, and <strong><code>pass</code></strong> serves as a null syntactic placeholder statement that does nothing.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Early Exit (`break`):</strong> Stop looping immediately when a target search item is found or a critical error occurs.</li>
+          <li><strong>Filter Skipping (`continue`):</strong> Skip invalid, null, or unwanted items (e.g. comments, blank lines) without terminating the entire loop.</li>
+          <li><strong>Stub Placeholder (`pass`):</strong> Create empty function stubs, empty class definitions, or empty exception blocks that satisfy Python's indentation requirements.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Flow Control Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Statement</th>
+              <th>Action on Execution</th>
+              <th>Loop State After Statement</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>break</code></td><td>Terminates loop execution immediately</td><td>Exits loop completely; skips loop <code>else</code> clause</td></tr>
+            <tr><td><code>continue</code></td><td>Skips remaining lines in current cycle</td><td>Jumps to top of loop for next iteration</td></tr>
+            <tr><td><code>pass</code></td><td>No-operation placeholder (does nothing)</td><td>Execution continues to next line normally</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: `break` and `continue` Demonstration</h2>
+        <pre><code class="language-python"># Using break to exit loop when target is found
+print("=== BREAK DEMO ===")
+numbers = [10, 20, 30, 999, 40, 50]
+
+for num in numbers:
+    if num == 999:
+        print("⚠️ Sentinel 999 encountered! Aborting loop.")
+        break
+    print("Processing number:", num)
+
+# Using continue to skip odd numbers
+print("\n=== CONTINUE DEMO (Even Numbers Only) ===")
+for val in range(1, 8):
+    if val % 2 != 0:
+        continue  # Skip remaining code for odd numbers
+    print("Even number:", val)</code></pre>
+
+        <h2>🌼 Intermediate Example: `pass` as Class &amp; Function Stubs</h2>
+        <pre><code class="language-python"># Using 'pass' to define abstract interface stubs
+class UnimplementedHandler:
+    def handle_request(self):
+        pass  # TODO: Implement request handler later
+
+def future_feature_function():
+    pass  # Placeholder preventing IndentationError
+
+# Using pass in conditional branches
+x = 10
+if x < 0:
+    pass  # Negative numbers ignored for now
+else:
+    print(f"Valid positive number: {x}")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Processing Data Files with `continue` and `break`</h2>
+        <pre><code class="language-python"># Processing Mock Log File Stream
+log_lines = [
+    "INFO: Server started",
+    "# Comment line",
+    "DEBUG: Memory status ok",
+    "",  # Blank line
+    "CRITICAL: Database connection lost!",
+    "INFO: Background job completed"
+]
+
+print("=== PARSING LOG FILE ===")
+for line in log_lines:
+    line = line.strip()
+
+    # Skip empty lines and comments
+    if not line or line.startswith("#"):
+        continue
+
+    print(f"Log Record: {line}")
+
+    # Stop processing immediately on critical alert
+    if line.startswith("CRITICAL"):
+        print("🚨 CRITICAL ERROR DETECTED! HALTING PROCESSOR!")
+        break</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>break</code>: Instantly terminates loop execution and jumps to the statement following the loop.</li>
+          <li><code>continue</code>: Ignores subsequent statements inside the loop body for the current cycle and tests loop condition again.</li>
+          <li><code>pass</code>: Syntactic no-op keyword used where Python syntax requires a statement but no action is desired.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">=== BREAK DEMO ===
+Processing number: 10
+Processing number: 20
+Processing number: 30
+⚠️ Sentinel 999 encountered! Aborting loop.
+
+=== CONTINUE DEMO (Even Numbers Only) ===
+Even number: 2
+Even number: 4
+Even number: 6
+Valid positive number: 10
+=== PARSING LOG FILE ===
+Log Record: INFO: Server started
+Log Record: DEBUG: Memory status ok
+Log Record: CRITICAL: Database connection lost!
+🚨 CRITICAL ERROR DETECTED! HALTING PROCESSOR!</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Confusing `pass` with `continue`:</strong> <code>pass</code> does NOT skip the iteration; it simply moves to the next line in the current cycle! Use <code>continue</code> to skip to the next iteration.</li>
+          <li><strong>Unreachable Code After `break`/`continue`:</strong> Placing code immediately after <code>break</code> or <code>continue</code> in the same block creates dead unreachable code.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>In Python 3.10+, <code>Ellipsis</code> (<code>...</code>) can also be used as a placeholder statement in place of <code>pass</code>.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p><code>break</code> exits loops, <code>continue</code> skips to the next iteration cycle, and <code>pass</code> is a syntactic placeholder.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p><code>break</code> loop ko turant khatam karta hai. <code>continue</code> current cycle ko skip karke next iteration par jata hai. <code>pass</code> ek empty placeholder hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p><code>break</code> loop stop karto, <code>continue</code> agadya cycle var jato, ani <code>pass</code> mhanje null statement.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does the behavior of <code>pass</code> differ from <code>continue</code> inside a loop?</li>
+          <li>What happens to a loop's <code>else</code> block when a <code>break</code> statement is executed?</li>
+          <li>Why is <code>pass</code> required when defining an empty function or class stub in Python?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>number_filter.py</code> that iterates from 1 to 20, uses <code>continue</code> to skip multiples of 3, uses <code>break</code> to exit if the number exceeds 15, and prints all remaining numbers.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="03-nested-loops.html">&larr; Previous: 03. Nested Loops</a> | <a href="index.html">Module 07 Index</a> | <a href="../08-functions/index.html">Next: Module 08 Functions &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

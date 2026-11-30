@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>04 Bitwise Operators - Python</title>
+  <title>04. Bitwise Operators &amp; Binary Operations - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,28 +22,146 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Bitwise Operators in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>04. Bitwise Operators &amp; Binary Operations in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Binary Bit Manipulation, Shift Operators &amp; Permission Bitmasks</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p><strong>Bitwise Operators</strong> perform bit-level operations directly on binary representations of integers.</p>
-        <h2>🌍 Multilingual Summary</h2>
-        <h3>English</h3><p>Use <code>&amp;</code>, <code>|</code>, <code>^</code> (XOR), <code>~</code> (NOT), <code>&lt;&lt;</code>, and <code>&gt;&gt;</code> for bit manipulation.</p>
-        <h3>Hindi</h3><p>Binary bits par direct operation karne ke liye bitwise operators use hote hain.</p>
-        <h2>⚡ Pythonode Example</h2>
-        <pre><code class="language-c">int a = 5;  // 0101 in binary
-int b = 3;  // 0011 in binary
-int res = a & b; // 0001 = 1</code></pre>
+        <p><strong>Bitwise operators</strong> perform low-level operations directly on the individual binary bits (0s and 1s) of integer operands. Python provides 6 bitwise operators: <code>&amp;</code> (bitwise AND), <code>|</code> (bitwise OR), <code>^</code> (bitwise XOR), <code>~</code> (bitwise NOT / Bitwise Inversion), <code>&lt;&lt;</code> (bitwise Left Shift), and <code>&gt;&gt;</code> (bitwise Right Shift).</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="03-logical-operators.html">&larr; 03. Logical Operators</a> | <a href="index.html">Operators Hub</a> | <a href="05-assignment-operators.html">05. Assignment & Walrus Operator &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Flag &amp; Permission Bitmasks:</strong> Compactly store multiple boolean settings or permissions in a single integer bitfield.</li>
+          <li><strong>Performance &amp; Hardware Interoperability:</strong> Fast binary protocol encoding, network packet parsing, and cryptography algorithms.</li>
+          <li><strong>Fast Multiplication / Division by Powers of 2:</strong> Left shift (<code>x &lt;&lt; n</code>) multiplies by $2^n$; right shift (<code>x &gt;&gt; n</code>) floor divides by $2^n$.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Two's Complement Inversion</h2>
+        <p>In Python, integers have arbitrary precision and are represented internally in <strong>Two's Complement</strong> form. Bitwise NOT (<code>~x</code>) flips every bit of <code>x</code>, satisfying the mathematical formula: <code>~x = -(x + 1)</code>. For example, <code>~5</code> equals <code>-6</code>.</p>
+
+        <h2>📝 Bitwise Operators Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Operator</th>
+              <th>Operation</th>
+              <th>Binary Logic</th>
+              <th>Example (a=5 [0101], b=3 [0011])</th>
+              <th>Evaluated Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>&amp;</code></td><td>Bitwise AND</td><td>1 if both bits are 1; else 0</td><td><code>5 &amp; 3</code> (0101 &amp; 0011 -> 0001)</td><td><code>1</code></td></tr>
+            <tr><td><code>|</code></td><td>Bitwise OR</td><td>1 if either bit is 1; else 0</td><td><code>5 | 3</code> (0101 | 0011 -> 0111)</td><td><code>7</code></td></tr>
+            <tr><td><code>^</code></td><td>Bitwise XOR</td><td>1 if bits are different; else 0</td><td><code>5 ^ 3</code> (0101 ^ 0011 -> 0110)</td><td><code>6</code></td></tr>
+            <tr><td><code>~</code></td><td>Bitwise NOT</td><td>Inverts all bits (-(x + 1))</td><td><code>~5</code> (-(5 + 1))</td><td><code>-6</code></td></tr>
+            <tr><td><code>&lt;&lt;</code></td><td>Left Shift</td><td>Shifts bits left by N positions</td><td><code>5 &lt;&lt; 2</code> (0101 &lt;&lt; 2 -> 010100)</td><td><code>20</code> ($5 \times 2^2$)</td></tr>
+            <tr><td><code>&gt;&gt;</code></td><td>Right Shift</td><td>Shifts bits right by N positions</td><td><code>20 &gt;&gt; 2</code> (010100 &gt;&gt; 2 -> 0101)</td><td><code>5</code> ($20 // 2^2$)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Basic Binary Operations</h2>
+        <pre><code class="language-python"># Bitwise Operations on Integers
+a, b = 12, 10  # 12 = 1100 in binary, 10 = 1010 in binary
+
+print(f"a = {a} ({bin(a)}), b = {b} ({bin(b)})")
+print(f"a & b  = {a & b:2} ({bin(a & b)})")   # 1000 = 8
+print(f"a | b  = {a | b:2} ({bin(a | b)})")   # 1110 = 14
+print(f"a ^ b  = {a ^ b:2} ({bin(a ^ b)})")   # 0110 = 6
+print(f"~a     = {~a:2}")                     # -13
+print(f"a << 2 = {a << 2:2} ({bin(a << 2)})") # 48
+print(f"a >> 2 = {a >> 2:2} ({bin(a >> 2)})") # 3</code></pre>
+
+        <h2>🌼 Intermediate Example: Linux File Permission Bitmasking</h2>
+        <pre><code class="language-python"># Unix File Permission Bitmask Constants
+READ    = 0b100  # 4
+WRITE   = 0b010  # 2
+EXECUTE = 0b001  # 1
+
+# Combining permissions with Bitwise OR (|)
+user_perm = READ | WRITE  # 4 | 2 = 6 (0b110)
+
+print(f"Permission Bitmask Value: {user_perm} ({bin(user_perm)})")
+
+# Checking permissions with Bitwise AND (&)
+can_read = (user_perm & READ) != 0
+can_write = (user_perm & WRITE) != 0
+can_execute = (user_perm & EXECUTE) != 0
+
+print(f"Can Read?    : {can_read}")    # True
+print(f"Can Write?   : {can_write}")   # True
+print(f"Can Execute? : {can_execute}") # False</code></pre>
+
+        <h2>🌲 Advanced Production Example: XOR Single Number Identification</h2>
+        <pre><code class="language-python"># Finding the Unique Non-Duplicate Number using Bitwise XOR (a ^ a == 0)
+def find_single_number(nums):
+    unique = 0
+    for num in nums:
+        unique ^= num
+    return unique
+
+numbers = [4, 1, 2, 1, 2, 8, 4]
+result = find_single_number(numbers)
+print(f"Array: {numbers}")
+print(f"The unique number is: {result}")  # 8 (All pairs cancel out to 0!)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>bin(x)</code>: Returns the binary string representation of integer <code>x</code> prefixed with <code>0b</code>.</li>
+          <li><code>user_perm & READ</code>: Performs bitwise AND to test whether the <code>READ</code> bit (bit position 2) is set to 1.</li>
+          <li><code>unique ^= num</code>: XORing a number with itself cancels out to 0 (<code>x ^ x == 0</code>), leaving only the non-duplicate number.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">a = 12 (0b1100), b = 10 (0b1010)
+a & b  =  8 (0b1000)
+a | b  = 14 (0b1110)
+a ^ b  =  6 (0b0110)
+~a     = -13
+a << 2 = 48 (0b110000)
+a >> 2 =  3 (0b11)
+Permission Bitmask Value: 6 (0b110)
+Can Read?    : True
+Can Write?   : True
+Can Execute? : False
+Array: [4, 1, 2, 1, 2, 8, 4]
+The unique number is: 8</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Confusing Logical `and`/`or` with Bitwise `&`/`|`:</strong> Writing <code>if a & b:</code> on non-integer booleans bypasses short-circuit evaluation.</li>
+          <li><strong>Misinterpreting `~x`:</strong> Expecting <code>~5</code> to be <code>10</code>. Because of 2's complement, <code>~x</code> equals <code>-(x + 1)</code> (e.g. <code>~5 == -6</code>).</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Bitwise operators in Python operate <strong>only on integers</strong>. Operating on floats raises <code>TypeError</code>.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Bitwise operators (<code>&amp;</code>, <code>|</code>, <code>^</code>, <code>~</code>, <code>&lt;&lt;</code>, <code>&gt;&gt;</code>) perform binary bit manipulation on integer operands.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Bitwise operators integer values ke individual binary bits (0 aur 1) par kaam karte hain. Permission masks aur binary flags ke liye <code>&amp;</code> aur <code>|</code> use hote hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Bitwise operators (<code>&amp;</code>, <code>|</code>, <code>^</code>) binary bits var perform hotat. Permission bitmasks sathi <code>&amp;</code> aani <code>|</code> cha vapar kela jato.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does <code>~10</code> evaluate to <code>-11</code> in Python?</li>
+          <li>How does bitwise XOR (<code>^</code>) help swap two numbers without extra memory?</li>
+          <li>What is the result of shifting integer 7 left by 3 positions (<code>7 << 3</code>)?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>bitmask_manager.py</code> that defines 4 user permission flags (READ=1, WRITE=2, DELETE=4, ADMIN=8), allows adding/removing permissions using <code>|</code> and <code>~</code>, and checks permission states using <code>&</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="03-logical-operators.html">&larr; Previous: 03. Logical Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="05-assignment-operators.html">Next: 05. Assignment Operators &rarr;</a></p>
       </div>
     </main>
   </div>

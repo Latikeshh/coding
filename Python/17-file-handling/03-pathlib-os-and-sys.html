@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Pathlib, OS &amp; SYS System Interoperability - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Object-Oriented File Paths, Directory Iteration &amp; System Interoperability</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>pathlib</code> module</strong> (introduced in Python 3.4) provides an object-oriented interface for filesystem paths using <code>Path</code> objects. It replaces legacy string-based path manipulation functions from <code>os.path</code> with intuitive slash-operator chaining (<code>path / "file.txt"</code>) and cross-platform path handling for Windows (backslashes) and Unix/macOS (forward slashes).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Cross-Platform Safety:</strong> Automatically handles Windows vs Unix directory separator slashes without hardcoding <code>\</code> or <code>/</code>.</li>
+          <li><strong>Intuitive Slash Operator:</strong> Join paths cleanly using the division slash operator: <code>base_dir / "data" / "file.txt"</code>.</li>
+          <li><strong>Rich Directory Inspection:</strong> Search directories recursively using globbing patterns (<code>path.glob("*.json")</code>).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: `pathlib.Path` vs `os.path`</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Modern `pathlib` Approach</th>
+              <th>Legacy `os.path` Approach</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Join Paths</td><td><code>p = Path("dir") / "file.txt"</code></td><td><code>os.path.join("dir", "file.txt")</code></td></tr>
+            <tr><td>Check File Existence</td><td><code>p.exists()</code></td><td><code>os.path.exists("dir/file.txt")</code></td></tr>
+            <tr><td>Read Text File</td><td><code>p.read_text(encoding="utf-8")</code></td><td><code>open("...").read()</code></td></tr>
+            <tr><td>Create Directories</td><td><code>p.mkdir(parents=True, exist_ok=True)</code></td><td><code>os.makedirs("...", exist_ok=True)</code></td></tr>
+            <tr><td>Get File Extension</td><td><code>p.suffix</code></td><td><code>os.path.splitext("...")[1]</code></td></tr>
+            <tr><td>File Name Without Ext</td><td><code>p.stem</code></td><td><code>os.path.splitext(os.path.basename())[0]</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Path Construction &amp; Inspection</h2>
+        <pre><code class="language-python">from pathlib import Path
+
+# Constructing & Inspecting Path Objects
+data_file = Path("workspace") / "reports" / "summary.csv"
+
+print("Full Path Str   :", str(data_file))
+print("File Name (name):", data_file.name)     # "summary.csv"
+print("File Stem (stem):", data_file.stem)     # "summary"
+print("Extension (suffix):", data_file.suffix) # ".csv"
+print("Parent Directory:", data_file.parent)   # workspace/reports</code></pre>
+
+        <h2>🌼 Intermediate Example: Directory Auto-Creation &amp; Direct Read/Write</h2>
+        <pre><code class="language-python">from pathlib import Path
+
+# Creating directory structure
+output_dir = Path("output") / "data"
+output_dir.mkdir(parents=True, exist_ok=True)
+
+# Direct text read and write using Path methods
+txt_file = output_dir / "info.txt"
+txt_file.write_text("Pathlib simplifies file I/O operations!", encoding="utf-8")
+
+# Reading content directly
+content = txt_file.read_text(encoding="utf-8")
+print("Read Content:", content)</code></pre>
+
+        <h2>🌲 Advanced Production Example: Directory Globbing &amp; Filtering</h2>
+        <pre><code class="language-python">from pathlib import Path
+
+# Searching for all Python files recursively
+def inspect_project_files(dir_path):
+    root = Path(dir_path)
+    print(f"=== SEARCHING IN {root.resolve()} ===")
+
+    for py_file in root.rglob("*.py"): # Recursive globbing
+        file_size = py_file.stat().st_size
+        print(f"  📄 {py_file.name:<25} ({file_size} bytes)")
+
+if __name__ == "__main__":
+    inspect_project_files(".")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>Path("workspace") / "reports" / "summary.csv"</code>: Overloads slash operator to build cross-platform path objects.</li>
+          <li><code>output_dir.mkdir(parents=True, exist_ok=True)</code>: Creates parent directories as needed without failing if directory already exists.</li>
+          <li><code>root.rglob("*.py")</code>: Recursively matches all <code>.py</code> files in current directory and subdirectories.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Full Path Str   : workspace/reports/summary.csv
+File Name (name): summary.csv
+File Stem (stem): summary
+Extension (suffix): .csv
+Parent Directory: workspace/reports
+Read Content: Pathlib simplifies file I/O operations!
+=== SEARCHING IN /Users/user/projects/coding/Python ===
+  📄 app.py                    (245 bytes)
+  📄 test_script.py            (1020 bytes)</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Hardcoding Slash Character:</strong> Writing <code>"data\\file.txt"</code> breaks on Linux/macOS. Always use <code>Path("data") / "file.txt"</code>.</li>
+          <li><strong>Passing Path Object to Functions Expecting Strings:</strong> Most modern Python functions accept <code>Path</code> objects directly, but legacy libraries may require explicit string conversion <code>str(path_obj)</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li><code>pathlib.Path</code> objects are immutable. Modifying path parts returns a new <code>Path</code> instance.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>pathlib.Path</code> class provides an object-oriented, cross-platform interface for constructing, inspecting, and globbing filesystem paths.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein string-based <code>os.path</code> ki jagah modern <code>pathlib.Path</code> use karein. Cross-platform path joining ke liye slash operator <code>path / "filename"</code> use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>File path handling sathi <code>pathlib.Path</code> vapara. Cross-platform paths sathi slash operator <code>/</code> hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is <code>pathlib.Path</code> preferred over legacy <code>os.path.join()</code> in modern Python code?</li>
+          <li>What is the difference between <code>Path.glob()</code> and <code>Path.rglob()</code>?</li>
+          <li>What do the <code>.stem</code>, <code>.suffix</code>, and <code>.name</code> attributes return for <code>Path("data/report.pdf")</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>file_cleaner.py</code> that scans a directory using <code>pathlib.Path</code>, identifies all <code>.tmp</code> temporary files, and prints their file sizes before deleting them using <code>path.unlink()</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-binary-files-and-serialization.html">&larr; Previous: 02. Binary Files</a> | <a href="index.html">Module 17 Index</a> | <a href="../18-exception-handling/index.html">Next: Module 18 Exception Handling &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

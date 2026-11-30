@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>21. Enumerations (enum Module) - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>21. Enumerations in Python (`enum.Enum`, `IntEnum`, `auto()`)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Type-Safe Symbolic Constants, Unique Enums &amp; Flag Enumerations</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>An <strong>Enumeration (Enum)</strong> is a set of symbolic names (members) bound to unique, constant values. Provided by Python's standard <code>enum</code> module (PEP 435), Enums provide type-safe, readable, and immutable constant definitions that prevent subtle bugs caused by arbitrary string or integer magic constants.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Type Safety:</strong> Eliminate magic numbers and loose strings (e.g. replacing loose <code>"STATUS_PENDING"</code> strings with <code>Status.PENDING</code>).</li>
+          <li><strong>Symbolic Names:</strong> Provide meaningful names for system states, HTTP codes, user roles, and order tracking steps.</li>
+          <li><strong>Iteration &amp; Lookup:</strong> Iterate through all enumeration members or look up members by name or underlying value.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Enum Classes</h2>
+        <p>Enums are created by subclassing <code>enum.Enum</code>. Members are immutable class attributes. Attempting to assign new values to Enum attributes raises <code>AttributeError</code>. Using <code>enum.auto()</code> automatically assigns sequential integer values to members.</p>
+
+        <h2>📝 Enum Types Comparison Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Enum Subclass</th>
+              <th>Description</th>
+              <th>Interoperability</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>Enum</code></td><td>Base enumeration class</td><td>Compares equal strictly to its own Enum type</td></tr>
+            <tr><td><code>IntEnum</code></td><td>Subclass of <code>int</code> and <code>Enum</code></td><td>Compares directly with standard integers</td></tr>
+            <tr><td><code>StrEnum</code></td><td>Subclass of <code>str</code> (Python 3.11+)</td><td>Compares directly with standard strings</td></tr>
+            <tr><td><code>Flag</code> / <code>IntFlag</code></td><td>Bitmask enumeration</td><td>Supports bitwise operators (<code>|</code>, <code>&amp;</code>, <code>~</code>)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Creating &amp; Accessing Enums</h2>
+        <pre><code class="language-python">from enum import Enum, auto
+
+# Defining Order Status Enum
+class OrderStatus(Enum):
+    PENDING = auto()
+    PROCESSING = auto()
+    SHIPPED = auto()
+    DELIVERED = auto()
+    CANCELLED = auto()
+
+current_status = OrderStatus.PROCESSING
+
+print("Member      :", current_status)         # OrderStatus.PROCESSING
+print("Member Name :", current_status.name)    # "PROCESSING"
+print("Member Value:", current_status.value)   # 2 (auto-assigned integer)
+print("Type Safety :", current_status == OrderStatus.PROCESSING) # True</code></pre>
+
+        <h2>🌼 Intermediate Example: Iteration &amp; Value Lookup</h2>
+        <pre><code class="language-python">from enum import Enum
+
+class HttpStatusCode(Enum):
+    OK = 200
+    BAD_REQUEST = 400
+    UNAUTHORIZED = 401
+    NOT_FOUND = 404
+    SERVER_ERROR = 500
+
+# Looking up Enum member by value
+code = 404
+status = HttpStatusCode(code)
+print(f"Code {code} resolves to Enum: {status.name}")
+
+# Iterating over all Enum members
+print("\n=== SUPPORTED HTTP CODES ===")
+for item in HttpStatusCode:
+    print(f"  {item.name:<15} : {item.value}")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Bitwise `Flag` Permissions</h2>
+        <pre><code class="language-python">from enum import Flag, auto
+
+# Defining Bitwise Flag Permissions
+class Permission(Flag):
+    READ = auto()
+    WRITE = auto()
+    EXECUTE = auto()
+    DELETE = auto()
+
+# Combining flags with Bitwise OR (|)
+editor_perm = Permission.READ | Permission.WRITE
+
+print("Editor Permissions:", editor_perm)
+print("Has Write Permission?", Permission.WRITE in editor_perm)  # True
+print("Has Delete Permission?", Permission.DELETE in editor_perm) # False</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>class OrderStatus(Enum):</code>: Inherits from <code>Enum</code> to define a symbolic constant container.</li>
+          <li><code>PENDING = auto()</code>: Uses <code>auto()</code> to dynamically assign sequential integer values.</li>
+          <li><code>HttpStatusCode(404)</code>: Instantiates/looks up the Enum member matching the integer value 404.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Member      : OrderStatus.PROCESSING
+Member Name : PROCESSING
+Member Value: 2
+Type Safety : True
+Code 404 resolves to Enum: NOT_FOUND
+
+=== SUPPORTED HTTP CODES ===
+  OK              : 200
+  BAD_REQUEST     : 400
+  UNAUTHORIZED    : 401
+  NOT_FOUND       : 404
+  SERVER_ERROR    : 500
+Editor Permissions: Permission.READ|WRITE
+Has Write Permission? True
+Has Delete Permission? False</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Comparing `Enum` Members Directly to Raw Ints:</strong> Standard <code>Enum</code> members do not compare equal to raw integers (<code>OrderStatus.PENDING == 1</code> is <code>False</code>). Use <code>IntEnum</code> if numeric comparison is required.</li>
+          <li><strong>Duplicate Member Names:</strong> Defining two Enum members with the same name raises <code>TypeError</code>. Use <code>@enum.unique</code> to enforce unique member values as well.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Enum members are immutable and singleton instances.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>enum.Enum</code> class provides type-safe symbolic constants, <code>auto()</code> value assignment, and <code>Flag</code> bitmasking.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python <code>enum</code> module se symbolic constants banaye jaate hain. Magic numbers ki jagah <code>Enum</code> use karne se code clear aur type-safe rehta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Constants sathi <code>enum.Enum</code> cha vapar kela jato.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why are Enums preferred over loose global string or integer constants?</li>
+          <li>What is the difference between <code>Enum</code> and <code>IntEnum</code>?</li>
+          <li>How does <code>Flag</code> enable bitwise operations on enumeration members?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>user_roles.py</code> that defines a <code>Role(Enum)</code> with values (<code>ADMIN</code>, <code>MEMBER</code>, <code>GUEST</code>) and a function <code>authorize_action(role)</code> that uses <code>match-case</code> on Enum members.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="20-iterators-and-generators/index.html">&larr; Previous: Module 20 Iterators</a> | <a href="index.html">Python Home</a> | <a href="22-context-managers.html">Next: 22. Context Managers &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>22. Context Managers &amp; `with` Protocol - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>22. Context Managers, the `with` Statement &amp; `@contextmanager`</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate to Advanced</strong> | Resource Management, Dunder `__enter__`/`__exit__` &amp; Contextlib Generators</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Context Manager</strong> in Python is an object that manages execution setup and teardown contexts via the <strong><code>with</code> statement</strong> protocol. By implementing the dunder methods <strong><code>__enter__()</code></strong> (setup) and <strong><code>__exit__()</code></strong> (teardown), context managers guarantee that system resources (file descriptors, database transactions, thread locks) are properly released even if runtime exceptions occur.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Guaranteed Resource Cleanup:</strong> Prevent memory leaks, file descriptor exhaustion, and unreleased database connections.</li>
+          <li><strong>Clean Exception Safety:</strong> Automatically release locks or rollback transactions when code inside the <code>with</code> block raises an exception.</li>
+          <li><strong>Simplified Generator Syntax:</strong> Create context managers easily using generator functions decorated with <code>@contextlib.contextmanager</code>.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: The `with` Execution Flow</h2>
+        <ol>
+          <li>Evaluates context manager expression to obtain manager object.</li>
+          <li>Calls <code>manager.__enter__()</code>. The return value is bound to the target variable after <code>as</code>.</li>
+          <li>Executes the body of the <code>with</code> block.</li>
+          <li>Calls <code>manager.__exit__(exc_type, exc_val, exc_tb)</code> upon exiting the block, handling or suppressing exceptions.</li>
+        </ol>
+
+        <h2>📝 Context Manager Creation Methods</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Approach</th>
+              <th>Mechanism</th>
+              <th>Best Used For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Class-based</td><td>Implement <code>__enter__</code> and <code>__exit__</code> methods</td><td>Complex stateful resource managers with custom exception suppression</td></tr>
+            <tr><td>Generator-based</td><td>Use <code>@contextlib.contextmanager</code> with <code>yield</code></td><td>Simple lightweight setup and teardown functions</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Class-Based Timer Context Manager</h2>
+        <pre><code class="language-python">import time
+
+# Class-Based Timer Context Manager
+class ExecutionTimer:
+    def __enter__(self):
+        self.start_time = time.perf_counter()
+        return self  # Bound to variable after 'as'
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        elapsed = (time.perf_counter() - self.start_time) * 1000
+        print(f"⏱️ Code block executed in {elapsed:.3f} ms")
+        return False  # Do not suppress exceptions
+
+with ExecutionTimer():
+    total = sum(i ** 2 for i in range(100000))</code></pre>
+
+        <h2>🌼 Intermediate Example: `@contextlib.contextmanager` Generator</h2>
+        <pre><code class="language-python">from contextlib import contextmanager
+import os
+
+# Generator-Based Temporary Working Directory Switcher
+@contextmanager
+def change_dir(destination):
+    prev_dir = os.getcwd()
+    os.chdir(destination)
+    try:
+        yield destination  # Pauses here during 'with' block execution
+    finally:
+        os.chdir(prev_dir)  # Always executes teardown!
+
+print("Current Dir :", os.getcwd())
+with change_dir("/tmp") as new_path:
+    print("Inside Block:", os.getcwd())
+print("Restored Dir:", os.getcwd())</code></pre>
+
+        <h2>🌲 Advanced Production Example: Database Transaction &amp; Lock Manager</h2>
+        <pre><code class="language-python"># Class-Based Transaction Manager with Rollback
+class DatabaseTransaction:
+    def __init__(self, db_name):
+        self.db_name = db_name
+        self.in_transaction = False
+
+    def __enter__(self):
+        print(f"🔄 BEGIN TRANSACTION on {self.db_name}")
+        self.in_transaction = True
+        return self
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        if exc_type is not None:
+            print(f"❌ ROLLBACK TRANSACTION on {self.db_name} due to: {exc_val}")
+            self.in_transaction = False
+            return True  # Suppress exception for clean handling
+        else:
+            print(f"✅ COMMIT TRANSACTION on {self.db_name}")
+            self.in_transaction = False
+            return False
+
+with DatabaseTransaction("production_db"):
+    print("  Executing database queries...")
+    # Simulating error inside transaction
+    raise ValueError("Database constraint violation")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>__enter__(self)</code>: Prepares resource and returns object reference to <code>as</code> variable.</li>
+          <li><code>yield</code> in <code>@contextmanager</code>: Everything before <code>yield</code> is setup; everything after <code>yield</code> is teardown inside <code>finally</code>.</li>
+          <li><code>return True</code> in <code>__exit__</code>: Tells Python to suppress the active exception so it does not propagate.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">⏱️ Code block executed in 22.450 ms
+Current Dir : /Users/user/projects
+Inside Block: /private/tmp
+Restored Dir: /Users/user/projects
+🔄 BEGIN TRANSACTION on production_db
+  Executing database queries...
+❌ ROLLBACK TRANSACTION on production_db due to: Database constraint violation</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Forgetting `try-finally` in `@contextmanager`:</strong> If code inside the <code>with</code> block raises an error and the generator lacks a <code>finally</code> block, the teardown code after <code>yield</code> will never execute!</li>
+          <li><strong>Accidentally Suppressing Exceptions:</strong> Returning <code>True</code> indiscriminately from <code>__exit__</code> suppresses all exceptions, masking serious bugs.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Multiple context managers can be used in a single <code>with</code> statement separated by commas: <code>with open('a') as a, open('b') as b:</code>.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Context managers implement <code>__enter__</code> and <code>__exit__</code> (or <code>@contextmanager</code>) to manage resource setup and guaranteed cleanup using <code>with</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein <code>with</code> statement ke sath context managers use hote hain. Class mein <code>__enter__</code> (setup) aur <code>__exit__</code> (cleanup) dunder methods se banate hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Resource cleanup sathi <code>with</code> statement aani context manager vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What are the roles of <code>__enter__()</code> and <code>__exit__()</code> methods in a class-based context manager?</li>
+          <li>How does returning <code>True</code> from <code>__exit__()</code> affect exception handling inside a <code>with</code> block?</li>
+          <li>How do generator functions decorated with <code>@contextmanager</code> simplify resource management?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>file_lock.py</code> that implements a class-based context manager <code>FileLock(filename)</code> that creates a <code>filename.lock</code> file on <code>__enter__</code> and deletes it on <code>__exit__</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="21-enums.html">&larr; Previous: 21. Enums</a> | <a href="index.html">Python Home</a> | <a href="23-regular-expressions.html">Next: 23. Regular Expressions &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

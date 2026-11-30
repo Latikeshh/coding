@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Introduction to Python - Python 3</title>
+  <title>02. Introduction to Python 3 & Execution Model - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../assets/css/custom.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,195 +22,128 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-<h1>Introduction to Python 3
-</h1>
+        <h1>02. Introduction to Python 3 &amp; Execution Model</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | High-Level Syntax, Bytecode Compilation, GIL &amp; Dynamic Typing</p></blockquote>
 
-<blockquote><p>🟢 Beginner
-</p></blockquote>
+        <h2>📖 Definition</h2>
+        <p><strong>Python</strong> is an interpreted, high-level, general-purpose programming language created by Guido van Rossum in 1991. It features dynamic typing, automatic memory management (reference counting and garbage collection), and a multi-paradigm architecture supporting procedural, object-oriented, and functional programming styles.</p>
 
-<h2>📖 Definition
-</h2>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Readability First:</strong> Clean syntax emphasizing code readability through standard indentation (PEP 8).</li>
+          <li><strong>Massive Ecosystem:</strong> Comprehensive standard library ("batteries included") and PyPI packages for web backend, data science, machine learning, and automation.</li>
+          <li><strong>Rapid Prototyping:</strong> Write expressive code in fewer lines compared to low-level compiled languages like C/C++.</li>
+        </ul>
 
-<p><strong>Python</strong> is a high-level, general-purpose, dynamically-typed, interpreted programming language known for its clean syntax, readability, and vast standard library ecosystem.</p>
+        <h2>⚙️ How It Works: Python Execution Architecture</h2>
+        <p>Python code is not compiled directly to machine binary instructions. Instead, execution occurs in two stages:</p>
+        <ol>
+          <li><strong>Source to Bytecode Compilation:</strong> Source code (<code>.py</code>) is parsed into an Abstract Syntax Tree (AST) and compiled into platform-independent intermediate <strong>Bytecode</strong> (<code>.pyc</code>).</li>
+          <li><strong>Python Virtual Machine (PVM):</strong> The CPython PVM interprets and executes the bytecode line-by-line using native C host instructions.</li>
+        </ol>
 
-<h2>🇮🇳 Hindi
-</h2>
+        <h2>📝 Key Characteristics Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Python 3</th>
+              <th>C / C++</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Execution Model</td><td>Interpreted Bytecode (PVM)</td><td>Ahead-of-Time Compiled Binary</td></tr>
+            <tr><td>Typing System</td><td>Dynamic Typing (Runtime binding)</td><td>Static Typing (Compile-time binding)</td></tr>
+            <tr><td>Memory Management</td><td>Automatic (GC &amp; Reference Counting)</td><td>Manual (malloc/free, new/delete)</td></tr>
+            <tr><td>Syntax Overhead</td><td>Minimal (Indentation block scope)</td><td>Explicit (Braces, semicolons)</td></tr>
+          </tbody>
+        </table>
 
-<p>Python ek beginner-friendly aur easy-to-read programming language hai. Python mein code blocks curly braces <code>{}</code> ke bajaye <strong>Indentation (4 spaces)</strong> se define hote hain. Python code line-by-line interpret hota hai, jisse debugging bahut aasan ho jaati hai.</p>
+        <h2>🌱 Beginner Example: Simple Script &amp; Dynamic Rebinding</h2>
+        <pre><code class="language-python"># Demonstrating dynamic typing in Python
+data = 42
+print(f"Data value: {data}, Type: {type(data).__name__}")
 
-<h2>🚩 Marathi
-</h2>
+# Rebinding same variable name to string object
+data = "Learning Python 3"
+print(f"Data value: {data}, Type: {type(data).__name__}")</code></pre>
 
-<p>Python chi syntax sopi aani vachnyasathi ekdam swachha aste. Code blocks sathi curly braces aivaji <strong>Indentation</strong> cha wapar kela jato.</p>
+        <h2>🌼 Intermediate Example: Inspecting Bytecode with `dis` Module</h2>
+        <pre><code class="language-python">import dis
 
-<h2>🤔 Why Do We Use It?
-</h2>
+def calculate_square(n):
+    return n * n
 
-<p>Python prioritizes developer productivity and code readability (<strong>"Readability Counts"</strong>). Tasks that require 30 lines of code in C or Java can often be expressed in just 5 lines of Python code.</p>
+print("=== BYTECODE INSTRUCTIONS ===")
+dis.dis(calculate_square)</code></pre>
 
-<h2>🧠 Simple Explanation
-</h2>
+        <h2>🌲 Advanced Production Example: Module Entry Point Pattern</h2>
+        <pre><code class="language-python"># app.py - Standard Python Module Template
+import sys
 
-<p>If traditional programming languages like C++ or Java are like writing formal legal contracts with semicolons and strict brackets, Python is like writing plain English instructions with clear paragraphs (indentation).</p>
+def main(args):
+    print(f"Executing {__file__} with arguments: {args}")
+    return 0
 
-<h2>📝 Key Python Syntax Rules
-</h2>
+if __name__ == "__main__":
+    exit_code = main(sys.argv[1:])
+    sys.exit(exit_code)</code></pre>
 
-<p>1. <strong>Indentation-Sensitive:</strong> Python uses whitespace (4 spaces per indentation level) instead of <code>{}</code> braces to define code blocks.</p>
-<p>2. <strong>Case-Sensitive:</strong> <code>Name</code>, <code>name</code>, and <code>NAME</code> are three completely distinct variables.</p>
-<p>3. <strong>No Semicolons Required:</strong> Statements end automatically at the end of a newline (semicolons <code>;</code> are optional and rarely used).</p>
-<p>4. <strong>Comments:</strong> Single-line comments start with <code>#</code>. Multi-line strings can be enclosed in <code>""" ... """</code>.</p>
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>import dis</code>: Imports Python's built-in disassembler module to inspect bytecode instructions.</li>
+          <li><code>dis.dis(calculate_square)</code>: Prints opcodes (e.g., <code>LOAD_FAST</code>, <code>BINARY_OP</code>, <code>RETURN_VALUE</code>).</li>
+          <li><code>if __name__ == "__main__":</code>: Checks whether the script is run directly from terminal or imported as a module.</li>
+        </ul>
 
-<pre><code class="language-python"># Single-line comment in Python
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Data value: 42, Type: int
+Data value: Learning Python 3, Type: str
+=== BYTECODE INSTRUCTIONS ===
+  4           0 LOAD_FAST                0 (n)
+              2 LOAD_FAST                0 (n)
+              4 BINARY_OP                5 (*)
+              8 RETURN_VALUE</code></pre>
 
-<p>&quot;&quot;&quot;</p>
-<p>Multi-line comment string</p>
-<p>Explaining application logic</p>
-<p>&quot;&quot;&quot;</p>
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Mixing Tabs and Spaces:</strong> Mixing tabs and 4 spaces causes <code>TabError: inconsistent use of tabs and spaces in indentation</code>.</li>
+          <li><strong>Expecting Compile-Time Type Checking:</strong> Assuming type errors will be caught before execution. Python checks types dynamically at runtime.</li>
+        </ul>
 
-<p>user_name = &quot;Aarav&quot;</p>
-<p>if user_name == &quot;Aarav&quot;:</p>
-<p>    print(&quot;Welcome, Aarav!&quot;) # Indented 4 spaces inside the if block</code></pre></p>
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li><strong>Global Interpreter Lock (GIL):</strong> CPython uses a mutex lock (GIL) preventing multiple CPU cores from executing Python bytecodes simultaneously within a single process. Use <code>multiprocessing</code> for CPU-bound parallelism.</li>
+        </ul>
 
-<h2>💡 Complete Example: Indentation & Basic Logic
-</h2>
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Python 3 combines dynamic typing with bytecode compilation. Scripts are compiled into intermediate bytecode and executed by the Python Virtual Machine (PVM).</p>
 
-<pre><code class="language-python"># Employee Welcome Script
-<p>company_name = &quot;TechCorp Global&quot;</p>
-<p>employee_name = &quot;Priya Sharma&quot;</p>
-<p>experience_years = 3</p>
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python ek dynamically typed, high-level language hai. Python code pehle bytecode (<code>.pyc</code>) mein compile hota hai aur fir Python Virtual Machine (PVM) isko execute karta hai.</p>
 
-<p>print(&quot;==================================&quot;)</p>
-<p>print(f&quot;       WELCOME TO {company_name}&quot;)</p>
-<p>print(&quot;==================================&quot;)</p>
-<p>print(f&quot;Employee Name : {employee_name}&quot;)</p>
-<p>print(f&quot;Experience    : {experience_years} Years&quot;)</p>
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Python ek dynamic typed bhasha ahe. Code pehlyaanda bytecode madhye convert hoto ani mag PVM (Python Virtual Machine) dware run hoto.</p>
 
-<h1>Indentation Block
-</h1>
-<p>if experience_years &gt;= 2:</p>
-<p>    status = &quot;Senior Associate&quot;</p>
-<p>    print(f&quot;Designation   : {status}&quot;)</p>
-<p>else:</p>
-<p>    status = &quot;Junior Trainee&quot;</p>
-<p>    print(f&quot;Designation   : {status}&quot;)</p>
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Explain the role of the Python Virtual Machine (PVM) and bytecode compilation.</li>
+          <li>What is the Global Interpreter Lock (GIL) and how does it affect multi-threaded CPU tasks?</li>
+          <li>Why does Python enforce strict 4-space indentation rules?</li>
+        </ol>
 
-<p>print(&quot;==================================&quot;)</code></pre></p>
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program named <code>bytecode_demo.py</code> that defines a simple math function and uses <code>dis.dis()</code> to print its underlying PVM bytecode instructions.</p>
 
-<h2>👀 Output
-</h2>
-
-<pre><code class="language-text">==================================
-<p>       WELCOME TO TechCorp Global</p>
-<p>==================================</p>
-<p>Employee Name : Priya Sharma</p>
-<p>Experience    : 3 Years</p>
-<p>Designation   : Senior Associate</p>
-<p>==================================</code></pre></p>
-
-<h2>⚠️ Common Mistakes
-</h2>
-
-<ul>
-<p>  <li><strong><code>IndentationError</code>:</strong> Mixing tabs and spaces, or using inconsistent spacing across code blocks (always stick to 4 spaces per indentation level!).</li></p>
-<p>  <li>Capitalization typos: Writing <code>Print("Hello")</code> instead of lowercase <code>print("Hello")</code>.</li></p>
-<p></ul></p>
-
-<h2>🛡️ Safety / Important Notes
-</h2>
-
-<p>Type <code>import this</code> in the Python REPL to read <strong>The Zen of Python</strong>—a collection of 19 guiding principles for writing clean Pythonic software.</p>
-
-<h2>🌍 Real-World Usage
-</h2>
-
-<p>Web development (Django, Flask, FastAPI), Artificial Intelligence & Machine Learning (PyTorch, TensorFlow), Data Analysis (Pandas, NumPy), DevOps automation scripts, and Web Scraping (BeautifulSoup).</p>
-
-<h2>🧪 Try It Yourself
-</h2>
-
-<p>1. Create a Python script declaring <code>student_name</code> and <code>marks = 85</code>.</p>
-<p>2. Print a message using an f-string: <code>f"{student_name} scored {marks}%"</code>.</p>
-
-<h2>🎯 Mini Challenge
-</h2>
-
-<p>Write a Python script that calculates the area of a rectangle with <code>length = 12</code> and <code>width = 5</code>, and prints the result cleanly formatted.</p>
-
-<h2>🔗 Related Topics
-</h2>
-
-<ul>
-<p>  <li><a href="01-setup-python.html">Set Up Python</a></li></p>
-<p>  <li><a href="03-variables-and-data-types.html">Variables and Data Types</a></li></p>
-<p></ul></p>
-
-<h2>🧭 Navigation
-</h2>
-
-<p><a href="./">← Python Home</a> | <a href="01-setup-python.html">← Previous: Set Up Python</a> | <a href="03-variables-and-data-types.html">Next: Variables and Data Types →</a></p>
-
-
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-setup-python.html">&larr; Previous: 01. Setup Python</a> | <a href="index.html">Python Home</a> | <a href="03-variables-and-data-types/index.html">Next: 03. Variables &amp; Data Types &rarr;</a></p>
       </div>
     </main>
   </div>
-
-  <!-- Mobile Sidebar & Search Scripts -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var toggleBtn = document.getElementById('sidebar-toggle');
-      var sidebar = document.getElementById('sidebar');
-      var overlay = document.getElementById('sidebar-overlay');
-
-      function openSidebar() {
-        sidebar.classList.add('active');
-        overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeSidebar() {
-        sidebar.classList.remove('active');
-        overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      function toggleSidebar() {
-        if (sidebar.classList.contains('active')) {
-          closeSidebar();
-        } else {
-          openSidebar();
-        }
-      }
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', toggleSidebar);
-      }
-      if (overlay) {
-        overlay.addEventListener('click', closeSidebar);
-      }
-
-      var navLinks = sidebar ? sidebar.querySelectorAll('a') : [];
-      navLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (window.innerWidth <= 868) {
-            closeSidebar();
-          }
-        });
-      });
-
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('active')) {
-          closeSidebar();
-        }
-      });
-    });
-  </script>
   <script src="../assets/js/repository-scanner.js"></script>
   <script src="../assets/js/course-registry.js"></script>
   <script src="../assets/js/navigation-snapshot.js"></script>

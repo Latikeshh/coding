@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Set Up Python - Python 3</title>
+  <title>01. Set Up Python Development Environment - Python 3 Curriculum</title>
   <link rel="stylesheet" href="../assets/css/custom.css">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,182 +22,148 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-<h1>Set Up Python Development Environment
-</h1>
+        <h1>01. Set Up Python 3 Development Environment</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Installation, REPL Shell, Interpreter Execution &amp; Virtual Environments</p></blockquote>
 
-<blockquote><p>🟢 Beginner
-</p></blockquote>
+        <h2>📖 Definition</h2>
+        <p>The <strong>Python Development Environment</strong> consists of the CPython reference interpreter, standard tools (REPL shell, <code>pip</code> package manager, <code>venv</code> virtual environment module), and an editor or IDE (VS Code, PyCharm) configured to run Python 3 scripts.</p>
 
-<h2>📖 Definition
-</h2>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Cross-Platform Interpreter:</strong> Run Python code seamlessly on Windows, Linux, and macOS without recompiling source code.</li>
+          <li><strong>Interactive REPL:</strong> Instantly prototype logic, evaluate expressions, and test code snippets in real time.</li>
+          <li><strong>Isolated Environments:</strong> Isolate project dependencies using <code>venv</code> to prevent package version conflicts across applications.</li>
+        </ul>
 
-<p>Setting up the <strong>Python Environment</strong> involves installing the Python 3 interpreter (CPython), configuring system environment variables (<code>PATH</code>), running interactive code snippets using the <strong>REPL (Read-Eval-Print Loop)</strong> shell, and executing <code>.py</code> script files from your terminal or code editor.</p>
+        <h2>⚙️ How It Works</h2>
+        <p>When you invoke <code>python script.py</code>, the Python interpreter reads your source code, compiles it into bytecode (<code>.pyc</code> files stored in <code>__pycache__</code>), and executes the bytecode on the Python Virtual Machine (PVM).</p>
 
-<h2>🇮🇳 Hindi
-</h2>
+        <h2>📝 Syntax &amp; Common Terminal Commands</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Command</th>
+              <th>Platform</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>python --version</code> or <code>python3 --version</code></td><td>All</td><td>Checks installed Python 3 release version</td></tr>
+            <tr><td><code>python</code> or <code>python3</code></td><td>All</td><td>Launches interactive REPL shell</td></tr>
+            <tr><td><code>python script.py</code></td><td>All</td><td>Executes a Python script file</td></tr>
+            <tr><td><code>python -m venv venv</code></td><td>All</td><td>Creates a isolated virtual environment named <code>venv</code></td></tr>
+            <tr><td><code>source venv/bin/activate</code></td><td>Linux / macOS</td><td>Activates virtual environment shell session</td></tr>
+            <tr><td><code>venv\Scripts\activate</code></td><td>Windows (CMD)</td><td>Activates virtual environment on Windows</td></tr>
+          </tbody>
+        </table>
 
-<p>Python code chalane ke liye aapko Python 3 install karna hota hai. Python mein do modes hote hain: <strong>REPL (Interactive Shell)</strong> jisme aap line-by-line code test kar sakte hain, aur <strong>Script Mode</strong> jisme aap <code>.py</code> file banakar poora program ek saath execute karte hain.</p>
+        <h2>🌱 Beginner Example: Checking Environment &amp; Running First Script</h2>
+        <pre><code class="language-python"># hello.py - First Python 3 Program
+import sys
 
-<h2>🚩 Marathi
-</h2>
+print("Hello, Python 3 Developer World!")
+print(f"Python Interpreter Path: {sys.executable}")
+print(f"Python Release Version : {sys.version}")</code></pre>
 
-<p>Python 3 install kelyanantar tumhi <strong>REPL Shell</strong> madhye turant code test karu shakta kiva <code>.py</code> file tayar karun terminal madhun script run karu shakta.</p>
+        <h2>🌼 Intermediate Example: Virtual Environment Workflow</h2>
+        <pre><code class="language-bash"># Step 1: Navigate to project workspace
+cd ~/projects/python-app
 
-<h2>🤔 Why Do We Use It?
-</h2>
+# Step 2: Create a virtual environment
+python3 -m venv .venv
 
-<p>Python is one of the most versatile, human-readable programming languages in the world. Having a properly configured Python environment allows you to write scripts for web automation, backend APIs, data science, machine learning, and administrative tools.</p>
+# Step 3: Activate environment
+source .venv/bin/activate  # On Linux/macOS
+# .venv\Scripts\activate   # On Windows
 
-<h2>🧠 Simple Explanation
-</h2>
+# Step 4: Verify pip & upgrade installer
+pip install --upgrade pip
 
-<p>Think of the <strong>Python Interpreter</strong> as an instant multi-lingual translator. The <strong>REPL Shell</strong> is like talking to the translator face-to-face (you say one sentence, it translates instantly). <strong>Script Mode (<code>.py</code> file)</strong> is like handing the translator a pre-written letter to read and execute all at once.</p>
+# Step 5: Deactivate when finished
+deactivate</code></pre>
 
-<h2>📝 Terminal Verification Commands
-</h2>
+        <h2>🌲 Advanced Production Example: Environmental Verification Script</h2>
+        <pre><code class="language-python"># verify_env.py - Environment Health Check Script
+import sys
+import os
 
-<p>Open your terminal or command prompt and test these version commands:</p>
+def check_python_environment():
+    required_major = 3
+    required_minor = 10
 
-<pre><code class="language-bash"># Windows Python Launcher
-<p>py --version</p>
+    current_major = sys.version_info.major
+    current_minor = sys.version_info.minor
 
-<h1>Standard Cross-Platform Commands
-</h1>
-<p>python --version</p>
-<p>python3 --version</code></pre></p>
+    print("=== PYTHON ENVIRONMENT DIAGNOSTICS ===")
+    print(f"Operating System   : {os.name} ({sys.platform})")
+    print(f"Python Version     : {current_major}.{current_minor}.{sys.version_info.micro}")
+    print(f"Virtual Env Active : {sys.prefix != sys.base_prefix}")
 
-<h3>Launching REPL Shell:
-</h3>
-<p>Type <code>python3</code> (or <code>py</code> on Windows) in your terminal to enter the <code>>>></code> prompt. Type <code>2 + 3</code> and press <code>Enter</code> to get an instant result. Type <code>exit()</code> to leave the REPL.</p>
+    if (current_major, current_minor) < (required_major, required_minor):
+        print(f"❌ ERROR: Python {required_major}.{required_minor}+ is required!")
+        sys.exit(1)
+    else:
+        print("✅ SUCCESS: Python environment meets system requirements.")
 
-<h2>💡 Complete Example: Writing & Executing Your First Script
-</h2>
+if __name__ == "__main__":
+    check_python_environment()</code></pre>
 
-<p>Create a file named <code>first_script.py</code>:</p>
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>import sys, os</code>: Imports standard modules for system and operating system inspections.</li>
+          <li><code>sys.version_info</code>: Returns a tuple containing detailed interpreter version numbers.</li>
+          <li><code>sys.prefix != sys.base_prefix</code>: Evaluates to <code>True</code> when executed inside an active virtual environment.</li>
+          <li><code>if __name__ == "__main__":</code>: Ensures code executes only when run directly as a script.</li>
+        </ul>
 
-<pre><code class="language-python"># first_script.py - First Python Application
-<p>import sys</p>
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">=== PYTHON ENVIRONMENT DIAGNOSTICS ===
+Operating System   : posix (darwin)
+Python Version     : 3.11.4
+Virtual Env Active : True
+✅ SUCCESS: Python environment meets system requirements.</code></pre>
 
-<p>print(&quot;Hello, Welcome to Python 3 Programming!&quot;)</p>
-<p>print(f&quot;Running on Python Version: {sys.version.split()[0]}&quot;)</code></pre></p>
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Python 2 vs Python 3 Alias Confusion:</strong> Running <code>python</code> on older Linux systems pointing to legacy Python 2. Always verify with <code>python3 --version</code>.</li>
+          <li><strong>Forgetting to Activate Virtual Environment:</strong> Installing global packages with <code>pip install</code> instead of inside a virtual environment.</li>
+          <li><strong>PATH Environment Variable Missing:</strong> On Windows, failing to check "Add Python to PATH" during installation.</li>
+        </ul>
 
-<h3>Executing the Script from Terminal:
-</h3>
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Python is case-sensitive (<code>print</code> is valid; <code>Print</code> causes <code>NameError</code>).</li>
+          <li>Indentation is syntactically enforced: Python uses 4 spaces per indentation level.</li>
+        </ul>
 
-<pre><code class="language-bash">python3 first_script.py  # macOS/Linux
-<p>py first_script.py       # Windows</code></pre></p>
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Setting up Python requires installing the CPython 3 runtime, verifying terminal access with <code>python3 --version</code>, and setting up isolated virtual environments via <code>venv</code> for dependency isolation.</p>
 
-<h2>👀 Output
-</h2>
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python 3 setup karne ke liye official Python installer se Python install karein. Terminal mein <code>python3 --version</code> se verify karein aur har project ke liye <code>python -m venv venv</code> se isolated environment banayein.</p>
 
-<pre><code class="language-text">Hello, Welcome to Python 3 Programming!
-<p>Running on Python Version: 3.12.2</code></pre></p>
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Python 3 environment setup kartaana Python 3 install kara. Terminal madhye version check kara ani project sathi <code>python -m venv venv</code> vaparun virtual environment tayar kara.</p>
 
-<h2>⚠️ Common Mistakes
-</h2>
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between running code in REPL versus running a <code>.py</code> file?</li>
+          <li>Why is creating a virtual environment (<code>venv</code>) recommended before installing third-party packages?</li>
+          <li>How do you check if your script is running inside a virtual environment?</li>
+        </ol>
 
-<ul>
-<p>  <li>Forgetting to check "Add Python to PATH" during the Windows installer wizard, causing <code>python is not recognized</code> terminal errors.</li></p>
-<p>  <li>Confusing Python 2 commands with Python 3 (<code>python --version</code> showing Python 2.7 instead of Python 3.x).</li></p>
-<p>  <li>Typing Python commands directly in the OS terminal instead of launching the Python REPL shell first.</li></p>
-<p></ul></p>
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Create a script named <code>sys_info.py</code> that prints your operating system platform, Python interpreter executable path, and current working directory using <code>sys</code> and <code>os</code> modules.</p>
 
-<h2>🛡️ Safety / Important Notes
-</h2>
-
-<p>Always use Python 3 for new projects. Python 2 reached official End-of-Life (EOL) in 2020 and is no longer supported.</p>
-
-<h2>🌍 Real-World Usage
-</h2>
-
-<p>Backend web services (Django, FastAPI), data processing scripts, automated testing pipelines, network tools, and AI/ML model execution.</p>
-
-<h2>🧪 Try It Yourself
-</h2>
-
-<p>1. Open your terminal and start the Python REPL shell (<code>python3</code> or <code>py</code>).</p>
-<p>2. Type <code>print(50 * 4)</code> and press <code>Enter</code>.</p>
-<p>3. Create a <code>hello.py</code> file containing <code>print("Learning Python is fun!")</code> and run it from your terminal.</p>
-
-<h2>🎯 Mini Challenge
-</h2>
-
-<p>Write a Python script that prints three lines: a greeting message, your primary programming goal, and the result of calculating <code>365 * 24</code> (hours in a year).</p>
-
-<h2>🔗 Related Topics
-</h2>
-
-<ul>
-<p>  <li><a href="02-introduction-to-python.html">Introduction to Python</a></li></p>
-<p>  <li><a href="03-variables-and-data-types.html">Variables and Data Types</a></li></p>
-<p></ul></p>
-
-<h2>🧭 Navigation
-</h2>
-
-<p><a href="./">← Python Home</a> | <a href="02-introduction-to-python.html">Next: Introduction to Python →</a></p>
-
-
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Python Home</a> | <a href="02-introduction-to-python.html">Next: 02. Introduction to Python &rarr;</a></p>
       </div>
     </main>
   </div>
-
-  <!-- Mobile Sidebar & Search Scripts -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var toggleBtn = document.getElementById('sidebar-toggle');
-      var sidebar = document.getElementById('sidebar');
-      var overlay = document.getElementById('sidebar-overlay');
-
-      function openSidebar() {
-        sidebar.classList.add('active');
-        overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeSidebar() {
-        sidebar.classList.remove('active');
-        overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      function toggleSidebar() {
-        if (sidebar.classList.contains('active')) {
-          closeSidebar();
-        } else {
-          openSidebar();
-        }
-      }
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', toggleSidebar);
-      }
-      if (overlay) {
-        overlay.addEventListener('click', closeSidebar);
-      }
-
-      var navLinks = sidebar ? sidebar.querySelectorAll('a') : [];
-      navLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (window.innerWidth <= 868) {
-            closeSidebar();
-          }
-        });
-      });
-
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('active')) {
-          closeSidebar();
-        }
-      });
-    });
-  </script>
   <script src="../assets/js/repository-scanner.js"></script>
   <script src="../assets/js/course-registry.js"></script>
   <script src="../assets/js/navigation-snapshot.js"></script>

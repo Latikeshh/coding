@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>03 Logical Operators - Python</title>
+  <title>03. Logical Operators &amp; Short-Circuiting - Python 3</title>
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
@@ -11,7 +11,6 @@
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo">&#128187;</span>
@@ -23,25 +22,141 @@
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
 
-    <!-- Sidebar Navigation Drawer -->
     <aside class="sidebar" id="sidebar" data-course="Python"></aside>
 
-    <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Logical Operators in Python</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>03. Logical Operators &amp; Short-Circuit Evaluation in Python</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | `and`, `or`, `not` Operators &amp; Truthiness Value Returning</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Python uses English keywords for logical operators: <code>and</code>, <code>or</code>, and <code>not</code>.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-python">age = 20
-if age >= 18 and not age > 65:
-    print("Working age")</code></pre>
+        <p><strong>Logical operators</strong> in Python combine or invert boolean truth values. Python provides 3 English-word logical operators: <code>and</code> (conjunction), <code>or</code> (disjunction), and <code>not</code> (boolean negation). Unlike C/C++ which return integer 1 or 0, Python's <code>and</code> and <code>or</code> operators perform <strong>short-circuit evaluation</strong> and return the actual operand object that determined the truth value.</p>
 
-        <hr>
-        <h2>🧭 Navigation</h2>
-        <p><a href="02-comparison-operators.html">&larr; 02. Comparison Operators</a> | <a href="index.html">Operators Hub</a> | <a href="04-bitwise-operators.html">04. Bitwise Operators &rarr;</a></p>
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Compound Conditions:</strong> Validate multiple requirements simultaneously in <code>if</code> statements.</li>
+          <li><strong>Short-Circuit Guarding:</strong> Prevent runtime exceptions (e.g., dividing by zero or accessing None attributes) by placing safety checks on the left of <code>and</code>.</li>
+          <li><strong>Default Value Assignment:</strong> Use <code>or</code> expressions to assign fallback default values for falsy variables (e.g. <code>name = user_input or "Guest"</code>).</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Short-Circuiting &amp; Returned Values</h2>
+        <p><strong>`x and y`:</strong> Evaluates <code>x</code>. If <code>x</code> is falsy, returns <code>x</code> immediately without evaluating <code>y</code>. If <code>x</code> is truthy, evaluates and returns <code>y</code>.</p>
+        <p><strong>`x or y`:</strong> Evaluates <code>x</code>. If <code>x</code> is truthy, returns <code>x</code> immediately without evaluating <code>y</code>. If <code>x</code> is falsy, evaluates and returns <code>y</code>.</p>
+
+        <h2>📝 Truth Table Reference</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Operand X</th>
+              <th>Operand Y</th>
+              <th>X and Y (Returns)</th>
+              <th>X or Y (Returns)</th>
+              <th>not X (Returns)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>True</code></td><td><code>True</code></td><td><code>True</code> (Y)</td><td><code>True</code> (X)</td><td><code>False</code></td></tr>
+            <tr><td><code>True</code></td><td><code>False</code></td><td><code>False</code> (Y)</td><td><code>True</code> (X)</td><td><code>False</code></td></tr>
+            <tr><td><code>False</code></td><td><code>True</code></td><td><code>False</code> (X)</td><td><code>True</code> (Y)</td><td><code>True</code></td></tr>
+            <tr><td><code>False</code></td><td><code>False</code></td><td><code>False</code> (X)</td><td><code>False</code> (Y)</td><td><code>True</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: User Authentication Check</h2>
+        <pre><code class="language-python"># Logical Conditions for Access Control
+is_logged_in = True
+has_permission = False
+is_admin = True
+
+# Using AND, OR, NOT
+can_edit = is_logged_in and has_permission
+can_access_dashboard = is_logged_in and (has_permission or is_admin)
+is_blocked = not is_logged_in
+
+print("Can Edit Article     :", can_edit)             # False
+print("Can Access Dashboard :", can_access_dashboard) # True
+print("Is Blocked User      :", is_blocked)           # False</code></pre>
+
+        <h2>🌼 Intermediate Example: Short-Circuit Evaluation Guarding</h2>
+        <pre><code class="language-python"># Short-Circuit Guard preventing ZeroDivisionError
+denom = 0
+num = 100
+
+# Safe division guard using 'and'
+is_valid_division = (denom != 0) and (num / denom > 2)
+print("Safe Guard Result:", is_valid_division)  # False (Right side never executed!)
+
+# Idiomatic Fallback Values using 'or'
+user_input_name = ""
+display_name = user_input_name or "Anonymous Guest"
+print("Display Name:", display_name)  # "Anonymous Guest"</code></pre>
+
+        <h2>🌲 Advanced Production Example: Complex Condition Evaluation</h2>
+        <pre><code class="language-python"># Evaluating Feature Flags & Config Requirements
+def check_feature_access(user):
+    # Short-circuiting user validation check
+    has_access = (
+        user is not None
+        and isinstance(user, dict)
+        and user.get("is_active", False)
+        and (user.get("role") == "admin" or user.get("credits", 0) > 10)
+    )
+    return has_access
+
+user_a = {"is_active": True, "role": "editor", "credits": 50}
+user_b = None
+
+print("User A Access:", check_feature_access(user_a)) # True
+print("User B Access:", check_feature_access(user_b)) # False (Safely handles None!)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>(denom != 0) and (num / denom > 2)</code>: Because <code>denom != 0</code> is <code>False</code>, the <code>and</code> operator short-circuits and skips <code>(num / denom > 2)</code>.</li>
+          <li><code>user_input_name or "Anonymous Guest"</code>: Because empty string <code>""</code> is falsy, <code>or</code> returns the right operand string.</li>
+          <li><code>user is not None and ...</code>: Safely guards dictionary key lookups when <code>user</code> is <code>None</code>.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Can Edit Article     : False
+Can Access Dashboard : True
+Is Blocked User      : False
+Safe Guard Result: False
+Display Name: Anonymous Guest
+User A Access: True
+User B Access: False</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Using Bitwise `&` / `|` for Logical Boolean Conditions:</strong> Writing <code>if a & b:</code> evaluates bitwise AND instead of short-circuiting logical <code>and</code>.</li>
+          <li><strong>Misunderstanding Returned Values of `or`:</strong> Expecting <code>"hello" or "world"</code> to return boolean <code>True</code> instead of string <code>"hello"</code>.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Precedence order: <code>not</code> has highest precedence, followed by <code>and</code>, and finally <code>or</code>. Always use parentheses for clarity.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Python logical operators (<code>and</code>, <code>or</code>, <code>not</code>) use short-circuit evaluation and return the operand object determining truthiness.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Python mein logical operators <code>and</code>, <code>or</code>, <code>not</code> hote hain. Short-circuiting ki wajah se left side falsy hone par <code>and</code> right side execute nahi karta.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Logical operators (<code>and</code>, <code>or</code>, <code>not</code>) short-circuiting dware kaam kartat. Falsy/Truthy validation sathi hyancha vapar hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the exact return value of the expression <code>[] or "Default"</code> in Python?</li>
+          <li>How does short-circuit evaluation prevent a <code>ZeroDivisionError</code> in <code>x != 0 and (10 / x) > 1</code>?</li>
+          <li>What is the difference between <code>and</code> (logical conjunction) and <code>&</code> (bitwise AND)?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>loan_eligibility.py</code> that evaluates whether an applicant qualifies for a bank loan based on age (>= 21), monthly income (>= ₹30,000), credit score (>= 750), or existing premium account status using logical operators.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-comparison-operators.html">&larr; Previous: 02. Comparison Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="04-bitwise-operators.html">Next: 04. Bitwise Operators &rarr;</a></p>
       </div>
     </main>
   </div>

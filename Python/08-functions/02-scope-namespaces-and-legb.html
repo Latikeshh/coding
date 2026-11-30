@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Variable Scope &amp; LEGB Rule - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Namespaces, Variable Scope &amp; the LEGB Resolution Rule</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Local, Enclosing, Global &amp; Built-in Scopes (`global`, `nonlocal` keywords)</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Namespace</strong> is a dictionary mapping variable names to memory objects. <strong>Scope</strong> defines the textual region of a Python program where a namespace is directly accessible. Name lookup follows the <strong>LEGB Rule</strong> (searching scopes sequentially: <strong>L</strong>ocal $\rightarrow$ <strong>E</strong>nclosing $\rightarrow$ <strong>G</strong>lobal $\rightarrow$ <strong>B</strong>uilt-in).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Encapsulation &amp; Name Isolation:</strong> Prevent variable name collisions across functions, modules, and third-party packages.</li>
+          <li><strong>Explicit Scope Modification:</strong> Use <code>global</code> to modify top-level module variables and <code>nonlocal</code> to modify enclosing function variables inside closures.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: The LEGB Resolution Hierarchy</h2>
+        <ol>
+          <li><strong>Local (L):</strong> Names declared inside the current function body (e.g. parameters, local variables).</li>
+          <li><strong>Enclosing (E):</strong> Names declared in outer enclosing function scopes (relevant in nested functions and closures).</li>
+          <li><strong>Global (G):</strong> Names declared at the top-level of the current module script file.</li>
+          <li><strong>Built-in (B):</strong> Pre-loaded Python module names (e.g., <code>len</code>, <code>range</code>, <code>print</code>, <code>ValueError</code>).</li>
+        </ol>
+
+        <h2>📝 Scope Keywords Reference</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Keyword</th>
+              <th>Target Scope</th>
+              <th>Effect when Re-binding Variables</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>(default)</td><td>Local Scope</td><td>Creates or updates local variable inside current function</td></tr>
+            <tr><td><code>global x</code></td><td>Global Scope</td><td>Directs assignment to top-level module variable <code>x</code></td></tr>
+            <tr><td><code>nonlocal x</code></td><td>Enclosing Scope</td><td>Directs assignment to nearest outer enclosing function variable <code>x</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Local vs Global Scope</h2>
+        <pre><code class="language-python"># Global Variable
+app_name = "E-Commerce System"
+
+def display_status():
+    # Local Variable (shadows global if same name used)
+    status = "Active"
+    print(f"App Name: {app_name} | Status: {status}")
+
+display_status()
+# print(status) # NameError: name 'status' is not defined (Local to function!)</code></pre>
+
+        <h2>🌼 Intermediate Example: Re-binding with `global` Keyword</h2>
+        <pre><code class="language-python"># Global Counter Modification
+counter = 0
+
+def increment_counter():
+    global counter  # Explicitly declare intent to modify module-level counter
+    counter += 1
+
+increment_counter()
+increment_counter()
+print("Global Counter Value:", counter)  # 2</code></pre>
+
+        <h2>🌲 Advanced Production Example: Enclosing Scope &amp; `nonlocal` Keyword</h2>
+        <pre><code class="language-python"># Nested Function Scope Modification with 'nonlocal'
+def make_accumulator(initial_value=0):
+    total = initial_value  # Enclosing Scope variable
+
+    def add(amount):
+        nonlocal total    # Re-binds to enclosing variable 'total'
+        total += amount
+        return total
+
+    return add
+
+acc = make_accumulator(100)
+print("Added 50 :", acc(50))   # 150
+print("Added 20 :", acc(20))   # 170 (State retained across calls!)</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>global counter</code>: Informs Python interpreter that <code>counter</code> inside the function refers to module-level global variable.</li>
+          <li><code>nonlocal total</code>: Directs assignment in nested function <code>add</code> to modify variable <code>total</code> in outer function <code>make_accumulator</code>.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">App Name: E-Commerce System | Status: Active
+Global Counter Value: 2
+Added 50 : 150
+Added 20 : 170</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>`UnboundLocalError`:</strong> Assigning to a global variable without declaring <code>global x</code> causes <code>UnboundLocalError: local variable 'x' referenced before assignment</code>.</li>
+          <li><strong>Overusing `global`:</strong> Modifying global state across functions makes debugging difficult. Pass parameters and return values explicitly instead.</li>
+          <li><strong>Overwriting Built-in Names:</strong> Naming a variable <code>list = [1, 2]</code> or <code>str = "text"</code> shadows the built-in type constructors in scope <strong>B</strong>!</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>In Python, blocks like <code>if</code>, <code>for</code>, and <code>while</code> do <strong>NOT</strong> create new local variable scopes (unlike C/C++/Java). Variables declared inside loops remain accessible outside the loop.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Name resolution searches Local, Enclosing, Global, and Built-in (LEGB) scopes sequentially. Use <code>global</code> and <code>nonlocal</code> to re-bind outer variables.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Variable search LEGB order follow karta hai: Local $\rightarrow$ Enclosing $\rightarrow$ Global $\rightarrow$ Built-in. Global variable modify karne ke liye <code>global</code> aur nested function mein <code>nonlocal</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Variable lookup LEGB rule dware hoto. Function madhye outer variable badalnyasathi <code>global</code> kiwa <code>nonlocal</code> keyword vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What are the four search tiers of the LEGB variable scope resolution rule?</li>
+          <li>Why does <code>x = x + 1</code> inside a function raise an <code>UnboundLocalError</code> if <code>x</code> is a global variable?</li>
+          <li>What is the difference between <code>global</code> and <code>nonlocal</code> keywords in Python?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>bank_vault.py</code> that defines an outer function <code>create_vault(pin)</code> with an inner function <code>attempt_login(entered_pin)</code> using <code>nonlocal</code> to track and enforce a maximum of 3 failed PIN attempts.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-defining-functions-and-arguments.html">&larr; Previous: 01. Defining Functions</a> | <a href="index.html">Module 08 Index</a> | <a href="03-closures-and-first-class-functions.html">Next: 03. Closures &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

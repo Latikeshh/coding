@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>37. Subprocess Management - Python 3 Curriculum</title>
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>37. System Subprocess Management (`subprocess` Module)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Executing OS Commands, Capturing Standard Output &amp; Pipe Communication</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The standard <strong><code>subprocess</code> module</strong> allows Python scripts to spawn new operating system processes, execute external terminal binaries and shell commands, connect to input/output/error pipes (<code>stdout</code>, <code>stderr</code>), and retrieve exit codes.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>System Automation:</strong> Execute external CLI utilities (e.g. <code>git</code>, <code>ffmpeg</code>, <code>docker</code>, <code>ping</code>) from Python.</li>
+          <li><strong>Output Capture:</strong> Capture external program terminal output as strings for validation or processing.</li>
+          <li><strong>Legacy Replacement:</strong> Safely replaces deprecated functions like <code>os.system()</code> and <code>os.popen()</code> with protection against shell injection vulnerabilities.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: `subprocess.run()` vs `Popen`</h2>
+        <p><strong><code>subprocess.run(...)</code>:</strong> High-level blocking execution function (introduced in Python 3.5). Waits for process completion and returns a <code>CompletedProcess</code> object containing <code>stdout</code>, <code>stderr</code>, and <code>returncode</code>.</p>
+        <p><strong><code>subprocess.Popen(...)</code>:</strong> Low-level non-blocking process manager for long-running processes requiring asynchronous pipe streaming.</p>
+
+        <h2>📝 Subprocess Parameters Reference</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Description</th>
+              <th>Recommended Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>args</code></td><td>Command and arguments sequence</td><td>List of strings: <code>["git", "status"]</code></td></tr>
+            <tr><td><code>capture_output=True</code></td><td>Captures <code>stdout</code> and <code>stderr</code></td><td><code>True</code></td></tr>
+            <tr><td><code>text=True</code></td><td>Decodes bytes output to UTF-8 text strings</td><td><code>True</code></td></tr>
+            <tr><td><code>check=True</code></td><td>Raises <code>CalledProcessError</code> if returncode != 0</td><td><code>True</code> (for strict validation)</td></tr>
+            <tr><td><code>timeout=N</code></td><td>Aborts process if execution exceeds N seconds</td><td>Numeric seconds integer</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Executing Simple OS Commands</h2>
+        <pre><code class="language-python">import subprocess
+import os
+
+# Running platform-independent echo command
+cmd = ["cmd", "/c", "echo", "Hello from Windows OS"] if os.name == "nt" else ["echo", "Hello from Unix OS"]
+
+result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+
+print("Return Code:", result.returncode)
+print("Output Text:", result.stdout.strip())</code></pre>
+
+        <h2>🌼 Intermediate Example: Capturing Output &amp; Handling Errors</h2>
+        <pre><code class="language-python">import subprocess
+
+# Executing CLI command with timeout and exception handling
+try:
+    # Running ping command (1 packet)
+    cmd = ["ping", "-c", "1", "127.0.0.1"]
+    res = subprocess.run(cmd, capture_output=True, text=True, timeout=5)
+
+    if res.returncode == 0:
+        print("✅ Ping Successful!")
+        print("Ping Output Snippet:", res.stdout.splitlines()[0])
+    else:
+        print("❌ Ping Failed. Error:", res.stderr)
+except subprocess.TimeoutExpired:
+    print("⏰ Process execution timed out!")</code></pre>
+
+        <h2>🌲 Advanced Production Example: Asynchronous Process Streaming with `Popen`</h2>
+        <pre><code class="language-python">import subprocess
+import sys
+
+# Streaming long-running command output in real time
+def Stream_command_output(cmd_list):
+    print(f"=== EXECUTING: {' '.join(cmd_list)} ===")
+    process = subprocess.Popen(cmd_list, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+
+    # Read line-by-line in real time
+    for line in process.stdout:
+        print(f"  [STREAM]: {line.strip()}")
+
+    process.wait()
+    print(f"Process exited with code: {process.returncode}")
+
+if __name__ == "__main__":
+    Stream_command_output(["python", "--version"])</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>subprocess.run(["git", "status"], ...)</code>: Passes command and options as a list of argument strings, avoiding shell injection risks.</li>
+          <li><code>capture_output=True, text=True</code>: Captures output and automatically decodes binary bytes into text strings.</li>
+          <li><code>subprocess.Popen(...)</code>: Spawns process asynchronously without blocking the Python main thread.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Return Code: 0
+Output Text: Hello from Unix OS
+✅ Ping Successful!
+Ping Output Snippet: PING 127.0.0.1 (127.0.0.1): 56 data bytes
+=== EXECUTING: python --version ===
+  [STREAM]: Python 3.11.4
+Process exited with code: 0</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Using `shell=True` on Untrusted Inputs:</strong> Using <code>shell=True</code> passes commands directly to the system shell, exposing the application to dangerous shell command injection attacks! Pass command arguments as a list instead.</li>
+          <li><strong>Forgetting `text=True`:</strong> Omitting <code>text=True</code> (or <code>universal_newlines=True</code>) returns <code>stdout</code> as raw <code>bytes</code> (e.g. <code>b'output\n'</code>) rather than text strings.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li>Always specify a <code>timeout=N</code> value when executing external commands to prevent infinite blocking if an external command hangs.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>subprocess.run(["cmd", "arg"], capture_output=True, text=True)</code> to execute OS commands safely.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>OS terminal commands execute karne ke liye <code>subprocess.run()</code> use karein. Security ke liye <code>shell=True</code> avoid karein aur args list format mein pass karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>System commands execute karnyansathi <code>subprocess</code> module vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is passing command arguments as a list (<code>["ls", "-l"]</code>) safer than passing a single string with <code>shell=True</code>?</li>
+          <li>What is the difference between <code>subprocess.run()</code> and <code>subprocess.Popen()</code>?</li>
+          <li>What does <code>capture_output=True</code> and <code>text=True</code> accomplish in <code>subprocess.run()</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>git_checker.py</code> that uses <code>subprocess.run()</code> to check if <code>git</code> is installed (<code>git --version</code>), captures output, and prints repository branch status.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="36-threading-and-multiprocessing.html">&larr; Previous: 36. Threading</a> | <a href="index.html">Python Home</a> | <a href="38-networking-sockets.html">Next: 38. Networking Sockets &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

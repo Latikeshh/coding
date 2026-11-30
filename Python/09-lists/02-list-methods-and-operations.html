@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Essential List Methods &amp; Operations - Python 3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Python"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Essential List Methods, In-Place Mutation &amp; Built-in Functions</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Adding, Removing, Sorting, Reversing &amp; Statistical Aggregations</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Python lists provide rich built-in methods for dynamic mutation (adding, inserting, removing, and reordering elements in-place) alongside built-in functions (<code>len()</code>, <code>min()</code>, <code>max()</code>, <code>sum()</code>, <code>sorted()</code>) that operate on iterable sequence collections.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Dynamic Data Mutation:</strong> Grow or shrink lists at runtime as data items arrive or are processed.</li>
+          <li><strong>In-Place vs Non-Destructive Operations:</strong> Use <code>lst.sort()</code> to sort in-place without memory allocation, or <code>sorted(lst)</code> to generate a brand-new sorted list while preserving the original.</li>
+          <li><strong>Statistical Aggregations:</strong> Compute totals (<code>sum</code>), counts (<code>len</code>), and extremes (<code>min</code>/<code>max</code>) instantly.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Methods Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Method / Function</th>
+              <th>Operation</th>
+              <th>Mutates Original List?</th>
+              <th>Return Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>.append(item)</code></td><td>Appends single item to list end</td><td>✅ Yes (In-place)</td><td><code>None</code></td></tr>
+            <tr><td><code>.extend(iterable)</code></td><td>Appends all items from iterable to end</td><td>✅ Yes (In-place)</td><td><code>None</code></td></tr>
+            <tr><td><code>.insert(idx, item)</code></td><td>Inserts item at index <code>idx</code></td><td>✅ Yes (In-place)</td><td><code>None</code></td></tr>
+            <tr><td><code>.pop(idx)</code></td><td>Removes &amp; returns item at index (default last)</td><td>✅ Yes (In-place)</td><td>Popped Item Value</td></tr>
+            <tr><td><code>.remove(item)</code></td><td>Removes first occurrence of <code>item</code></td><td>✅ Yes (In-place)</td><td><code>None</code></td></tr>
+            <tr><td><code>.sort(reverse=True)</code></td><td>Sorts list elements in-place</td><td>✅ Yes (In-place)</td><td><code>None</code></td></tr>
+            <tr><td><code>.reverse()</code></td><td>Reverses list elements in-place</td><td>✅ Yes (In-place)</td><td><code>None</code></td></tr>
+            <tr><td><code>sorted(iterable)</code></td><td>Returns new sorted list from iterable</td><td>❌ No (Non-destructive)</td><td>New Sorted List</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Modifying Lists (Append, Pop, Remove)</h2>
+        <pre><code class="language-python"># Demonstrating List Mutations
+tasks = ["Write Code", "Test Application", "Deploy"]
+
+tasks.append("Write Docs")          # Adds item at end
+tasks.insert(0, "Review Requirements") # Inserts item at index 0
+
+print("Tasks after addition:", tasks)
+
+completed = tasks.pop()  # Removes & returns last item ("Write Docs")
+print("Completed Task    :", completed)
+
+tasks.remove("Test Application")  # Removes specific item value
+print("Remaining Tasks   :", tasks)</code></pre>
+
+        <h2>🌼 Intermediate Example: Sorting &amp; Statistical Aggregations</h2>
+        <pre><code class="language-python"># Statistical Analysis & Sorting
+scores = [78, 92, 45, 88, 63, 95, 52]
+
+total_students = len(scores)
+highest_score = max(scores)
+lowest_score = min(scores)
+avg_score = sum(scores) / total_students
+
+print("=== SCORE ANALYTICS ===")
+print(f"Total: {total_students} | Highest: {highest_score} | Lowest: {lowest_score} | Avg: {avg_score:.2f}")
+
+# Non-destructive sorting with sorted()
+descending_scores = sorted(scores, reverse=True)
+print("Original List Unchanged :", scores)
+print("New Sorted List         :", descending_scores)
+
+# In-place sorting with .sort()
+scores.sort()
+print("Original Sorted In-Place:", scores)</code></pre>
+
+        <h2>🌲 Advanced Production Example: Custom Key Sorting with `key=lambda`</h2>
+        <pre><code class="language-python"># Sorting Complex Objects with Custom Key
+employees = [
+    {"name": "Rahul", "salary": 75000, "age": 28},
+    {"name": "Priya", "salary": 92000, "age": 32},
+    {"name": "Amit",  "salary": 64000, "age": 25}
+]
+
+# Sort employees by salary descending using key lambda
+employees.sort(key=lambda emp: emp["salary"], reverse=True)
+
+print("=== EMPLOYEES SORTED BY SALARY ===")
+for emp in employees:
+    print(f"{emp['name']:<10} : ₹{emp['salary']:,}")</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>tasks.append(...)</code> vs <code>tasks.extend(...)</code>: <code>append</code> adds its argument as a single element, while <code>extend</code> unrolls an iterable.</li>
+          <li><code>scores.sort()</code>: Modifies <code>scores</code> directly in-place using Timsort ($O(N \log N)$) and returns <code>None</code>.</li>
+          <li><code>sorted(scores, reverse=True)</code>: Generates a brand new list sorted in descending order without modifying <code>scores</code>.</li>
+        </ul>
+
+        <h2>💻 Expected Terminal Output</h2>
+        <pre><code class="language-text">Tasks after addition: ['Review Requirements', 'Write Code', 'Test Application', 'Deploy', 'Write Docs']
+Completed Task    : Write Docs
+Remaining Tasks   : ['Review Requirements', 'Write Code', 'Deploy']
+=== SCORE ANALYTICS ===
+Total: 7 | Highest: 95 | Lowest: 45 | Avg: 73.29
+Original List Unchanged : [78, 92, 45, 88, 63, 95, 52]
+New Sorted List         : [95, 92, 88, 78, 63, 52, 45]
+Original Sorted In-Place: [45, 52, 63, 78, 88, 92, 95]
+=== EMPLOYEES SORTED BY SALARY ===
+Priya      : ₹92,000
+Rahul      : ₹75,000
+Amit       : ₹64,000</code></pre>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Assigning the Result of `.sort()` or `.append()`:</strong> Writing <code>result = lst.sort()</code> sets <code>result</code> to <code>None</code> because in-place mutating list methods return <code>None</code>!</li>
+          <li><strong>Calling `.remove(item)` for Non-Existent Item:</strong> Attempting to remove an item not present in the list raises a <code>ValueError</code>. Check with <code>if item in lst:</code> first.</li>
+        </ul>
+
+        <h2>📌 Important Rules &amp; Limitations</h2>
+        <ul>
+          <li><code>lst.extend(iterable)</code> takes a single iterable argument. To extend with multiple items, pass a list <code>lst.extend([1, 2, 3])</code>.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>In-place methods like <code>.append()</code>, <code>.pop()</code>, and <code>.sort()</code> mutate the original list directly and return <code>None</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>List ke <code>.append()</code>, <code>.pop()</code>, aur <code>.sort()</code> methods original list ko in-place modify karte hain aur <code>None</code> return karte hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>List methods (<code>append</code>, <code>sort</code>) list var in-place badal kartat aani <code>None</code> return kartat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does <code>result = my_list.sort()</code> set <code>result</code> to <code>None</code> instead of the sorted list?</li>
+          <li>What is the difference between <code>lst.append([1, 2])</code> and <code>lst.extend([1, 2])</code>?</li>
+          <li>How does <code>sorted(lst)</code> differ from <code>lst.sort()</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a script <code>inventory_manager.py</code> that defines a list of product prices, adds new prices with <code>.append()</code>, removes the cheapest price using <code>.remove(min(prices))</code>, and displays the top 3 highest prices using <code>sorted()</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-list-basics-and-indexing.html">&larr; Previous: 01. List Basics</a> | <a href="index.html">Module 09 Index</a> | <a href="03-unpacking-and-copying.html">Next: 03. Unpacking &amp; Copying &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

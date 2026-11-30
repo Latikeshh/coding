@@ -1798,6 +1798,28 @@ window.SIDEBAR_DATA = {
       },
       {
         "title": "03. Variables And Data Types",
+        "href": "03-variables-and-data-types/index.html",
+        "subItems": [
+          {
+            "title": "01. Variables And Dynamic Typing",
+            "href": "03-variables-and-data-types/01-variables-and-dynamic-typing.html"
+          },
+          {
+            "title": "02. Data Types And Casting",
+            "href": "03-variables-and-data-types/02-data-types-and-casting.html"
+          },
+          {
+            "title": "03. Mutability And Immutability",
+            "href": "03-variables-and-data-types/03-mutability-and-immutability.html"
+          },
+          {
+            "title": "04. References And Copying",
+            "href": "03-variables-and-data-types/04-references-and-copying.html"
+          }
+        ]
+      },
+      {
+        "title": "03. Variables And Data Types",
         "href": "03-variables-and-data-types.html"
       },
       {
@@ -1869,12 +1891,20 @@ window.SIDEBAR_DATA = {
         "href": "07-loops/index.html",
         "subItems": [
           {
-            "title": "For Loop",
-            "href": "07-loops/for-loop.html"
+            "title": "01. For Loop And Range",
+            "href": "07-loops/01-for-loop-and-range.html"
           },
           {
-            "title": "While Loop",
-            "href": "07-loops/while-loop.html"
+            "title": "02. While Loop And Else",
+            "href": "07-loops/02-while-loop-and-else.html"
+          },
+          {
+            "title": "03. Nested Loops",
+            "href": "07-loops/03-nested-loops.html"
+          },
+          {
+            "title": "04. Break Continue Pass",
+            "href": "07-loops/04-break-continue-pass.html"
           }
         ]
       },
@@ -1883,14 +1913,40 @@ window.SIDEBAR_DATA = {
         "href": "08-functions/index.html",
         "subItems": [
           {
-            "title": "Defining Functions",
-            "href": "08-functions/defining-functions.html"
+            "title": "01. Defining Functions And Arguments",
+            "href": "08-functions/01-defining-functions-and-arguments.html"
+          },
+          {
+            "title": "02. Scope Namespaces And Legb",
+            "href": "08-functions/02-scope-namespaces-and-legb.html"
+          },
+          {
+            "title": "03. Closures And First Class Functions",
+            "href": "08-functions/03-closures-and-first-class-functions.html"
+          },
+          {
+            "title": "04. Function Annotations And Decorators",
+            "href": "08-functions/04-function-annotations-and-decorators.html"
           }
         ]
       },
       {
         "title": "09. Lists",
-        "href": "09-lists.html"
+        "href": "09-lists/index.html",
+        "subItems": [
+          {
+            "title": "01. List Basics And Indexing",
+            "href": "09-lists/01-list-basics-and-indexing.html"
+          },
+          {
+            "title": "02. List Methods And Operations",
+            "href": "09-lists/02-list-methods-and-operations.html"
+          },
+          {
+            "title": "03. Unpacking And Copying",
+            "href": "09-lists/03-unpacking-and-copying.html"
+          }
+        ]
       },
       {
         "title": "10. Tuples",
@@ -1911,10 +1967,6 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "10. Tuples",
-        "href": "10-tuples.html"
-      },
-      {
         "title": "11. Sets",
         "href": "11-sets/index.html",
         "subItems": [
@@ -1927,10 +1979,6 @@ window.SIDEBAR_DATA = {
             "href": "11-sets/02-set-mathematical-operations.html"
           }
         ]
-      },
-      {
-        "title": "11. Sets",
-        "href": "11-sets.html"
       },
       {
         "title": "12. Dictionaries",
@@ -1951,10 +1999,6 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "12. Dictionaries",
-        "href": "12-dictionaries.html"
-      },
-      {
         "title": "13. Strings",
         "href": "13-strings/index.html",
         "subItems": [
@@ -1973,16 +2017,8 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "13. Strings",
-        "href": "13-strings.html"
-      },
-      {
         "title": "14. List Comprehensions",
         "href": "14-list-comprehensions.html"
-      },
-      {
-        "title": "15. Functions Advanced",
-        "href": "15-functions-advanced.html"
       },
       {
         "title": "16. Modules And Packages",
@@ -2000,11 +2036,35 @@ window.SIDEBAR_DATA = {
       },
       {
         "title": "17. File Handling",
-        "href": "17-file-handling.html"
+        "href": "17-file-handling/index.html",
+        "subItems": [
+          {
+            "title": "01. Text File Io And Context Managers",
+            "href": "17-file-handling/01-text-file-io-and-context-managers.html"
+          },
+          {
+            "title": "02. Binary Files And Serialization",
+            "href": "17-file-handling/02-binary-files-and-serialization.html"
+          },
+          {
+            "title": "03. Pathlib Os And Sys",
+            "href": "17-file-handling/03-pathlib-os-and-sys.html"
+          }
+        ]
       },
       {
         "title": "18. Exception Handling",
-        "href": "18-exception-handling.html"
+        "href": "18-exception-handling/index.html",
+        "subItems": [
+          {
+            "title": "01. Try Except Else Finally",
+            "href": "18-exception-handling/01-try-except-else-finally.html"
+          },
+          {
+            "title": "02. Custom Exceptions And Raising",
+            "href": "18-exception-handling/02-custom-exceptions-and-raising.html"
+          }
+        ]
       },
       {
         "title": "19. Object Oriented Programming",
@@ -2029,10 +2089,6 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "19. Object Oriented Programming",
-        "href": "19-object-oriented-programming.html"
-      },
-      {
         "title": "20. Iterators And Generators",
         "href": "20-iterators-and-generators/index.html",
         "subItems": [
@@ -2049,6 +2105,14 @@ window.SIDEBAR_DATA = {
       {
         "title": "21. Decorators",
         "href": "21-decorators.html"
+      },
+      {
+        "title": "21. Enums",
+        "href": "21-enums.html"
+      },
+      {
+        "title": "22. Context Managers",
+        "href": "22-context-managers.html"
       },
       {
         "title": "22. Lambda Map Filter Reduce",
@@ -2089,10 +2153,6 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "28. Testing And Debugging",
-        "href": "28-testing-and-debugging.html"
-      },
-      {
         "title": "29. Virtual Environments And Pip",
         "href": "29-virtual-environments-and-pip.html"
       },
@@ -2119,12 +2179,40 @@ window.SIDEBAR_DATA = {
         ]
       },
       {
-        "title": "31. Mini Projects",
-        "href": "31-mini-projects.html"
-      },
-      {
         "title": "32. Asynchronous Programming Asyncio",
         "href": "32-asynchronous-programming-asyncio.html"
+      },
+      {
+        "title": "33. Command Line Arguments Argparse",
+        "href": "33-command-line-arguments-argparse.html"
+      },
+      {
+        "title": "34. Collections Itertools Functools",
+        "href": "34-collections-itertools-functools.html"
+      },
+      {
+        "title": "35. Logging Framework",
+        "href": "35-logging-framework.html"
+      },
+      {
+        "title": "36. Threading And Multiprocessing",
+        "href": "36-threading-and-multiprocessing.html"
+      },
+      {
+        "title": "37. Subprocess Management",
+        "href": "37-subprocess-management.html"
+      },
+      {
+        "title": "38. Networking Sockets",
+        "href": "38-networking-sockets.html"
+      },
+      {
+        "title": "39. Sqlite Database Connectivity",
+        "href": "39-sqlite-database-connectivity.html"
+      },
+      {
+        "title": "40. Python Packaging And Distribution",
+        "href": "40-python-packaging-and-distribution.html"
       }
     ]
   },
