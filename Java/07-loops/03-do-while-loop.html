@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Do-While Loop in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Do-While Loop &amp; Exit-Controlled Iteration</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Exit-Controlled Execution &amp; Guaranteed Single Pass</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong>do-while loop</strong> is an exit-controlled loop in Java that guarantees execution of its body at least ONCE before evaluating its boolean continuation condition at the end of the iteration block.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Guaranteed Initial Pass:</strong> Prompt users for input or display interactive menus at least once before checking if repetition is desired.</li>
+          <li><strong>Interactive Console Applications:</strong> Re-prompt users upon invalid input validation until valid criteria are satisfied.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class DoWhileDemo {
+    public static void main(String[] args) {
+        int choice = 0;
+        int count = 1;
+
+        do {
+            System.out.println("Processing interactive menu option... Pass " + count);
+            count++;
+        } while (choice != 0); // Condition evaluated at the end
+
+        System.out.println("Loop exited cleanly after guaranteed pass!");
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Processing interactive menu option... Pass 1
+Loop exited cleanly after guaranteed pass!</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>do-while</code> loop executes its statement body first and then evaluates the condition at the end, ensuring at least one execution.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Java mein <code>do-while</code> loop exit-controlled hota hai. Yeh pehle body execute karta hai aur phir condition check karta hai, isliye kam se kam ek baar zaroor chalta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Kama-t-kam ekda code block execute honyasathi <code>do-while</code> loop vapara. Condition sheeratla tasapli jate.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does a <code>do-while</code> loop differ from a standard <code>while</code> loop when the condition is false initially?</li>
+          <li>Why is a semicolon mandatory after the closing <code>while(condition);</code> line in a <code>do-while</code> statement?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>InteractiveMenu.java</code> that presents a numbered menu (1. Start, 2. Settings, 0. Exit) inside a <code>do-while</code> loop and terminates when 0 is chosen.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-while-loop.html" class="nav-btn">&larr; Previous: 02. While Loop</a>
+          <a href="04-enhanced-for-loop.html" class="nav-btn">Next: 04. Enhanced For Loop &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -29,26 +29,57 @@
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>Switch Statements & Expressions in Java</h1>
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <h1>04. Switch Statements, Switch Expressions (`->`) &amp; Pattern Matching</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Multi-Way Branching, Yield Expressions &amp; Pattern Matching</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Java 14+ <strong>Switch Expressions</strong> use arrow syntax (<code>case X -&gt;</code>) to prevent fallthrough and return values.</p>
-        <h2>⚡ Code Example</h2>
+        <p>A <strong>switch statement</strong> evaluates an integer, string, or enum expression and jumps to matching <code>case</code> labels. Modern Java (Java 14+) introduces <strong>Switch Expressions</strong> with arrow syntax (<code>case X -> result</code>) that return values cleanly without fallthrough bugs and support <code>yield</code> for multi-line block returns.</p>
+
+        <h2>🌱 Code Example: Traditional Switch vs Modern Switch Expression</h2>
         <pre><code class="language-java">public class SwitchDemo {
     public static void main(String[] args) {
         String day = "MON";
-        String res = switch (day) {
-            case "MON", "TUE" -> "Weekday";
-            default -> "Weekend";
+
+        // Modern Switch Expression (Java 14+) with arrow syntax
+        String type = switch (day) {
+            case "MON", "TUE", "WED", "THU", "FRI" -> "Weekday";
+            case "SAT", "SUN" -> "Weekend";
+            default -> {
+                System.out.println("Unknown day, defaulting...");
+                yield "Invalid"; // Yields value from block
+            }
         };
-        System.out.println(res);
+
+        System.out.println(day + " is a " + type);
     }
 }</code></pre>
 
-        <hr>
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">MON is a Weekday</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Switch expressions allow concise multi-way branching without requiring explicit <code>break</code> statements to prevent fallthrough.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Java 14+ switch expressions mein arrow syntax (<code>-></code>) ka use hota hai. Yeh values return karta hai aur <code>break</code> statement ki zaroorat ko khatam karta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Modern Java switch expressions value return kartat ani <code>break</code> shivai fallthrough roktat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How does the arrow syntax (<code>-></code>) in switch expressions eliminate the need for <code>break</code> statements?</li>
+          <li>When must you use the <code>yield</code> keyword inside a switch expression?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>SeasonFinder.java</code> using a switch expression that accepts a month number (1–12) and returns the corresponding season string.</p>
+
         <h2>🧭 Navigation</h2>
-        <p><a href="03-else-if-ladder.html">&larr; 03. Else-If Ladder in Java</a> | <a href="index.html">Module Index</a> | <a href="05-nested-conditionals.html">05. Nested Conditionals in Java &rarr;</a></p>
+        <div class="navigation-footer">
+          <a href="03-else-if-ladder.html" class="nav-btn">&larr; Previous: 03. Else-If Ladder</a>
+          <a href="05-nested-conditionals.html" class="nav-btn">Next: 05. Nested Conditionals &rarr;</a>
+        </div>
       </div>
     </main>
   </div>

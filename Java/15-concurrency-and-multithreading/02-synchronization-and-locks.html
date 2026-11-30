@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Synchronization &amp; Locks in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Thread Synchronization, Race Conditions &amp; `ReentrantLock`</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Mutual Exclusion, Synchronized Blocks, Race Conditions &amp; Atomic Safety</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Thread synchronization</strong> in Java is a mechanism that prevents multiple threads from accessing shared mutable data concurrently, which can lead to data corruption known as a <strong>Race Condition</strong>. Java provides the <code>synchronized</code> keyword and explicit <code>ReentrantLock</code> objects to enforce mutual exclusion (intrinsic monitor locks).</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Data Integrity:</strong> Prevent corrupted state when multiple threads attempt to read and update shared variables (like bank balances) concurrently.</li>
+          <li><strong>Thread Safety:</strong> Guarantee that critical sections execute atomically for one thread at a time.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class SynchronizationDemo {
+    static class BankAccount {
+        private int balance = 1000;
+
+        // Synchronized method enforces intrinsic monitor lock
+        public synchronized void withdraw(int amount, String name) {
+            if (balance >= amount) {
+                System.out.println("💳 " + name + " is withdrawing ₹" + amount);
+                balance -= amount;
+                System.out.println("  Remaining balance: ₹" + balance);
+            } else {
+                System.out.println("❌ Insufficient funds for " + name);
+            }
+        }
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+        BankAccount account = new BankAccount();
+
+        Runnable task = () -> {
+            for (int i = 0; i < 2; i++) {
+                account.withdraw(400, Thread.currentThread().getName());
+            }
+        };
+
+        Thread user1 = new Thread(task, "User-1");
+        Thread user2 = new Thread(task, "User-2");
+
+        user1.start();
+        user2.start();
+
+        user1.join();
+        user2.join();
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">💳 User-1 is withdrawing ₹400
+  Remaining balance: ₹600
+💳 User-1 is withdrawing ₹400
+  Remaining balance: ₹200
+❌ Insufficient funds for User-2
+❌ Insufficient funds for User-2</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>synchronized</code> keyword locks object monitor access, preventing race conditions by allowing only one thread inside critical sections at a time.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Data corrupt hone se bachane ke liye critical methods ko <code>synchronized</code> banaya jata hai taaki ek samay par ek hi thread run ho sake.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Shared data safe thevnyasathi <code>synchronized</code> keyword waprun thread synchronization saadhle jate.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is a race condition in multithreaded programming?</li>
+          <li>What is the difference between intrinsic monitor locks (<code>synchronized</code>) and explicit <code>ReentrantLock</code>?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>SafeCounter.java</code> that increments a counter variable 1,000 times across 2 threads using a <code>synchronized</code> block.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-threads-and-runnable.html" class="nav-btn">&larr; Previous: 01. Threads &amp; Runnable</a>
+          <a href="03-executors-and-futures.html" class="nav-btn">Next: 03. Executors &amp; Futures &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

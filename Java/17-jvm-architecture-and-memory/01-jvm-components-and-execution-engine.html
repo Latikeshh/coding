@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. JVM Architecture &amp; Execution Engine - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Java Virtual Machine Internals, Class Loading Subsystem, JIT Compilation &amp; Execution Engine</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong>Java Virtual Machine (JVM)</strong> is an abstract computing machine that enables Java programs to run on any hardware platform ("Write Once, Run Anywhere"). It loads compiled <code>.class</code> bytecode files, verifies security and bytecode structure, manages runtime memory, and executes machine instructions using the <strong>Interpreter</strong> and <strong>Just-In-Time (JIT) Compiler</strong>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Platform Independence:</strong> Decouple compiled Java bytecode from vendor-specific operating systems and processor architectures.</li>
+          <li><strong>Adaptive Optimization:</strong> The JIT compiler compiles frequently executed "hotspot" bytecode sequences into native machine instructions at runtime for maximum performance.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: JVM Architecture Subsystems</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>JVM Subsystem</th>
+              <th>Component Name</th>
+              <th>Primary Responsibilities</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. ClassLoader Subsystem</strong></td><td>Loading $\rightarrow$ Linking $\rightarrow$ Initialization</td><td>Loads <code>.class</code> files, verifies bytecode security, initializes static variables</td></tr>
+            <tr><td><strong>2. Runtime Data Areas</strong></td><td>Heap, Stack, Method Area, PC Registers</td><td>Allocates RAM for object instances, local stack frames, and metadata</td></tr>
+            <tr><td><strong>3. Execution Engine</strong></td><td>Interpreter + JIT Compiler + Garbage Collector</td><td>Executes bytecode, compiles hotspot methods to native machine code, reclaims unused RAM</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class JvmInternalsDemo {
+    public static void main(String[] args) {
+        // Inspecting ClassLoader hierarchy
+        ClassLoader appClassLoader = JvmInternalsDemo.class.getClassLoader();
+        ClassLoader platformClassLoader = appClassLoader.getParent();
+
+        System.out.println("=== JVM CLASSLOADER HIERARCHY ===");
+        System.out.println("App ClassLoader      : " + appClassLoader);
+        System.out.println("Platform ClassLoader : " + platformClassLoader);
+        System.out.println("Bootstrap ClassLoader: " + platformClassLoader.getParent()); // Returns null (Native C++ ClassLoader)
+
+        // Inspecting runtime JVM memory limits
+        Runtime runtime = Runtime.getRuntime();
+        System.out.println("\n=== RUNTIME MEMORY SNAPSHOT ===");
+        System.out.println("Available CPU Processors: " + runtime.availableProcessors());
+        System.out.println("Max JVM Memory (-Xmx)  : " + (runtime.maxMemory() / (1024 * 1024)) + " MB");
+        System.out.println("Total Allocated Memory : " + (runtime.totalMemory() / (1024 * 1024)) + " MB");
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">=== JVM CLASSLOADER HIERARCHY ===
+App ClassLoader      : jdk.internal.loader.ClassLoaders$AppClassLoader@73d17a09
+Platform ClassLoader : jdk.internal.loader.ClassLoaders$PlatformClassLoader@38174807
+Bootstrap ClassLoader: null
+
+=== RUNTIME MEMORY SNAPSHOT ===
+Available CPU Processors: 12
+Max JVM Memory (-Xmx)  : 4096 MB
+Total Allocated Memory : 256 MB</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The JVM ClassLoader loads bytecode, the Execution Engine interprets or JIT-compiles bytecode into native code, and Runtime Data Areas manage memory allocation.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>JVM Java ka core execution engine hai. ClassLoader <code>.class</code> files load karta hai, aur JIT compiler performance badhane ke liye frequently used bytecode ko native machine code mein convert karta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>JVM Java code la platform independent banavte. ClassLoader bytecode load karte ani JIT compiler code fast execute karto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does <code>String.class.getClassLoader()</code> return <code>null</code> in Java? (Hint: Bootstrap ClassLoader)</li>
+          <li>How does the JIT compiler differ from the standard bytecode interpreter?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>JvmRuntimeInfo.java</code> that prints the JVM vendor, Java specification version, free heap memory, and maximum available heap memory.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 17 Index</a>
+          <a href="02-heap-stack-and-garbage-collection.html" class="nav-btn">Next: 02. Heap, Stack &amp; GC &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

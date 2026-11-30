@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Threads &amp; Runnable Interface in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Threads, Runnable Interface &amp; Thread Lifecycle</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Multithreading, Concurrent Execution, Thread States &amp; Joining</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>thread</strong> in Java is an independent path of execution within a program. Multithreading allows a Java application to execute multiple tasks concurrently, sharing the same process memory space while running on multi-core processors. Threads can be created by subclassing <code>Thread</code> or implementing the <code>Runnable</code> interface.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>CPU Utilization:</strong> Maximize multi-core processor usage by performing background processing, file downloads, or calculations simultaneously.</li>
+          <li><strong>Responsive UIs:</strong> Keep user interfaces responsive while heavy network I/O or database operations run on worker threads.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Thread States</h2>
+        <p>A Java thread transitions through 6 lifecycle states: <code>NEW</code> $\rightarrow$ <code>RUNNABLE</code> $\rightarrow$ <code>BLOCKED</code> $\rightarrow$ <code>WAITING</code> $\rightarrow$ <code>TIMED_WAITING</code> $\rightarrow$ <code>TERMINATED</code>.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class ThreadDemo {
+    // Task implementing Runnable interface
+    static class WorkerTask implements Runnable {
+        private String taskName;
+
+        public WorkerTask(String taskName) {
+            this.taskName = taskName;
+        }
+
+        @Override
+        public void run() {
+            System.out.println("🚀 Starting task: " + taskName + " on thread: " + Thread.currentThread().getName());
+            try {
+                Thread.sleep(500); // Simulate background work
+            } catch (InterruptedException e) {
+                System.out.println("Thread interrupted!");
+            }
+            System.out.println("✅ Completed task: " + taskName);
+        }
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+        Thread t1 = new Thread(new WorkerTask("File Downloader"), "Worker-1");
+        Thread t2 = new Thread(new WorkerTask("Image Filter"), "Worker-2");
+
+        t1.start(); // Spawns OS thread
+        t2.start();
+
+        t1.join(); // Main thread waits for t1
+        t2.join(); // Main thread waits for t2
+
+        System.out.println("🏁 All worker threads finished execution!");
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">🚀 Starting task: File Downloader on thread: Worker-1
+🚀 Starting task: Image Filter on thread: Worker-2
+✅ Completed task: File Downloader
+✅ Completed task: Image Filter
+🏁 All worker threads finished execution!</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Threads execute code concurrently. Implementing <code>Runnable</code> separates the task from the thread execution mechanism and allows class inheritance flexibility.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Java mein multithreading ke liye <code>Runnable</code> interface implement karke <code>new Thread(task).start()</code> call karte hain. <code>join()</code> method parent thread ko sub-thread khatam hone tak rokte rakhta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Multithreading sathi <code>Runnable</code> interface vaprane changli padhat ahe. <code>start()</code> ne navin thread chalu hoto ani <code>join()</code> ne thread complete hoye paryant wait hoto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is implementing <code>Runnable</code> preferred over extending the <code>Thread</code> class in Java?</li>
+          <li>What happens if you call <code>run()</code> directly instead of <code>start()</code> on a <code>Thread</code> object?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>MultiThreadCounter.java</code> that spawns 2 threads counting from 1 to 5 with a 200ms delay between counts.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 15 Index</a>
+          <a href="02-synchronization-and-locks.html" class="nav-btn">Next: 02. Synchronization &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

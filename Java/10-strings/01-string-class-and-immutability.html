@@ -29,20 +29,59 @@
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>String Class & Immutability in Java</h1>
-        <blockquote><p>🟢 Beginner Level | Java Core Syntax</p></blockquote>
+        <h1>01. String Class, Immutability &amp; String Constant Pool</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | String Constant Pool, Reference Equality vs Content Equality, `intern()` Method</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>The Java <strong><code>String</code></strong> class represents immutable character sequences stored in the <strong>String Constant Pool</strong> inside JVM Heap memory.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-java">String s1 = "Java";
-String s2 = "Java";
-System.out.println(s1 == s2); // true (Same Constant Pool reference)
-System.out.println(s1.equalsIgnoreCase("JAVA")); // true</code></pre>
+        <p>In Java, <code>String</code> objects are <strong>immutable</strong>—once created, their value cannot be changed. String literals are stored in a special memory area within the Heap known as the <strong>String Constant Pool (SCP)</strong> to optimize memory usage via object sharing.</p>
 
-        <hr>
+        <h2>⚙️ How It Works: String Pool &amp; Reference Equality</h2>
+        <p>Comparing strings with <code>==</code> compares memory reference addresses. Comparing strings with <code>.equals()</code> compares actual character sequence values.</p>
+
+        <h2>🌱 Code Example: String Pool &amp; `.intern()` Mechanics</h2>
+        <pre><code class="language-java">public class StringPoolDemo {
+    public static void main(String[] args) {
+        String s1 = "Java";               // Stored in String Constant Pool
+        String s2 = "Java";               // Points to same 'Java' literal in SCP
+        String s3 = new String("Java");   // Explicit Heap object outside SCP
+        String s4 = s3.intern();          // Retrieves Canonical reference from SCP
+
+        System.out.println("s1 == s2      : " + (s1 == s2));      // true (Same SCP reference)
+        System.out.println("s1 == s3      : " + (s1 == s3));      // false (SCP vs Heap Object)
+        System.out.println("s1.equals(s3) : " + s1.equals(s3));   // true (Content equality)
+        System.out.println("s1 == s4      : " + (s1 == s4));      // true (s4 refers to SCP)
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">s1 == s2      : true
+s1 == s3      : false
+s1.equals(s3) : true
+s1 == s4      : true</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Strings are immutable and cached in the String Constant Pool. Use <code>equals()</code> to compare content values and <code>==</code> only to check object identity references.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Java mein String object immutable hota hai. String literals String Constant Pool mein reuse hote hain. Strings ki value compare karne ke liye hamesha <code>.equals()</code> ka use karein, <code>==</code> ka nahi.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>String immutable aslyamule badalta yet nahi. Value check karnyasathi <code>equals()</code> vapara, <code>==</code> sathi nahi.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why are String objects designed to be immutable in Java? (Security, Thread-safety, HashCode caching)</li>
+          <li>What is the function of the <code>String.intern()</code> method?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>PalindromeCheck.java</code> that checks if a user-supplied String is a palindrome (reads same forwards and backwards) ignoring case.</p>
+
         <h2>🧭 Navigation</h2>
-        <p><a href="index.html">&larr; Module Hub</a> | <a href="index.html">Module Hub</a> | <a href="02-stringbuilder.html">02. StringBuilder Class &rarr;</a></p>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 10 Index</a>
+          <a href="02-stringbuilder.html" class="nav-btn">Next: 02. StringBuilder &rarr;</a>
+        </div>
       </div>
     </main>
   </div>

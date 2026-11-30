@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Custom Annotations in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention`</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Declarative Metadata, Meta-Annotations &amp; Runtime Processing</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Java Annotations</strong> are a form of metadata added to Java code (classes, methods, fields, parameters) that provide instructions to the compiler, code analysis tools, or runtime frameworks. Developers declare custom annotations using the <code>@interface</code> keyword and configure them using meta-annotations like <code>@Retention</code> and <code>@Target</code>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Declarative Configuration:</strong> Replace bulky XML configuration files with concise code annotations (e.g. <code>@Entity</code>, <code>@Test</code>, <code>@Autowired</code>).</li>
+          <li><strong>Compile-time &amp; Runtime Processing:</strong> Trigger custom validation logic, code generation, or reflective task execution.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Key Meta-Annotations</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Meta-Annotation</th>
+              <th>Common Values</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>@Retention</code></td><td><code>RetentionPolicy.RUNTIME</code> / <code>CLASS</code> / <code>SOURCE</code></td><td>Determines how long annotation metadata is preserved</td></tr>
+            <tr><td><code>@Target</code></td><td><code>ElementType.METHOD</code> / <code>TYPE</code> / <code>FIELD</code></td><td>Specifies where the custom annotation can be applied</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">import java.lang.annotation.*;
+import java.lang.reflect.Method;
+
+public class CustomAnnotationDemo {
+
+    // 1. Define Custom Annotation
+    @Retention(RetentionPolicy.RUNTIME)
+    @Target(ElementType.METHOD)
+    @interface RoleRequired {
+        String role() default "USER";
+    }
+
+    // 2. Apply Custom Annotation to Service Methods
+    static class UserService {
+        @RoleRequired(role = "ADMIN")
+        public void deleteDatabase() {
+            System.out.println("💣 Database record deleted successfully!");
+        }
+
+        @RoleRequired(role = "USER")
+        public void viewProfile() {
+            System.out.println("👤 Displaying user profile details.");
+        }
+    }
+
+    // 3. Process Annotation at Runtime via Reflection
+    public static void main(String[] args) throws Exception {
+        UserService service = new UserService();
+        Method[] methods = UserService.class.getDeclaredMethods();
+
+        System.out.println("=== ANNOTATION METADATA PROCESSOR ===");
+        for (Method method : methods) {
+            if (method.isAnnotationPresent(RoleRequired.class)) {
+                RoleRequired annotation = method.getAnnotation(RoleRequired.class);
+                System.out.println("Method: " + method.getName() + "() -> Required Role: " + annotation.role());
+            }
+        }
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">=== ANNOTATION METADATA PROCESSOR ===
+Method: deleteDatabase() -> Required Role: ADMIN
+Method: viewProfile() -> Required Role: USER</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Custom annotations defined via <code>@interface</code> embed metadata in code, which is processed at runtime using Reflection when <code>@Retention(RetentionPolicy.RUNTIME)</code> is specified.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Custom annotations banane ke liye <code>@interface</code> keyword use hota hai. Runtime par annotation values padhne ke liye <code>@Retention(RetentionPolicy.RUNTIME)</code> zaroori hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Declarative metadata sathi <code>@interface</code> waprun custom annotations tayar kara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between <code>RetentionPolicy.SOURCE</code>, <code>CLASS</code>, and <code>RUNTIME</code>?</li>
+          <li>What meta-annotation restricts a custom annotation to be placed on class definitions only?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>TestFrameworkDemo.java</code> that defines a custom <code>@TestTrack(priority = 1)</code> annotation, annotates 3 methods, and uses Reflection to run only methods with priority = 1.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-reflection-api.html" class="nav-btn">&larr; Previous: 01. Reflection API</a>
+          <a href="index.html" class="nav-btn">Module 21 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

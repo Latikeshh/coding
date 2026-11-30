@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Anonymous Inner Classes &amp; Lambdas in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Anonymous Inner Classes &amp; Transition to Functional Lambdas</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Local Classes, Anonymous Class Instantiation &amp; Single Abstract Method Interfaces</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>An <strong>anonymous inner class</strong> in Java is an inner class declared and instantiated simultaneously without an explicit class name. It is typically used to override a method of an interface or abstract class on the fly for one-time event handling or callback implementations.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>One-Time Callbacks:</strong> Implement interface handlers (like <code>Runnable</code> or <code>ActionListener</code>) without cluttering project files with dedicated class files.</li>
+          <li><strong>Lambda Foundation:</strong> Single Abstract Method (SAM) anonymous inner classes served as the architectural bridge leading to modern Java 8 Lambda Expressions.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class AnonymousClassDemo {
+    interface Greeting {
+        void greet(String name);
+    }
+
+    public static void main(String[] args) {
+        // 1. Anonymous Inner Class Syntax
+        Greeting legacyGreeting = new Greeting() {
+            @Override
+            public void greet(String name) {
+                System.out.println("Hello from Anonymous Inner Class, " + name + "!");
+            }
+        };
+        legacyGreeting.greet("Rahul");
+
+        // 2. Modern Lambda Expression equivalent
+        Greeting lambdaGreeting = name -> System.out.println("Hello from Lambda Expression, " + name + "!");
+        lambdaGreeting.greet("Priya");
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Hello from Anonymous Inner Class, Rahul!
+Hello from Lambda Expression, Priya!</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Anonymous inner classes declare and instantiate a class simultaneously for single-use interface implementation, replaced by lambdas for functional interfaces.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Anonymous inner class bina naam ke class declare aur instantiate karti hai. Single method interfaces ke liye iski jagah modern lambda expressions ka use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Bina navachi class ekach veles interface override karnyasathi anonymous inner class vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Can an anonymous inner class implement multiple interfaces at the same time?</li>
+          <li>What variable access restrictions apply to local variables accessed inside an anonymous inner class? (Hint: <code>effectively final</code>)</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>ComparatorDemo.java</code> that sorts a list of strings by length using an anonymous inner class implementation of <code>Comparator&lt;String&gt;</code> and then re-sorts using a Lambda expression.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-inner-and-static-nested-classes.html" class="nav-btn">&larr; Previous: 01. Inner Classes</a>
+          <a href="index.html" class="nav-btn">Module 13 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

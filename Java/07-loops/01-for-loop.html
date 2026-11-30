@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Standard For Loop in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Standard For Loop &amp; Counter Iteration</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Entry-Controlled Iteration, Loop Control Variables &amp; Steps</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>standard for loop</strong> in Java is an entry-controlled control flow statement used to execute a block of code repeatedly for a predetermined number of iterations. It combines variable initialization, a boolean continuation condition, and an update expression into a single compact header line.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Predictable Iteration:</strong> Execute logic a precise number of times when the iteration bounds are known before entering the loop.</li>
+          <li><strong>Index-Based Access:</strong> Access array elements or indexed data structures using sequential integer counter variables.</li>
+        </ul>
+
+        <h2>⚙️ How It Works</h2>
+        <p>The loop executes in 4 steps: 1. Initialization expression runs once $\rightarrow$ 2. Boolean condition is evaluated $\rightarrow$ 3. If <code>true</code>, body executes $\rightarrow$ 4. Update expression executes and steps back to condition check.</p>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class StandardForLoopDemo {
+    public static void main(String[] args) {
+        System.out.println("=== EVEN NUMBERS COUNT ===");
+        for (int i = 2; i <= 10; i += 2) {
+            System.out.println("Even number: " + i);
+        }
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">=== EVEN NUMBERS COUNT ===
+Even number: 2
+Even number: 4
+Even number: 6
+Even number: 8
+Even number: 10</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>for</code> loop initializes a counter, checks a condition before each turn, executes the loop body, and updates the counter after each iteration.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Java mein <code>for</code> loop fixed number of iterations ke liye use hota hai. Initialization, condition check aur counter update ek hi line mein likha jata hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Iteration sathi <code>for</code> loop vapara. Index variable initial value pasun increment/decrement karat loop body execute hote.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What happens if the condition in a <code>for</code> loop evaluates to <code>false</code> on the very first evaluation?</li>
+          <li>Can a <code>for</code> loop counter variable be decremented inside the header expression?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>FactorialCalculator.java</code> that uses a standard <code>for</code> loop to compute the factorial of integer <code>n = 5</code> (5! = 120).</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 07 Index</a>
+          <a href="02-while-loop.html" class="nav-btn">Next: 02. While Loop &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

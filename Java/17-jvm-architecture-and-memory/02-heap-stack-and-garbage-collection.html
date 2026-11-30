@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. JVM Heap vs Stack &amp; Garbage Collection - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Heap Space, Stack Frames, Generational GC &amp; Memory Leak Prevention</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The JVM manages memory across two primary runtime areas: <strong>Stack Memory</strong> (short-lived, thread-private frame storage for primitive variables and object references) and <strong>Heap Memory</strong> (shared application RAM where all Java object instances and arrays reside). Unreachable objects on the Heap are automatically identified and reclaimed by the <strong>Garbage Collector (GC)</strong>.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Automated Memory Safety:</strong> Prevents manual memory deallocation bugs (like dangling pointers or double-free memory corruption in C/C++).</li>
+          <li><strong>Generational Heap Efficiency:</strong> Organizes Heap into Eden, Survivor, and Tenured (Old) generations based on object longevity hypotheses.</li>
+        </ul>
+
+        <h2>⚙️ How It Works: Heap vs Stack Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>JVM Stack Memory</th>
+              <th>JVM Heap Memory</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Scope</td><td>Thread-private (One stack per thread)</td><td>Global (Shared across all threads)</td></tr>
+            <tr><td>Stored Items</td><td>Local primitive variables &amp; object reference pointers</td><td>All object instances and array allocations</td></tr>
+            <tr><td>Lifetime</td><td>Method execution lifespan (LIFO frame pushing/popping)</td><td>Exists until reclaimed by Garbage Collector</td></tr>
+            <tr><td>Overflow Error</td><td><code>java.lang.StackOverflowError</code></td><td><code>java.lang.OutOfMemoryError</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">public class MemoryModelDemo {
+    static class Person {
+        String name;
+        public Person(String name) { this.name = name; }
+    }
+
+    public static void main(String[] args) {
+        int age = 25; // Primitive 'age' stored directly on main thread STACK
+        Person p1 = new Person("Alice"); // Reference 'p1' on STACK -> Object instance on HEAP
+
+        System.out.println("Stack primitive age: " + age);
+        System.out.println("Heap object name    : " + p1.name);
+
+        p1 = null; // Object "Alice" becomes unreachable on HEAP -> Eligible for Garbage Collection!
+
+        // Hinting Garbage Collector to run (GC execution is non-deterministic)
+        System.gc();
+        System.out.println("System.gc() called. Unreachable objects marked for reclamation.");
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">Stack primitive age: 25
+Heap object name    : Alice
+System.gc() called. Unreachable objects marked for reclamation.</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Stack memory stores method frames and local variables per thread, while Heap memory holds all objects. Unreferenced Heap objects are automatically cleaned by Garbage Collection.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Stack memory mein local primitives aur references hote hain. Saare actual objects Heap memory mein create hote hain. Jin objects ka koi reference nahi rehta, unhe Garbage Collector remove kar deta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Stack var local variables rahtat ani Heap var objects rahtat. Unreachable objects la Garbage Collector clean karto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What causes a <code>java.lang.StackOverflowError</code> versus a <code>java.lang.OutOfMemoryError</code>?</li>
+          <li>Why does calling <code>System.gc()</code> not guarantee immediate garbage collection execution in Java?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>MemoryLeakPrevention.java</code> that demonstrates object reference detachment (setting unused references to <code>null</code>) to allow Garbage Collection.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-jvm-components-and-execution-engine.html" class="nav-btn">&larr; Previous: 01. JVM Subsystems</a>
+          <a href="index.html" class="nav-btn">Module 17 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

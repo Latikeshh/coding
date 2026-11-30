@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. ExecutorService &amp; Futures in Java - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`)</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Thread Pools, Asynchronous Result Futures &amp; Task Delegation</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong>Java Executor Framework</strong> (introduced in Java 5 under <code>java.util.concurrent</code>) abstracts low-level thread creation and lifecycle management. It manages reusable worker thread pools using <code>ExecutorService</code>, executes asynchronous tasks represented by <code>Callable&lt;V&gt;</code>, and returns pending async results via <code>Future&lt;V&gt;</code> objects.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Thread Reuse:</strong> Avoid the overhead of creating and destroying OS threads repeatedly by reusing threads in fixed or cached thread pools.</li>
+          <li><strong>Returning Values (`Callable`):</strong> Unlike <code>Runnable.run()</code> which returns <code>void</code>, <code>Callable.call()</code> can return computation results and throw checked exceptions.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">import java.util.concurrent.*;
+
+public class ExecutorDemo {
+    public static void main(String[] args) throws ExecutionException, InterruptedException {
+        // Create a fixed thread pool with 2 worker threads
+        ExecutorService executor = Executors.newFixedThreadPool(2);
+
+        // Submit Callable task that returns a result
+        Callable&lt;Integer&gt; sumTask = () -> {
+            int sum = 0;
+            for (int i = 1; i <= 100; i++) sum += i;
+            return sum;
+        };
+
+        System.out.println("⏳ Submitting async calculation task...");
+        Future&lt;Integer&gt; futureResult = executor.submit(sumTask);
+
+        // Blocking wait for async result
+        Integer total = futureResult.get();
+        System.out.println("✅ Asynchronous Sum (1 to 100) = " + total);
+
+        // Always shutdown executor pools cleanly
+        executor.shutdown();
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">⏳ Submitting async calculation task...
+✅ Asynchronous Sum (1 to 100) = 5050</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The <code>ExecutorService</code> manages thread pools efficiently, while <code>Callable</code> returns asynchronous computation values wrapped in <code>Future</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Production mein direct <code>new Thread()</code> ki jagah <code>ExecutorService</code> thread pools ka use hota hai. <code>Callable</code> se return value lene ke liye <code>Future.get()</code> use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>High performance applications sathi <code>ExecutorService</code> thread pool vaparatat. <code>Callable</code> task sathi <code>Future</code> ne asynchronous answer milte.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is <code>Executors.newFixedThreadPool()</code> safer in high-concurrency systems than manually instantiating threads?</li>
+          <li>How does <code>Callable</code> differ from <code>Runnable</code> in Java?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>ThreadPoolDemo.java</code> that uses <code>Executors.newFixedThreadPool(3)</code> to submit 5 computational tasks and prints each result using <code>Future.get()</code>.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-synchronization-and-locks.html" class="nav-btn">&larr; Previous: 02. Synchronization</a>
+          <a href="index.html" class="nav-btn">Module 15 Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

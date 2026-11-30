@@ -5,7 +5,7 @@
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {};
 window.SIDEBAR_DATA['Java'] = {
   "title": "Java SE Curriculum",
-  "badge": "19 Modules",
+  "badge": "24 Modules",
   "lessons": [
     {
       "title": "Curriculum Overview",
@@ -110,20 +110,20 @@ window.SIDEBAR_DATA['Java'] = {
       "href": "07-loops/index.html",
       "subItems": [
         {
-          "title": "Do While Loop",
-          "href": "07-loops/do-while-loop.html"
+          "title": "01. For Loop",
+          "href": "07-loops/01-for-loop.html"
         },
         {
-          "title": "Enhanced For Loop",
-          "href": "07-loops/enhanced-for-loop.html"
+          "title": "02. While Loop",
+          "href": "07-loops/02-while-loop.html"
         },
         {
-          "title": "For Loop",
-          "href": "07-loops/for-loop.html"
+          "title": "03. Do While Loop",
+          "href": "07-loops/03-do-while-loop.html"
         },
         {
-          "title": "While Loop",
-          "href": "07-loops/while-loop.html"
+          "title": "04. Enhanced For Loop",
+          "href": "07-loops/04-enhanced-for-loop.html"
         }
       ]
     },
@@ -226,6 +226,20 @@ window.SIDEBAR_DATA['Java'] = {
       ]
     },
     {
+      "title": "13. Inner Classes And Nested Types",
+      "href": "13-inner-classes-and-nested-types/index.html",
+      "subItems": [
+        {
+          "title": "01. Inner And Static Nested Classes",
+          "href": "13-inner-classes-and-nested-types/01-inner-and-static-nested-classes.html"
+        },
+        {
+          "title": "02. Anonymous Classes And Lambdas",
+          "href": "13-inner-classes-and-nested-types/02-anonymous-classes-and-lambdas.html"
+        }
+      ]
+    },
+    {
       "title": "14. Oop Concepts",
       "href": "14-oop-concepts/index.html",
       "subItems": [
@@ -256,6 +270,52 @@ window.SIDEBAR_DATA['Java'] = {
         {
           "title": "07. Abstract Classes",
           "href": "14-oop-concepts/07-abstract-classes.html"
+        }
+      ]
+    },
+    {
+      "title": "15. Concurrency And Multithreading",
+      "href": "15-concurrency-and-multithreading/index.html",
+      "subItems": [
+        {
+          "title": "01. Threads And Runnable",
+          "href": "15-concurrency-and-multithreading/01-threads-and-runnable.html"
+        },
+        {
+          "title": "02. Synchronization And Locks",
+          "href": "15-concurrency-and-multithreading/02-synchronization-and-locks.html"
+        },
+        {
+          "title": "03. Executors And Futures",
+          "href": "15-concurrency-and-multithreading/03-executors-and-futures.html"
+        }
+      ]
+    },
+    {
+      "title": "16. Jdbc Database Connectivity",
+      "href": "16-jdbc-database-connectivity/index.html",
+      "subItems": [
+        {
+          "title": "01. Jdbc Basics And Connections",
+          "href": "16-jdbc-database-connectivity/01-jdbc-basics-and-connections.html"
+        },
+        {
+          "title": "02. Preparedstatement And Transactions",
+          "href": "16-jdbc-database-connectivity/02-preparedstatement-and-transactions.html"
+        }
+      ]
+    },
+    {
+      "title": "17. Jvm Architecture And Memory",
+      "href": "17-jvm-architecture-and-memory/index.html",
+      "subItems": [
+        {
+          "title": "01. Jvm Components And Execution Engine",
+          "href": "17-jvm-architecture-and-memory/01-jvm-components-and-execution-engine.html"
+        },
+        {
+          "title": "02. Heap Stack And Garbage Collection",
+          "href": "17-jvm-architecture-and-memory/02-heap-stack-and-garbage-collection.html"
         }
       ]
     },
@@ -314,6 +374,20 @@ window.SIDEBAR_DATA['Java'] = {
         {
           "title": "03. Stream Api",
           "href": "20-streams-and-io/03-stream-api.html"
+        }
+      ]
+    },
+    {
+      "title": "21. Reflection And Annotations",
+      "href": "21-reflection-and-annotations/index.html",
+      "subItems": [
+        {
+          "title": "01. Reflection Api",
+          "href": "21-reflection-and-annotations/01-reflection-api.html"
+        },
+        {
+          "title": "02. Custom Annotations",
+          "href": "21-reflection-and-annotations/02-custom-annotations.html"
         }
       ]
     },

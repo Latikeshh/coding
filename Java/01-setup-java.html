@@ -45,6 +45,28 @@
         <h3>Hinglish</h3>
         <p>JDK = Compiler (<code>javac</code>) + Runtime (JVM). Terminal par `javac Main.java` command bytecode `.class` file banati hai, aur `java Main` ise execute karta hai.</p>
 
+        <h2>⚙️ JDK vs JRE vs JVM Architecture Comparison</h2>
+        <table>
+          <thead>
+            <tr><th>Component</th><th>Full Name</th><th>Primary Function</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>JDK</strong></td><td>Java Development Kit</td><td>Includes compiler (<code>javac</code>), JShell REPL, and developer tools for building Java applications.</td></tr>
+            <tr><td><strong>JRE</strong></td><td>Java Runtime Environment</td><td>Includes JVM and core class libraries needed to run compiled Java applications.</td></tr>
+            <tr><td><strong>JVM</strong></td><td>Java Virtual Machine</td><td>Executes compiled <code>.class</code> bytecode on target operating systems.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ JShell: Interactive Java REPL (Java 9+)</h2>
+        <p>Java includes <code>jshell</code>, an interactive Read-Eval-Print Loop tool for testing code snippets without writing complete class definitions:</p>
+        <pre><code class="language-text">$ jshell
+|  Welcome to JShell -- Version 25
+jshell> int x = 10;
+x ==> 10
+jshell> System.out.println("Testing JShell: " + (x * 2));
+Testing JShell: 20
+jshell> /exit</code></pre>
+
         <h2>⚙️ Execution Flow: JDK Compilation Pipeline</h2>
         <pre><code class="language-text">Source Code (.java) ──► javac Compiler ──► Bytecode (.class) ──► JVM JIT Engine ──► Machine Code</code></pre>
 
@@ -74,8 +96,12 @@ JDK Environment is fully configured!</code></pre>
           <li><strong>Advanced:</strong> Configure VS Code or IntelliJ IDEA with JDK 25 and setup a new Java project.</li>
         </ol>
 
-        <hr>
+        
         <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="index.html" class="nav-btn">Module Hub &rarr;</a>
+        </div>
         <p><a href="index.html">&larr; Course Overview</a> | <a href="index.html">Course Overview</a> | <a href="02-java-program-structure.html">02. Program Structure &rarr;</a></p>
       </div>
     </main>

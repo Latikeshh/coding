@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Java Reflection API - Java Curriculum</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand"><span class="brand-logo">&#128187;</span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar"><span class="hamburger-icon">&#9776;</span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Java Reflection API &amp; Dynamic Runtime Inspection</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | <code>Class&lt;T&gt;</code>, Runtime Method Invocation, Private Field Access &amp; Introspection</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong>Java Reflection API</strong> (under <code>java.lang.reflect</code>) allows a running Java application to inspect and modify the internal structure of classes, interfaces, fields, and methods at runtime, even if they were inaccessible or unknown at compile time.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Framework Mechanics:</strong> Reflection powers enterprise frameworks like Spring Boot (Dependency Injection) and Hibernate (ORM entity mapping).</li>
+          <li><strong>Dynamic Tooling:</strong> IDEs, test runners (JUnit), and JSON serializers (Jackson, Gson) use Reflection to instantiate classes and read field metadata dynamically.</li>
+        </ul>
+
+        <h2>🌱 Code Example</h2>
+        <pre><code class="language-java">import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+
+public class ReflectionDemo {
+    static class SecretVault {
+        private String passCode = "TopSecret123";
+
+        private void revealSecret(String user) {
+            System.out.println("🔓 Access granted to " + user + "! PassCode: " + passCode);
+        }
+    }
+
+    public static void main(String[] args) throws Exception {
+        SecretVault vault = new SecretVault();
+        Class<?> clazz = vault.getClass();
+
+        System.out.println("=== REFLECTION INSPECTION ===");
+        System.out.println("Inspecting Class Name: " + clazz.getName());
+
+        // 1. Inspect and modify private field dynamically!
+        Field field = clazz.getDeclaredField("passCode");
+        field.setAccessible(true); // Bypass private encapsulation
+        System.out.println("Original Private Field Value: " + field.get(vault));
+        field.set(vault, "OverriddenCode999");
+
+        // 2. Invoke private method dynamically!
+        Method method = clazz.getDeclaredMethod("revealSecret", String.class);
+        method.setAccessible(true);
+        method.invoke(vault, "AdminUser");
+    }
+}</code></pre>
+
+        <h2>💻 Expected Output</h2>
+        <pre><code class="language-text">=== REFLECTION INSPECTION ===
+Inspecting Class Name: ReflectionDemo$SecretVault
+Original Private Field Value: TopSecret123
+🔓 Access granted to AdminUser! PassCode: OverriddenCode999</code></pre>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>The Reflection API inspects classes, fields, and methods at runtime, enabling frameworks like Spring to instantiate beans and inject dependencies dynamically.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Reflection API se runtime par kisi bhi class ke private fields aur methods ko inspect aur invoke kiya ja sakta hai. Spring aur JUnit frameworks iska heavily use karte hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Runtime la class cha structure inspect karnyasathi Reflection API vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does the Reflection API carry performance overhead compared to direct Java method invocations?</li>
+          <li>What security mechanisms in Java 9+ Modules restrict reflective access to non-exported private fields?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a program <code>ReflectionInspector.java</code> that accepts any object and prints all declared fields, field types, and method names using Reflection.</p>
+
+        <h2>🧭 Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module 21 Index</a>
+          <a href="02-custom-annotations.html" class="nav-btn">Next: 02. Custom Annotations &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
