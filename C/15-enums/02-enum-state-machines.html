@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Enum State Machines - C Language</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="C"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Building Finite State Machines with Enums &amp; `switch` Dispatch</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | State Machine Dispatch, Traffic Signal Control &amp; Exhaustive Switch Cases</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Finite State Machine (FSM)</strong> tracks system states and state transitions using enums and <code>switch</code> dispatch blocks. Compilers issue warnings if <code>switch</code> cases fail to handle all enum values exhaustively.</p>
+
+        <h2>🌱 Beginner Example: Traffic Light State Machine</h2>
+        <pre><code class="language-c">#include &lt;stdio.h&gt;
+
+typedef enum {
+    STATE_RED,
+    STATE_YELLOW,
+    STATE_GREEN
+} TrafficState;
+
+void handleSignal(TrafficState current) {
+    switch (current) {
+        case STATE_RED:
+            printf("Stop! Red signal.\n");
+            break;
+        case STATE_YELLOW:
+            printf("Caution! Yellow signal.\n");
+            break;
+        case STATE_GREEN:
+            printf("Go! Green signal.\n");
+            break;
+    }
+}
+
+int main() {
+    handleSignal(STATE_RED);
+    return 0;
+}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>switch (current)</code>: Dispatches state machine logic cleanly based on enum member state.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Implement Finite State Machines combining <code>enum</code> state types with <code>switch</code> dispatch statements.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>State Machine logic ke liye <code>enum</code> states ko <code>switch</code> statements ke saath bind karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>State Machine design sathi <code>enum</code> + <code>switch</code> dispatch pattern vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does GCC / Clang output a compiler warning if a <code>switch</code> statement misses an <code>enum</code> case value?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write an enum state machine representing an order lifecycle (<code>ORDER_CREATED</code>, <code>ORDER_SHIPPED</code>, <code>ORDER_DELIVERED</code>).</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-enum-basics-and-typedef.html">&larr; Previous: 01. enum Basics</a> | <a href="index.html">Module 15 Index</a> | <a href="../16-file-handling/index.html">Next: Module 16 Pointers &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
