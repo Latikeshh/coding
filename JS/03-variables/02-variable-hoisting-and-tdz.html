@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Variable Hoisting &amp; TDZ - JS</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="JS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Hoisting Mechanics &amp; The Temporal Dead Zone (TDZ)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Creation Phase, Uninitialized TDZ &amp; ReferenceErrors</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Hoisting</strong> is JavaScript's default behavior of moving variable declarations to the top of their scope during the compilation/creation phase. While <code>var</code> is hoisted and initialized with <code>undefined</code>, <code>let</code> and <code>const</code> are hoisted in an uninitialized state inside the <strong>Temporal Dead Zone (TDZ)</strong> until execution reaches their declaration line.</p>
+
+        <h2>🌱 Beginner Example: Temporal Dead Zone Comparison</h2>
+        <pre><code class="language-js">// var Hoisting (Initialized as undefined)
+console.log(varVariable); // Output: undefined
+var varVariable = "Hello";
+
+// TDZ for let and const (Uninitialized)
+// console.log(letVariable); ❌ ReferenceError: Cannot access 'letVariable' before initialization
+let letVariable = "World";</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>ReferenceError</code>: Accessing <code>letVariable</code> inside its TDZ triggers a runtime ReferenceError.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Declarations are hoisted during compilation. Accessing <code>let</code> or <code>const</code> before declaration triggers a TDZ <code>ReferenceError</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Compilation phase mein declarations top par hoist hoti hain. <code>let</code>/<code>const</code> ko declaration se pehle access karne par Temporal Dead Zone (TDZ) ReferenceError milta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p><code>let</code>/<code>const</code> declaration chya aadhi access kelyas TDZ ReferenceError yeto.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the Temporal Dead Zone (TDZ) in JavaScript execution contexts?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Observe the execution error when accessing a <code>let</code> variable before its declaration line.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-var-let-const.html">&larr; Previous: 01. var, let, const</a> | <a href="index.html">Module 03 Index</a> | <a href="../04-data-types/index.html">Next: Module 04 Data Types &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

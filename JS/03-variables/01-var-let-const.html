@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. var, let &amp; const Scope Rules - JS</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="JS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Variable Declarations: Scope &amp; Mutability (`var`, `let`, `const`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Function vs Block Scope, Reassignment &amp; Immutability</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>JavaScript provides three keywords for declaring variables: legacy function-scoped <strong><code>var</code></strong>, block-scoped reassignable <strong><code>let</code></strong>, and block-scoped read-only identifier <strong><code>const</code></strong>.</p>
+
+        <h2>🌱 Beginner Example: Scope and Reassignment</h2>
+        <pre><code class="language-js">// Reassignable block-scoped let
+let score = 100;
+score = 150; // ✅ Allowed
+
+// Read-only identifier const
+const maxLimit = 500;
+// maxLimit = 600; ❌ TypeError: Assignment to constant variable
+
+// Block scope isolation
+if (true) {
+    let blockVariable = "Inside Block";
+    var functionVariable = "Global Leak";
+}
+
+// console.log(blockVariable); ❌ ReferenceError
+console.log(functionVariable); // ✅ "Global Leak"</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>const maxLimit = 500</code>: Prevents reassignment of the variable binding.</li>
+          <li><code>let blockVariable</code>: Scoped exclusively within the <code>{ ... }</code> block statement.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>const</code> by default for values that don't change, <code>let</code> for reassignable variables, and avoid legacy <code>var</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Modern JS mein default taur par <code>const</code> use karein, reassign hone wali variables ke liye <code>let</code>, aur legacy <code>var</code> avoid karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Modern JavaScript madhye <code>const</code> ani <code>let</code> vapara, <code>var</code> टाळा.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why can properties inside a <code>const</code> object or array still be mutated?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Declare a <code>const</code> user object and mutate one of its internal properties to test JS object mutability.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 03 Index</a> | <a href="02-variable-hoisting-and-tdz.html">Next: 02. Variable Hoisting &amp; TDZ &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

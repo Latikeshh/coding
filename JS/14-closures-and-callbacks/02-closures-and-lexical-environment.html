@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Closures &amp; Lexical Environment - JS</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="JS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Closures, Lexical Scoping &amp; Private State Encapsulation</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Lexical Scope Chain, Retained Outer References &amp; Counter Functions</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Closure</strong> is the combination of a function bundled together with references to its surrounding <strong>Lexical Environment</strong>. Closures allow inner functions to retain access to outer parent scope variables even after the parent function has finished executing.</p>
+
+        <h2>🌱 Beginner Example: Private State Counter Factory</h2>
+        <pre><code class="language-js">function createCounter() {
+    let count = 0; // Private outer scope variable
+
+    return function() {
+        count++; // Accesses outer count reference via closure
+        return count;
+    };
+}
+
+const counterA = createCounter();
+console.log(counterA()); // Output: 1
+console.log(counterA()); // Output: 2
+
+const counterB = createCounter(); // Independent closure instance!
+console.log(counterB()); // Output: 1</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>createCounter()</code>: Outer function returns inner function that holds a closure reference to <code>count</code>.</li>
+          <li><code>counterA()</code> vs <code>counterB()</code>: Each closure instance maintains its own separate private lexical scope.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Closures give inner functions access to outer scope variables even after parent function execution completes.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Outer function execute hone ke baad bhi inner function outer variables ki references yaad rakhta hai, ise Closure kehte hain.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Parent function finish jhalyanantarhi inner function outer variables retain karte, yala Closure mhanat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>How do closures enable private variable encapsulation in JavaScript modules?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a closure factory function <code>createSecretHolder(secret)</code> returning getter and setter functions for the secret.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-callbacks-and-higher-order-functions.html">&larr; Previous: 01. Callbacks &amp; HOFs</a> | <a href="index.html">Module 14 Index</a> | <a href="../15-async-javascript/index.html">Next: Module 15 Array Methods &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
