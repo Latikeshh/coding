@@ -60,8 +60,13 @@
 
 size_t len = strlen(str);             // Measures characters excluding '\0'
 char *res = strcpy(dest, src);         // Copies src into dest (DEST MUST BE LARGE ENOUGH!)
+char *nres = strncpy(dest, src, n);    // Copies max n characters safely
 char *cat = strcat(dest, src);         // Appends src onto end of dest
+char *ncat = strncat(dest, src, n);    // Appends max n characters safely
 int cmp = strcmp(str1, str2);          // Lexicographical comparison
+int ncmp = strncmp(str1, str2, n);     // Lexicographical comparison up to n chars
+char *c_ptr = strchr(str, 'a');        // Returns pointer to FIRST occurrence of char
+char *rc_ptr = strrchr(str, 'a');      // Returns pointer to LAST occurrence of char
 char *match = strstr(haystack, needle);// Substring search (returns pointer or NULL)
 char *tok = strtok(str, ",");          // Tokenizes string around delimiters</code></pre>
 
@@ -77,9 +82,10 @@ char *tok = strtok(str, ",");          // Tokenizes string around delimiters</co
           </thead>
           <tbody>
             <tr><td><code>strlen(s)</code></td><td><code>size_t</code></td><td>Returns character count excluding <code>'\0'</code>.</td></tr>
-            <tr><td><code>strcpy(d, s)</code></td><td><code>char*</code> (dest pointer)</td><td>Copies null-terminated string <code>s</code> into buffer <code>d</code>.</td></tr>
-            <tr><td><code>strcat(d, s)</code></td><td><code>char*</code> (dest pointer)</td><td>Appends string <code>s</code> onto the end of <code>d</code>.</td></tr>
-            <tr><td><code>strcmp(s1, s2)</code></td><td><code>int</code> (&lt;0, 0, &gt;0)</td><td>Compares ASCII character values of two strings.</td></tr>
+            <tr><td><code>strcpy(d, s)</code> / <code>strncpy(d, s, n)</code></td><td><code>char*</code> (dest pointer)</td><td>Copies string (or max n chars) into buffer <code>d</code>.</td></tr>
+            <tr><td><code>strcat(d, s)</code> / <code>strncat(d, s, n)</code></td><td><code>char*</code> (dest pointer)</td><td>Appends string (or max n chars) onto end of <code>d</code>.</td></tr>
+            <tr><td><code>strcmp(s1, s2)</code> / <code>strncmp(s1, s2, n)</code></td><td><code>int</code> (&lt;0, 0, &gt;0)</td><td>Compares ASCII values of two strings (or first n chars).</td></tr>
+            <tr><td><code>strchr(s, c)</code> / <code>strrchr(s, c)</code></td><td><code>char*</code> or <code>NULL</code></td><td>Locates FIRST or LAST occurrence of character <code>c</code>.</td></tr>
             <tr><td><code>strstr(haystack, needle)</code></td><td><code>char*</code> or <code>NULL</code></td><td>Locates first occurrence of substring <code>needle</code>.</td></tr>
             <tr><td><code>strtok(s, delim)</code></td><td><code>char*</code> or <code>NULL</code></td><td>Destructively splits string <code>s</code> into tokens.</td></tr>
           </tbody>
@@ -106,7 +112,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Lexicographical Comparison &amp; Substring Search</h2>
+        <h2>🌼 Intermediate Example: Lexicographical Comparison, Substring &amp; Character Searching</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;string.h&gt;
 
@@ -121,6 +127,17 @@ int main(void) {
         printf("\"%s\" comes AFTER \"%s\" lexicographically.\n", str1, str2);
     } else {
         printf("Strings are IDENTICAL.\n");
+    }
+
+    const char *path = "/usr/local/bin/python3";
+
+    // strchr & strrchr: Searching for first and last occurrences of '/'
+    char *first_slash = strchr(path, '/');
+    char *last_slash = strrchr(path, '/');
+
+    if (first_slash &amp;&amp; last_slash) {
+        printf("First slash at index: %td\n", first_slash - path);
+        printf("Filename starts after last slash: %s\n", last_slash + 1);
     }
 
     const char *sentence = "The C Programming Language";
