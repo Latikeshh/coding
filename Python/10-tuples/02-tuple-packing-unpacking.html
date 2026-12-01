@@ -43,8 +43,15 @@
 
         <!-- 5. Syntax -->
         <h2>4. Syntax</h2>
-        <pre><code class="language-python">x, y = 10, 20
-a, *rest, b = (1, 2, 3, 4, 5)</code></pre>
+        <pre><code class="language-python"># Tuple Packing
+point = 10, 20
+
+# Standard Unpacking
+x, y = point
+
+# Extended Star Unpacking
+head, *middle, tail = (1, 2, 3, 4, 5)
+*first_items, last_item = (10, 20, 30, 40)</code></pre>
 
         <!-- 6. Different Variations -->
         <h2>5. Variants &amp; Options Reference Table</h2>
@@ -53,9 +60,10 @@ a, *rest, b = (1, 2, 3, 4, 5)</code></pre>
             <tr><th>Pattern</th><th>Syntax</th><th>Description</th></tr>
           </thead>
           <tbody>
-            <tr><td>Swap</td><td>a, b = b, a</td><td>Swaps two variables without temporary variable</td></tr>
-<tr><td>Star Unpack</td><td>first, *rest = tuple</td><td>Captures remaining items into a list</td></tr>
-
+            <tr><td>Swap Idiom</td><td><code>a, b = b, a</code></td><td>Swaps two variables atomically without temporary variable</td></tr>
+            <tr><td>Star Unpack (Middle)</td><td><code>first, *middle, last = seq</code></td><td>Captures non-edge items into a list</td></tr>
+            <tr><td>Star Unpack (Tail)</td><td><code>head, *tail = seq</code></td><td>Extracts head item and captures remaining list</td></tr>
+            <tr><td>Ignored Values</td><td><code>x, _, z = (1, 2, 3)</code></td><td>Uses underscore <code>_</code> convention for unused tuple elements</td></tr>
           </tbody>
         </table>
 
@@ -63,30 +71,53 @@ a, *rest, b = (1, 2, 3, 4, 5)</code></pre>
         <h2>6. Beginner Example</h2>
         <pre><code class="language-python">point = 10, 20
 x, y = point
-print(x, y)</code></pre>
+print(f"X: {x}, Y: {y}")
+
+# Variable Swap Idiom
+a, b = 5, 99
+a, b = b, a
+print(f"Swapped: a={a}, b={b}")</code></pre>
 
         <!-- 8. Intermediate Example -->
         <h2>7. Intermediate Example</h2>
-        <pre><code class="language-python">def get_user(): return 'Alice', 25, 'Admin'
-name, age, role = get_user()
-print(f'{name} is {role}')</code></pre>
+        <pre><code class="language-python">def calculate_stats(numbers):
+    return min(numbers), max(numbers), sum(numbers) / len(numbers)
+
+minimum, maximum, average = calculate_stats([12, 45, 67, 2, 89])
+print(f"Min: {minimum} | Max: {maximum} | Avg: {average:.2f}")</code></pre>
 
         <!-- 9. Advanced Example -->
         <h2>8. Advanced Production Example</h2>
-        <pre><code class="language-python">values = (10, 20, 30, 40, 50)
+        <pre><code class="language-python">records = [
+    ("SERVER_LOG", 200, "OK", 0.042),
+    ("SERVER_LOG", 404, "NOT_FOUND", 0.015),
+    ("SERVER_LOG", 500, "INTERNAL_ERROR", 0.120)
+]
+
+for tag, status_code, *details in records:
+    print(f"[{tag}] Code: {status_code} | Details: {details}")
+
+values = (10, 20, 30, 40, 50)
 head, *middle, tail = values
 print(f'Head: {head} | Middle: {middle} | Tail: {tail}')</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li>`head, *middle, tail`: Star unpacking collects remaining items into `middle`.</li>
-
+          <li>`a, b = b, a`: Packs `(b, a)` into an anonymous tuple on RHS and unpacks it into `a, b` on LHS.</li>
+          <li>`head, *middle, tail`: Star unpacking collects all elements between position 0 and the final position into `middle` list.</li>
+          <li>`tag, status_code, *details`: Extracts fixed position elements while gathering optional remaining parameters into `details`.</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">Head: 10 | Middle: [20, 30, 40] | Tail: 50</code></pre>
+        <pre><code class="language-text">X: 10, Y: 20
+Swapped: a=99, b=5
+Min: 2 | Max: 89 | Avg: 43.00
+[SERVER_LOG] Code: 200 | Details: ['OK', 0.042]
+[SERVER_LOG] Code: 404 | Details: ['NOT_FOUND', 0.015]
+[SERVER_LOG] Code: 500 | Details: ['INTERNAL_ERROR', 0.12]
+Head: 10 | Middle: [20, 30, 40] | Tail: 50</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

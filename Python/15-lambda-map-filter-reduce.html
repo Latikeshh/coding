@@ -54,7 +54,7 @@ evens = list(filter(lambda x: x % 2 == 0, [1, 2, 3, 4]))
 product = reduce(lambda acc, x: acc * x, [1, 2, 3, 4])</code></pre>
 
         <!-- 6. Different Variations -->
-        <h2>5. Functional Tools Reference Table</h2>
+        <h2>5. Built-in Functional Tools &amp; Sequence Helpers Reference Table</h2>
         <table>
           <thead>
             <tr><th>Functional Tool</th><th>Operation</th><th>Return Type</th></tr>
@@ -64,57 +64,84 @@ product = reduce(lambda acc, x: acc * x, [1, 2, 3, 4])</code></pre>
             <tr><td><code>map(fn, iter)</code></td><td>Applies <code>fn</code> to every element in <code>iter</code></td><td>Lazy Iterator</td></tr>
             <tr><td><code>filter(fn, iter)</code></td><td>Retains elements where <code>fn(x)</code> is <code>True</code></td><td>Lazy Iterator</td></tr>
             <tr><td><code>reduce(fn, iter)</code></td><td>Cumulative rolling aggregation reduction</td><td>Single Value</td></tr>
+            <tr><td><code>enumerate(iter, start=0)</code></td><td>Yields <code>(index, element)</code> tuples during iteration</td><td>Lazy Iterator</td></tr>
+            <tr><td><code>zip(*iters)</code></td><td>Pairs corresponding elements from multiple iterables</td><td>Lazy Iterator</td></tr>
+            <tr><td><code>any(iter)</code> / <code>all(iter)</code></td><td>Returns <code>True</code> if at least one / all elements are truthy</td><td>Boolean</td></tr>
+            <tr><td><code>reversed(seq)</code></td><td>Yields elements in reverse order without modifying original</td><td>Reverse Iterator</td></tr>
+            <tr><td><code>sorted(iter, key, reverse)</code></td><td>Returns a new sorted list from iterable items</td><td>New List</td></tr>
+            <tr><td><code>isinstance(o, t)</code></td><td>Checks if object <code>o</code> belongs to class type <code>t</code></td><td>Boolean</td></tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>6. Beginner Example: Inline Anonymous Functions</h2>
+        <h2>6. Beginner Example: Inline Functions &amp; Sequence Helpers</h2>
         <pre><code class="language-python"># Lambda vs Named Function
 square_num = lambda x: x * x
 print("Square of 7:", square_num(7))
 
-# Sorting list of tuples using lambda key
-pairs = [(1, "one"), (3, "three"), (2, "two")]
-sorted_pairs = sorted(pairs, key=lambda p: p[0])
-print("Sorted Pairs:", sorted_pairs)</code></pre>
+# enumerate and zip built-ins
+names = ["Alice", "Bob", "Charlie"]
+scores = [85, 92, 78]
+
+for idx, (name, score) in enumerate(zip(names, scores), start=1):
+    print(f"{idx}. {name}: {score}")
+
+# any and all predicate checks
+vals = [10, 20, 30, 40]
+print("All > 5:", all(v > 5 for v in vals))
+print("Any > 25:", any(v > 25 for v in vals))</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>7. Intermediate Example: Map &amp; Filter Data Pipeline</h2>
-        <pre><code class="language-python"># Chaining Filter and Map
-nums = [1, 2, 3, 4, 5, 6, 7, 8]
+        <h2>7. Intermediate Example: Map, Filter, Sorted, and Reversed</h2>
+        <pre><code class="language-python">nums = [1, 2, 3, 4, 5, 6, 7, 8]
 
 # Filter even numbers, then compute their cubes
 even_cubes = list(map(lambda x: x**3, filter(lambda x: x % 2 == 0, nums)))
-print("Cubes of even numbers:", even_cubes)</code></pre>
+print("Cubes of even numbers:", even_cubes)
+
+# reverse and sorted with key
+words = ["python", "java", "cpp", "javascript"]
+sorted_by_len = sorted(words, key=len, reverse=True)
+reversed_words = list(reversed(words))
+print("Sorted by length desc:", sorted_by_len)
+print("Reversed original list:", reversed_words)</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>8. Advanced Production Example: Rolling Cumulative Reductions</h2>
+        <h2>8. Advanced Production Example: Data Validation with isinstance and reduce</h2>
         <pre><code class="language-python">from functools import reduce
 
-# Computing factorial and finding maximum via reduce
-numbers = [15, 82, 43, 91, 27]
+raw_data = [10, "invalid", 25.5, None, 40, [1, 2], 50]
 
-max_val = reduce(lambda a, b: a if a > b else b, numbers)
-factorial_5 = reduce(lambda acc, x: acc * x, range(1, 6))
+# Filter numbers using isinstance check
+clean_numbers = list(filter(lambda x: isinstance(x, (int, float)) and not isinstance(x, bool), raw_data))
+total_sum = reduce(lambda acc, x: acc + x, clean_numbers, 0)
 
-print("Maximum Value via reduce :", max_val)
-print("Factorial 5! via reduce   :", factorial_5)</code></pre>
+print("Cleaned numbers:", clean_numbers)
+print("Total sum via reduce:", total_sum)</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li><code>filter(lambda x: x % 2 == 0, nums)</code>: Yields only even integers from the <code>nums</code> sequence.</li>
-          <li><code>map(lambda x: x**3, ...)</code>: Transforms each filtered even integer into its cubic value.</li>
-          <li><code>reduce(lambda acc, x: acc * x, range(1, 6))</code>: Computes rolling product <code>((((1*2)*3)*4)*5)</code>.</li>
+          <li>`zip(names, scores)`: Pairs corresponding elements from `names` and `scores` into tuples.</li>
+          <li>`enumerate(..., start=1)`: Wraps the zip iterator to yield 1-based index numbers alongside pairs.</li>
+          <li>`all(v > 5 for v in vals)`: Evaluates boolean truthiness across generator expression short-circuiting on first false item.</li>
+          <li>`isinstance(x, (int, float))`: Validates whether data element `x` is an instance of `int` or `float`.</li>
+          <li>`reduce(lambda acc, x: acc + x, clean_numbers, 0)`: Aggregates list sum using rolling accumulator with initial value 0.</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
         <pre><code class="language-text">Square of 7: 49
-Sorted Pairs: [(1, 'one'), (2, 'two'), (3, 'three')]
+1. Alice: 85
+2. Bob: 92
+3. Charlie: 78
+All > 5: True
+Any > 25: True
 Cubes of even numbers: [8, 64, 216, 512]
-Maximum Value via reduce : 91
-Factorial 5! via reduce   : 120</code></pre>
+Sorted by length desc: ['javascript', 'python', 'java', 'cpp']
+Reversed original list: ['javascript', 'cpp', 'java', 'python']
+Cleaned numbers: [10, 25.5, 40, 50]
+Total sum via reduce: 125.5</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

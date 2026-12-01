@@ -44,48 +44,85 @@
         <!-- 5. Syntax -->
         <h2>4. Syntax</h2>
         <pre><code class="language-python">user = {'name': 'Alice', 'age': 25}
-print(user['name'])</code></pre>
+
+# Direct subscript key access (raises KeyError if key is missing)
+val = user['name']
+
+# Safe key access via .get()
+val_safe = user.get('role', 'Guest')
+
+# Default insertion via .setdefault()
+user.setdefault('status', 'active')  # Returns value if present, else sets & returns default</code></pre>
 
         <!-- 6. Different Variations -->
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>Property</th><th>Specification</th></tr>
+            <tr><th>Access Method</th><th>Behavior on Existing Key</th><th>Behavior on Missing Key</th></tr>
           </thead>
           <tbody>
-            <tr><td>Key Requirement</td><td>Must be immutable / hashable</td></tr>
-<tr><td>Lookup Time</td><td>O(1) average time</td></tr>
-<tr><td>Insertion Order</td><td>Preserved (Python 3.7+)</td></tr>
-
+            <tr><td><code>dict[key]</code></td><td>Returns corresponding value</td><td>Raises <code>KeyError</code> exception</td></tr>
+            <tr><td><code>dict.get(key, default=None)</code></td><td>Returns corresponding value</td><td>Returns <code>default</code> value without modifying dict</td></tr>
+            <tr><td><code>dict.setdefault(key, default)</code></td><td>Returns existing value</td><td>Inserts <code>key: default</code> into dict and returns <code>default</code></td></tr>
+            <tr><td>Key Requirement</td><td colspan="2">Must be immutable / hashable (string, int, tuple, etc.)</td></tr>
+            <tr><td>Lookup Time Complexity</td><td colspan="2">O(1) average time hash lookup</td></tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
         <h2>6. Beginner Example</h2>
         <pre><code class="language-python">person = {'name': 'Bob'}
-print(person.get('age', 0))</code></pre>
+# Safe access with fallback default
+print("Age:", person.get('age', 0))
+
+# setdefault creates missing key with default value
+role = person.setdefault('role', 'User')
+print("Role:", role)
+print("Updated Person Dict:", person)</code></pre>
 
         <!-- 8. Intermediate Example -->
         <h2>7. Intermediate Example</h2>
         <pre><code class="language-python">scores = {'math': 90, 'science': 85}
 scores['english'] = 95
-print(scores)</code></pre>
+
+# Using setdefault to build grouped lists
+groups = {}
+for name, score in [('Alice', 90), ('Bob', 85), ('Alice', 95)]:
+    groups.setdefault(name, []).append(score)
+
+print("Grouped Scores:", groups)</code></pre>
 
         <!-- 9. Advanced Example -->
         <h2>8. Advanced Production Example</h2>
         <pre><code class="language-python">config = {'env': 'prod', 'db': 'postgresql'}
-print(f"DB: {config.get('db', 'sqlite')}")</code></pre>
+
+def get_config_setting(settings, key, fallback=None):
+    # Differentiate between explicit None value and missing key
+    if key in settings:
+        return settings[key]
+    return fallback
+
+print(f"DB: {config.get('db', 'sqlite')}")
+print(f"Port: {config.get('port', 5432)}")
+print(f"Custom Lookup: {get_config_setting(config, 'timeout', 30)}")</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li>`config.get('db', 'sqlite')`: Safely retrieves key value without raising KeyError if missing.</li>
-
+          <li>`person.get('age', 0)`: Safely queries key `'age'` without crashing with `KeyError`.</li>
+          <li>`person.setdefault('role', 'User')`: Returns existing value if present; otherwise mutates `person` by assigning `'role': 'User'`.</li>
+          <li>`groups.setdefault(name, []).append(score)`: Initializes a missing student name with an empty list `[]` and immediately appends score.</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">DB: postgresql</code></pre>
+        <pre><code class="language-text">Age: 0
+Role: User
+Updated Person Dict: {'name': 'Bob', 'role': 'User'}
+Grouped Scores: {'Alice': [90, 95], 'Bob': [85]}
+DB: postgresql
+Port: 5432
+Custom Lookup: 30</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

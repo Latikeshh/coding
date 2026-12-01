@@ -43,51 +43,97 @@
 
         <!-- 5. Syntax -->
         <h2>4. Syntax</h2>
-        <pre><code class="language-python">d = {'a': 1}
-for k, v in d.items(): print(k, v)</code></pre>
+        <pre><code class="language-python">d = {'a': 1, 'b': 2}
+
+# Views
+keys_view = d.keys()
+values_view = d.values()
+items_view = d.items()
+
+# Removal & Mutation
+val = d.pop('a', None)            # Removes key 'a' and returns value
+k, v = d.popitem()                # Removes & returns last inserted (key, value) tuple
+d.update({'c': 3, 'd': 4})         # In-place dictionary update
+
+# Python 3.9+ Dictionary Merge Operators
+merged = d1 | d2                   # Creates new merged dictionary
+d1 |= d2                           # In-place update merge</code></pre>
 
         <!-- 6. Different Variations -->
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>Method</th><th>Operation</th></tr>
+            <tr><th>Method / Operator</th><th>Operation</th><th>Return Value / Effect</th></tr>
           </thead>
           <tbody>
-            <tr><td>items()</td><td>Returns dynamic view of (key, value) pairs</td></tr>
-<tr><td>pop(key)</td><td>Removes key and returns value</td></tr>
-<tr><td>setdefault(k, d)</td><td>Gets value or inserts default if missing</td></tr>
-
+            <tr><td><code>dict.items()</code></td><td>Dynamic view of <code>(key, value)</code> tuples</td><td><code>dict_items</code> view object</td></tr>
+            <tr><td><code>dict.keys()</code> / <code>dict.values()</code></td><td>Dynamic view of keys or values</td><td><code>dict_keys</code> / <code>dict_values</code> view</td></tr>
+            <tr><td><code>dict.pop(key, default)</code></td><td>Removes specified key from dictionary</td><td>Associated value (or <code>default</code> if missing)</td></tr>
+            <tr><td><code>dict.popitem()</code></td><td>Removes last inserted item (LIFO order)</td><td><code>(key, value)</code> tuple</td></tr>
+            <tr><td><code>dict.update(other)</code></td><td>Updates dictionary with keys/values from <code>other</code></td><td><code>None</code> (In-place mutation)</td></tr>
+            <tr><td><code>dict1 | dict2</code> (3.9+)</td><td>Unions two dictionaries (dict2 overrides dict1)</td><td>New dictionary instance</td></tr>
+            <tr><td><code>dict1 |= dict2</code> (3.9+)</td><td>In-place dictionary merge operator</td><td>Mutates <code>dict1</code> in place</td></tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
         <h2>6. Beginner Example</h2>
-        <pre><code class="language-python">data = {'a': 1, 'b': 2}
-print(data.keys())</code></pre>
+        <pre><code class="language-python">data = {'a': 1, 'b': 2, 'c': 3}
+print("Keys View:", list(data.keys()))
+print("Values View:", list(data.values()))
+
+# Removing key safely
+val = data.pop('b', 0)
+print(f"Popped value: {val} | Remaining Dict: {data}")</code></pre>
 
         <!-- 8. Intermediate Example -->
         <h2>7. Intermediate Example</h2>
         <pre><code class="language-python">user = {'name': 'Alice'}
 user.update({'age': 30, 'role': 'Admin'})
-print(user)</code></pre>
+print("Updated user:", user)
+
+# Python 3.9+ Union operators
+defaults = {'theme': 'light', 'notifications': True, 'fontSize': 14}
+custom = {'theme': 'dark', 'fontSize': 16}
+
+# Merged dictionary (custom settings override defaults)
+user_settings = defaults | custom
+print("Merged Settings:", user_settings)</code></pre>
 
         <!-- 9. Advanced Example -->
         <h2>8. Advanced Production Example</h2>
         <pre><code class="language-python">counts = {}
 for char in 'banana':
     counts[char] = counts.get(char, 0) + 1
-print(counts)</code></pre>
+
+# Popping last item (LIFO)
+last_key, last_val = counts.popitem()
+
+# Dynamic view reflection
+view = counts.keys()
+print("View before update:", list(view))
+counts['z'] = 99
+print("View after update (Live):", list(view))
+print(f"Popped Last Item: ({last_key}: {last_val})")</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li>`counts.get(char, 0) + 1`: Increments character frequency count safely.</li>
-
+          <li>`defaults | custom`: Python 3.9+ merge operator returning a new dictionary where `custom` values take precedence over `defaults`.</li>
+          <li>`counts.popitem()`: Removes and returns the most recently added `(key, value)` tuple.</li>
+          <li>`counts.keys()`: Creates a dynamic view object that reflects live modifications to `counts` immediately without re-calling `.keys()`.</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">counts: {'b': 1, 'a': 3, 'n': 2}</code></pre>
+        <pre><code class="language-text">Keys View: ['a', 'b', 'c']
+Values View: [1, 2, 3]
+Popped value: 2 | Remaining Dict: {'a': 1, 'c': 3}
+Updated user: {'name': 'Alice', 'age': 30, 'role': 'Admin'}
+Merged Settings: {'theme': 'dark', 'notifications': True, 'fontSize': 16}
+View before update: ['b', 'a']
+View after update (Live): ['b', 'a', 'z']
+Popped Last Item: (n: 2)</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

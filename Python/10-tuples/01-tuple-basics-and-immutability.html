@@ -44,49 +44,74 @@
         <!-- 5. Syntax -->
         <h2>4. Syntax</h2>
         <pre><code class="language-python">point = (10, 20)
-print(point[0])</code></pre>
+print(point[0])
+
+# Built-in Tuple Methods
+cnt = point.count(10)      # Returns number of occurrences of value
+idx = point.index(20)      # Returns index of first occurrence (raises ValueError if missing)</code></pre>
 
         <!-- 6. Different Variations -->
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>Feature</th><th>List</th><th>Tuple</th></tr>
+            <tr><th>Feature / Method</th><th>List</th><th>Tuple</th></tr>
           </thead>
           <tbody>
             <tr><td>Mutability</td><td>Mutable</td><td>Immutable</td></tr>
-<tr><td>Syntax</td><td>[1, 2]</td><td>(1, 2)</td></tr>
-<tr><td>Memory Size</td><td>Larger (Over-allocated)</td><td>Smaller (Fixed)</td></tr>
-
+            <tr><td>Syntax</td><td><code>[1, 2]</code></td><td><code>(1, 2)</code></td></tr>
+            <tr><td>Memory Size</td><td>Larger (Over-allocated)</td><td>Smaller (Fixed)</td></tr>
+            <tr><td><code>.count(val)</code></td><td>Counts instances of <code>val</code></td><td>Counts instances of <code>val</code></td></tr>
+            <tr><td><code>.index(val, [start, stop])</code></td><td>Returns first index of <code>val</code></td><td>Returns first index of <code>val</code></td></tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
         <h2>6. Beginner Example</h2>
         <pre><code class="language-python">coords = (12.97, 77.59)
-print(coords)</code></pre>
+numbers = (5, 2, 8, 5, 3, 5, 1)
+
+print("Coordinates:", coords)
+print("Count of 5:", numbers.count(5))
+print("Index of 8:", numbers.index(8))</code></pre>
 
         <!-- 8. Intermediate Example -->
         <h2>7. Intermediate Example</h2>
-        <pre><code class="language-python">person = ('Alice', 30, 'Engineer')
-print(f'Name: {person[0]} | Age: {person[1]}')</code></pre>
+        <pre><code class="language-python">person = ('Alice', 30, 'Engineer', 'Alice')
+print(f'Name: {person[0]} | Age: {person[1]}')
+print(f"Occurrences of 'Alice': {person.count('Alice')}")
+print(f"First position of 'Engineer': {person.index('Engineer')}")</code></pre>
 
         <!-- 9. Advanced Example -->
         <h2>8. Advanced Production Example</h2>
         <pre><code class="language-python">import sys
 t = tuple(range(100))
 l = list(range(100))
-print(f'Tuple Size: {sys.getsizeof(t)} bytes | List Size: {sys.getsizeof(l)} bytes')</code></pre>
+
+# Sub-range search with tuple.index(val, start, stop)
+sample = (10, 20, 30, 20, 40, 20, 50)
+second_20_idx = sample.index(20, 2)  # Search starting from index 2
+
+print(f'Tuple Size: {sys.getsizeof(t)} bytes | List Size: {sys.getsizeof(l)} bytes')
+print(f'Second 20 found at index: {second_20_idx}')</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
+          <li>`numbers.count(5)`: Iterates through tuple elements and returns total count matching `5`.</li>
+          <li>`sample.index(20, 2)`: Searches for value `20` starting search slice from index position `2`.</li>
           <li>`sys.getsizeof(t)`: Demonstrates that tuples consume significantly less RAM than lists.</li>
-
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">Tuple Size: 840 bytes | List Size: 856 bytes</code></pre>
+        <pre><code class="language-text">Coordinates: (12.97, 77.59)
+Count of 5: 3
+Index of 8: 2
+Name: Alice | Age: 30
+Occurrences of 'Alice': 2
+First position of 'Engineer': 2
+Tuple Size: 840 bytes | List Size: 856 bytes
+Second 20 found at index: 3</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>

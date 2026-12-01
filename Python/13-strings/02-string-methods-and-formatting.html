@@ -44,50 +44,99 @@
         <!-- 5. Syntax -->
         <h2>4. Syntax</h2>
         <pre><code class="language-python">msg = f'Value: {val:.2f}'
-words = text.split(',')</code></pre>
+words = text.split(',')
+pos = text.find('target')
+is_valid = text.isdigit()
+
+# Trimming & Transformation
+clean = text.strip()           # Removes leading & trailing whitespace
+upper_title = text.title()     # Capitalizes first letter of each word
+replaced = text.replace('old', 'new', 1)  # Replaces max 1 occurrence
+
+# Searching & Prefix/Suffix
+idx = text.rfind('substr')     # Rightmost index search (-1 if missing)
+is_csv = text.endswith('.csv') # Check suffix boolean</code></pre>
 
         <!-- 6. Different Variations -->
         <h2>5. Variants &amp; Options Reference Table</h2>
         <table>
           <thead>
-            <tr><th>Method</th><th>Operation</th></tr>
+            <tr><th>Method</th><th>Description &amp; Operation</th><th>Example</th></tr>
           </thead>
           <tbody>
-            <tr><td>split(sep)</td><td>Splits text into list</td></tr>
-<tr><td>join(iterable)</td><td>Joins list elements into text</td></tr>
-<tr><td>strip()</td><td>Removes leading/trailing whitespace</td></tr>
-
+            <tr><td><code>split(sep, maxsplit)</code> / <code>rsplit()</code></td><td>Splits text into list from left or right</td><td><code>'a,b,c'.split(',') -&gt; ['a', 'b', 'c']</code></td></tr>
+            <tr><td><code>join(iterable)</code></td><td>Connects iterable items with separator string</td><td><code>', '.join(['a', 'b']) -&gt; 'a, b'</code></td></tr>
+            <tr><td><code>strip()</code> / <code>lstrip()</code> / <code>rstrip()</code></td><td>Removes leading/trailing whitespace or char set</td><td><code>'  hi '.strip() -&gt; 'hi'</code></td></tr>
+            <tr><td><code>find(sub)</code> / <code>rfind(sub)</code></td><td>Returns left/right index of substring (-1 if missing)</td><td><code>'hello'.rfind('l') -&gt; 3</code></td></tr>
+            <tr><td><code>startswith(prefix)</code> / <code>endswith(suffix)</code></td><td>Returns <code>True</code> if string starts/ends with target</td><td><code>'file.py'.endswith('.py') -&gt; True</code></td></tr>
+            <tr><td><code>replace(old, new, count)</code></td><td>Replaces occurrences of old substring with new</td><td><code>'boo'.replace('o', 'a') -&gt; 'baa'</code></td></tr>
+            <tr><td><code>title()</code> / <code>capitalize()</code></td><td>Title Case or First-character Capitalization</td><td><code>'hello world'.title() -&gt; 'Hello World'</code></td></tr>
+            <tr><td><code>isalpha()</code> / <code>isdigit()</code> / <code>isalnum()</code></td><td>Validates if string is pure alphabetic, numeric, or alphanumeric</td><td><code>'123'.isdigit() -&gt; True</code></td></tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
         <h2>6. Beginner Example</h2>
-        <pre><code class="language-python">name = '  alice  '
-print(name.strip().capitalize())</code></pre>
+        <pre><code class="language-python">raw_input = '  alice smith  '
+cleaned = raw_input.strip().title()
+print(f"Cleaned Name: '{cleaned}'")
+
+code = "EMP-9082"
+if code.startswith("EMP-") and code[4:].isdigit():
+    print("Valid Employee Code")</code></pre>
 
         <!-- 8. Intermediate Example -->
         <h2>7. Intermediate Example</h2>
-        <pre><code class="language-python">csv_line = 'apple,banana,cherry'
-items = csv_line.split(',')
-clean = ' - '.join(items)
-print(clean)</code></pre>
+        <pre><code class="language-python">csv_line = 'apple, banana, cherry, date'
+# Split with whitespace stripping
+items = [item.strip() for item in csv_line.split(',')]
+formatted = ' | '.join(items)
+print("Formatted:", formatted)
+
+filename = "archive_2024_backup.tar.gz"
+print("Is Compressed Tar:", filename.endswith(('.tar.gz', '.tgz')))
+print("First underscore at index:", filename.find('_'))
+print("Last underscore at index:", filename.rfind('_'))</code></pre>
 
         <!-- 9. Advanced Example -->
         <h2>8. Advanced Production Example</h2>
-        <pre><code class="language-python">price = 49.998
+        <pre><code class="language-python">raw_log = "2024-05-12 [ERROR] User: 'admin' - Access Denied to /api/v1/resource"
+# Extract log level, user, and path using string methods
+timestamp, rest = raw_log.split(' [', 1)
+level, message = rest.split('] ', 1)
+
+user_start = message.find("'") + 1
+user_end = message.find("'", user_start)
+username = message[user_start:user_end]
+
+sanitized_path = message.rsplit(' ', 1)[-1].replace('/api/v1', '/v1')
+
+price = 49.998
 user = 'Bob'
-print(f'User: {user:>10} | Price: ${price:.2f}')</code></pre>
+print(f'User: {user:>10} | Price: ${price:.2f}')
+print(f'Log Level: {level} | User: {username} | Path: {sanitized_path}')</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
         <h2>9. Line-by-Line Code Explanation</h2>
         <ul>
-          <li>`f'User: {user:>10}'`: Right-aligns string within 10 character width.</li>
-
+          <li>`raw_input.strip().title()`: Removes padding spaces then converts string to Title Case.</li>
+          <li>`code.startswith("EMP-")`: Returns boolean indicating if string prefix matches "EMP-".</li>
+          <li>`csv_line.split(',')`: Parses comma-separated values into a list of strings.</li>
+          <li>`' | '.join(items)`: Efficiently constructs a single string joined by `' | '`.</li>
+          <li>`filename.rfind('_')`: Locates the rightmost occurrence index of the underscore character.</li>
+          <li>`f'User: {user:>10}'`: Right-aligns string within 10 character width using f-string alignment format specifiers.</li>
         </ul>
 
         <!-- 11. Expected Output -->
         <h2>10. Expected Terminal Output</h2>
-        <pre><code class="language-text">User:        Bob | Price: $50.00</code></pre>
+        <pre><code class="language-text">Cleaned Name: 'Alice Smith'
+Valid Employee Code
+Formatted: apple | banana | cherry | date
+Is Compressed Tar: True
+First underscore at index: 7
+Last underscore at index: 12
+User:        Bob | Price: $50.00
+Log Level: ERROR | User: admin | Path: /v1/resource</code></pre>
 
         <!-- 12. Common Mistakes -->
         <h2>11. Common Mistakes &amp; Pitfalls</h2>
