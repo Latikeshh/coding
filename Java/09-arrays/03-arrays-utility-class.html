@@ -34,22 +34,55 @@
 
         <h2>📖 Definition</h2>
         <p>The <strong><code>java.util.Arrays</code></strong> class provides static utility methods for sorting (<code>Arrays.sort()</code>), binary searching (<code>Arrays.binarySearch()</code>), copying ranges (<code>Arrays.copyOfRange()</code>), deep equality checks (<code>Arrays.deepEquals()</code>), array filling (<code>Arrays.fill()</code>), and finding mismatches (<code>Arrays.mismatch()</code>).</p>
-        <h2>⚡ Code Example</h2>
+
+        <h2>⚙️ Arrays Utility Methods Table</h2>
+        <table>
+          <thead>
+            <tr><th>Static Method</th><th>Description</th><th>Return Type</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>Arrays.sort(arr)</code></td><td>Sorts array elements in ascending numerical/natural order</td><td><code>void</code></td></tr>
+            <tr><td><code>Arrays.binarySearch(arr, key)</code></td><td>Searches sorted array for key using binary search algorithm</td><td><code>int</code> (Index)</td></tr>
+            <tr><td><code>Arrays.copyOfRange(arr, from, to)</code></td><td>Copies specified range of array into a new array</td><td>New array copy</td></tr>
+            <tr><td><code>Arrays.fill(arr, val)</code></td><td>Assigns specified value to each element of array</td><td><code>void</code></td></tr>
+            <tr><td><code>Arrays.mismatch(arr1, arr2)</code></td><td>Finds &amp; returns index of first element mismatch between arrays</td><td><code>int</code> (-1 if identical)</td></tr>
+            <tr><td><code>Arrays.equals(arr1, arr2)</code></td><td>Checks 1D element equality between two arrays</td><td><code>boolean</code></td></tr>
+            <tr><td><code>Arrays.deepEquals(arr1, arr2)</code></td><td>Recursively checks equality for multidimensional arrays</td><td><code>boolean</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: java.util.Arrays Methods</h2>
         <pre><code class="language-java">import java.util.Arrays;
 
-int[] data = {5, 2, 8, 1, 9, 3};
-Arrays.sort(data);
-System.out.println("Sorted Array : " + Arrays.toString(data)); // [1, 2, 3, 5, 8, 9]
+public class ArraysUtilityDemo {
+    public static void main(String[] args) {
+        int[] data = {5, 2, 8, 1, 9, 3};
+        Arrays.sort(data);
+        System.out.println("Sorted Array : " + Arrays.toString(data)); // [1, 2, 3, 5, 8, 9]
 
-// Range Copying & Filling
-int[] subArray = Arrays.copyOfRange(data, 1, 4); // [2, 3, 5]
-int[] filled = new int[5];
-Arrays.fill(filled, 42); // [42, 42, 42, 42, 42]
+        // Binary Search
+        int index = Arrays.binarySearch(data, 5);
+        System.out.println("Index of 5   : " + index); // 3
 
-// Deep Equality Check for Multidimensional Arrays
-int[][] grid1 = {{1, 2}, {3, 4}};
-int[][] grid2 = {{1, 2}, {3, 4}};
-System.out.println("Deep Equals  : " + Arrays.deepEquals(grid1, grid2)); // true</code></pre>
+        // Range Copying & Filling
+        int[] subArray = Arrays.copyOfRange(data, 1, 4); // [2, 3, 5]
+        System.out.println("SubArray     : " + Arrays.toString(subArray));
+
+        int[] filled = new int[4];
+        Arrays.fill(filled, 42);
+        System.out.println("Filled Array : " + Arrays.toString(filled)); // [42, 42, 42, 42]
+
+        // Mismatch Finding
+        int[] a = {1, 2, 3, 4};
+        int[] b = {1, 2, 9, 4};
+        System.out.println("Mismatch Index: " + Arrays.mismatch(a, b)); // 2
+
+        // Deep Equality Check for Multidimensional Arrays
+        int[][] grid1 = {{1, 2}, {3, 4}};
+        int[][] grid2 = {{1, 2}, {3, 4}};
+        System.out.println("Deep Equals  : " + Arrays.deepEquals(grid1, grid2)); // true
+    }
+}</code></pre>
 
         
         

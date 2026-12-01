@@ -35,11 +35,28 @@
         <h2>📖 Definition</h2>
         <p>In Java, <code>String</code> objects are <strong>immutable</strong>—once created, their value cannot be changed. String literals are stored in a special memory area within the Heap known as the <strong>String Constant Pool (SCP)</strong> to optimize memory usage via object sharing.</p>
 
-        <h2>⚙️ How It Works: String Pool &amp; Reference Equality</h2>
-        <p>Comparing strings with <code>==</code> compares memory reference addresses. Comparing strings with <code>.equals()</code> compares actual character sequence values.</p>
+        <h2>⚙️ String Methods Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method Signature</th><th>Description</th><th>Return Value</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>length()</code></td><td>Returns total number of UTF-16 code units</td><td><code>int</code></td></tr>
+            <tr><td><code>charAt(int index)</code></td><td>Returns character at specified 0-based index</td><td><code>char</code></td></tr>
+            <tr><td><code>substring(int begin, int end)</code></td><td>Extracts substring from begin (inclusive) to end (exclusive)</td><td><code>String</code></td></tr>
+            <tr><td><code>contains(CharSequence s)</code></td><td>Returns true if string contains specified sequence</td><td><code>boolean</code></td></tr>
+            <tr><td><code>startsWith(pre)</code> / <code>endsWith(suf)</code></td><td>Tests string prefix or suffix matching</td><td><code>boolean</code></td></tr>
+            <tr><td><code>equals(Object obj)</code></td><td>Compares actual character content equality</td><td><code>boolean</code></td></tr>
+            <tr><td><code>equalsIgnoreCase(String s)</code></td><td>Compares string content ignoring case differences</td><td><code>boolean</code></td></tr>
+            <tr><td><code>replace(target, replacement)</code></td><td>Replaces all occurrences of literal character sequence</td><td><code>String</code></td></tr>
+            <tr><td><code>replaceAll(regex, replacement)</code></td><td>Replaces matching regular expression occurrences</td><td><code>String</code></td></tr>
+            <tr><td><code>split(String regex)</code></td><td>Splits string around matches of regular expression</td><td><code>String[]</code></td></tr>
+            <tr><td><code>trim()</code> / <code>strip()</code></td><td>Removes leading/trailing whitespace (strip handles Unicode)</td><td><code>String</code></td></tr>
+          </tbody>
+        </table>
 
-        <h2>🌱 Code Example: String Pool &amp; `.intern()` Mechanics</h2>
-        <pre><code class="language-java">public class StringPoolDemo {
+        <h2>🌱 Code Example: String Pool &amp; Built-in Methods</h2>
+        <pre><code class="language-java">public class StringMethodsDemo {
     public static void main(String[] args) {
         String s1 = "Java";               // Stored in String Constant Pool
         String s2 = "Java";               // Points to same 'Java' literal in SCP
@@ -50,6 +67,17 @@
         System.out.println("s1 == s3      : " + (s1 == s3));      // false (SCP vs Heap Object)
         System.out.println("s1.equals(s3) : " + s1.equals(s3));   // true (Content equality)
         System.out.println("s1 == s4      : " + (s1 == s4));      // true (s4 refers to SCP)
+
+        // Inspection & Transformations
+        String raw = "  Hello Java 21 World!  ";
+        String clean = raw.strip();
+        System.out.println("Length       : " + clean.length());
+        System.out.println("Char at 6    : " + clean.charAt(6));
+        System.out.println("Substring    : " + clean.substring(6, 10));
+        System.out.println("Contains     : " + clean.contains("Java"));
+        System.out.println("StartsWith   : " + clean.startsWith("Hello"));
+        System.out.println("Replace      : " + clean.replace("World", "Developer"));
+        System.out.println("Split count  : " + clean.split(" ").length);
     }
 }</code></pre>
 

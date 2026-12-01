@@ -33,11 +33,46 @@
         <blockquote><p>🟢 Beginner Level | Java Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p><strong><code>StringBuilder</code></strong> is a mutable, non-thread-safe character sequence container designed for efficient string modification inside single-threaded loops.</p>
-        <h2>⚡ Code Example</h2>
-        <pre><code class="language-java">StringBuilder sb = new StringBuilder("Hello");
-sb.append(" World");
-System.out.println(sb.toString()); // "Hello World"</code></pre>
+        <p><strong><code>StringBuilder</code></strong> is a mutable, non-thread-safe character sequence container designed for efficient string modification inside single-threaded loops without allocating intermediate string objects on the Heap.</p>
+
+        <h2>⚙️ Key Methods Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method</th><th>Description</th><th>Effect</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>append(data)</code></td><td>Appends string representation of data to the end</td><td>Mutates buffer</td></tr>
+            <tr><td><code>insert(offset, data)</code></td><td>Inserts string representation of data at specified index offset</td><td>Mutates buffer</td></tr>
+            <tr><td><code>delete(start, end)</code></td><td>Removes characters in substring range from start to end-1</td><td>Mutates buffer</td></tr>
+            <tr><td><code>deleteCharAt(index)</code></td><td>Removes character at specified index</td><td>Mutates buffer</td></tr>
+            <tr><td><code>reverse()</code></td><td>Reverses character sequence in place</td><td>Mutates buffer</td></tr>
+            <tr><td><code>setCharAt(index, ch)</code></td><td>Sets character at index to specified char</td><td>Mutates buffer</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: StringBuilder Operations</h2>
+        <pre><code class="language-java">public class StringBuilderDemo {
+    public static void main(String[] args) {
+        StringBuilder sb = new StringBuilder("Hello");
+
+        // 1. Appending
+        sb.append(" World");
+        System.out.println("After append: " + sb); // "Hello World"
+
+        // 2. Insertion
+        sb.insert(5, ",");
+        System.out.println("After insert: " + sb); // "Hello, World"
+
+        // 3. Deletion & Modification
+        sb.delete(5, 6); // Removes ','
+        sb.setCharAt(0, 'h');
+        System.out.println("After delete & setCharAt: " + sb); // "hello World"
+
+        // 4. In-place Reverse
+        sb.reverse();
+        System.out.println("After reverse: " + sb); // "dlroW olleh"
+    }
+}</code></pre>
 
         
         

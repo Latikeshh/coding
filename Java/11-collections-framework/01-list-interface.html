@@ -33,20 +33,45 @@
         <blockquote><p>🟢 Beginner Level | Java Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>The <strong><code>List</code></strong> interface represents an ordered collection allowing duplicate elements. Implementations include <code>ArrayList</code> (dynamic array) and <code>LinkedList</code> (doubly-linked list). Utility algorithms in <code>java.util.Collections</code> provide helper functions like <code>Collections.frequency()</code>, <code>Collections.disjoint()</code>, and <code>Collections.rotate()</code>.</p>
-        <h2>⚡ Code Example</h2>
+        <p>The <strong><code>List</code></strong> interface represents an ordered collection allowing duplicate elements. Implementations include <code>ArrayList</code> (dynamic array) and <code>LinkedList</code> (doubly-linked list). Utility algorithms in <code>java.util.Collections</code> provide helper functions like <code>Collections.frequency()</code>, <code>Collections.disjoint()</code>, <code>Collections.rotate()</code>, <code>Collections.reverse()</code>, and <code>Collections.shuffle()</code>.</p>
+
+        <h2>⚙️ java.util.Collections Algorithms Table</h2>
+        <table>
+          <thead>
+            <tr><th>Utility Method</th><th>Description</th><th>Effect / Return</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>Collections.frequency(c, obj)</code></td><td>Returns number of elements in collection equal to obj</td><td><code>int</code> count</td></tr>
+            <tr><td><code>Collections.disjoint(c1, c2)</code></td><td>Returns true if two collections have no elements in common</td><td><code>boolean</code></td></tr>
+            <tr><td><code>Collections.rotate(list, distance)</code></td><td>Rotates elements in list by specified distance offset</td><td>Mutates list</td></tr>
+            <tr><td><code>Collections.reverse(list)</code></td><td>Reverses order of elements in list in place</td><td>Mutates list</td></tr>
+            <tr><td><code>Collections.shuffle(list)</code></td><td>Randomly permutes list elements</td><td>Mutates list</td></tr>
+            <tr><td><code>Collections.sort(list)</code></td><td>Sorts list into ascending natural order</td><td>Mutates list</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: List &amp; Collections Utility Methods</h2>
         <pre><code class="language-java">import java.util.*;
 
-List<String> list = new ArrayList<>(Arrays.asList("Java", "Python", "Java", "C++"));
+public class CollectionsUtilityDemo {
+    public static void main(String[] args) {
+        List<String> list = new ArrayList<>(Arrays.asList("Java", "Python", "Java", "C++", "Java"));
 
-// Collections utility algorithms
-int freq = Collections.frequency(list, "Java"); // 2
-boolean isDisjoint = Collections.disjoint(list, Arrays.asList("Rust", "Go")); // true
-Collections.rotate(list, 1); // Rotates elements right by 1
+        // Collections utility algorithms
+        int freq = Collections.frequency(list, "Java"); // 3
+        boolean isDisjoint = Collections.disjoint(list, Arrays.asList("Rust", "Go")); // true
 
-System.out.println("Java Frequency : " + freq);
-System.out.println("Are Disjoint   : " + isDisjoint);
-System.out.println("Rotated List   : " + list);</code></pre>
+        System.out.println("Java Frequency : " + freq);
+        System.out.println("Are Disjoint   : " + isDisjoint);
+
+        // Rotation & Reversal
+        Collections.rotate(list, 2); // Rotates elements right by 2 positions
+        System.out.println("Rotated List   : " + list);
+
+        Collections.reverse(list); // Reverses elements in place
+        System.out.println("Reversed List  : " + list);
+    }
+}</code></pre>
 
         
         
