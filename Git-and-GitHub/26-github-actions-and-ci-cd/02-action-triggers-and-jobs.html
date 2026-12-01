@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Action Triggers &amp; Jobs - Git &amp; GitHub</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Git-and-GitHub"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Event Triggers, Matrix Builds &amp; Repository Secrets</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Workflow Events, Matrix Cross-Platform Testing &amp; Encrypted Secrets</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Workflows trigger on specific GitHub events (<code>push</code>, <code>pull_request</code>, <code>schedule</code> cron, <code>workflow_dispatch</code>). <strong>Matrix Builds</strong> test code simultaneously across multiple OS runners and language versions, while <strong>Encrypted Secrets</strong> (<code>${{ secrets.API_TOKEN }}</code>) protect deployment credentials.</p>
+
+        <h2>🌱 Beginner Example: Cross-Platform Matrix Build with Secrets</h2>
+        <pre><code class="language-yaml">jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node-version: [18, 20]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - run: npm test
+        env:
+          API_KEY: ${{ secrets.PROD_API_KEY }}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>matrix: os: [...] node-version: [...]</code>: Runs 4 parallel job combinations testing multiple OS and Node.js versions.</li>
+          <li><code>${{ secrets.PROD_API_KEY }}</code>: Safely injects encrypted secrets configured in GitHub repository settings.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Configure cross-platform testing with matrix strategies and protect production tokens using GitHub Secrets.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Cross-platform matrix testing ke liye <code>matrix</code> strategy aur sensitive credentials ke liye GitHub Secrets (<code>${{ secrets.KEY }}</code>) use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Multiple platforms par testing sathi matrix strategy ani keys sathi GitHub Secrets vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why should production deployment tokens never be hardcoded into YAML workflow files?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a snippet declaring a manual trigger using <code>on: workflow_dispatch</code> in GitHub Actions.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-workflow-yaml-syntax.html">&larr; Previous: 01. Workflow YAML</a> | <a href="index.html">Module 26 Index</a> | <a href="../27-git-aliases-and-shortcuts.html">Next: Module 27 Security &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

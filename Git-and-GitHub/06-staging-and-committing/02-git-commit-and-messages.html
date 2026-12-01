@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. git commit &amp; Messages - Git &amp; GitHub</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Git-and-GitHub"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Commit History Snapshots (`git commit`) &amp; Conventional Commit Messages</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Repository Commit Snapshots, SHA-1 Hashes &amp; Message Best Practices</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>git commit</code> command</strong> records a permanent snapshot of staged files in project history. Each commit is identified by a unique 40-character SHA-1 cryptographic hash and accompanied by a descriptive commit message.</p>
+
+        <h2>🌱 Beginner Example: Conventional Commits</h2>
+        <pre><code class="language-bash"># Standard commit with message flag
+git commit -m "feat: add user login form validation"
+
+# Conventional Commit Prefixes:
+# feat: New feature added
+# fix: Bug fix
+# docs: Documentation changes
+# refactor: Code restructuring without feature change</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>git commit -m "..."</code>: Creates a new commit object saving current staged state with the provided log message.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Save project snapshots using <code>git commit -m "descriptive message"</code> following Conventional Commit standards.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Staged changes ko history mein permanently save karne ke liye <code>git commit -m "message"</code> command use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Permanent snapshot save karnyansathi <code>git commit -m "message"</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is writing clear commit messages using Conventional Commits helpful for team collaboration?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Stage a file and record a commit using <code>git commit -m "docs: update repository README.md"</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-git-add-staging-index.html">&larr; Previous: 01. git add</a> | <a href="index.html">Module 06 Index</a> | <a href="../07-viewing-history-and-git-log/index.html">Next: Module 07 Viewing History &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

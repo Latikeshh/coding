@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Forking &amp; Upstream Remotes - Git &amp; GitHub</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Git-and-GitHub"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Repository Forking &amp; Configuring `upstream` Remotes</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | GitHub Forking, Upstream Synchronization &amp; Open Source Workflows</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Fork</strong> creates a personal copy of an open source project repository under your GitHub account. To keep your local fork in sync with ongoing changes in the original parent repository, you configure an <strong><code>upstream</code> remote URL</strong>.</p>
+
+        <h2>🌱 Beginner Example: Setting Up and Syncing Upstream</h2>
+        <pre><code class="language-bash"># 1. Clone your personal GitHub fork
+git clone https://github.com/YOUR_USER/project.git
+cd project
+
+# 2. Add original parent repository as upstream remote
+git remote add upstream https://github.com/ORIGINAL_OWNER/project.git
+
+# 3. Fetch latest upstream changes and merge into your local main branch
+git fetch upstream
+git checkout main
+git merge upstream/main</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>git remote add upstream ...</code>: Configures secondary remote pointing to original source repository.</li>
+          <li><code>git merge upstream/main</code>: Syncs your local main branch with latest upstream updates.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Fork open source repositories on GitHub and add an <code>upstream</code> remote to keep your local copy in sync.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Open source project copy karne ke liye GitHub par Fork karein, aur parent repo ke updates sync karne ke liye <code>git remote add upstream</code> configuration use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Original repo sync karnyansathi <code>upstream</code> remote configuring vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is configuring an <code>upstream</code> remote necessary when contributing to open source projects?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Check configured remotes in your repository using <code>git remote -v</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 21 Index</a> | <a href="02-pull-requests-and-code-reviews.html">Next: 02. Pull Requests &amp; Reviews &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

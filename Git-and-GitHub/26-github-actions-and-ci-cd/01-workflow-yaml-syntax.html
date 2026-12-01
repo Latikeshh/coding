@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Workflow YAML Syntax - Git &amp; GitHub</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Git-and-GitHub"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`)</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Workflow Declarations, Job Steps &amp; Action Market Place Tools</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>GitHub Actions</strong> is a built-in CI/CD platform that automates software workflows. Workflows are defined in YAML configuration files inside the <code>.github/workflows/</code> directory and executed on GitHub-hosted virtual runners.</p>
+
+        <h2>🌱 Beginner Example: Basic Node.js CI Test Workflow</h2>
+        <pre><code class="language-yaml">name: Node.js CI Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js Environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install &amp; Run Tests
+        run: |
+          npm ci
+          npm test</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>on: push / pull_request</code>: Specifies events that automatically trigger the workflow execution.</li>
+          <li><code>uses: actions/checkout@v4</code>: Official GitHub Action that checks out the repository code onto the runner.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Define automated CI/CD pipelines in <code>.github/workflows/*.yml</code> files using event triggers and job steps.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Automated build aur testing ke liye <code>.github/workflows/</code> folder mein <code>main.yml</code> file create karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Automated testing sathi <code>.github/workflows/*.yml</code> file madhye GitHub Actions workflows लिहा.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the function of <code>actions/checkout@v4</code> in a GitHub Actions workflow?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Create a basic <code>.github/workflows/ci.yml</code> file that runs HTML link validation on push to <code>main</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 26 Index</a> | <a href="02-action-triggers-and-jobs.html">Next: 02. Action Triggers &amp; Jobs &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

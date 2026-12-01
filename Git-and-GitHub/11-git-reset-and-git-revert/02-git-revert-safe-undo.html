@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. git revert Safe Undos - Git &amp; GitHub</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="Git-and-GitHub"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Non-Destructive Shared History Undos (`git revert`)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Inverse Commits, Shared Team History &amp; Non-Destructive Inversion</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>git revert</code> command</strong> safely undoes changes introduced by a specific previous commit by creating a BRAND NEW inverse commit. Unlike <code>git reset</code>, <code>git revert</code> does not rewrite or erase existing history, making it perfectly safe for shared public branches.</p>
+
+        <h2>🌱 Beginner Example: Reverting a Public Commit</h2>
+        <pre><code class="language-bash"># Safely revert a specific commit hash by appending a new inverse commit
+git revert a1b2c3d
+
+# Revert without automatically committing immediately
+git revert --no-commit a1b2c3d</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>git revert a1b2c3d</code>: Calculates exact inverse patch of target commit <code>a1b2c3d</code> and commits it to history safely.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>git revert &lt;hash&gt;</code> to safely undo shared public commits without rewriting history.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Public pushed commits ko safe tareeqe se undo karne ke liye <code>git revert &lt;hash&gt;</code> use karein kyunki yeh new inverse commit create karta hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Shared repository varchi commits safe undo karnyansathi <code>git revert</code> vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is <code>git revert</code> safe for remote shared branches while <code>git reset</code> can cause conflicts for teammates?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Identify a previous commit SHA hash via <code>git log --oneline</code> and test reverting it using <code>git revert</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-git-reset-soft-mixed-hard.html">&larr; Previous: 01. git reset Modes</a> | <a href="index.html">Module 11 Index</a> | <a href="../12-branching-basics.html">Next: Module 12 Git Stash &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
