@@ -78,13 +78,29 @@
       return { matched: true, score: 20 };
     }
 
+  // Check if token matches target string exactly or fuzzily (with typos)
+  function matchToken(queryToken, text) {
+    if (!queryToken || !text) return { matched: false, score: 0 };
+    const textLower = text.toLowerCase();
+
+    // Exact word boundary match (highest precision)
+    const wordBoundaryRegex = new RegExp('\\b' + escapeRegExp(queryToken) + '\\b', 'i');
+    if (wordBoundaryRegex.test(textLower)) {
+      return { matched: true, score: 25 };
+    }
+
+    // Exact substring match
+    if (textLower.indexOf(queryToken) !== -1) {
+      return { matched: true, score: 18 };
+    }
+
     // Split target text into words for fuzzy comparison
     const targetWords = textLower.split(/[^a-z0-9]+/);
     for (const word of targetWords) {
       if (!word || word.length < 2) continue;
 
       // Prefix match
-      if (word.startsWith(queryToken)) {
+      if (word.indexOf(queryToken) === 0) {
         return { matched: true, score: 15 };
       }
 
@@ -133,18 +149,22 @@
       return byCourse[b][0].score - byCourse[a][0].score;
     });
 
+    // Only force course diversification for courses with a strong match (Score >= 35)
+    // This prevents accidental/weak snippet mentions (like NullPointerException in Java) from hijacking results
+    const strongCourses = courseOrder.filter(cid => byCourse[cid][0].score >= 35);
+
     // Move active course to the front if present
-    if (activeCourse && courseOrder.includes(activeCourse)) {
-      const idx = courseOrder.indexOf(activeCourse);
-      courseOrder.splice(idx, 1);
-      courseOrder.unshift(activeCourse);
+    if (activeCourse && strongCourses.includes(activeCourse)) {
+      const idx = strongCourses.indexOf(activeCourse);
+      strongCourses.splice(idx, 1);
+      strongCourses.unshift(activeCourse);
     }
 
     const finalMatches = [];
     const usedItems = new Set();
 
-    // Pass 1: Pick top #1 item from each course track
-    courseOrder.forEach(cid => {
+    // Pass 1: Pick top #1 item from each STRONG course track
+    strongCourses.forEach(cid => {
       const topRes = byCourse[cid][0];
       finalMatches.push(topRes.item);
       usedItems.add(topRes.item);
