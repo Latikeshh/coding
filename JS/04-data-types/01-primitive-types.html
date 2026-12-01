@@ -37,11 +37,52 @@
         <h2>🌐 Multilingual Summary</h2>
         <h3>English</h3><p>Primitives are immutable values stored directly by value in Stack memory. Assigning a primitive creates a new value copy.</p>
         <h3>Hindi</h3><p>Primitive values fixed hote hain aur Call Stack memory mein store hote hain. Copy karne par new value banti hai.</p>
-        <h2>⚡ Code Example</h2>
+        <h2>⚡ Code Example: Primitives &amp; String Methods</h2>
         <pre><code class="language-js">let a = 42;
 let b = a; // Copy by value
 b = 100;
-console.log(a, b); // 42, 100 (a remains unchanged)</code></pre>
+console.log("a:", a, "b:", b); // 42, 100 (a remains unchanged)
+
+// Comprehensive String Methods
+const text = "  JavaScript ECMAScript 2023  ";
+
+// Inspection & Search
+console.log("Length:", text.length);                              // 30
+console.log("IndexOf 'Script':", text.indexOf("Script"));           // 6
+console.log("LastIndexOf 'Script':", text.lastIndexOf("Script"));   // 17
+console.log("Includes '2023':", text.includes("2023"));           // true
+console.log("StartsWith '  Java':", text.startsWith("  Java"));     // true
+console.log("EndsWith '2023  ':", text.endsWith("2023  "));       // true
+console.log("CharAt 4:", text.charAt(4));                         // "a"
+
+// Transformations & Slicing
+const clean = text.trim();                                        // "JavaScript ECMAScript 2023"
+console.log("Slice (0, 10):", clean.slice(0, 10));               // "JavaScript"
+console.log("Substring (0, 10):", clean.substring(0, 10));         // "JavaScript"
+console.log("Replace first 'Script':", clean.replace("Script", ""));// "Java ECMAScript 2023"
+console.log("ReplaceAll 'Script':", clean.replaceAll("Script", "JS"));// "JavaJS ECMAJS 2023"
+console.log("PadStart (35, '*'):", clean.padStart(35, "*"));        // "*******JavaScript ECMAScript 2023"
+console.log("PadEnd (35, '*'):", clean.padEnd(35, "*"));          // "JavaScript ECMAScript 2023*******"
+console.log("Split by space:", clean.split(" "));                 // ["JavaScript", "ECMAScript", "2023"]</code></pre>
+
+        <h2>📊 String Methods Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method</th><th>Description</th><th>Example Output</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>length</code></td><td>Property returning total UTF-16 code units</td><td><code>"hi".length -&gt; 2</code></td></tr>
+            <tr><td><code>indexOf(sub)</code> / <code>lastIndexOf(sub)</code></td><td>Returns first / last index of substring (-1 if missing)</td><td><code>"banana".lastIndexOf("a") -&gt; 5</code></td></tr>
+            <tr><td><code>includes(sub)</code></td><td>Checks if string contains substring</td><td><code>"code".includes("od") -&gt; true</code></td></tr>
+            <tr><td><code>startsWith(pre)</code> / <code>endsWith(suf)</code></td><td>Checks string prefix or suffix boolean match</td><td><code>"cat".startsWith("c") -&gt; true</code></td></tr>
+            <tr><td><code>slice(start, end)</code></td><td>Extracts slice supporting negative indices</td><td><code>"hello".slice(-3) -&gt; "llo"</code></td></tr>
+            <tr><td><code>substring(start, end)</code></td><td>Extracts slice swapping negative values to 0</td><td><code>"hello".substring(1, 4) -&gt; "ell"</code></td></tr>
+            <tr><td><code>replace(old, new)</code> / <code>replaceAll()</code></td><td>Replaces first or all occurrences of pattern</td><td><code>"a b a".replaceAll("a", "x") -&gt; "x b x"</code></td></tr>
+            <tr><td><code>trim()</code> / <code>trimStart()</code> / <code>trimEnd()</code></td><td>Removes leading and/or trailing whitespace</td><td><code>"  x ".trim() -&gt; "x"</code></td></tr>
+            <tr><td><code>padStart(len, pad)</code> / <code>padEnd()</code></td><td>Pads string to target length with padding string</td><td><code>"5".padStart(3, "0") -&gt; "005"</code></td></tr>
+            <tr><td><code>split(separator)</code></td><td>Splits string into array based on delimiter</td><td><code>"a,b".split(",") -&gt; ["a", "b"]</code></td></tr>
+          </tbody>
+        </table>
 
         <hr>
         <h2>🧭 Navigation</h2>

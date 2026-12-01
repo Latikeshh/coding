@@ -39,13 +39,41 @@
         <pre><code class="language-js">const colors = ["red", "green"];
 colors.push("blue"); // Mutates: ["red", "green", "blue"]
 colors.splice(1, 1, "yellow"); // Mutates: ["red", "yellow", "blue"]
+colors.reverse(); // Mutates: ["blue", "yellow", "red"]
 
 // Modern ES2023 Non-Mutating (Immutable) Copy Methods:
-const nums = [3, 1, 2];
-const sortedNums = nums.toSorted();   # [1, 2, 3] (nums remains [3, 1, 2])
-const reversedNums = nums.toReversed(); # [2, 1, 3]
-const updatedNums = nums.with(0, 99);   # [99, 1, 2]
-console.log("Original nums unchanged:", nums); // [3, 1, 2]</code></pre>
+const nums = [3, 1, 4, 1, 5];
+
+// 1. toSorted(): Returns a new sorted array copy
+const sortedNums = nums.toSorted();
+
+// 2. toReversed(): Returns a new reversed array copy
+const reversedNums = nums.toReversed();
+
+// 3. toSpliced(start, deleteCount, ...items): Returns a new array with elements added/removed
+const splicedNums = nums.toSpliced(1, 2, 99, 100);
+
+// 4. with(index, value): Returns a new array copy with element at index replaced
+const updatedNums = nums.with(0, 42);
+
+console.log("Original nums unchanged:", nums);     // [3, 1, 4, 1, 5]
+console.log("toSorted:", sortedNums);             // [1, 1, 3, 4, 5]
+console.log("toReversed:", reversedNums);         // [5, 1, 4, 1, 3]
+console.log("toSpliced:", splicedNums);           // [3, 99, 100, 1, 5]
+console.log("with index 0 updated:", updatedNums);// [42, 1, 4, 1, 5]</code></pre>
+
+        <h2>📊 ES2023 Copy-by-Value Array Methods Table</h2>
+        <table>
+          <thead>
+            <tr><th>Mutating Method</th><th>ES2023 Immutable Equivalent</th><th>Behavior</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>arr.sort()</code></td><td><code>arr.toSorted(compareFn)</code></td><td>Sorts elements returning a new copy</td></tr>
+            <tr><td><code>arr.reverse()</code></td><td><code>arr.toReversed()</code></td><td>Reverses element order returning a new copy</td></tr>
+            <tr><td><code>arr.splice()</code></td><td><code>arr.toSpliced(start, deleteCount, ...items)</code></td><td>Removes/adds elements returning a new copy</td></tr>
+            <tr><td><code>arr[i] = val</code></td><td><code>arr.with(index, val)</code></td><td>Replaces single item at index returning a new copy</td></tr>
+          </tbody>
+        </table>
 
         <hr>
         <h2>🧭 Navigation</h2>

@@ -34,18 +34,39 @@
 
         <h2>📖 Definition</h2>
         <p><strong>Non-Mutating Search Methods</strong> inspect arrays and return boolean test results or elements without modifying the original array (e.g. <code>indexOf</code>, <code>includes</code>, <code>find</code>, <code>findIndex</code>, <code>findLast</code>, <code>findLastIndex</code>, <code>some</code>, <code>every</code>).</p>
-        <h2>⚡ Code Example</h2>
+        <h2>⚡ Code Example: Search & Predicate Test Methods</h2>
         <pre><code class="language-js">const numbers = [10, 20, 30, 40, 25];
 
-// Finding elements
-const found = numbers.find(n => n > 25);         // 30 (first match from left)
-const lastFound = numbers.findLast(n => n > 25); // 25 (first match from right)
+// Finding elements from left vs right
+const firstMatch = numbers.find(n => n > 20);            // 30 (first match from left)
+const firstMatchIdx = numbers.findIndex(n => n > 20);    // 2
+const lastMatch = numbers.findLast(n => n > 20);        // 25 (first match searching from right)
+const lastMatchIdx = numbers.findLastIndex(n => n > 20);// 4
 
-// Testing boolean conditions across elements
-const hasEven = numbers.some(n => n % 2 === 0);  // true (at least one even)
-const allPositive = numbers.every(n => n > 0);   // true (all items > 0)
+// Testing boolean predicate conditions
+const hasEven = numbers.some(n => n % 2 === 0);          // true (at least 1 item matches)
+const allEven = numbers.every(n => n % 2 === 0);         // false (not all items match)
+const allPositive = numbers.every(n => n > 0);           // true (all items match)
 
-console.log(hasEven, allPositive, lastFound);</code></pre>
+console.log("find:", firstMatch, "findIndex:", firstMatchIdx);
+console.log("findLast:", lastMatch, "findLastIndex:", lastMatchIdx);
+console.log("some (hasEven):", hasEven, "every (allPositive):", allPositive);</code></pre>
+
+        <h2>📊 Search &amp; Predicate Inspection Reference Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method</th><th>Description</th><th>Return Type</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>find(predicate)</code></td><td>Returns first element matching predicate from left</td><td>Element or <code>undefined</code></td></tr>
+            <tr><td><code>findIndex(predicate)</code></td><td>Returns index of first matching element from left</td><td>Number (or -1)</td></tr>
+            <tr><td><code>findLast(predicate)</code></td><td>Returns first element matching predicate searching right-to-left</td><td>Element or <code>undefined</code></td></tr>
+            <tr><td><code>findLastIndex(predicate)</code></td><td>Returns index of first matching element searching right-to-left</td><td>Number (or -1)</td></tr>
+            <tr><td><code>some(predicate)</code></td><td>Tests if AT LEAST ONE element matches condition</td><td>Boolean</td></tr>
+            <tr><td><code>every(predicate)</code></td><td>Tests if ALL elements match condition</td><td>Boolean</td></tr>
+            <tr><td><code>includes(value, start)</code></td><td>Checks if primitive value exists in array</td><td>Boolean</td></tr>
+          </tbody>
+        </table>
 
         <hr>
         <h2>🧭 Navigation</h2>

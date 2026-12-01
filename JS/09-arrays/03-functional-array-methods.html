@@ -34,18 +34,44 @@
 
         <h2>📖 Definition</h2>
         <p>Functional array methods (<code>map</code>, <code>filter</code>, <code>reduce</code>, <code>flat</code>, <code>flatMap</code>) transform and flatten data functionally without side-effects.</p>
-        <h2>⚡ Code Example</h2>
+        <h2>⚡ Code Example: Functional Mapping, Reduction & Flattening</h2>
         <pre><code class="language-js">const prices = [10, 20, 30];
 const discounted = prices.map(p => p * 0.9); // [9, 18, 27]
 const total = prices.reduce((sum, p) => sum + p, 0); // 60
 
-// Flattening nested arrays
-const nested = [1, [2, 3], [4, [5]]];
-console.log(nested.flat(2)); // [1, 2, 3, 4, 5]
+// 1. Array.prototype.flat(depth)
+const nested = [1, [2, 3], [4, [5, [6]]]];
+console.log("Flat (depth 1):", nested.flat(1));   // [1, 2, 3, 4, [5, [6]]]
+console.log("Flat (depth 2):", nested.flat(2));   // [1, 2, 3, 4, 5, [6]]
+console.log("Flat Infinity:", nested.flat(Infinity)); // [1, 2, 3, 4, 5, 6]
 
-// flatMap: Mapping and flattening in 1 pass
+// 2. Array.prototype.flatMap(callback)
+const orders = [
+  { id: 1, items: ["apple", "banana"] },
+  { id: 2, items: ["orange"] }
+];
+
+// Map each order to items list and flatten 1 level in 1 pass
+const allItems = orders.flatMap(order => order.items);
+console.log("All Items (flatMap):", allItems); // ["apple", "banana", "orange"]
+
 const sentences = ["hello world", "javascript code"];
-const words = sentences.flatMap(s => s.split(" ")); // ["hello", "world", "javascript", "code"]</code></pre>
+const words = sentences.flatMap(s => s.split(" "));
+console.log("Words:", words); // ["hello", "world", "javascript", "code"]</code></pre>
+
+        <h2>📊 Functional Array Transformation Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method</th><th>Description</th><th>Return Value</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>map(fn)</code></td><td>Transforms every element using <code>fn</code></td><td>New array of mapped values</td></tr>
+            <tr><td><code>filter(fn)</code></td><td>Retains elements where <code>fn(x)</code> is truthy</td><td>New filtered array</td></tr>
+            <tr><td><code>reduce(fn, init)</code></td><td>Accumulates values into single result</td><td>Accumulated value</td></tr>
+            <tr><td><code>flat(depth=1)</code></td><td>Recursively flattens nested arrays to specified depth</td><td>New flattened array</td></tr>
+            <tr><td><code>flatMap(fn)</code></td><td>Maps each element then flattens result by 1 level</td><td>New mapped and flattened array</td></tr>
+          </tbody>
+        </table>
 
         <hr>
         <h2>🧭 Navigation</h2>
