@@ -39,7 +39,17 @@ window.SIDEBAR_DATA['Java'] = {
     },
     {
       "title": "04. Input And Output",
-      "href": "04-input-and-output.html"
+      "href": "04-input-and-output/index.html",
+      "subItems": [
+        {
+          "title": "01. Scanner Input",
+          "href": "04-input-and-output/01-scanner-input.html"
+        },
+        {
+          "title": "02. Formatted Output Printf",
+          "href": "04-input-and-output/02-formatted-output-printf.html"
+        }
+      ]
     },
     {
       "title": "05. Operators",

@@ -21,7 +21,17 @@ window.SIDEBAR_DATA['JS'] = {
     },
     {
       "title": "03. Variables",
-      "href": "03-variables.html"
+      "href": "03-variables/index.html",
+      "subItems": [
+        {
+          "title": "01. Var Let Const",
+          "href": "03-variables/01-var-let-const.html"
+        },
+        {
+          "title": "02. Variable Hoisting And Tdz",
+          "href": "03-variables/02-variable-hoisting-and-tdz.html"
+        }
+      ]
     },
     {
       "title": "04. Data Types",
@@ -217,7 +227,17 @@ window.SIDEBAR_DATA['JS'] = {
     },
     {
       "title": "14. Closures And Callbacks",
-      "href": "14-closures-and-callbacks.html"
+      "href": "14-closures-and-callbacks/index.html",
+      "subItems": [
+        {
+          "title": "01. Callbacks And Higher Order Functions",
+          "href": "14-closures-and-callbacks/01-callbacks-and-higher-order-functions.html"
+        },
+        {
+          "title": "02. Closures And Lexical Environment",
+          "href": "14-closures-and-callbacks/02-closures-and-lexical-environment.html"
+        }
+      ]
     },
     {
       "title": "15. Async Javascript",

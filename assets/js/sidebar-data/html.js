@@ -51,11 +51,39 @@ window.SIDEBAR_DATA['HTML'] = {
     },
     {
       "title": "07. Links",
-      "href": "07-links.html"
+      "href": "07-links/index.html",
+      "subItems": [
+        {
+          "title": "01. Anchor Basics",
+          "href": "07-links/01-anchor-basics.html"
+        },
+        {
+          "title": "02. Relative Vs Absolute Urls",
+          "href": "07-links/02-relative-vs-absolute-urls.html"
+        },
+        {
+          "title": "03. Link Targets And Download",
+          "href": "07-links/03-link-targets-and-download.html"
+        }
+      ]
     },
     {
       "title": "08. Images",
-      "href": "08-images.html"
+      "href": "08-images/index.html",
+      "subItems": [
+        {
+          "title": "01. Img Tag And Src",
+          "href": "08-images/01-img-tag-and-src.html"
+        },
+        {
+          "title": "02. Alt Text And Accessibility",
+          "href": "08-images/02-alt-text-and-accessibility.html"
+        },
+        {
+          "title": "03. Image Formats",
+          "href": "08-images/03-image-formats.html"
+        }
+      ]
     },
     {
       "title": "09. Lists",
@@ -167,7 +195,21 @@ window.SIDEBAR_DATA['HTML'] = {
     },
     {
       "title": "22. Semantic Html",
-      "href": "22-semantic-html.html"
+      "href": "22-semantic-html/index.html",
+      "subItems": [
+        {
+          "title": "01. Header Nav Main Footer",
+          "href": "22-semantic-html/01-header-nav-main-footer.html"
+        },
+        {
+          "title": "02. Article Section Aside",
+          "href": "22-semantic-html/02-article-section-aside.html"
+        },
+        {
+          "title": "03. Semantic Document Flow",
+          "href": "22-semantic-html/03-semantic-document-flow.html"
+        }
+      ]
     },
     {
       "title": "23. Html5 Features",
@@ -179,7 +221,21 @@ window.SIDEBAR_DATA['HTML'] = {
     },
     {
       "title": "25. Mini Projects",
-      "href": "25-mini-projects.html"
+      "href": "25-mini-projects/index.html",
+      "subItems": [
+        {
+          "title": "01. Profile Card Ui",
+          "href": "25-mini-projects/01-profile-card-ui.html"
+        },
+        {
+          "title": "02. Survey Form",
+          "href": "25-mini-projects/02-survey-form.html"
+        },
+        {
+          "title": "03. Documentation Page",
+          "href": "25-mini-projects/03-documentation-page.html"
+        }
+      ]
     },
     {
       "title": "26. Html History",

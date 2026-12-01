@@ -7,11 +7,20 @@
 
   function getPageRelPath(courseKey) {
     var path = window.location.pathname.replace(/\\/g, '/');
-    var marker = '/' + courseKey + '/';
-    var idx = path.indexOf(marker);
-    if (idx !== -1) {
-      return path.substring(idx + marker.length);
+    var pathLower = path.toLowerCase();
+    var markerLower = '/' + courseKey.toLowerCase() + '/';
+
+    // Find course marker index ignoring Windows drive letters (e.g. /C:/)
+    var searchStart = 0;
+    if (path.length > 2 && path.charAt(2) === ':') {
+      searchStart = 3;
     }
+
+    var idx = pathLower.indexOf(markerLower, searchStart);
+    if (idx !== -1) {
+      return path.substring(idx + markerLower.length);
+    }
+
     var parts = path.split('/');
     return parts[parts.length - 1] || 'index.html';
   }
@@ -55,14 +64,13 @@
       });
     }
 
-    // 2. Dynamic Upgrade via Live GitHub API RepositoryScanner
-    if (window.RepositoryScanner) {
+    // 2. Dynamic Upgrade via Live GitHub API RepositoryScanner (if static data was missing)
+    if (window.RepositoryScanner && !staticData) {
       window.RepositoryScanner.getCourseTree(courseKey).then(function (courseTree) {
         if (courseTree && courseTree.lessons) {
           renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix);
         }
       }).catch(function (err) {
-        // If staticData wasn't rendered and live API failed, render error box
         if (!staticData) {
           sidebarEl.innerHTML = renderErrorState(rootPrefix, courseRegistry, err);
         }

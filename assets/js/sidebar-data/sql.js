@@ -89,11 +89,35 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "07. Select",
-      "href": "07-select.html"
+      "href": "07-select/index.html",
+      "subItems": [
+        {
+          "title": "01. Select Clause And Columns",
+          "href": "07-select/01-select-clause-and-columns.html"
+        },
+        {
+          "title": "02. Distinct And Aliases",
+          "href": "07-select/02-distinct-and-aliases.html"
+        }
+      ]
     },
     {
       "title": "08. Where",
-      "href": "08-where.html"
+      "href": "08-where/index.html",
+      "subItems": [
+        {
+          "title": "01. Where Filtering Basics",
+          "href": "08-where/01-where-filtering-basics.html"
+        },
+        {
+          "title": "02. And Or Not Predicates",
+          "href": "08-where/02-and-or-not-predicates.html"
+        },
+        {
+          "title": "03. In Between Like Operators",
+          "href": "08-where/03-in-between-like-operators.html"
+        }
+      ]
     },
     {
       "title": "09. Operators",
@@ -145,11 +169,31 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "12. Aggregate Functions",
-      "href": "12-aggregate-functions.html"
+      "href": "12-aggregate-functions/index.html",
+      "subItems": [
+        {
+          "title": "01. Count Sum Avg",
+          "href": "12-aggregate-functions/01-count-sum-avg.html"
+        },
+        {
+          "title": "02. Min Max And Null Handling",
+          "href": "12-aggregate-functions/02-min-max-and-null-handling.html"
+        }
+      ]
     },
     {
       "title": "13. Group By And Having",
-      "href": "13-group-by-and-having.html"
+      "href": "13-group-by-and-having/index.html",
+      "subItems": [
+        {
+          "title": "01. Group By Grouping",
+          "href": "13-group-by-and-having/01-group-by-grouping.html"
+        },
+        {
+          "title": "02. Having Clause Filtering",
+          "href": "13-group-by-and-having/02-having-clause-filtering.html"
+        }
+      ]
     },
     {
       "title": "14. Joins",
@@ -365,7 +409,17 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "28. Sql Security",
-      "href": "28-sql-security.html"
+      "href": "28-sql-security/index.html",
+      "subItems": [
+        {
+          "title": "01. Sql Injection Prevention",
+          "href": "28-sql-security/01-sql-injection-prevention.html"
+        },
+        {
+          "title": "02. User Privileges Grant Revoke",
+          "href": "28-sql-security/02-user-privileges-grant-revoke.html"
+        }
+      ]
     },
     {
       "title": "29. Json Data In Sql",
@@ -373,7 +427,21 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "30. Sql Projects",
-      "href": "30-sql-projects.html"
+      "href": "30-sql-projects/index.html",
+      "subItems": [
+        {
+          "title": "01. Ecommerce Analytics",
+          "href": "30-sql-projects/01-ecommerce-analytics.html"
+        },
+        {
+          "title": "02. Banking Transaction Audit",
+          "href": "30-sql-projects/02-banking-transaction-audit.html"
+        },
+        {
+          "title": "03. Library Management",
+          "href": "30-sql-projects/03-library-management.html"
+        }
+      ]
     }
   ]
 };

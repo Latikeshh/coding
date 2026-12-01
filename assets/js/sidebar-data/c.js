@@ -309,7 +309,17 @@ window.SIDEBAR_DATA['C'] = {
     },
     {
       "title": "15. Enums",
-      "href": "15-enums.html"
+      "href": "15-enums/index.html",
+      "subItems": [
+        {
+          "title": "01. Enum Basics And Typedef",
+          "href": "15-enums/01-enum-basics-and-typedef.html"
+        },
+        {
+          "title": "02. Enum State Machines",
+          "href": "15-enums/02-enum-state-machines.html"
+        }
+      ]
     },
     {
       "title": "16. File Handling",
@@ -365,7 +375,17 @@ window.SIDEBAR_DATA['C'] = {
     },
     {
       "title": "21. Error Handling",
-      "href": "21-error-handling.html"
+      "href": "21-error-handling/index.html",
+      "subItems": [
+        {
+          "title": "01. Errno Strerror Perror",
+          "href": "21-error-handling/01-errno-strerror-perror.html"
+        },
+        {
+          "title": "02. Defensive Error Returns",
+          "href": "21-error-handling/02-defensive-error-returns.html"
+        }
+      ]
     },
     {
       "title": "22. Debugging And Sanitizers",

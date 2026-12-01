@@ -33,7 +33,21 @@ window.SIDEBAR_DATA['CSS'] = {
     },
     {
       "title": "06. Basic Selectors",
-      "href": "06-basic-selectors.html"
+      "href": "06-basic-selectors/index.html",
+      "subItems": [
+        {
+          "title": "01. Element And Universal Selectors",
+          "href": "06-basic-selectors/01-element-and-universal-selectors.html"
+        },
+        {
+          "title": "02. Class And Id Selectors",
+          "href": "06-basic-selectors/02-class-and-id-selectors.html"
+        },
+        {
+          "title": "03. Grouping And Chaining",
+          "href": "06-basic-selectors/03-grouping-and-chaining.html"
+        }
+      ]
     },
     {
       "title": "07. Specificity And Cascade",
@@ -41,7 +55,21 @@ window.SIDEBAR_DATA['CSS'] = {
     },
     {
       "title": "08. Sizing And Box Model",
-      "href": "08-sizing-and-box-model.html"
+      "href": "08-sizing-and-box-model/index.html",
+      "subItems": [
+        {
+          "title": "01. Box Model Content Padding Border Margin",
+          "href": "08-sizing-and-box-model/01-box-model-content-padding-border-margin.html"
+        },
+        {
+          "title": "02. Box Sizing Border Box",
+          "href": "08-sizing-and-box-model/02-box-sizing-border-box.html"
+        },
+        {
+          "title": "03. Width Height Overflow",
+          "href": "08-sizing-and-box-model/03-width-height-overflow.html"
+        }
+      ]
     },
     {
       "title": "09. Css Units",
@@ -181,7 +209,21 @@ window.SIDEBAR_DATA['CSS'] = {
     },
     {
       "title": "20. Typography And Fonts",
-      "href": "20-typography-and-fonts.html"
+      "href": "20-typography-and-fonts/index.html",
+      "subItems": [
+        {
+          "title": "01. Font Family And Web Fonts",
+          "href": "20-typography-and-fonts/01-font-family-and-web-fonts.html"
+        },
+        {
+          "title": "02. Font Size Weight Style",
+          "href": "20-typography-and-fonts/02-font-size-weight-style.html"
+        },
+        {
+          "title": "03. Text Alignment Spacing",
+          "href": "20-typography-and-fonts/03-text-alignment-spacing.html"
+        }
+      ]
     },
     {
       "title": "21. Transitions And Transforms",
@@ -279,7 +321,17 @@ window.SIDEBAR_DATA['CSS'] = {
     },
     {
       "title": "30. Architecture And Dark Mode",
-      "href": "30-architecture-and-dark-mode.html"
+      "href": "30-architecture-and-dark-mode/index.html",
+      "subItems": [
+        {
+          "title": "01. Css Methodologies Bem",
+          "href": "30-architecture-and-dark-mode/01-css-methodologies-bem.html"
+        },
+        {
+          "title": "02. Dark Mode Color Schemes",
+          "href": "30-architecture-and-dark-mode/02-dark-mode-color-schemes.html"
+        }
+      ]
     },
     {
       "title": "31. Overflow Lists Tables",

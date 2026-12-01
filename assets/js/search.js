@@ -1,22 +1,24 @@
 /**
  * Smart Fuzzy Search Engine for Learn Coding
  * Features: Typo tolerance (Levenshtein distance), content snippet indexing,
- * relevance scoring, multi-word tokens, term highlighting, and Ctrl+K shortcuts.
+ * relevance scoring, multi-word tokens, term highlighting, Ctrl+K shortcuts,
+ * dynamic element delegation, and root prefix resolution.
  */
-document.addEventListener('DOMContentLoaded', function () {
-  const searchInput = document.getElementById('search-input');
-  const searchResults = document.getElementById('search-results');
-  const searchContainer = document.getElementById('search-container');
-  const searchShortcut = document.getElementById('search-shortcut');
-
-  if (!searchInput || !searchResults) return;
+(function () {
+  'use strict';
 
   let selectedIndex = -1;
 
-  // Shortcut label (⌘K on Mac, Ctrl+K on Windows/Linux)
-  if (searchShortcut) {
-    const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
-    searchShortcut.textContent = isMac ? '⌘K' : 'Ctrl+K';
+  function getSearchInput() {
+    return document.getElementById('search-input');
+  }
+
+  function getSearchResults() {
+    return document.getElementById('search-results');
+  }
+
+  function getSearchContainer() {
+    return document.getElementById('search-container');
   }
 
   function getSearchIndex() {
@@ -32,6 +34,14 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     }
     return '';
+  }
+
+  function updateShortcutLabel() {
+    const shortcutEl = document.getElementById('search-shortcut');
+    if (shortcutEl) {
+      const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+      shortcutEl.textContent = isMac ? '⌘K' : 'Ctrl+K';
+    }
   }
 
   // Calculate Levenshtein Distance for typo tolerance
@@ -93,6 +103,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Smart relevance-based search query processor
   function performSearch(query) {
+    const searchResults = getSearchResults();
+    if (!searchResults) return;
+
     query = query.trim().toLowerCase();
     if (!query) {
       searchResults.style.display = 'none';
@@ -168,6 +181,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Render search results UI
   function renderResults(matches, query) {
+    const searchResults = getSearchResults();
+    if (!searchResults) return;
+
     selectedIndex = -1;
     if (matches.length === 0) {
       searchResults.innerHTML = `
@@ -254,6 +270,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function setSelectedIndex(index) {
+    const searchResults = getSearchResults();
+    if (!searchResults) return;
+
     const items = searchResults.querySelectorAll('.search-result-item');
     items.forEach(i => i.classList.remove('selected'));
     selectedIndex = index;
@@ -263,63 +282,91 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
-  // Input listeners
-  searchInput.addEventListener('focus', function () {
-    if (searchInput.value.trim().length > 0) {
-      performSearch(searchInput.value);
+  // Global Document-Level Event Delegation for Dynamic Search Elements
+  document.addEventListener('focusin', function (e) {
+    if (e.target && e.target.id === 'search-input') {
+      updateShortcutLabel();
+      if (e.target.value.trim().length > 0) {
+        performSearch(e.target.value);
+      }
     }
   });
 
-  searchInput.addEventListener('input', function () {
-    performSearch(this.value);
+  document.addEventListener('input', function (e) {
+    if (e.target && e.target.id === 'search-input') {
+      performSearch(e.target.value);
+    }
   });
 
-  // Keyboard navigation
-  searchInput.addEventListener('keydown', function (e) {
-    const items = searchResults.querySelectorAll('.search-result-item');
-    if (items.length === 0) return;
-
-    if (e.key === 'ArrowDown') {
-      e.preventDefault();
-      const nextIndex = selectedIndex < items.length - 1 ? selectedIndex + 1 : 0;
-      setSelectedIndex(nextIndex);
-    } else if (e.key === 'ArrowUp') {
-      e.preventDefault();
-      const prevIndex = selectedIndex > 0 ? selectedIndex - 1 : items.length - 1;
-      setSelectedIndex(prevIndex);
-    } else if (e.key === 'Enter') {
-      if (selectedIndex >= 0 && selectedIndex < items.length) {
-        e.preventDefault();
-        const activeLink = items[selectedIndex].querySelector('a');
-        if (activeLink && activeLink.href) {
-          window.location.href = activeLink.href;
+  document.addEventListener('keydown', function (e) {
+    // 1. Navigation within active search results when focusing search input
+    if (e.target && e.target.id === 'search-input') {
+      const searchResults = getSearchResults();
+      if (searchResults) {
+        const items = searchResults.querySelectorAll('.search-result-item');
+        if (items.length > 0) {
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            const nextIndex = selectedIndex < items.length - 1 ? selectedIndex + 1 : 0;
+            setSelectedIndex(nextIndex);
+            return;
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            const prevIndex = selectedIndex > 0 ? selectedIndex - 1 : items.length - 1;
+            setSelectedIndex(prevIndex);
+            return;
+          } else if (e.key === 'Enter') {
+            if (selectedIndex >= 0 && selectedIndex < items.length) {
+              e.preventDefault();
+              const activeLink = items[selectedIndex].querySelector('a');
+              if (activeLink && activeLink.href) {
+                window.location.href = activeLink.href;
+              }
+              return;
+            }
+          }
         }
       }
-    } else if (e.key === 'Escape') {
-      searchResults.style.display = 'none';
-      searchInput.blur();
     }
-  });
 
-  // Global Keyboard Shortcut (Ctrl+K or /)
-  document.addEventListener('keydown', function (e) {
+    // 2. Global Keyboard Shortcuts (Ctrl+K or /)
+    const searchInput = getSearchInput();
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
-      searchInput.focus();
-      searchInput.select();
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.select();
+      }
     } else if (e.key === '/' && document.activeElement !== searchInput && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
       e.preventDefault();
-      searchInput.focus();
-      searchInput.select();
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.select();
+      }
     } else if (e.key === 'Escape') {
-      searchResults.style.display = 'none';
+      const searchResults = getSearchResults();
+      if (searchResults) {
+        searchResults.style.display = 'none';
+      }
+      if (searchInput && document.activeElement === searchInput) {
+        searchInput.blur();
+      }
     }
   });
 
   // Hide search results when clicking outside
   document.addEventListener('click', function (e) {
-    if (searchContainer && !searchContainer.contains(e.target)) {
+    const searchContainer = getSearchContainer();
+    const searchResults = getSearchResults();
+    if (searchContainer && searchResults && !searchContainer.contains(e.target)) {
       searchResults.style.display = 'none';
     }
   });
-});
+
+  // Initialize shortcut label if element is present on load
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', updateShortcutLabel);
+  } else {
+    updateShortcutLabel();
+  }
+})();

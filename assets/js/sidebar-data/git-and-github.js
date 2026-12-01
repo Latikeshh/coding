@@ -33,11 +33,31 @@ window.SIDEBAR_DATA['Git-and-GitHub'] = {
     },
     {
       "title": "06. Staging And Committing",
-      "href": "06-staging-and-committing.html"
+      "href": "06-staging-and-committing/index.html",
+      "subItems": [
+        {
+          "title": "01. Git Add Staging Index",
+          "href": "06-staging-and-committing/01-git-add-staging-index.html"
+        },
+        {
+          "title": "02. Git Commit And Messages",
+          "href": "06-staging-and-committing/02-git-commit-and-messages.html"
+        }
+      ]
     },
     {
       "title": "07. Viewing History And Git Log",
-      "href": "07-viewing-history-and-git-log.html"
+      "href": "07-viewing-history-and-git-log/index.html",
+      "subItems": [
+        {
+          "title": "01. Git Log Formatting",
+          "href": "07-viewing-history-and-git-log/01-git-log-formatting.html"
+        },
+        {
+          "title": "02. Filtering History By Author Date",
+          "href": "07-viewing-history-and-git-log/02-filtering-history-by-author-date.html"
+        }
+      ]
     },
     {
       "title": "08. Ignoring Files With Gitignore",
@@ -53,7 +73,17 @@ window.SIDEBAR_DATA['Git-and-GitHub'] = {
     },
     {
       "title": "11. Git Reset And Git Revert",
-      "href": "11-git-reset-and-git-revert.html"
+      "href": "11-git-reset-and-git-revert/index.html",
+      "subItems": [
+        {
+          "title": "01. Git Reset Soft Mixed Hard",
+          "href": "11-git-reset-and-git-revert/01-git-reset-soft-mixed-hard.html"
+        },
+        {
+          "title": "02. Git Revert Safe Undo",
+          "href": "11-git-reset-and-git-revert/02-git-revert-safe-undo.html"
+        }
+      ]
     },
     {
       "title": "12. Branching Basics",
@@ -103,7 +133,17 @@ window.SIDEBAR_DATA['Git-and-GitHub'] = {
     },
     {
       "title": "21. Forking And Pull Requests",
-      "href": "21-forking-and-pull-requests.html"
+      "href": "21-forking-and-pull-requests/index.html",
+      "subItems": [
+        {
+          "title": "01. Forking And Upstream Remotes",
+          "href": "21-forking-and-pull-requests/01-forking-and-upstream-remotes.html"
+        },
+        {
+          "title": "02. Pull Requests And Code Reviews",
+          "href": "21-forking-and-pull-requests/02-pull-requests-and-code-reviews.html"
+        }
+      ]
     },
     {
       "title": "22. Ssh Keys And Github Authentication",
@@ -122,8 +162,18 @@ window.SIDEBAR_DATA['Git-and-GitHub'] = {
       "href": "25-git-tags-and-releases.html"
     },
     {
-      "title": "26. Github Actions And Ci Cd Basics",
-      "href": "26-github-actions-and-ci-cd-basics.html"
+      "title": "26. Github Actions And Ci Cd",
+      "href": "26-github-actions-and-ci-cd/index.html",
+      "subItems": [
+        {
+          "title": "01. Workflow Yaml Syntax",
+          "href": "26-github-actions-and-ci-cd/01-workflow-yaml-syntax.html"
+        },
+        {
+          "title": "02. Action Triggers And Jobs",
+          "href": "26-github-actions-and-ci-cd/02-action-triggers-and-jobs.html"
+        }
+      ]
     },
     {
       "title": "27. Git Aliases And Shortcuts",
@@ -138,8 +188,18 @@ window.SIDEBAR_DATA['Git-and-GitHub'] = {
       "href": "29-git-best-practices-and-security.html"
     },
     {
-      "title": "30. Practical Projects And Workflows",
-      "href": "30-practical-projects-and-workflows.html"
+      "title": "30. Practical Projects",
+      "href": "30-practical-projects/index.html",
+      "subItems": [
+        {
+          "title": "01. Feature Branch Workflow",
+          "href": "30-practical-projects/01-feature-branch-workflow.html"
+        },
+        {
+          "title": "02. Open Source Contribution Workflow",
+          "href": "30-practical-projects/02-open-source-contribution-workflow.html"
+        }
+      ]
     }
   ]
 };
