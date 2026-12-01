@@ -197,7 +197,7 @@
 <p>  <li><code>.textContent</code>: Returns/sets raw text content (Fast & Safe).</li></p>
 <p>  <li><code>.innerText</code>: Returns human-readable text respecting CSS styling/visibility (Slower due to reflow).</li></p>
 <p>  <li><code>.innerHTML</code>: Parses string as HTML elements (Security risk if unsanitized).</li></p>
-<p>  <li><strong>Selecting Before DOM Ready</strong>: Running DOM selection scripts in <code><head></code> before HTML has parsed results in <code>null</code> errors. Solution: Place scripts at bottom of <code><body></code> or use <code><script defer src="..."></code>.</li></p>
+<p>  <li><strong>Selecting Before DOM Ready</strong>: Running DOM selection scripts in <code><head></code> before HTML has parsed results in <code>null</code> errors. Solution: Place scripts at bottom of <code><body></code> or use <code>&lt;script defer src="..."&gt;&lt;/script&gt;</code>.</li></p>
 <p></ul></p>
 
 <p>---</p>
