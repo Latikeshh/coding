@@ -101,6 +101,68 @@
     return { matched: false, score: 0 };
   }
 
+  function getActiveCourse() {
+    const sidebar = document.getElementById('sidebar');
+    if (sidebar) {
+      const courseAttr = sidebar.getAttribute('data-course');
+      if (courseAttr) return courseAttr;
+    }
+    const path = window.location.pathname.replace(/\\/g, '/');
+    const courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    for (let i = 0; i < courses.length; i++) {
+      if (path.indexOf('/' + courses[i] + '/') !== -1) {
+        return courses[i];
+      }
+    }
+    return null;
+  }
+
+  function diversifyResults(scoredResults, activeCourse, maxResults) {
+    if (!scoredResults || scoredResults.length === 0) return [];
+
+    // Group scored results by course_id
+    const byCourse = {};
+    scoredResults.forEach(res => {
+      const cid = res.item.course_id || 'Default';
+      if (!byCourse[cid]) byCourse[cid] = [];
+      byCourse[cid].push(res);
+    });
+
+    // Sort course tracks by top scoring item in that course
+    const courseOrder = Object.keys(byCourse).sort((a, b) => {
+      return byCourse[b][0].score - byCourse[a][0].score;
+    });
+
+    // Move active course to the front if present
+    if (activeCourse && courseOrder.includes(activeCourse)) {
+      const idx = courseOrder.indexOf(activeCourse);
+      courseOrder.splice(idx, 1);
+      courseOrder.unshift(activeCourse);
+    }
+
+    const finalMatches = [];
+    const usedItems = new Set();
+
+    // Pass 1: Pick top #1 item from each course track
+    courseOrder.forEach(cid => {
+      const topRes = byCourse[cid][0];
+      finalMatches.push(topRes.item);
+      usedItems.add(topRes.item);
+    });
+
+    // Pass 2: Fill remaining slots up to maxResults with highest scoring items overall
+    for (let i = 0; i < scoredResults.length; i++) {
+      if (finalMatches.length >= maxResults) break;
+      const item = scoredResults[i].item;
+      if (!usedItems.has(item)) {
+        finalMatches.push(item);
+        usedItems.add(item);
+      }
+    }
+
+    return finalMatches.slice(0, maxResults);
+  }
+
   // Smart relevance-based search query processor
   function performSearch(query) {
     const searchResults = getSearchResults();
@@ -116,12 +178,18 @@
 
     const searchIndex = getSearchIndex();
     const queryTokens = query.split(/\s+/).filter(Boolean);
+    const activeCourse = getActiveCourse();
 
     const scoredResults = [];
 
     searchIndex.forEach(item => {
       let totalScore = 0;
       let matchedTokensCount = 0;
+
+      // Active course bonus (+15 points)
+      if (activeCourse && item.course_id && item.course_id.toLowerCase() === activeCourse.toLowerCase()) {
+        totalScore += 15;
+      }
 
       queryTokens.forEach(token => {
         let tokenMatched = false;
@@ -176,7 +244,8 @@
     // Sort by highest score first
     scoredResults.sort((a, b) => b.score - a.score);
 
-    renderResults(scoredResults.map(r => r.item), query);
+    const diverseMatches = diversifyResults(scoredResults, activeCourse, 12);
+    renderResults(diverseMatches, query);
   }
 
   // Render search results UI
@@ -197,7 +266,7 @@
       return;
     }
 
-    const topMatches = matches.slice(0, 10);
+    const topMatches = matches.slice(0, 12);
     const rootPrefix = getRootPrefix();
 
     let html = `
