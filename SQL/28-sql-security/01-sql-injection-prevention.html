@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. SQL Injection Prevention - SQL</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Preventing SQL Injection (SQLi) with Parameterized Queries</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Vulnerability Mechanisms, Unsanitized Concatenation &amp; Prepared Statements</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>SQL Injection (SQLi)</strong> is a critical web security vulnerability that occurs when untrusted user input is directly concatenated into dynamic SQL query strings. Attackers manipulate input strings to alter query logic, bypass authentication, or corrupt data. <strong>Parameterized Queries (Prepared Statements)</strong> separate SQL code logic from data values, rendering injection impossible.</p>
+
+        <h2>🌱 Beginner Example: Dangerous vs Secure Query Pattern</h2>
+        <pre><code class="language-sql">-- ❌ DANGEROUS: Dynamic String Concatenation (Vulnerable to SQLi)
+-- Input ' OR '1'='1 turns query into: SELECT * FROM users WHERE user='admin' OR '1'='1'
+SELECT * FROM users WHERE username = 'USER_INPUT' AND password = 'USER_INPUT';
+
+-- ✅ SECURE: Parameterized Query / Prepared Statement
+-- Input data values are passed separately as positional parameters (?)
+SELECT * FROM users WHERE username = ? AND password = ?;</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>username = ?</code>: Positional parameter placeholder ensures database engine treats user input strictly as a literal data string, never executable SQL command syntax.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Never concatenate raw user input into SQL queries. Always use parameterized queries (prepared statements) to prevent SQL Injection.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>User input ko directly SQL string mein concatenate mat karein. SQL Injection se bachne ke liye parameterized queries / prepared statements (<code>?</code> placeholders) use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>SQL Injection rokhnyasathi nehmi parameterized queries (prepared statements) vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why does query parameterization prevent SQL injection even if input contains malicious characters like `' OR '1'='1`?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Identify the vulnerability in <code>"SELECT * FROM items WHERE id = " + userInput</code> and rewrite it using parameterized placeholder syntax.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 28 Index</a> | <a href="02-user-privileges-grant-revoke.html">Next: 02. GRANT &amp; REVOKE Privileges &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

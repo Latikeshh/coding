@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. GRANT &amp; REVOKE Privileges - SQL</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Data Control Language (DCL), User Roles &amp; Principle of Least Privilege</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Data Control Language (DCL)</strong> statements manage database security permissions: <strong><code>GRANT</code></strong> confers specific table access privileges (<code>SELECT</code>, <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>) to database users, while <strong><code>REVOKE</code></strong> removes previously granted permissions.</p>
+
+        <h2>🌱 Beginner Example: Managing User Privileges</h2>
+        <pre><code class="language-sql">-- Granting read-only SELECT privilege on employees table to analyst_user
+GRANT SELECT ON employees TO analyst_user;
+
+-- Granting read and insert permissions on orders table
+GRANT SELECT, INSERT ON orders TO app_service_user;
+
+-- Revoking insert permissions
+REVOKE INSERT ON orders FROM app_service_user;</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>GRANT SELECT ON employees TO analyst_user</code>: Restricts <code>analyst_user</code> to read-only access, preventing accidental updates or table deletion.</li>
+          <li><code>REVOKE INSERT ON orders FROM app_service_user</code>: Strips write privilege.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Enforce the Principle of Least Privilege using <code>GRANT</code> to assign permissions and <code>REVOKE</code> to remove permissions.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Database permissions dene ke liye <code>GRANT</code> aur remove karne ke liye <code>REVOKE</code> use karein (Principle of Least Privilege).</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>User permissions denyasathi <code>GRANT</code> ani kadhnyasathi <code>REVOKE</code> statement vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is the Principle of Least Privilege critical when assigning permissions to web application database connections?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write DCL statements granting <code>SELECT</code> and <code>UPDATE</code> on <code>customers</code> table to user <code>support_role</code>, then revoking <code>UPDATE</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-sql-injection-prevention.html">&larr; Previous: 01. SQL Injection</a> | <a href="index.html">Module 28 Index</a> | <a href="../29-json-data-in-sql.html">Next: Module 29 Backups &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

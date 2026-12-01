@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. DISTINCT Keyword &amp; Aliases - SQL</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`)</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Removing Duplicate Rows &amp; Readable Column Headers</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>DISTINCT</code> keyword</strong> suppresses duplicate values in the result set, returning unique rows. The <strong><code>AS</code> keyword</strong> assigns temporary, readable alias names to query result columns.</p>
+
+        <h2>🌱 Beginner Example: Unique City List &amp; Aliased Totals</h2>
+        <pre><code class="language-sql">-- Deduplicating list of customer cities
+SELECT DISTINCT city
+FROM customers;
+
+-- Using column aliases for readable report headers
+SELECT
+  first_name AS "First Name",
+  last_name AS "Last Name",
+  salary * 12 AS "Annual Income"
+FROM employees;</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>SELECT DISTINCT city</code>: Removes duplicate city names, returning unique values only.</li>
+          <li><code>AS "Annual Income"</code>: Renames result header to <code>Annual Income</code> for reporting.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Remove duplicate result rows with <code>DISTINCT</code> and rename result headers using <code>AS "Alias Name"</code>.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Duplicates hatane ke liye <code>DISTINCT</code> aur column names readable banane ke liye <code>AS "Alias"</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Duplicate values kadhnyansathi <code>DISTINCT</code> ani column name badalnyasathi <code>AS</code> vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What happens when <code>DISTINCT</code> is applied across multiple columns (e.g. <code>SELECT DISTINCT city, state</code>)?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a SQL query selecting distinct department IDs from <code>employees</code> and aliasing the column as <code>"Active Department"</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-select-clause-and-columns.html">&larr; Previous: 01. SELECT Clause</a> | <a href="index.html">Module 07 Index</a> | <a href="../08-where/index.html">Next: Module 08 WHERE Filtering &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

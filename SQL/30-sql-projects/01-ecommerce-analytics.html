@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. E-Commerce Analytics Project - SQL</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Capstone Project: E-Commerce Analytics Database</h1>
+        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Multi-Table Analytics, Sales KPIs &amp; Revenue Aggregations</p></blockquote>
+
+        <h2>📖 Project Overview</h2>
+        <p>This project builds an e-commerce sales analytics database schema and queries key business KPIs including customer lifetime value (LTV), top-selling products, and revenue trends.</p>
+
+        <h2>💻 Project Query Code</h2>
+        <pre><code class="language-sql">-- Top 5 customers by revenue (Lifetime Value LTV)
+SELECT
+  c.customer_id,
+  c.first_name,
+  c.last_name,
+  COUNT(o.order_id) AS total_orders,
+  SUM(o.total_amount) AS lifetime_value
+FROM customers c
+JOIN orders o ON c.customer_id = o.customer_id
+WHERE o.status = 'COMPLETED'
+GROUP BY c.customer_id, c.first_name, c.last_name
+ORDER BY lifetime_value DESC
+LIMIT 5;</code></pre>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="02-banking-transaction-audit.html">Next: 02. Banking System &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
