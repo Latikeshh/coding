@@ -21,21 +21,54 @@
         <p><span class="badge badge-intermediate">🟡 Intermediate</span></p>
 
         <h2>📖 Definition</h2>
-        <p><code>std::string</code> provides <code>.find()</code> to locate substring index offsets (returning <code>std::string::npos</code> on failure), <code>.substr(pos, count)</code> to slice substrings, and <code>.replace()</code> to overwrite characters.</p>
+        <p><code>std::string</code> provides <code>.find()</code> and <code>.rfind()</code> to locate substring index offsets (returning <code>std::string::npos</code> on failure), <code>.substr(pos, count)</code> to slice substrings, <code>.insert(pos, str)</code> to insert text, <code>.erase(pos, count)</code> to delete characters, and <code>.replace(pos, count, str)</code> to overwrite range content.</p>
 
-        <h2>💡 Code Example</h2>
+        <h2>⚙️ std::string Search &amp; Manipulation Table</h2>
+        <table>
+          <thead>
+            <tr><th>Method</th><th>Description</th><th>Return Value / Effect</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>.find(sub, pos=0)</code></td><td>Finds first occurrence of substring starting from index pos</td><td><code>size_t</code> index or <code>std::string::npos</code></td></tr>
+            <tr><td><code>.rfind(sub, pos=npos)</code></td><td>Finds last occurrence of substring searching right-to-left</td><td><code>size_t</code> index or <code>std::string::npos</code></td></tr>
+            <tr><td><code>.substr(pos, count)</code></td><td>Extracts substring of count characters starting from index pos</td><td>New <code>std::string</code></td></tr>
+            <tr><td><code>.insert(pos, str)</code></td><td>Inserts string str at index pos</td><td>Mutates string</td></tr>
+            <tr><td><code>.erase(pos, count)</code></td><td>Erases count characters starting at index pos</td><td>Mutates string</td></tr>
+            <tr><td><code>.replace(pos, count, str)</code></td><td>Replaces range (pos to pos+count) with str</td><td>Mutates string</td></tr>
+          </tbody>
+        </table>
+
+        <h2>💡 Code Example: Search, Insertion, Erase &amp; Replacement</h2>
         <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;string&gt;
 
 int main() {
-    std::string text = "ISO C++17 Standard";
+    std::string text = "ISO C++17 Standard Core";
+
+    // 1. Finding Substring Position
     size_t pos = text.find("C++17");
+    size_t rpos = text.rfind("o");
 
     if (pos != std::string::npos) {
-        std::cout &lt;&lt; "Found C++17 at index " &lt;&lt; pos &lt;&lt; "\n";
+        std::cout &lt;&lt; "Found 'C++17' at index: " &lt;&lt; pos &lt;&lt; "\n";
+
+        // 2. Substring Slicing (.substr)
         std::string sub = text.substr(pos, 5);
-        std::cout &lt;&lt; "Extracted: " &lt;&lt; sub &lt;&lt; "\n";
+        std::cout &lt;&lt; "Extracted Substring : " &lt;&lt; sub &lt;&lt; "\n";
     }
+
+    std::cout &lt;&lt; "Last 'o' at index     : " &lt;&lt; rpos &lt;&lt; "\n";
+
+    // 3. Insertion, Replacement, and Erase
+    text.insert(3, " Draft"); // Insert at index 3
+    std::cout &lt;&lt; "After insert: " &lt;&lt; text &lt;&lt; "\n";
+
+    text.replace(text.find("C++17"), 5, "C++23"); // Replace C++17 with C++23
+    std::cout &lt;&lt; "After replace: " &lt;&lt; text &lt;&lt; "\n";
+
+    text.erase(text.find(" Core"), 5); // Erase ' Core'
+    std::cout &lt;&lt; "After erase  : " &lt;&lt; text &lt;&lt; "\n";
+
     return 0;
 }</code></pre>
 

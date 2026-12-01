@@ -23,27 +23,49 @@
         <h2>📖 Definition</h2>
         <p>The <code>&lt;algorithm&gt;</code> and <code>&lt;numeric&gt;</code> headers supply optimized generic algorithms: <code>std::sort</code>, <code>std::find</code>, <code>std::binary_search</code>, <code>std::lower_bound</code>, <code>std::upper_bound</code>, <code>std::nth_element</code>, <code>std::adjacent_find</code>, <code>std::transform</code>, and <code>std::accumulate</code> operating seamlessly across container iterator ranges.</p>
 
-        <h2>💡 Code Example</h2>
+        <h2>⚙️ Standard STL Algorithms Table</h2>
+        <table>
+          <thead>
+            <tr><th>Algorithm Function</th><th>Description</th><th>Time Complexity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>std::lower_bound(beg, end, val)</code></td><td>Returns iterator to first element NOT LESS than val in sorted range</td><td>$O(\log N)$</td></tr>
+            <tr><td><code>std::upper_bound(beg, end, val)</code></td><td>Returns iterator to first element GREATER than val in sorted range</td><td>$O(\log N)$</td></tr>
+            <tr><td><code>std::nth_element(beg, nth, end)</code></td><td>Partially sorts range so nth element is the value that would be there if fully sorted</td><td>$O(N)$ average</td></tr>
+            <tr><td><code>std::adjacent_find(beg, end)</code></td><td>Searches for first pair of consecutive identical elements</td><td>$O(N)$</td></tr>
+            <tr><td><code>std::binary_search(beg, end, val)</code></td><td>Checks whether val exists in sorted range</td><td>$O(\log N)$</td></tr>
+            <tr><td><code>std::accumulate(beg, end, init)</code></td><td>Computes sum or rolling reduction of elements</td><td>$O(N)$</td></tr>
+          </tbody>
+        </table>
+
+        <h2>💡 Code Example: Range Searching, Quick Select &amp; Adjacent Find</h2>
         <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;vector&gt;
 #include &lt;algorithm&gt;
 #include &lt;numeric&gt;
 
 int main() {
-    std::vector&lt;int&gt; v{10, 20, 20, 30, 40, 50};
+    std::vector&lt;int&gt; v{10, 20, 20, 20, 30, 40, 50};
 
-    // 1. Binary Search Range Bounds (std::lower_bound & std::upper_bound)
-    auto low = std::lower_bound(v.begin(), v.end(), 20); // First >= 20
-    auto up  = std::upper_bound(v.begin(), v.end(), 20); // First > 20
+    // 1. Binary Search Range Bounds (std::lower_bound &amp; std::upper_bound)
+    auto low = std::lower_bound(v.begin(), v.end(), 20); // First &gt;= 20
+    auto up  = std::upper_bound(v.begin(), v.end(), 20); // First &gt; 20
     std::cout &lt;&lt; "Lower Bound Index: " &lt;&lt; (low - v.begin()) &lt;&lt; "\n"; // 1
-    std::cout &lt;&lt; "Upper Bound Index: " &lt;&lt; (up - v.begin())  &lt;&lt; "\n"; // 3
+    std::cout &lt;&lt; "Upper Bound Index: " &lt;&lt; (up - v.begin())  &lt;&lt; "\n"; // 4
+    std::cout &lt;&lt; "Count of 20s     : " &lt;&lt; (up - low)        &lt;&lt; "\n"; // 3
 
-    // 2. Partial Quick Selection (std::nth_element in O(N))
+    // 2. Adjacent Pair Search (std::adjacent_find)
+    auto adj = std::adjacent_find(v.begin(), v.end());
+    if (adj != v.end()) {
+        std::cout &lt;&lt; "First adjacent equal pair found at index " &lt;&lt; (adj - v.begin()) &lt;&lt; " (val: " &lt;&lt; *adj &lt;&lt; ")\n";
+    }
+
+    // 3. Partial Quick Selection (std::nth_element in O(N))
     std::vector&lt;int&gt; nums{9, 1, 5, 2, 7, 3};
     std::nth_element(nums.begin(), nums.begin() + 2, nums.end());
     std::cout &lt;&lt; "3rd Smallest Element: " &lt;&lt; nums[2] &lt;&lt; "\n"; // 3
 
-    // 3. Accumulate Sum
+    // 4. Accumulate Sum
     int sum = std::accumulate(v.begin(), v.end(), 0);
     std::cout &lt;&lt; "Vector Sum: " &lt;&lt; sum &lt;&lt; "\n";
     return 0;
