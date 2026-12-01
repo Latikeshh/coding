@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Link Targets, Security &amp; Downloads - HTML5</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Link Targets (`target="_blank"`), Security (`rel="noopener"`) &amp; Downloads</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Target Tabs, Security Best Practices, Fragment `#id` Jumps &amp; File Downloads</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>target</code> attribute</strong> specifies where to open the linked document (e.g. <code>target="_blank"</code> opens links in a new browser tab). Opening external links in a new tab requires security attribute <strong><code>rel="noopener noreferrer"</code></strong> to prevent tabnabbing security exploits. The <strong><code>download</code> attribute</strong> forces browsers to download resource files instead of navigating to them.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Prevent User Disruption:</strong> Open external domain documentation or external resources in new tabs without navigating users away from your site.</li>
+          <li><strong>Tabnabbing Security Protection:</strong> Use <code>rel="noopener"</code> to prevent third-party external pages from manipulating <code>window.opener</code> on your parent page.</li>
+          <li><strong>Fragment Same-Page Jumps:</strong> Jump directly to a specific section on a long page using <code>href="#section-id"</code>.</li>
+        </ul>
+
+        <h2>📝 Link Attributes Reference Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Attribute</th>
+              <th>Example</th>
+              <th>Effect</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>target="_blank"</code></td><td><code>target="_blank"</code></td><td>Opens link in a new browser tab</td></tr>
+            <tr><td><code>rel="noopener"</code></td><td><code>rel="noopener"</code></td><td>Security protection preventing tabnabbing exploits</td></tr>
+            <tr><td><code>download</code></td><td><code>download="resume.pdf"</code></td><td>Prompts browser to download file with specified filename</td></tr>
+            <tr><td><code>href="#id"</code></td><td><code>href="#faq-heading"</code></td><td>Jumps viewport directly to element matching <code>id</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Target, Security, Download &amp; Fragment Jumps</h2>
+        <pre><code class="language-html">&lt;!-- External Link with Security Protection --&gt;
+&lt;p&gt;
+  Read documentation on
+  &lt;a href="https://github.com" target="_blank" rel="noopener noreferrer"&gt;GitHub (opens in new tab)&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;!-- Force File Download --&gt;
+&lt;p&gt;
+  &lt;a href="files/syllabus.pdf" download="Python3_Syllabus.pdf"&gt;Download Course Syllabus (PDF)&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;!-- Same-Page Fragment Jump --&gt;
+&lt;a href="#terms-section"&gt;Jump to Terms &amp;amp; Conditions&lt;/a&gt;
+
+&lt;div style="margin-top: 1000px;"&gt;
+  &lt;h2 id="terms-section"&gt;Terms &amp;amp; Conditions Section&lt;/h2&gt;
+  &lt;p&gt;This is the target section content.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>target="_blank" rel="noopener noreferrer"</code>: Opens new browser tab safely without sharing <code>window.opener</code> context.</li>
+          <li><code>download="Python3_Syllabus.pdf"</code>: Instructs browser to download the file directly using the specified target filename.</li>
+          <li><code>href="#terms-section"</code>: Matches the element with <code>id="terms-section"</code> on the current page.</li>
+        </ul>
+
+        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <ul>
+          <li><strong>Omitting `rel="noopener"` on `target="_blank"` Links:</strong> Opens a performance and security vulnerability known as reverse tabnabbing.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>target="_blank" rel="noopener"</code> for external links in new tabs, <code>download</code> for files, and <code>#id</code> for same-page jumps.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>New tab mein link kholne ke liye <code>target="_blank" rel="noopener"</code> use karein. Same page jump ke liye <code>href="#id"</code> use hota hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>New tab sathi <code>target="_blank" rel="noopener"</code> vaparatat. File download sathi <code>download</code> attribute dya.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why must you include <code>rel="noopener"</code> whenever you use <code>target="_blank"</code>?</li>
+          <li>How does a same-page fragment link (<code>href="#faq"</code>) locate its destination on the page?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Create a download button for a PDF file with a custom filename, an external link opening in a new tab with security attributes, and a "Back to Top" fragment jump link (<code>href="#top"</code>).</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-relative-vs-absolute-urls.html">&larr; Previous: 02. Relative vs Absolute URLs</a> | <a href="index.html">Module 07 Index</a> | <a href="../08-images/index.html">Next: Module 08 Images &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

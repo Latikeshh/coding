@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Web Image Formats &amp; Performance - HTML5</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Raster vs Vector, Modern WebP Compression &amp; &lt;picture&gt; Responsive Images</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>Web developers choose between <strong>Raster formats</strong> (JPEG, PNG, WebP, GIF) composed of pixel grids and <strong>Vector formats</strong> (SVG) defined mathematically by paths and curves. Modern formats like <strong>WebP</strong> provide superior lossy and lossless compression for faster web page loads.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Page Load Speed:</strong> WebP images are 25–35% smaller in file size compared to JPEG/PNG at equivalent visual quality.</li>
+          <li><strong>Resolution Independence (SVG):</strong> Scalable Vector Graphics (SVG) scale infinitely crisp without blurring on high-DPI Retina displays.</li>
+        </ul>
+
+        <h2>📝 Image Format Comparison Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Format</th>
+              <th>Type</th>
+              <th>Transparency Support</th>
+              <th>Best Used For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>JPEG / JPG</strong></td><td>Raster (Lossy)</td><td>❌ No</td><td>Complex photographs and realistic imagery</td></tr>
+            <tr><td><strong>PNG</strong></td><td>Raster (Lossless)</td><td>✅ Yes (Alpha channel)</td><td>Graphics requiring transparent backgrounds</td></tr>
+            <tr><td><strong>WebP</strong></td><td>Raster (Modern)</td><td>✅ Yes (Lossy &amp; Lossless)</td><td>Modern web standard replacement for JPG and PNG</td></tr>
+            <tr><td><strong>SVG</strong></td><td>Vector (XML)</td><td>✅ Yes</td><td>Logos, icons, UI graphics, and scalable illustrations</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌱 Beginner Example: Embedding WebP &amp; Inline SVG</h2>
+        <pre><code class="language-html">&lt;!-- Modern WebP Image --&gt;
+&lt;img src="images/hero.webp" alt="Modern office workstation" width="800" height="500"&gt;
+
+&lt;!-- Scalable Vector Graphic (SVG) --&gt;
+&lt;img src="assets/logo.svg" alt="Company Logo" width="150" height="40"&gt;</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>hero.webp</code>: Modern WebP image delivering fast network download speeds.</li>
+          <li><code>logo.svg</code>: Vector graphic file that scales crisply to any screen resolution.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use WebP for photos and graphics to optimize speed, and SVG for scalable logos and icons.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Web page speed optimize karne ke liye modern WebP format use karein. Logos aur icons ke liye resolution-independent SVG file best hai.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Speed optimization sathi WebP ani logos sathi SVG format vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is WebP preferred over JPEG and PNG for modern web publishing?</li>
+          <li>What is the main advantage of SVG vector graphics over PNG raster images?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write an HTML snippet embedding an SVG logo image and a WebP photo image with proper dimension attributes.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-alt-text-and-accessibility.html">&larr; Previous: 02. Alt Text</a> | <a href="index.html">Module 08 Index</a> | <a href="../09-lists/index.html">Next: Module 09 Lists &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

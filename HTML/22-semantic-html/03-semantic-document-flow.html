@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Semantic Document Flow &amp; Accordion Widget - HTML5</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Machine-Readable Timestamps, Native Interactive Toggles &amp; FAQ Accordions</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>&lt;time&gt;</code> element</strong> defines a machine-readable date or time stamp using the <code>datetime="YYYY-MM-DD"</code> attribute. The <strong><code>&lt;details&gt;</code></strong> and <strong><code>&lt;summary&gt;</code></strong> elements create a native, accessible interactive disclosure widget (collapsible accordion/FAQ toggle) requiring zero JavaScript.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Search Engine Event Parsing (`&lt;time&gt;`):</strong> Allows search engine crawlers to parse publication dates and event calendars accurately.</li>
+          <li><strong>Native Interactive Accordions:</strong> Create collapsible FAQ toggling sections natively in HTML without external JavaScript libraries.</li>
+        </ul>
+
+        <h2>🌱 Beginner Example: Machine Timestamp &amp; Collapsible FAQ</h2>
+        <pre><code class="language-html">&lt;!-- Machine-Readable Time Element --&gt;
+&lt;p&gt;
+  Article published on
+  &lt;time datetime="2026-09-24"&gt;September 24, 2026&lt;/time&gt;
+&lt;/p&gt;
+
+&lt;!-- Native Collapsible Accordion Widget --&gt;
+&lt;details&gt;
+  &lt;summary&gt;What is Semantic HTML5?&lt;/summary&gt;
+  &lt;p&gt;Semantic HTML uses elements that clearly describe the role of their content.&lt;/p&gt;
+&lt;/details&gt;</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>datetime="2026-09-24"</code>: Machine-readable ISO 8601 date string for search crawlers.</li>
+          <li><code>&lt;details&gt;</code> &amp; <code>&lt;summary&gt;</code>: Creates native clickable disclosure box; clicking summary toggles details body.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>&lt;time datetime="..."&gt;</code> for dates and <code>&lt;details&gt;</code> / <code>&lt;summary&gt;</code> for collapsible accordions.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Dates ke liye <code>&lt;time datetime="YYYY-MM-DD"&gt;</code> aur native collapsible FAQ accordion ke liye <code>&lt;details&gt;</code> + <code>&lt;summary&gt;</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Dates sathi <code>&lt;time&gt;</code> ani native collapsible widget sathi <code>&lt;details&gt;</code> tag vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why should dates be wrapped in <code>&lt;time datetime="YYYY-MM-DD"&gt;</code>?</li>
+          <li>How does <code>&lt;details&gt;</code> create collapsible UI widgets without JavaScript?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Build a 3-question collapsible FAQ section using <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code>, including publication dates with <code>&lt;time&gt;</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-article-section-aside.html">&larr; Previous: 02. Article &amp; Section</a> | <a href="index.html">Module 22 Index</a> | <a href="../23-html5-features.html">Next: HTML5 Features &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

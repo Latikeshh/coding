@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Registration Form Page - HTML5 Project</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Mini Project: Workshop Registration Form Page</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Fieldsets, Accessible Form Controls &amp; Input Validation</p></blockquote>
+
+        <h2>📖 Overview</h2>
+        <p>This mini-project combines <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, accessible labels, input validations, dropdowns, and textareas into a complete form.</p>
+
+        <h2>💻 Complete Project Code</h2>
+        <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Workshop Registration Form&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;main&gt;
+    &lt;h1&gt;Web Development Workshop Registration&lt;/h1&gt;
+
+    &lt;form action="/submit-registration" method="POST"&gt;
+      &lt;fieldset&gt;
+        &lt;legend&gt;Personal Details&lt;/legend&gt;
+        &lt;p&gt;
+          &lt;label for="name"&gt;Full Name:&lt;/label&gt;&lt;br&gt;
+          &lt;input id="name" type="text" name="fullName" required placeholder="John Doe"&gt;
+        &lt;/p&gt;
+        &lt;p&gt;
+          &lt;label for="email"&gt;Email Address:&lt;/label&gt;&lt;br&gt;
+          &lt;input id="email" type="email" name="userEmail" required placeholder="john@example.com"&gt;
+        &lt;/p&gt;
+      &lt;/fieldset&gt;
+
+      &lt;p&gt;
+        &lt;button type="submit"&gt;Submit Registration&lt;/button&gt;
+      &lt;/p&gt;
+    &lt;/form&gt;
+  &lt;/main&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-survey-form.html">&larr; Previous: 02. Recipe Showcase</a> | <a href="index.html">Module 25 Index</a> | <a href="../26-html-history.html">Next: Module 26 History &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
