@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. BEM Methodology - CSS3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="CSS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`)</h1>
+        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Scalable Naming Conventions, Component Isolation &amp; BEM Rules</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>BEM (Block Element Modifier)</strong> is a popular component-based naming methodology for writing modular, reusable, and scalable CSS. It structures class names as <code>.block__element--modifier</code> (e.g. <code>.card__title--featured</code>).</p>
+
+        <h2>🌱 Beginner Example: BEM Component Structure</h2>
+        <pre><code class="language-css">/* Block */
+.card {
+  background: white;
+  border-radius: 8px;
+}
+
+/* Element (Double Underscore __) */
+.card__title {
+  font-size: 1.25rem;
+}
+
+/* Modifier (Double Dash --) */
+.card--featured {
+  border: 2px solid #2563eb;
+}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>.card</code>: Block representing a standalone component.</li>
+          <li><code>.card__title</code>: Element component tied to <code>.card</code>.</li>
+          <li><code>.card--featured</code>: Modifier altering appearance or state.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>BEM structures CSS class names into Block, Element (<code>__</code>), and Modifier (<code>--</code>) components.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>CSS code scalable aur modular rakhne ke liye BEM naming convention (<code>.block__element--modifier</code>) use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Scalable CSS sathi BEM naming convention <code>.block__element--modifier</code> vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between <code>__</code> (element) and <code>--</code> (modifier) in BEM?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write BEM CSS classes for a <code>.button</code> block, <code>.button__icon</code> element, and <code>.button--primary</code> modifier.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="02-dark-mode-color-schemes.html">Next: 02. Dark Mode Theming &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

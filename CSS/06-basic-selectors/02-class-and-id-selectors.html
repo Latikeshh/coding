@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Class &amp; ID Selectors - CSS3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="CSS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Reusable Classes, Unique IDs &amp; Specificity Weighting</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>A <strong>Class Selector (<code>.classname</code>)</strong> targets elements based on their <code>class</code> attribute, enabling reusable component styling across multiple HTML elements. An <strong>ID Selector (<code>#idname</code>)</strong> targets a single unique element based on its <code>id</code> attribute.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>Component Reusability (.class):</strong> Apply consistent UI styles (buttons, cards, badges) across any number of elements.</li>
+          <li><strong>Unique Targeting (#id):</strong> Target specific unique page landmarks (e.g. <code>#main-nav</code>, <code>#hero-banner</code>). Note: IDs carry higher CSS specificity than classes.</li>
+        </ul>
+
+        <h2>🌱 Beginner Example: Class and ID Styling</h2>
+        <pre><code class="language-css">/* Reusable Class Styles */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Unique ID Style */
+#header-logo {
+  max-width: 200px;
+}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>.btn</code>: Class selector starting with a dot (<code>.</code>), reusable across buttons.</li>
+          <li><code>#header-logo</code>: ID selector starting with a hash (<code>#</code>), targeting a unique element.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Class selectors (<code>.class</code>) are reusable across elements; ID selectors (<code>#id</code>) target unique elements with higher specificity.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Reusable styling ke liye class selector <code>.class</code> aur unique element target karne ke liye <code>#id</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Multiple elements sathi <code>.class</code> ani unique element sathi <code>#id</code> vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why are class selectors generally preferred over ID selectors for general UI styling?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write CSS rules defining a <code>.card</code> class with background and padding, and a <code>.card-highlight</code> modifier class.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="01-element-and-universal-selectors.html">&larr; Previous: 01. Element Selectors</a> | <a href="index.html">Module 06 Index</a> | <a href="03-grouping-and-chaining.html">Next: 03. Grouping &amp; Chaining &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

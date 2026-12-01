@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Width, Height &amp; Overflow Control - CSS3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="CSS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Width, Height Constraints &amp; `overflow` Handling</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | `max-width`, `min-height`, `overflow: hidden/auto/scroll`</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>CSS properties <strong><code>min-width</code></strong>, <strong><code>max-width</code></strong>, <strong><code>min-height</code></strong>, and <strong><code>max-height</code></strong> establish responsive size boundaries. The <strong><code>overflow</code> property</strong> controls how content behaves when it exceeds its container's physical dimensions (<code>visible</code>, <code>hidden</code>, <code>scroll</code>, <code>auto</code>).</p>
+
+        <h2>🌱 Beginner Example: Responsive Constraints &amp; Scrollable Overflow</h2>
+        <pre><code class="language-css">/* Responsive Card Container */
+.card-container {
+  width: 100%;
+  max-width: 600px; /* Never exceeds 600px on large screens */
+  min-height: 200px;
+}
+
+/* Scrollable Text Box */
+.scroll-box {
+  max-height: 150px;
+  overflow-y: auto; /* Adds scrollbar only when content overflows */
+}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>max-width: 600px</code>: Allows element to shrink on mobile screens while capping width at 600px on desktop.</li>
+          <li><code>overflow-y: auto</code>: Automatically adds vertical scrollbar when inner text exceeds 150px height.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Use <code>max-width</code> for responsive containers and <code>overflow: auto</code> for scrollable overflow boxes.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Responsive containers ke liye <code>max-width</code> aur scrollable text box ke liye <code>overflow: auto</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Responsive sizing sathi <code>max-width</code> ani scrollbar sathi <code>overflow: auto</code> vaparatat.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why is <code>max-width: 100%</code> useful for responsive images?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write CSS for a fixed-height card with <code>max-height: 200px</code> and <code>overflow-y: auto</code>.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-box-sizing-border-box.html">&larr; Previous: 02. `box-sizing: border-box`</a> | <a href="index.html">Module 08 Index</a> | <a href="../09-css-units/index.html">Next: Module 09 CSS Units &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

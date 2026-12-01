@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Font Family &amp; Web Fonts - CSS3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="CSS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face`</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | System Font Stacks, Web Font Integration &amp; `@font-face` Custom Fonts</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p>The <strong><code>font-family</code> property</strong> specifies a fallback list of font family names for the browser to render text. Custom web fonts can be loaded externally (e.g., Google Fonts) or declared locally using the <strong><code>@font-face</code> rule</strong>.</p>
+
+        <h2>🌱 Beginner Example: Font Stack &amp; `@font-face` Declaration</h2>
+        <pre><code class="language-css">/* Custom Web Font Declaration */
+@font-face {
+  font-family: 'CustomSans';
+  src: url('fonts/CustomSans.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* System Font Stack with Fallbacks */
+body {
+  font-family: 'CustomSans', system-ui, -apple-system, sans-serif;
+}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>@font-face { ... }</code>: Registers a custom font file for use in CSS rules.</li>
+          <li><code>font-family: 'CustomSans', sans-serif</code>: Provides fallbacks if custom font fails to load.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Define font fallbacks with <code>font-family</code> and load custom typography using <code>@font-face</code> or Google Fonts.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Text styling ke liye <code>font-family</code> mein fallback fonts specify karein aur custom fonts ke liye <code>@font-face</code> use karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Font fallbacks sathi <code>font-family</code> ani custom font sathi <code>@font-face</code> vapara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>Why should a generic font family (e.g. <code>sans-serif</code>) always be placed at the end of a font stack?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write a CSS font-family stack targeting <code>'Inter', system-ui, sans-serif</code> for the <code>body</code> element.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 20 Index</a> | <a href="02-font-size-weight-style.html">Next: 02. Font Size &amp; Weight &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

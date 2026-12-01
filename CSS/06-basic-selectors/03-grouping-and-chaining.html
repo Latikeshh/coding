@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Grouping &amp; Chaining Selectors - CSS3</title>
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo">&#128187;</span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon">&#9776;</span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="CSS"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining</h1>
+        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Selector Grouping, Compound Selectors &amp; Specificity Narrowing</p></blockquote>
+
+        <h2>📖 Definition</h2>
+        <p><strong>Selector Grouping</strong> uses commas (<code>,</code>) to apply identical CSS declarations to multiple selectors simultaneously. <strong>Selector Chaining (Compound Selectors)</strong> combines multiple selector criteria without spaces (e.g. <code>h1.title.active</code>) to target elements that satisfy all chained conditions at once.</p>
+
+        <h2>🎯 Why It Is Used</h2>
+        <ul>
+          <li><strong>DRY Principles (Grouping):</strong> Eliminate duplicated CSS declarations by combining selectors (e.g. <code>h1, h2, h3 { font-family: serif; }</code>).</li>
+          <li><strong>Specific Narrowing (Chaining):</strong> Target elements that possess both a tag and a specific class (e.g., <code>button.primary</code>).</li>
+        </ul>
+
+        <h2>🌱 Beginner Example: Grouping and Chaining Rules</h2>
+        <pre><code class="language-css">/* Grouping Selectors with Commas */
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #0f172a;
+}
+
+/* Chaining Compound Selectors (NO SPACES!) */
+button.btn-danger {
+  background-color: #dc2626;
+  color: white;
+}</code></pre>
+
+        <h2>🔍 Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>h1, h2, h3</code>: Comma grouping applies font-family and color to all headings.</li>
+          <li><code>button.btn-danger</code>: Chained selector targets only <code>&lt;button&gt;</code> elements that also have the class <code>btn-danger</code>.</li>
+        </ul>
+
+        <h2>🌐 Multilingual Explanation: English</h2>
+        <p>Group selectors with commas (<code>a, b</code>) to share styles; chain selectors without spaces (<code>a.b</code>) to require both conditions.</p>
+
+        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Same styles share karne ke liye comma <code>,</code> se group karein; specific targeting ke liye bina space <code>button.primary</code> chain karein.</p>
+
+        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Comma <code>,</code> dware group करा ani bina space <code>a.b</code> dware compound selector chain kara.</p>
+
+        <h2>❓ Practice Questions</h2>
+        <ol>
+          <li>What is the difference between <code>div .box</code> (descendant) and <code>div.box</code> (compound chained)?</li>
+        </ol>
+
+        <h2>🚀 Practical Coding Challenge</h2>
+        <p>Write CSS grouping heading elements <code>h1, h2</code> with custom font styles and chaining a compound selector <code>p.highlight</code> with background color.</p>
+
+        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <p><a href="02-class-and-id-selectors.html">&larr; Previous: 02. Class &amp; ID Selectors</a> | <a href="index.html">Module 06 Index</a> | <a href="../07-specificity-and-cascade.html">Next: Module 07 Specificity &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
