@@ -119,7 +119,25 @@ print("Cube of 5  :", cube(5))   # 125
 # 3. Product Aggregation with reduce()
 nums = [1, 2, 3, 4, 5]
 product = reduce(lambda x, y: x * y, nums)
-print("Product sum:", product) # 120</code></pre>
+print("Product sum:", product) # 120
+
+# 4. Binary Search with bisect & Min-Heap with heapq
+import bisect
+import heapq
+
+# Binary search on sorted lists
+sorted_data = [10, 20, 30, 40, 50]
+idx = bisect.bisect_left(sorted_data, 30) # Finds binary search index (2)
+bisect.insort_left(sorted_data, 25)       # Inserts 25 into sorted order
+print("Sorted after insort:", sorted_data) # [10, 20, 25, 30, 40, 50]
+
+# Heap Queue (Priority Queue)
+heap = [30, 10, 50, 20]
+heapq.heapify(heap)                      # Transforms list into min-heap in O(N)
+heapq.heappush(heap, 5)                  # Pushes 5 onto min-heap
+smallest = heapq.heappop(heap)           # Pops smallest item (5) in O(log N)
+print("Min-Heap Pop Smallest:", smallest)
+print("Top 2 Largest Items   :", heapq.nlargest(2, heap)) # [50, 30]</code></pre>
 
         <h2>🔍 Line-by-Line Explanation</h2>
         <ul>

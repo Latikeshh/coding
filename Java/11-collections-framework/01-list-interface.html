@@ -33,11 +33,20 @@
         <blockquote><p>🟢 Beginner Level | Java Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>The <strong><code>List</code></strong> interface represents an ordered collection allowing duplicate elements. Implementations include <code>ArrayList</code> (dynamic array) and <code>LinkedList</code> (doubly-linked list).</p>
+        <p>The <strong><code>List</code></strong> interface represents an ordered collection allowing duplicate elements. Implementations include <code>ArrayList</code> (dynamic array) and <code>LinkedList</code> (doubly-linked list). Utility algorithms in <code>java.util.Collections</code> provide helper functions like <code>Collections.frequency()</code>, <code>Collections.disjoint()</code>, and <code>Collections.rotate()</code>.</p>
         <h2>⚡ Code Example</h2>
-        <pre><code class="language-java">List<String> list = new ArrayList<>();
-list.add("Java");
-list.add("Python");</code></pre>
+        <pre><code class="language-java">import java.util.*;
+
+List<String> list = new ArrayList<>(Arrays.asList("Java", "Python", "Java", "C++"));
+
+// Collections utility algorithms
+int freq = Collections.frequency(list, "Java"); // 2
+boolean isDisjoint = Collections.disjoint(list, Arrays.asList("Rust", "Go")); // true
+Collections.rotate(list, 1); // Rotates elements right by 1
+
+System.out.println("Java Frequency : " + freq);
+System.out.println("Are Disjoint   : " + isDisjoint);
+System.out.println("Rotated List   : " + list);</code></pre>
 
         
         

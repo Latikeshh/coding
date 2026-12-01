@@ -96,6 +96,8 @@
 <p>    <tr><td><strong><code>SUBSTRING(str, pos, len)</code></strong></td><td>Extracts a substring starting at 1-based position <code>pos</code> for length <code>len</code>.</td><td><code>SUBSTRING('Database', 1, 4)</code></td><td><code>'Data'</code></td></tr></p>
 <p>    <tr><td><strong><code>REPLACE(str, old, new)</code></strong></td><td>Replaces all occurrences of <code>old</code> substring with <code>new</code> substring.</td><td><code>REPLACE('v1.0.0', '1.0.0', '2.0.0')</code></td><td><code>'v2.0.0'</code></td></tr></p>
 <p>    <tr><td><strong><code>TRIM(str)</code></strong></td><td>Strips leading and trailing whitespace spaces from text.</td><td><code>TRIM('  PostgreSQL  ')</code></td><td><code>'PostgreSQL'</code></td></tr></p>
+<p>    <tr><td><strong><code>GROUP_CONCAT(str)</code> / <code>STRING_AGG()</code></strong></td><td>Concatenates string values from multiple rows into a single string with separator.</td><td><code>GROUP_CONCAT(dept_name SEPARATOR ', ')</code></td><td><code>'Sales, IT, HR'</code></td></tr></p>
+<p>    <tr><td><strong><code>ARRAY_AGG(val)</code> / <code>UNNEST()</code></strong></td><td>Aggregates row values into an array, or expands array elements into separate table rows.</td><td><code>ARRAY_AGG(tag_name)</code></td><td><code>['sql', 'db']</code></td></tr></p>
 <p>  </tbody></p>
 <p></table></p>
 

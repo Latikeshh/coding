@@ -33,11 +33,19 @@
         <blockquote><p>🟢 Beginner Level | JavaScript Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Functional array methods (<code>map</code>, <code>filter</code>, <code>reduce</code>, <code>flat</code>, <code>flatMap</code>, <code>toSorted</code>) transform data without side-effects.</p>
+        <p>Functional array methods (<code>map</code>, <code>filter</code>, <code>reduce</code>, <code>flat</code>, <code>flatMap</code>) transform and flatten data functionally without side-effects.</p>
         <h2>⚡ Code Example</h2>
         <pre><code class="language-js">const prices = [10, 20, 30];
 const discounted = prices.map(p => p * 0.9); // [9, 18, 27]
-const total = prices.reduce((sum, p) => sum + p, 0); // 60</code></pre>
+const total = prices.reduce((sum, p) => sum + p, 0); // 60
+
+// Flattening nested arrays
+const nested = [1, [2, 3], [4, [5]]];
+console.log(nested.flat(2)); // [1, 2, 3, 4, 5]
+
+// flatMap: Mapping and flattening in 1 pass
+const sentences = ["hello world", "javascript code"];
+const words = sentences.flatMap(s => s.split(" ")); // ["hello", "world", "javascript", "code"]</code></pre>
 
         <hr>
         <h2>🧭 Navigation</h2>

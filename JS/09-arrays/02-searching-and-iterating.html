@@ -33,11 +33,19 @@
         <blockquote><p>🟢 Beginner Level | JavaScript Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p><strong>Non-Mutating Methods</strong> return new arrays or values without modifying the original array (e.g. <code>slice</code>, <code>concat</code>, <code>indexOf</code>, <code>includes</code>, <code>find</code>, <code>findIndex</code>, <code>forEach</code>).</p>
+        <p><strong>Non-Mutating Search Methods</strong> inspect arrays and return boolean test results or elements without modifying the original array (e.g. <code>indexOf</code>, <code>includes</code>, <code>find</code>, <code>findIndex</code>, <code>findLast</code>, <code>findLastIndex</code>, <code>some</code>, <code>every</code>).</p>
         <h2>⚡ Code Example</h2>
-        <pre><code class="language-js">const numbers = [10, 20, 30, 40];
-const found = numbers.find(n => n > 25); // 30
-console.log(numbers.includes(20)); // true</code></pre>
+        <pre><code class="language-js">const numbers = [10, 20, 30, 40, 25];
+
+// Finding elements
+const found = numbers.find(n => n > 25);         // 30 (first match from left)
+const lastFound = numbers.findLast(n => n > 25); // 25 (first match from right)
+
+// Testing boolean conditions across elements
+const hasEven = numbers.some(n => n % 2 === 0);  // true (at least one even)
+const allPositive = numbers.every(n => n > 0);   // true (all items > 0)
+
+console.log(hasEven, allPositive, lastFound);</code></pre>
 
         <hr>
         <h2>🧭 Navigation</h2>

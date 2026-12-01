@@ -33,11 +33,23 @@
         <blockquote><p>🟢 Beginner Level | Java Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>The <strong><code>java.util.Arrays</code></strong> class provides static utility methods for sorting (<code>Arrays.sort()</code>), searching (<code>Arrays.binarySearch()</code>), filling, and string formatting.</p>
+        <p>The <strong><code>java.util.Arrays</code></strong> class provides static utility methods for sorting (<code>Arrays.sort()</code>), binary searching (<code>Arrays.binarySearch()</code>), copying ranges (<code>Arrays.copyOfRange()</code>), deep equality checks (<code>Arrays.deepEquals()</code>), array filling (<code>Arrays.fill()</code>), and finding mismatches (<code>Arrays.mismatch()</code>).</p>
         <h2>⚡ Code Example</h2>
-        <pre><code class="language-java">int[] data = {5, 2, 8, 1};
+        <pre><code class="language-java">import java.util.Arrays;
+
+int[] data = {5, 2, 8, 1, 9, 3};
 Arrays.sort(data);
-System.out.println(Arrays.toString(data)); // [1, 2, 5, 8]</code></pre>
+System.out.println("Sorted Array : " + Arrays.toString(data)); // [1, 2, 3, 5, 8, 9]
+
+// Range Copying & Filling
+int[] subArray = Arrays.copyOfRange(data, 1, 4); // [2, 3, 5]
+int[] filled = new int[5];
+Arrays.fill(filled, 42); // [42, 42, 42, 42, 42]
+
+// Deep Equality Check for Multidimensional Arrays
+int[][] grid1 = {{1, 2}, {3, 4}};
+int[][] grid2 = {{1, 2}, {3, 4}};
+System.out.println("Deep Equals  : " + Arrays.deepEquals(grid1, grid2)); // true</code></pre>
 
         
         

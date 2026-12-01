@@ -33,11 +33,19 @@
         <blockquote><p>🟢 Beginner Level | JavaScript Core Syntax</p></blockquote>
 
         <h2>📖 Definition</h2>
-        <p>Arrays are ordered list collections. <strong>Mutating Methods</strong> modify the original array in-place (e.g. <code>push</code>, <code>pop</code>, <code>shift</code>, <code>unshift</code>, <code>splice</code>, <code>reverse</code>, <code>sort</code>).</p>
-        <h2>⚡ Code Example</h2>
+        <p>Arrays in JavaScript are ordered collections. <strong>Mutating Methods</strong> modify the original array in-place (e.g. <code>push</code>, <code>pop</code>, <code>shift</code>, <code>unshift</code>, <code>splice</code>, <code>reverse</code>, <code>sort</code>). Modern ES2023 introduced <strong>Immutable Copy Methods</strong> (<code>toSorted</code>, <code>toSpliced</code>, <code>toReversed</code>, <code>with</code>) that perform operations without mutating the source array.</p>
+
+        <h2>⚡ Code Example: Mutating vs. Immutable Copy Methods</h2>
         <pre><code class="language-js">const colors = ["red", "green"];
-colors.push("blue"); // ["red", "green", "blue"]
-colors.splice(1, 1, "yellow"); // ["red", "yellow", "blue"]</code></pre>
+colors.push("blue"); // Mutates: ["red", "green", "blue"]
+colors.splice(1, 1, "yellow"); // Mutates: ["red", "yellow", "blue"]
+
+// Modern ES2023 Non-Mutating (Immutable) Copy Methods:
+const nums = [3, 1, 2];
+const sortedNums = nums.toSorted();   # [1, 2, 3] (nums remains [3, 1, 2])
+const reversedNums = nums.toReversed(); # [2, 1, 3]
+const updatedNums = nums.with(0, 99);   # [99, 1, 2]
+console.log("Original nums unchanged:", nums); // [3, 1, 2]</code></pre>
 
         <hr>
         <h2>🧭 Navigation</h2>
