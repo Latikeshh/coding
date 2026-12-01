@@ -2,7 +2,7 @@
  * Smart Fuzzy Search Engine for Learn Coding
  * Features: Typo tolerance (Levenshtein distance), content snippet indexing,
  * relevance scoring, multi-word tokens, term highlighting, Ctrl+K shortcuts,
- * dynamic element delegation, and root prefix resolution.
+ * dynamic element delegation, course track diversification, and root prefix resolution.
  */
 (function () {
   'use strict';
@@ -44,6 +44,16 @@
     }
   }
 
+  function escapeHtml(str) {
+    if (!str) return '';
+    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function escapeRegExp(str) {
+    if (!str) return '';
+    return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
   // Calculate Levenshtein Distance for typo tolerance
   function levenshteinDistance(a, b) {
     if (a.length === 0) return b.length;
@@ -73,23 +83,13 @@
     if (!queryToken || !text) return { matched: false, score: 0 };
     const textLower = text.toLowerCase();
 
-    // Exact substring match
-    if (textLower.includes(queryToken)) {
-      return { matched: true, score: 20 };
-    }
-
-  // Check if token matches target string exactly or fuzzily (with typos)
-  function matchToken(queryToken, text) {
-    if (!queryToken || !text) return { matched: false, score: 0 };
-    const textLower = text.toLowerCase();
-
-    // Exact word boundary match (highest precision)
+    // Exact word boundary match (highest precision: 25 pts)
     const wordBoundaryRegex = new RegExp('\\b' + escapeRegExp(queryToken) + '\\b', 'i');
     if (wordBoundaryRegex.test(textLower)) {
       return { matched: true, score: 25 };
     }
 
-    // Exact substring match
+    // Exact substring match (18 pts)
     if (textLower.indexOf(queryToken) !== -1) {
       return { matched: true, score: 18 };
     }
@@ -99,7 +99,7 @@
     for (const word of targetWords) {
       if (!word || word.length < 2) continue;
 
-      // Prefix match
+      // Prefix match (15 pts)
       if (word.indexOf(queryToken) === 0) {
         return { matched: true, score: 15 };
       }
@@ -271,51 +271,6 @@
 
     // Sort by highest score first
     scoredResults.sort((a, b) => b.score - a.score);
-          tokenMatched = true;
-          highestTokenScore = Math.max(highestTokenScore, titleMatch.score * 3);
-        }
-
-        // Match in File name
-        const fileMatch = matchToken(token, item.file);
-        if (fileMatch.matched) {
-          tokenMatched = true;
-          highestTokenScore = Math.max(highestTokenScore, fileMatch.score * 2);
-        }
-
-        // Match in Course name
-        const courseMatch = matchToken(token, item.course);
-        if (courseMatch.matched) {
-          tokenMatched = true;
-          highestTokenScore = Math.max(highestTokenScore, courseMatch.score * 1.5);
-        }
-
-        // Match in Lesson Snippet Content
-        if (item.snippet) {
-          const snippetMatch = matchToken(token, item.snippet);
-          if (snippetMatch.matched) {
-            tokenMatched = true;
-            highestTokenScore = Math.max(highestTokenScore, snippetMatch.score);
-          }
-        }
-
-        if (tokenMatched) {
-          matchedTokensCount++;
-          totalScore += highestTokenScore;
-        }
-      });
-
-      // Require all tokens or majority tokens to match
-      const requiredMatches = queryTokens.length > 1 ? Math.ceil(queryTokens.length * 0.5) : 1;
-      if (matchedTokensCount >= requiredMatches && totalScore > 0) {
-        scoredResults.push({
-          item: item,
-          score: totalScore + (matchedTokensCount * 10)
-        });
-      }
-    });
-
-    // Sort by highest score first
-    scoredResults.sort((a, b) => b.score - a.score);
 
     const diverseMatches = diversifyResults(scoredResults, activeCourse, 12);
     renderResults(diverseMatches, query);
@@ -400,15 +355,6 @@
 
     const regex = new RegExp(`(${pattern})`, 'gi');
     return escapedText.replace(regex, '<mark class="search-highlight">$1</mark>');
-  }
-
-  function escapeHtml(str) {
-    if (!str) return '';
-    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
-
-  function escapeRegExp(str) {
-    return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
 
   function setSelectedIndex(index) {
