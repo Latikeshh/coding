@@ -1,4 +1,4 @@
-name: Auto Update Sidebar Data Navigation
+name: Auto Update Navigation & Search Data
 
 on:
   push:
@@ -34,11 +34,11 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Generate Navigation Data
+      - name: Generate Navigation & Search Data
         run: python scripts/generate_sidebar_data.py
 
       - name: Commit and Push Changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Auto-update sidebar-data.js via GitHub Actions workflow"
-          file_pattern: "assets/js/sidebar-data.js assets/js/sidebar-data/*.js"
+          commit_message: "Auto-update sidebar and search navigation data via GitHub Actions"
+          file_pattern: "assets/js/sidebar-data.js assets/js/sidebar-data/*.js assets/js/search-data.js"
