@@ -86,20 +86,20 @@
 <p>String functions clean, format, combine, and extract text data stored in string columns.</p>
 
 <table>
-<p>  <thead><tr><th>Function</th><th>Purpose & Description</th><th>Example Statement</th><th>Result</th></tr></thead></p>
-<p>  <tbody></p>
-<p>    <tr><td><strong><code>CONCAT(a, b, ...)</code></strong></td><td>Merges two or more string values together.</td><td><code>CONCAT('Rahul', ' ', 'Dravid')</code></td><td><code>'Rahul Dravid'</code></td></tr></p>
-<p>    <tr><td><strong><code>UPPER(str)</code></strong></td><td>Converts string characters to UPPERCASE.</td><td><code>UPPER('mumbai')</code></td><td><code>'MUMBAI'</code></td></tr></p>
-<p>    <tr><td><strong><code>LOWER(str)</code></strong></td><td>Converts string characters to lowercase.</td><td><code>LOWER('ADMIN@TEST.COM')</code></td><td><code>'admin@test.com'</code></td></tr></p>
-<p>    <tr><td><strong><code>CHAR_LENGTH(str)</code></strong></td><td>Returns the exact number of <strong>characters</strong> in a string.</td><td><code>CHAR_LENGTH('SQL World')</code></td><td><code>9</code></td></tr></p>
-<p>    <tr><td><strong><code>LENGTH(str)</code></strong></td><td>Returns string length in <strong>bytes</strong> (Differs for UTF-8 multi-byte characters).</td><td><code>LENGTH('SQL World')</code></td><td><code>9</code></td></tr></p>
-<p>    <tr><td><strong><code>SUBSTRING(str, pos, len)</code></strong></td><td>Extracts a substring starting at 1-based position <code>pos</code> for length <code>len</code>.</td><td><code>SUBSTRING('Database', 1, 4)</code></td><td><code>'Data'</code></td></tr></p>
-<p>    <tr><td><strong><code>REPLACE(str, old, new)</code></strong></td><td>Replaces all occurrences of <code>old</code> substring with <code>new</code> substring.</td><td><code>REPLACE('v1.0.0', '1.0.0', '2.0.0')</code></td><td><code>'v2.0.0'</code></td></tr></p>
-<p>    <tr><td><strong><code>TRIM(str)</code></strong></td><td>Strips leading and trailing whitespace spaces from text.</td><td><code>TRIM('  PostgreSQL  ')</code></td><td><code>'PostgreSQL'</code></td></tr></p>
-<p>    <tr><td><strong><code>GROUP_CONCAT(str)</code> / <code>STRING_AGG()</code></strong></td><td>Concatenates string values from multiple rows into a single string with separator.</td><td><code>GROUP_CONCAT(dept_name SEPARATOR ', ')</code></td><td><code>'Sales, IT, HR'</code></td></tr></p>
-<p>    <tr><td><strong><code>ARRAY_AGG(val)</code> / <code>UNNEST()</code></strong></td><td>Aggregates row values into an array, or expands array elements into separate table rows.</td><td><code>ARRAY_AGG(tag_name)</code></td><td><code>['sql', 'db']</code></td></tr></p>
-<p>  </tbody></p>
-<p></table></p>
+  <thead><tr><th>Function</th><th>Purpose &amp; Description</th><th>Example Statement</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td><strong><code>CONCAT(a, b, ...)</code></strong></td><td>Merges two or more string values together.</td><td><code>CONCAT('Rahul', ' ', 'Dravid')</code></td><td><code>'Rahul Dravid'</code></td></tr>
+    <tr><td><strong><code>UPPER(str)</code> / <code>LOWER(str)</code></strong></td><td>Converts string characters to UPPERCASE or lowercase.</td><td><code>UPPER('mumbai')</code></td><td><code>'MUMBAI'</code></td></tr>
+    <tr><td><strong><code>CHAR_LENGTH(str)</code></strong></td><td>Returns the exact number of <strong>characters</strong> in a string.</td><td><code>CHAR_LENGTH('SQL World')</code></td><td><code>9</code></td></tr>
+    <tr><td><strong><code>SUBSTRING(str, pos, len)</code></strong></td><td>Extracts a substring starting at 1-based position <code>pos</code> for length <code>len</code>.</td><td><code>SUBSTRING('Database', 1, 4)</code></td><td><code>'Data'</code></td></tr>
+    <tr><td><strong><code>LEFT(str, n)</code> / <code>RIGHT(str, n)</code></strong></td><td>Extracts leftmost or rightmost <code>n</code> characters from string.</td><td><code>LEFT('PostgreSQL', 4)</code></td><td><code>'Post'</code></td></tr>
+    <tr><td><strong><code>POSITION(sub IN str)</code></strong></td><td>Returns 1-based index location of substring inside text.</td><td><code>POSITION('Gres' IN 'PostgreSQL')</code></td><td><code>5</code></td></tr>
+    <tr><td><strong><code>REPLACE(str, old, new)</code></strong></td><td>Replaces all occurrences of <code>old</code> substring with <code>new</code> substring.</td><td><code>REPLACE('v1.0.0', '1.0.0', '2.0.0')</code></td><td><code>'v2.0.0'</code></td></tr>
+    <tr><td><strong><code>TRIM(str)</code></strong></td><td>Strips leading and trailing whitespace spaces from text.</td><td><code>TRIM('  PostgreSQL  ')</code></td><td><code>'PostgreSQL'</code></td></tr>
+    <tr><td><strong><code>GROUP_CONCAT(str)</code> / <code>STRING_AGG()</code></strong></td><td>Concatenates string values from multiple rows into a single string with separator.</td><td><code>GROUP_CONCAT(dept_name SEPARATOR ', ')</code></td><td><code>'Sales, IT, HR'</code></td></tr>
+    <tr><td><strong><code>ARRAY_AGG(val)</code> / <code>UNNEST()</code></strong></td><td>Aggregates row values into an array, or expands array elements into separate table rows.</td><td><code>ARRAY_AGG(tag_name)</code></td><td><code>['sql', 'db']</code></td></tr>
+  </tbody>
+</table>
 
 <blockquote><p>🌐 <strong>MySQL <code>CHAR_LENGTH()</code> vs <code>LENGTH()</code>:</strong>
 </p></blockquote>
