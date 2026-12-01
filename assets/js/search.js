@@ -149,9 +149,9 @@
       return byCourse[b][0].score - byCourse[a][0].score;
     });
 
-    // Only force course diversification for courses with a strong match (Score >= 35)
-    // This prevents accidental/weak snippet mentions (like NullPointerException in Java) from hijacking results
-    const strongCourses = courseOrder.filter(cid => byCourse[cid][0].score >= 35);
+    // Only force course diversification for courses with a strong match (Score >= 50)
+    // This ensures title & filename matches take strict priority over snippet-only mentions
+    const strongCourses = courseOrder.filter(cid => byCourse[cid][0].score >= 50);
 
     // Move active course to the front if present
     if (activeCourse && strongCourses.includes(activeCourse)) {
@@ -205,6 +205,7 @@
     searchIndex.forEach(item => {
       let totalScore = 0;
       let matchedTokensCount = 0;
+      let titleOrFileMatched = false;
 
       // Active course bonus (+15 points)
       if (activeCourse && item.course_id && item.course_id.toLowerCase() === activeCourse.toLowerCase()) {
@@ -218,6 +219,58 @@
         // Match in Title
         const titleMatch = matchToken(token, item.title);
         if (titleMatch.matched) {
+          tokenMatched = true;
+          titleOrFileMatched = true;
+          highestTokenScore = Math.max(highestTokenScore, titleMatch.score * 4);
+        }
+
+        // Match in File name
+        const fileMatch = matchToken(token, item.file);
+        if (fileMatch.matched) {
+          tokenMatched = true;
+          titleOrFileMatched = true;
+          highestTokenScore = Math.max(highestTokenScore, fileMatch.score * 3);
+        }
+
+        // Match in Course name
+        const courseMatch = matchToken(token, item.course);
+        if (courseMatch.matched) {
+          tokenMatched = true;
+          highestTokenScore = Math.max(highestTokenScore, courseMatch.score * 1.5);
+        }
+
+        // Match in Lesson Snippet Content
+        if (item.snippet) {
+          const snippetMatch = matchToken(token, item.snippet);
+          if (snippetMatch.matched) {
+            tokenMatched = true;
+            highestTokenScore = Math.max(highestTokenScore, snippetMatch.score);
+          }
+        }
+
+        if (tokenMatched) {
+          matchedTokensCount++;
+          totalScore += highestTokenScore;
+        }
+      });
+
+      // Major score bonus (+50 points) if query matches Title or Filename directly
+      if (titleOrFileMatched) {
+        totalScore += 50;
+      }
+
+      // Require all tokens or majority tokens to match
+      const requiredMatches = queryTokens.length > 1 ? Math.ceil(queryTokens.length * 0.5) : 1;
+      if (matchedTokensCount >= requiredMatches && totalScore > 0) {
+        scoredResults.push({
+          item: item,
+          score: totalScore + (matchedTokensCount * 10)
+        });
+      }
+    });
+
+    // Sort by highest score first
+    scoredResults.sort((a, b) => b.score - a.score);
           tokenMatched = true;
           highestTokenScore = Math.max(highestTokenScore, titleMatch.score * 3);
         }
