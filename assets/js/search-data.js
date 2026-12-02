@@ -12,7 +12,7 @@ window.SEARCH_INDEX = [
     "url": "C/01-setup-c.html",
     "snippet": "01. Set Up C Environment - C Language Course &#128187; Learn Coding &#9776; Menu 01. Setting Up the C Development Environment \ud83d\udfe2 Difficulty: Beginner | Environment Setup, Compiler Toolchains & Compiler Flags \ud83d\udcd6 Definition Setting up the C programming environment involves installing...",
     "topic": "C Development Environment Setup",
-    "keywords": "c, setup, gcc, clang, compiler, environment, toolchain, windows, linux, macos, printf, automated, verification, breadcrumbs, 01-setup-c, define, english, explanation:"
+    "keywords": "c, setup, gcc, clang, compiler, environment, toolchain, windows, linux, macos, development, hello, practical, pitfalls, across, works, intermediate, breadcrumbs"
   },
   {
     "title": "02. Introduction to C & System Memory Model - C Language",
@@ -22,7 +22,7 @@ window.SEARCH_INDEX = [
     "url": "C/02-introduction-to-c.html",
     "snippet": "02. Introduction to C & Memory Model - C Language Course &#128187; Learn Coding &#9776; Menu 02. Introduction to C & System Memory Model \ud83d\udfe2 Difficulty: Beginner | History, Language Fundamentals & Virtual Memory Layout \ud83d\udcd6 Definition C is a procedural, general-purpose, compiled progr...",
     "topic": "Introduction to C & System Memory",
-    "keywords": "c, introduction, virtual memory, history, compiled language, hello world, dennis ritchie, language, breadcrumbs, int heap_var int malloc, int global_init_var 42, english, explanation:, why, _static_assert, definition, virtual, intermediate"
+    "keywords": "c, introduction, virtual memory, history, compiled language, hello world, dennis ritchie, program, works:, practical, pitfalls, intermediate, breadcrumbs, lt stdbool h gt, _generic, challenge, practice, void"
   },
   {
     "title": "01. Variable Declarations, Scope &amp; Lifetime in C - C Language",
@@ -32,7 +32,7 @@ window.SEARCH_INDEX = [
     "url": "C/03-variables-and-data-types/01-variables.html",
     "snippet": "01. Variable Declarations, Scope & Lifetime - C Language Course &#128187; Learn Coding &#9776; Menu 01. Variable Declarations, Scope &amp; Lifetime in C \ud83d\udfe2 Difficulty: Beginner | Storage Allocation, Initialization &amp; Scope Rules \ud83d\udcd6 Definition A variable in C is a named location ...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, breadcrumbs, frame, english, explanation:, why, scope, definition, flavors, intermediate, syntax"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, auto_count, int, declarations, destruction, practical, pitfalls, intermediate, works, breadcrumbs, state"
   },
   {
     "title": "02. Primitive Data Types &amp; Fixed-Width Integers - C Language",
@@ -42,7 +42,7 @@ window.SEARCH_INDEX = [
     "url": "C/03-variables-and-data-types/02-data-types.html",
     "snippet": "02. Primitive Data Types & Fixed-Width Types - C Language Course &#128187; Learn Coding &#9776; Menu 02. Primitive Data Types &amp; Fixed-Width Integers \ud83d\udfe2 Difficulty: Beginner | ISO C Primitives, Format Specifiers &amp; stdint.h \ud83d\udcd6 Definition A data type in C specifies the set of ...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, inspection, breadcrumbs, primitive, integers, english, explanation:, why, table, definition, intermediate"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, specifiers, int, standard, precision, practical, pitfalls, intermediate, works, breadcrumbs, integer"
   },
   {
     "title": "03. Constants &amp; Type Qualifiers (const, volatile, restrict) - C Language",
@@ -52,7 +52,7 @@ window.SEARCH_INDEX = [
     "url": "C/03-variables-and-data-types/03-constants-and-qualifiers.html",
     "snippet": "03. Constants & Type Qualifiers (const, volatile, restrict) - C Language Course &#128187; Learn Coding &#9776; Menu 03. Constants &amp; Type Qualifiers (const, volatile, restrict) \ud83d\udfe1 Difficulty: Intermediate | Read-Only Constants, Volatile Memory &amp; Alias Optimizations \ud83d\udcd6 Defini...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, breadcrumbs, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, 03-constants-and-qualifiers, type, memcpy, restrict, practical, constants, pitfalls, intermediate, works, breadcrumbs"
   },
   {
     "title": "04. Type Conversion, Casting &amp; Integer Promotions - C Language",
@@ -62,7 +62,7 @@ window.SEARCH_INDEX = [
     "url": "C/03-variables-and-data-types/04-type-conversion-casting.html",
     "snippet": "04. Type Conversion, Casting & Integer Promotions - C Language Course &#128187; Learn Coding &#9776; Menu 04. Type Conversion, Casting &amp; Integer Promotions \ud83d\udfe2 Difficulty: Beginner | Implicit Coercion, Explicit Casting &amp; Promotion Rules \ud83d\udcd6 Definition Type conversion in C is ...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, type value, breadcrumbs, conversion, english, signed, why, table, explanation:, definition, challenge"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, unsigned int, trap, type, int, 04-type-conversion-casting, works:, practical, pitfalls, intermediate, unsigned"
   },
   {
     "title": "Module 03: Variables &amp; Data Types Guide - C Language",
@@ -72,7 +72,7 @@ window.SEARCH_INDEX = [
     "url": "C/03-variables-and-data-types/index.html",
     "snippet": "03. Variables & Data Types Module - C Language Course &#128187; Learn Coding &#9776; Menu Module 03: Variables &amp; Data Types Guide \ud83d\udfe2 Difficulty: Beginner | Storage, Types, Qualifiers &amp; Integer Promotions In C, every variable represents a named address in physical memory. U...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, signed, module, lessons, int, float, navigation, subtopic, stdbool, index, this"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, int, restrict, module, index, 03:, int32_t, uint64_t, variables, subtopic, float"
   },
   {
     "title": "01. Formatted Output with printf - C Language",
@@ -82,7 +82,7 @@ window.SEARCH_INDEX = [
     "url": "C/04-input-output/01-printf-formatting.html",
     "snippet": "01. Formatted Output with printf - C Language Course &#128187; Learn Coding &#9776; Menu 01. Formatted Output with printf \ud83d\udfe2 Difficulty: Beginner | Format Specifiers, Width, Precision &amp; Return Values \ud83d\udcd6 Definition The printf() function (declared in &lt;stdio.h&gt; ) writes form...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, alignment, breadcrumbs, lt stdio h gt, english, explanation:, why, table, definition, intermediate, hindi"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, specifiers, formatting, int, practical, pitfalls, padding, works, intermediate, breadcrumbs, stdout"
   },
   {
     "title": "02. Formatted Input with scanf &amp; Return Validation - C Language",
@@ -92,7 +92,7 @@ window.SEARCH_INDEX = [
     "url": "C/04-input-output/02-scanf-input.html",
     "snippet": "02. Formatted Input with scanf & Return Validation - C Language Course &#128187; Learn Coding &#9776; Menu 02. Formatted Input with scanf &amp; Return Validation \ud83d\udfe2 Difficulty: Beginner | Keyboard Input Parsing, Memory Addresses &amp; Validation \ud83d\udcd6 Definition The scanf() function r...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, failure, breadcrumbs, scanf 39s buffer, clearing, simple, english, explanation:, why, challenge, scanf d num"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, scanf d num, specifiers, read, works:, practical, pitfalls, intermediate, breadcrumbs, num, integer"
   },
   {
     "title": "03. Character Streams &amp; Buffer Controls (getchar, putchar, puts) - C Language",
@@ -102,7 +102,7 @@ window.SEARCH_INDEX = [
     "url": "C/04-input-output/03-getchar-putchar-puts.html",
     "snippet": "03. Character Streams & Buffer Controls (getchar, putchar, puts) - C Language Course &#128187; Learn Coding &#9776; Menu 03. Character Streams &amp; Buffer Controls (getchar, putchar, puts) \ud83d\udfe2 Difficulty: Beginner | Byte Streams, EOF Handling &amp; Low-Level Stream Controls \ud83d\udcd6 Defi...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, ctrl d, filtering, breadcrumbs, ctrl z, simple, conversion, stdin, english, explanation:, why"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, int, flush, works:, practical, pitfalls, intermediate, robust, breadcrumbs, stdout, challenge"
   },
   {
     "title": "04. Safe Line Input &amp; Buffer Overflow Prevention with fgets - C Language",
@@ -112,7 +112,7 @@ window.SEARCH_INDEX = [
     "url": "C/04-input-output/04-fgets-buffer-handling.html",
     "snippet": "04. Safe Line Input & Buffer Overflow Prevention with fgets - C Language Course &#128187; Learn Coding &#9776; Menu 04. Safe Line Input &amp; Buffer Overflow Prevention with fgets \ud83d\udfe2 Difficulty: Beginner | Multi-Word Strings, Maximum Buffer Bounds &amp; Stripping Newlines \ud83d\udcd6 Defini...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, breadcrumbs, stdin, english, explanation:, why, gets buffer, multi-field, definition, intermediate, syntax"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, name, works:, practical, pitfalls, intermediate, robust, breadcrumbs, mechanism, challenge, practice"
   },
   {
     "title": "Module 04: Input &amp; Output Operations Guide - C Language",
@@ -122,7 +122,7 @@ window.SEARCH_INDEX = [
     "url": "C/04-input-output/index.html",
     "snippet": "04. Input & Output Module Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 04: Input &amp; Output Operations Guide \ud83d\udfe2 Difficulty: Beginner | Formatted Output, Input Stream Validation &amp; Buffer Safety Input and Output (I/O) stream management in C allows progr...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, lt stdio h gt, module, lessons, 04:, navigation, subtopic, output, zu, index, this"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, module, index, zu, input, subtopic, navigation, lt stdio h gt, guide, output, 04:"
   },
   {
     "title": "01. Arithmetic Operators in C - C Language",
@@ -132,7 +132,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/01-arithmetic-operators.html",
     "snippet": "01. Arithmetic Operators - C Language Course &#128187; Learn Coding &#9776; Menu 01. Arithmetic Operators in C \ud83d\udfe2 Difficulty: Beginner | Addition, Subtraction, Multiplication, Division &amp; Modulo \ud83d\udcd6 Definition Arithmetic operators in C are binary and unary mathematical symbols us...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, 10 4, breadcrumbs, english, test, why, table, explanation:, definition, intermediate"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, works:, practical, pitfalls, intermediate, breadcrumbs, 10 4, integer, challenge, practice"
   },
   {
     "title": "02. Relational Operators in C - C Language",
@@ -142,7 +142,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/02-relational-operators.html",
     "snippet": "02. Relational Operators - C Language Course &#128187; Learn Coding &#9776; Menu 02. Relational Operators in C \ud83d\udfe2 Difficulty: Beginner | Comparison Operators &amp; Boolean Integer Logic \ud83d\udcd6 Definition Relational operators in C compare two operands to test relationship rules (such as...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, if, breadcrumbs, english, explanation:, why, table, challenge, definition, intermediate"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, a b, trap, int, if, works:, bug, practical, yoda, intermediate"
   },
   {
     "title": "03. Logical Operators &amp; Short-Circuit Evaluation - C Language",
@@ -152,7 +152,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/03-logical-operators.html",
     "snippet": "03. Logical Operators & Short-Circuit Evaluation - C Language Course &#128187; Learn Coding &#9776; Menu 03. Logical Operators &amp; Short-Circuit Evaluation \ud83d\udfe2 Difficulty: Beginner | Boolean Logic, Short-Circuit Guarantees &amp; Safety Checks \ud83d\udcd6 Definition Logical operators in C c...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, breadcrumbs, english, explanation:, why, table, definition, amp amp, intermediate, syntax"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, a b, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, explanation"
   },
   {
     "title": "04. Bitwise Operators &amp; Bit Manipulation in C - C Language",
@@ -162,7 +162,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/04-bitwise-operators.html",
     "snippet": "04. Bitwise Operators & Bit Manipulation - C Language Course &#128187; Learn Coding &#9776; Menu 04. Bitwise Operators &amp; Bit Manipulation in C \ud83d\udfe1 Difficulty: Intermediate | Binary Bit Logic, Bitmasks &amp; Hardware Registers \ud83d\udcd6 Definition Bitwise operators in C operate directly...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, shift, 04-bitwise-operators, power-of-two, breadcrumbs, integers, bitmask, english, signed, why"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, int, bit, works:, practical, pitfalls, intermediate, unsigned, breadcrumbs, challenge"
   },
   {
     "title": "05. Assignment Operators &amp; Compound Assignments - C Language",
@@ -172,7 +172,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/05-assignment-operators.html",
     "snippet": "05. Assignment Operators - C Language Course &#128187; Learn Coding &#9776; Menu 05. Assignment Operators &amp; Compound Assignments \ud83d\udfe2 Difficulty: Beginner | Simple Assignment, Compound Mutators &amp; Value Expressions \ud83d\udcd6 Definition An assignment operator stores the evaluated resu...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, single-evaluation, breadcrumbs, security, array compute_index 10, english, explanation:, why, x 5, compute_index"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, x x 5, expressions, works:, practical, pitfalls, intermediate, breadcrumbs, values, challenge"
   },
   {
     "title": "06. Increment &amp; Decrement Operators (Prefix vs Postfix) - C Language",
@@ -182,7 +182,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/06-increment-decrement.html",
     "snippet": "06. Increment & Decrement Operators (Prefix vs Postfix) - C Language Course &#128187; Learn Coding &#9776; Menu 06. Increment &amp; Decrement Operators (Prefix vs Postfix) \ud83d\udfe2 Difficulty: Beginner | ++/-- Unary Operators, Evaluation Timing &amp; Sequence Points \ud83d\udcd6 Definition The inc...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, code, breadcrumbs, 06-increment-decrement, english, explanation:, why, table, unsafe, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, warning:, copy, unsafe, works:, modifications, practical, pitfalls, intermediate, breadcrumbs"
   },
   {
     "title": "07. Special C Operators (sizeof, Ternary, Comma, Member Access) - C Language",
@@ -192,7 +192,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/07-special-c-operators.html",
     "snippet": "07. Special C Operators (sizeof, Ternary, Comma, Pointer Operators) - C Language Course &#128187; Learn Coding &#9776; Menu 07. Special C Operators (sizeof, Ternary, Comma, Member Access) \ud83d\udfe1 Difficulty: Intermediate | Memory Sizing, Inline Expressions, Pointer Dereferencing &amp; ...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, runtime, arrow, breadcrumbs, member, english, explanation:, why, multi-index, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, ternary, works:, special, practical, pitfalls, intermediate, breadcrumbs, challenge, practice"
   },
   {
     "title": "Module 05: Operators in C Language Guide - C Language",
@@ -202,7 +202,7 @@ window.SEARCH_INDEX = [
     "url": "C/05-operators/index.html",
     "snippet": "05. Operators in C - Module Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 05: Operators in C Language Guide \ud83d\udfe2 Difficulty: Beginner to Intermediate | Expression Evaluation, Bitwise Masks &amp; Precedence An operator in C is a symbol that instructs the compil...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, gt, lt, language, subtopic, navigation, module, amp, index, guide"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, amp amp, 05:, subtopic, lt, module, amp, language, this, gt"
   },
   {
     "title": "01. The If Statement in C - C Language",
@@ -212,7 +212,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/01-if-statement.html",
     "snippet": "01. If Statement - C Language Course &#128187; Learn Coding &#9776; Menu 01. The If Statement in C \ud83d\udfe2 Difficulty: Beginner | Single-Branch Conditional Execution &amp; Truth Evaluation \ud83d\udcd6 Definition The if statement is the most fundamental decision-making control structure in C. It ...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, if, jne, breadcrumbs, if age gt 18, english, explanation:, why, definition, intermediate, syntax, hindi, practical"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, if x gt 5 printf high, if, practical, pitfalls, intermediate, works, checks, breadcrumbs, challenge, practice, explanation, important"
   },
   {
     "title": "02. The If-Else Statement in C - C Language",
@@ -222,7 +222,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/02-if-else-statement.html",
     "snippet": "02. If-Else Statement - C Language Course &#128187; Learn Coding &#9776; Menu 02. The If-Else Statement in C \ud83d\udfe2 Difficulty: Beginner | Dual-Branch Execution Control &amp; Mutually Exclusive Paths \ud83d\udcd6 Definition The if-else statement extends single-branch decision control by providin...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, code, if, breadcrumbs, jmp label_end, english, explanation:, why, definition, intermediate, if-else, syntax, hindi"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, if, if cond else, practical, pitfalls, intermediate, works, breadcrumbs, pass, challenge, 02-if-else-statement, practice, else"
   },
   {
     "title": "03. The Else-If Ladder in C - C Language",
@@ -232,7 +232,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/03-else-if-ladder.html",
     "snippet": "03. Else-If Ladder - C Language Course &#128187; Learn Coding &#9776; Menu 03. The Else-If Ladder in C \ud83d\udfe2 Difficulty: Beginner | Multi-Way Sequential Decision Chains \ud83d\udcd6 Definition An else-if ladder (or if-else if-else chain) is a multi-way decision control structure that tests a se...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, if, breadcrumbs, ladder, bracket, english, explanation:, why, definition, header, intermediate, syntax, ifs"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, else tax_rate 0 35, else if, header, if, parser, practical, pitfalls, intermediate, works, breadcrumbs, if score gt 90, letter"
   },
   {
     "title": "04. The Switch Statement &amp; Jump Tables in C - C Language",
@@ -242,7 +242,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/04-switch-statement.html",
     "snippet": "04. Switch Statement & Jump Tables - C Language Course &#128187; Learn Coding &#9776; Menu 04. The Switch Statement &amp; Jump Tables in C \ud83d\udfe2 Difficulty: Beginner | Discrete Expression Dispatching &amp; Fall-Through Mechanics \ud83d\udcd6 Definition The switch statement is a multi-way decisi...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, multi-case, switch operator, dispatching, breadcrumbs, simple, mechanics, explanation:, why, english, definition, intermediate, syntax"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, practical, menu, intermediate, jump, works, pitfalls, state, challenge, breadcrumbs, practice, fall-through, explanation"
   },
   {
     "title": "05. Nested Conditionals &amp; The Dangling Else Problem - C Language",
@@ -252,7 +252,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/05-nested-conditionals.html",
     "snippet": "05. Nested Conditionals & Dangling Else - C Language Course &#128187; Learn Coding &#9776; Menu 05. Nested Conditionals &amp; The Dangling Else Problem \ud83d\udfe1 Difficulty: Intermediate | Hierarchical Decision Trees &amp; Dangling Else Ambiguity \ud83d\udcd6 Definition A nested conditional occurs ...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, if, breadcrumbs, 05-nested-conditionals, nesting, english, explanation:, why, definition, intermediate, syntax, if-else, hindi"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, rule, role, if, 05-nested-conditionals, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, else"
   },
   {
     "title": "06. The Ternary Operator in C - C Language",
@@ -262,7 +262,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/06-ternary-operator.html",
     "snippet": "06. The Ternary Operator - C Language Course &#128187; Learn Coding &#9776; Menu 06. The Ternary Operator in C \ud83d\udfe2 Difficulty: Beginner | Inline Expression Branching &amp; Conditional Assignment \ud83d\udcd6 Definition The ternary operator ( ? : ) is C's only three-operand operator. It evalua...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, printf, finding, const, breadcrumbs, num1 gt num2 num1 : num2, promotion, explanation:, why, english, definition, num2, intermediate"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, type, ternary, 45 gt 78, works:, finding, practical, pitfalls, intermediate, breadcrumbs, challenge, const, practice"
   },
   {
     "title": "Module 06: Conditionals &amp; Decision Control Guide - C Language",
@@ -272,7 +272,7 @@ window.SEARCH_INDEX = [
     "url": "C/06-conditionals/index.html",
     "snippet": "06. Conditionals & Decision Control - C Language Course &#128187; Learn Coding &#9776; Menu Module 06: Conditionals &amp; Decision Control Guide \ud83d\udfe2 Difficulty: Beginner to Intermediate | Branching, Jump Tables &amp; Fall-Through Control Decision control structures allow a C progra...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, control, navigation, subtopic, lessons, break, module, index, guide, this, default, amp, decision"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, guide, default, break, subtopic, module, amp, index, decision, lessons, this, navigation, control"
   },
   {
     "title": "01. The For Loop &amp; C99 Block Declarations - C Language",
@@ -282,7 +282,7 @@ window.SEARCH_INDEX = [
     "url": "C/07-loops/01-for-loop.html",
     "snippet": "01. For Loop & Iteration Controls - C Language Course &#128187; Learn Coding &#9776; Menu 01. The For Loop &amp; C99 Block Declarations \ud83d\udfe2 Difficulty: Beginner | Entry-Controlled Counters, Block Scope &amp; Iteration \ud83d\udcd6 Definition A for loop in C is an entry-controlled iterative co...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, breadcrumbs, for size_t i 0 i lt len i, english, explanation:, why, traversal, 01-for-loop, definition, intermediate, syntax"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, for int i 0, declarations, works:, practical, pitfalls, intermediate, breadcrumbs, c99, challenge, practice"
   },
   {
     "title": "02. The While Loop &amp; Event-Driven Iteration - C Language",
@@ -292,7 +292,7 @@ window.SEARCH_INDEX = [
     "url": "C/07-loops/02-while-loop.html",
     "snippet": "02. The While Loop & Event-Driven Iteration - C Language Course &#128187; Learn Coding &#9776; Menu 02. The While Loop &amp; Event-Driven Iteration \ud83d\udfe2 Difficulty: Beginner | Entry-Gated Iteration, Stream Polling &amp; Sentinel Loops \ud83d\udcd6 Definition A while loop is an entry-controlled...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, breadcrumbs, while condition, simple, english, explanation:, why, definition, while is_ready, b a b, intermediate"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, sentinel, greatest, while b 0, euclidean, practical, gcd, intermediate, works, pitfalls, breadcrumbs"
   },
   {
     "title": "03. The Do-While Loop &amp; Guaranteed Execution - C Language",
@@ -302,7 +302,7 @@ window.SEARCH_INDEX = [
     "url": "C/07-loops/03-do-while-loop.html",
     "snippet": "03. The Do-While Loop & Guaranteed Execution - C Language Course &#128187; Learn Coding &#9776; Menu 03. The Do-While Loop &amp; Guaranteed Execution \ud83d\udfe2 Difficulty: Beginner | Exit-Gated Iteration, Trailing Semicolons &amp; Menu Systems \ud83d\udcd6 Definition A do-while loop is an exit-cont...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, breadcrumbs, while condition, simple, english, explanation:, why, definition, intermediate, syntax, do"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, type, do-while, practical, menu, intermediate, works, pitfalls, breadcrumbs, challenge, practice"
   },
   {
     "title": "04. Nested Loops &amp; 2D Matrix Traversal in C - C Language",
@@ -312,7 +312,7 @@ window.SEARCH_INDEX = [
     "url": "C/07-loops/04-nested-loops.html",
     "snippet": "04. Nested Loops & 2D Grid Traversal - C Language Course &#128187; Learn Coding &#9776; Menu 04. Nested Loops &amp; 2D Matrix Traversal in C \ud83d\udfe1 Difficulty: Intermediate | Multidimensional Iteration &amp; Row-Major Memory Cache Efficiency \ud83d\udcd6 Definition A nested loop consists of one ...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, printf n, breadcrumbs, nesting, english, explanation:, why, traversal, row-major, definition, flavors"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, printf n, row-major, triangle, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice"
   },
   {
     "title": "05. Break, Continue &amp; Jump Control Flow - C Language",
@@ -322,7 +322,7 @@ window.SEARCH_INDEX = [
     "url": "C/07-loops/05-break-continue.html",
     "snippet": "05. Break, Continue & Loop Control Flow - C Language Course &#128187; Learn Coding &#9776; Menu 05. Break, Continue &amp; Jump Control Flow \ud83d\udfe2 Difficulty: Beginner | Early Loop Termination &amp; Iteration Skipping \ud83d\udcd6 Definition The break and continue statements alter normal sequent...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, multi-nested, if, breadcrumbs, english, explanation:, why, definition, intermediate, syntax, hindi"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, exit, if, do-while, practical, pitfalls, intermediate, jump, works, breadcrumbs, challenge"
   },
   {
     "title": "Module 07: Loops &amp; Iteration Controls Guide - C Language",
@@ -332,7 +332,7 @@ window.SEARCH_INDEX = [
     "url": "C/07-loops/index.html",
     "snippet": "07. Loops & Iteration Controls Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 07: Loops &amp; Iteration Controls Guide \ud83d\udfe2 Difficulty: Beginner | Repetitive Computation, Entry-Gated &amp; Exit-Gated Loops A loop in C repeatedly executes a block of statements a...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, controls, navigation, subtopic, lessons, do-while, iteration, module, for, guide, while"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, 07:, iteration, do-while, subtopic, controls, while, module, amp, for, this"
   },
   {
     "title": "01. Function Prototypes &amp; Definitions in C - C Language",
@@ -342,7 +342,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/01-prototypes-definitions.html",
     "snippet": "01. Function Prototypes & Definitions - C Language Course &#128187; Learn Coding &#9776; Menu 01. Function Prototypes &amp; Definitions in C \ud83d\udfe1 Difficulty: Intermediate | Declarations, Definitions &amp; Call Stack Frame Lifecycle \ud83d\udcd6 Definition A function prototype (declaration) in ...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, print_stack_depth 1 3, breadcrumbs, frame, english, explanation:, why, definition, intermediate, syntax, void"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, int func, print_stack_depth 1 3, int, works:, practical, pitfalls, intermediate, breadcrumbs, parameter, challenge"
   },
   {
     "title": "02. Parameters: Pass-by-Value vs Pointer Reference Mutation - C Language",
@@ -352,7 +352,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/02-parameters-pass-by-value-ref.html",
     "snippet": "02. Parameters: Pass-by-Value vs Pointer Reference - C Language Course &#128187; Learn Coding &#9776; Menu 02. Parameters: Pass-by-Value vs Pointer Reference Mutation \ud83d\udfe1 Difficulty: Intermediate | Parameter Passing Mechanics, Memory Copying &amp; Pointer Indirection \ud83d\udcd6 Definition I...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, const, breadcrumbs, pass-by-value, 02-parameters-pass-by-value-ref, english, explanation:, why, read-only, definition, intermediate"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, copy, swap amp a amp b, works:, pass-by-value, practical, pitfalls, intermediate, breadcrumbs, const, challenge"
   },
   {
     "title": "03. Recursion &amp; Call Stack Unwinding in C - C Language",
@@ -362,7 +362,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/03-recursion-in-c.html",
     "snippet": "03. Recursion & Call Stack Unwinding - C Language Course &#128187; Learn Coding &#9776; Menu 03. Recursion &amp; Call Stack Unwinding in C \ud83d\udfe1 Difficulty: Intermediate | Self-Referential Functions, Base Cases &amp; Stack Overflow Risks \ud83d\udcd6 Definition Recursion is a programming techni...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, recursive_power c, breadcrumbs, english, explanation:, why, return n fact n-1, definition, phases, tail-recursive, intermediate"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, countdown, fib n-1 fib n-2, works:, return n fact n-1, factorial, pitfalls, intermediate, practical, breadcrumbs, challenge"
   },
   {
     "title": "04. Function Scope, Storage Classes &amp; Lifetime - C Language",
@@ -372,7 +372,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/04-function-scope-and-lifetime.html",
     "snippet": "04. Function Scope, Storage & Lifetime - C Language Course &#128187; Learn Coding &#9776; Menu 04. Function Scope, Storage Classes &amp; Lifetime \ud83d\udfe1 Difficulty: Intermediate | Block Scope, File Linkage &amp; Static State Retention \ud83d\udcd6 Definition In C, scope dictates the region of pr...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, static int x 5, breadcrumbs, english, explanation:, why, scope, definition, generator, intermediate, syntax"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, encapsulation, subsystem, static int call_count 0, works:, internal, unique, practical, pitfalls, intermediate, breadcrumbs"
   },
   {
     "title": "05. Function Pointers &amp; Event Callbacks in C - C Language",
@@ -382,7 +382,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/05-function-pointers-callbacks.html",
     "snippet": "05. Function Pointers & Event Callbacks - C Language Course &#128187; Learn Coding &#9776; Menu 05. Function Pointers &amp; Event Callbacks in C \ud83d\udd34 Difficulty: Advanced | Executable Memory Addresses, Callbacks &amp; qsort Integration \ud83d\udcd6 Definition A function pointer is a pointer va...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, breadcrumbs, english, explanation:, why, table, const void, definition, callback, 05-function-pointers-callbacks, intermediate"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, int, standard, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, register"
   },
   {
     "title": "06. Variadic Functions &amp; C99 Inline Optimizations - C Language",
@@ -392,7 +392,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/06-variadic-inline-functions.html",
     "snippet": "06. Variadic & Inline Functions - C Language Course &#128187; Learn Coding &#9776; Menu 06. Variadic Functions &amp; C99 Inline Optimizations \ud83d\udd34 Difficulty: Advanced | Variable Parameter Lists (stdarg.h) &amp; Inline Expansion \ud83d\udcd6 Definition A variadic function in C is a function th...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, printf, variadic, performance, va_list, breadcrumbs, simple, 06-variadic-inline-functions, english, explanation:, why"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, 06-variadic-inline-functions, works:, practical, pitfalls, intermediate, breadcrumbs, vprintf, c99, logger, practice"
   },
   {
     "title": "Module 08: Functions, Scope &amp; Callbacks Guide - C Language",
@@ -402,7 +402,7 @@ window.SEARCH_INDEX = [
     "url": "C/08-functions/index.html",
     "snippet": "08. Functions & Scope Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 08: Functions, Scope &amp; Callbacks Guide \ud83d\udfe1 Difficulty: Intermediate | Modular Decomposition, Stack Activation &amp; Function Pointers A function in C is an independent block of reusable c...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, va_list, qsort, navigation, subtopic, lessons, static, inline, module, 08:, scope"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, inline, scope, 08:, subtopic, lt stdarg h gt, va_list, va_start, qsort, module, amp"
   },
   {
     "title": "01. 1D Arrays &amp; Contiguous Memory Layout in C - C Language",
@@ -412,7 +412,7 @@ window.SEARCH_INDEX = [
     "url": "C/09-arrays/01-1d-arrays-memory.html",
     "snippet": "01. 1D Arrays & Contiguous Memory Layout - C Language Course &#128187; Learn Coding &#9776; Menu 01. 1D Arrays &amp; Contiguous Memory Layout in C \ud83d\udfe2 Difficulty: Beginner | Sequential RAM Layout, Zero-Based Indexing &amp; Address Offsets \ud83d\udcd6 Definition A 1D array in C is a contiguou...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, 0x1000, contiguous, breadcrumbs, arr 1, english, explanation:, why, definition, length, intermediate"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, offsets, arr 2, reversing, arr 0, works:, int arr 5, contiguous, practical, pitfalls, intermediate"
   },
   {
     "title": "02. 2D &amp; Multidimensional Matrices in C - C Language",
@@ -422,7 +422,7 @@ window.SEARCH_INDEX = [
     "url": "C/09-arrays/02-2d-multidimensional-arrays.html",
     "snippet": "02. 2D & Multidimensional Matrices - C Language Course &#128187; Learn Coding &#9776; Menu 02. 2D &amp; Multidimensional Matrices in C \ud83d\udfe1 Difficulty: Intermediate | Grid Layouts, Row-Major Order &amp; Matrix Operations \ud83d\udcd6 Definition A 2D array (matrix) in C is an array of 1D arrays...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, breadcrumbs, english, explanation:, why, row-major, definition, int matrix rows cols, intermediate, syntax, result i j a i k b k j"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, row-major, int arr, standard, matrix col row, works:, practical, cols, pitfalls, intermediate, breadcrumbs"
   },
   {
     "title": "03. Passing Arrays to Functions &amp; Pointer Decay - C Language",
@@ -432,7 +432,7 @@ window.SEARCH_INDEX = [
     "url": "C/09-arrays/03-passing-arrays-to-functions.html",
     "snippet": "03. Passing Arrays to Functions & Pointer Decay - C Language Course &#128187; Learn Coding &#9776; Menu 03. Passing Arrays to Functions &amp; Pointer Decay \ud83d\udfe1 Difficulty: Intermediate | Array Decay to Pointer, Size Loss &amp; Const Guarding \ud83d\udcd6 Definition In C, when an array name is...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, void fn int arr size_t n, const, breadcrumbs, english, explanation:, why, read-only, definition, print, 8 4 2"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, 8 4 2, int arr, decay, works:, sizeof arr, practical, pitfalls, intermediate, breadcrumbs, demonstrating"
   },
   {
     "title": "04. C99 Variable-Length Arrays (VLAs) &amp; Pitfalls - C Language",
@@ -442,7 +442,7 @@ window.SEARCH_INDEX = [
     "url": "C/09-arrays/04-variable-length-arrays.html",
     "snippet": "04. C99 Variable-Length Arrays (VLAs) - C Language Course &#128187; Learn Coding &#9776; Menu 04. C99 Variable-Length Arrays (VLAs) &amp; Pitfalls \ud83d\udd34 Difficulty: Advanced | Runtime Stack Allocation, C11 Optionality &amp; Heap Alternatives \ud83d\udcd6 Definition A Variable-Length Array (VLA)...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, runtime, if ptr null, alternative, breadcrumbs, security, n 1000000, simple, english, allocation, why"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, production, if ptr null, practical, pitfalls, intermediate, works, breadcrumbs, size sizeof int, parameter, c99"
   },
   {
     "title": "Module 09: Arrays &amp; Variable-Length Arrays (VLAs) Guide - C Language",
@@ -452,7 +452,7 @@ window.SEARCH_INDEX = [
     "url": "C/09-arrays/index.html",
     "snippet": "09. Arrays & VLAs Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 09: Arrays &amp; Variable-Length Arrays (VLAs) Guide \ud83d\udfe2 Difficulty: Beginner to Intermediate | Contiguous Allocation, Pointer Decay &amp; Array Traversal An array in C is a fixed-size, contiguou...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, vlas, 09:, const, navigation, subtopic, arrays, lessons, module, variable-length, index"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, vlas, 09:, subtopic, module, amp, index, this, const, navigation, variable-length"
   },
   {
     "title": "01. Pointer Basics &amp; Memory Addresses in C - C Language",
@@ -462,7 +462,7 @@ window.SEARCH_INDEX = [
     "url": "C/10-pointers/01-pointer-basics-addresses.html",
     "snippet": "01. Pointer Basics & Memory Addresses - C Language Course &#128187; Learn Coding &#9776; Menu 01. Pointer Basics &amp; Memory Addresses in C \ud83d\udfe2 Difficulty: Beginner | Direct RAM Addressing, Address-Of (&amp;) &amp; Indirection (*) \ud83d\udcd6 Definition A pointer is a specialized variable t...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, inspection, uniformity, breadcrumbs, calloc, english, explanation:, why, challenge, definition, intermediate, syntax"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, basics, int, uniformity, works:, practical, sizeof void, pitfalls, byte, across, intermediate, breadcrumbs"
   },
   {
     "title": "02. Pointer Arithmetic &amp; Array Equivalence in C - C Language",
@@ -472,7 +472,7 @@ window.SEARCH_INDEX = [
     "url": "C/10-pointers/02-pointer-arithmetic.html",
     "snippet": "02. Pointer Arithmetic & Array Relationships - C Language Course &#128187; Learn Coding &#9776; Menu 02. Pointer Arithmetic &amp; Array Equivalence in C \ud83d\udfe1 Difficulty: Intermediate | Type-Scaled Offset Scaling, ptr++ &amp; Array Bracket Syntax \ud83d\udcd6 Definition Pointer arithmetic is th...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, ptr 3, ptr - 2, equivalence, breadcrumbs, english, explanation:, why, indexing, challenge, definition, length"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, end_ptr - start_ptr, ptr 3, int, 3 sizeof ptr, works:, practical, pitfalls, intermediate, breadcrumbs, subtraction, arr"
   },
   {
     "title": "03. Double Pointers &amp; Multi-Level Indirection - C Language",
@@ -482,7 +482,7 @@ window.SEARCH_INDEX = [
     "url": "C/10-pointers/03-double-pointers.html",
     "snippet": "03. Double Pointers & Multi-Level Indirection - C Language Course &#128187; Learn Coding &#9776; Menu 03. Double Pointers &amp; Multi-Level Indirection \ud83d\udd34 Difficulty: Advanced | Pointers to Pointers (**ptr), Dynamic 2D Arrays &amp; Pointer Mutation \ud83d\udcd6 Definition A double pointer (p...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, 0x1000, breadcrumbs, 0x2000, english, allocation, why, explanation:, definition, intermediate, syntax, hindi"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, caller, 50, pptr, int, works:, practical, allocating, breakdown, intermediate, pitfalls, breadcrumbs"
   },
   {
     "title": "04. Const Pointers &amp; Generic Void Pointers in C - C Language",
@@ -492,7 +492,7 @@ window.SEARCH_INDEX = [
     "url": "C/10-pointers/04-const-and-void-pointers.html",
     "snippet": "04. Const Pointers & Generic Void Pointers - C Language Course &#128187; Learn Coding &#9776; Menu 04. Const Pointers &amp; Generic Void Pointers in C \ud83d\udfe1 Difficulty: Intermediate | Read-Only Pointer Safety, Constant Addresses &amp; Generic Memory Buffers \ud83d\udcd6 Definition A const point...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, inspection, const, breadcrumbs, english, explanation:, why, definition, intermediate, void, syntax, swap"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, rule, memcpy, 04-const-and-void-pointers, works:, practical, pitfalls, intermediate, breadcrumbs, clockwise-right, const, challenge"
   },
   {
     "title": "05. Dangling, Wild &amp; NULL Pointer Safety in C - C Language",
@@ -502,7 +502,7 @@ window.SEARCH_INDEX = [
     "url": "C/10-pointers/05-dangling-wild-null-pointers.html",
     "snippet": "05. Dangling, Wild & NULL Pointer Safety - C Language Course &#128187; Learn Coding &#9776; Menu 05. Dangling, Wild &amp; NULL Pointer Safety in C \ud83d\udd34 Difficulty: Advanced | Memory Hazards, Segmentation Faults &amp; Defensive Idioms \ud83d\udcd6 Definition Memory safety vulnerabilities in C s...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, if ptr null, 05-dangling-wild-null-pointers, breadcrumbs, int p, frame, from, mechanics, explanation:, why, english, void 0"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, exit, 0x0, if ptr null, works:, practical, pitfalls, checks, intermediate, breadcrumbs, free data data null, int p"
   },
   {
     "title": "Module 10: Pointers &amp; Memory Architecture Guide - C Language",
@@ -512,7 +512,7 @@ window.SEARCH_INDEX = [
     "url": "C/10-pointers/index.html",
     "snippet": "10. Pointers & Memory Architecture Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 10: Pointers &amp; Memory Architecture Guide \ud83d\udfe1 Difficulty: Intermediate to Advanced | Direct Memory Addressing, Pointer Arithmetic &amp; Indirection A pointer in C is a variabl...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, navigation, subtopic, architecture, memory, lessons, module, index, guide, this, void, ptr"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, guide, 10:, subtopic, module, memory, amp, architecture, this, navigation, ptr, index"
   },
   {
     "title": "01. String Basics &amp; The Null Terminator (\\0) - C Language",
@@ -522,7 +522,7 @@ window.SEARCH_INDEX = [
     "url": "C/11-strings/01-string-basics-null-terminator.html",
     "snippet": "01. String Basics & The Null Terminator - C Language Course &#128187; Learn Coding &#9776; Menu 01. String Basics &amp; The Null Terminator (\\0) \ud83d\udfe2 Difficulty: Beginner | Character Array Buffers, Null Terminators &amp; Read-Only Literals \ud83d\udcd6 Definition In C, a string is defined as a...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, str 0 h, breadcrumbs, english, explanation:, why, termination, read-only, definition, intermediate, syntax"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, str 0 h, basics, termination, str, works:, practical, pitfalls, intermediate, breadcrumbs, challenge"
   },
   {
     "title": "02. Standard String Handling Functions (&lt;string.h&gt;) - C Language",
@@ -532,7 +532,7 @@ window.SEARCH_INDEX = [
     "url": "C/11-strings/02-string-handling-functions.html",
     "snippet": "02. String Handling Functions (string.h) - C Language Course &#128187; Learn Coding &#9776; Menu 02. Standard String Handling Functions (&lt;string.h&gt;) \ud83d\udfe2 Difficulty: Beginner | String Length, Copying, Concatenation, Comparison &amp; Tokenization \ud83d\udcd6 Definition The standard C lib...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, breadcrumbs, english, explanation:, why, definition, intermediate, syntax, hindi, practical, summary"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, 02-string-handling-functions, standard, works:, practical, strcmp s1 s2, pitfalls, intermediate, breadcrumbs, challenge, practice"
   },
   {
     "title": "03. Pointer-Based String Traversal &amp; In-Place Manipulation - C Language",
@@ -542,7 +542,7 @@ window.SEARCH_INDEX = [
     "url": "C/11-strings/03-string-traversal-manipulation.html",
     "snippet": "03. String Traversal & In-Place Manipulation - C Language Course &#128187; Learn Coding &#9776; Menu 03. Pointer-Based String Traversal &amp; In-Place Manipulation \ud83d\udfe1 Difficulty: Intermediate | Pointer Increment Traversal, ctype.h Transformations &amp; In-Place Reversal \ud83d\udcd6 Definiti...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, whitespace, breadcrumbs, english, explanation:, why, traversal, challenge, definition, length, end"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, isdigit c, lt ctype h gt, utilities, trimming, tolower c, works:, practical, pitfalls, intermediate, breadcrumbs"
   },
   {
     "title": "04. Safe Bounded String Functions &amp; Buffer Safety - C Language",
@@ -552,7 +552,7 @@ window.SEARCH_INDEX = [
     "url": "C/11-strings/04-safe-string-functions-buffer-overflows.html",
     "snippet": "04. Safe Bounded String Functions & Buffer Safety - C Language Course &#128187; Learn Coding &#9776; Menu 04. Safe Bounded String Functions &amp; Buffer Safety \ud83d\udd34 Difficulty: Advanced | Buffer Overflow Vulnerabilities, snprintf, strncpy &amp; Secure Inputs \ud83d\udcd6 Definition A buffer ov...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, strncpy, breadcrumbs, strlen src gt sizeof dest, strcat dest src, english, explanation:, why, unsafe, definition, intermediate"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, sprintf dest fmt, copy, unsafe, works:, practical, pitfalls, intermediate, breadcrumbs, strlen src gt sizeof dest, strcat dest src"
   },
   {
     "title": "Module 11: Strings &amp; Buffer Safety Guide - C Language",
@@ -562,7 +562,7 @@ window.SEARCH_INDEX = [
     "url": "C/11-strings/index.html",
     "snippet": "11. Strings & Buffer Safety Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 11: Strings &amp; Buffer Safety Guide \ud83d\udfe2 Difficulty: Beginner to Advanced | Null Terminators (\\0), String Utilities &amp; Buffer Overflow Defense In C, a string is not a distinct primi...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, module, lessons, navigation, subtopic, snprintf, index, this, amp, lt string h gt, strcat"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, lt ctype h gt, module, index, strtok, subtopic, strstr, lt string h gt, fgets, navigation, guide"
   },
   {
     "title": "01. Heap Allocation with malloc(), calloc() &amp; free() - C Language",
@@ -572,7 +572,7 @@ window.SEARCH_INDEX = [
     "url": "C/12-dynamic-memory/01-malloc-calloc-free.html",
     "snippet": "01. Heap Allocation with malloc(), calloc() & free() - C Language Course &#128187; Learn Coding &#9776; Menu 01. Heap Allocation with malloc(), calloc() &amp; free() \ud83d\udfe1 Difficulty: Intermediate | Dynamic Heap Storage, Zero-Initialization &amp; Deallocation \ud83d\udcd6 Definition Dynamic mem...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, breadcrumbs, free numbers numbers null, english, allocation, why, explanation:, definition, intermediate, syntax, void"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, works:, practical, pitfalls, intermediate, breadcrumbs, architecture, int p malloc, values, integer, challenge"
   },
   {
     "title": "02. Dynamic Buffer Resizing with realloc() - C Language",
@@ -582,7 +582,7 @@ window.SEARCH_INDEX = [
     "url": "C/12-dynamic-memory/02-realloc-dynamic-resizing.html",
     "snippet": "02. Dynamic Buffer Resizing with realloc() - C Language Course &#128187; Learn Coding &#9776; Menu 02. Dynamic Buffer Resizing with realloc() \ud83d\udfe1 Difficulty: Intermediate | Heap Resizing, Temporary Pointer Guards &amp; Capacity Doubling \ud83d\udcd6 Definition The realloc() function in C adju...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, resizing, expanding, strategy, breadcrumbs, realloc ptr new_size, space, from, english, explanation:, why"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, capacity, practice, arr, vec- capacity 2"
   },
   {
     "title": "03. Memory Leak Detection, Valgrind &amp; AddressSanitizer - C Language",
@@ -592,7 +592,7 @@ window.SEARCH_INDEX = [
     "url": "C/12-dynamic-memory/03-memory-leaks-valgrind-asan.html",
     "snippet": "03. Memory Leaks, Valgrind & AddressSanitizer (ASan) - C Language Course &#128187; Learn Coding &#9776; Menu 03. Memory Leak Detection, Valgrind &amp; AddressSanitizer \ud83d\udd34 Difficulty: Advanced | Heap Leak Hazards, Valgrind Memcheck &amp; GCC AddressSanitizer (-fsanitize=address) \ud83d\udcd6 ...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, breadcrumbs, english, explanation:, why, definition, intermediate, hindi, practical, roman, int leaked_buffer malloc"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, free leaked_buffer, compiler, gcc, works:, practical, pitfalls, intermediate, simulating, breadcrumbs, challenge"
   },
   {
     "title": "Module 12: Dynamic Memory Allocation (Heap) Guide - C Language",
@@ -602,7 +602,7 @@ window.SEARCH_INDEX = [
     "url": "C/12-dynamic-memory/index.html",
     "snippet": "12. Dynamic Memory (Heap) Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 12: Dynamic Memory Allocation (Heap) Guide \ud83d\udfe1 Difficulty: Intermediate to Advanced | Heap Allocation, Dynamic Sizing &amp; Memory Leak Prevention Dynamic Memory Allocation allows a C pro...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, 12:, navigation, subtopic, memory, lt stdlib h gt, -fsanitize address, allocation, module, heap, index"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, -fsanitize address, subtopic, 12:, heap, dynamic, module, memory, lt stdlib h gt, allocation, this"
   },
   {
     "title": "01. Struct Declarations, Initializers &amp; typedef - C Language",
@@ -612,7 +612,7 @@ window.SEARCH_INDEX = [
     "url": "C/13-structures/01-struct-declaration-typedef.html",
     "snippet": "01. Struct Declarations, Initializers & typedef - C Language Course &#128187; Learn Coding &#9776; Menu 01. Struct Declarations, Initializers &amp; typedef \ud83d\udfe2 Difficulty: Beginner | Custom Composite Records, Member Dot Operator (.) &amp; Type Aliases \ud83d\udcd6 Definition A structure ( str...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, aliasing, record, breadcrumbs, initializers, simple, english, initialization, why, explanation:, definition"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, name, structs, declarations, works:, practical, pitfalls, initializers, intermediate, breadcrumbs, initialization"
   },
   {
     "title": "02. Pointers to Structs &amp; The Arrow Operator (-&gt;) - C Language",
@@ -622,7 +622,7 @@ window.SEARCH_INDEX = [
     "url": "C/13-structures/02-pointers-to-structs-arrow-operator.html",
     "snippet": "02. Pointers to Structs & The Arrow Operator (->) - C Language Course &#128187; Learn Coding &#9776; Menu 02. Pointers to Structs &amp; The Arrow Operator (-&gt;) \ud83d\udfe1 Difficulty: Intermediate | Struct Address Manipulation, Arrow Shorthand &amp; Zero-Copy In-Place Function Mutation ...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, node, arrow, breadcrumbs, precedence, english, explanation:, why, definition, intermediate, syntax"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, ptr field, precedence, ptr- gt field, structs, works:, practical, pitfalls, intermediate, breadcrumbs, challenge"
   },
   {
     "title": "03. Arrays of Structs &amp; Nested Struct Composition - C Language",
@@ -632,7 +632,7 @@ window.SEARCH_INDEX = [
     "url": "C/13-structures/03-arrays-of-structs-nested-structs.html",
     "snippet": "03. Arrays of Structs & Nested Struct Composition - C Language Course &#128187; Learn Coding &#9776; Menu 03. Arrays of Structs &amp; Nested Struct Composition \ud83d\udfe2 Difficulty: Beginner to Intermediate | In-Memory Database Tables &amp; Multi-Level Object Hierarchies \ud83d\udcd6 Definition An ...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, breadcrumbs, operators, english, explanation:, why, definition, class_list 3, intermediate, syntax, soa"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, aos, structs, tech_corp hq_address city, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice"
   },
   {
     "title": "04. Memory Padding, Struct Alignment &amp; offsetof() - C Language",
@@ -642,7 +642,7 @@ window.SEARCH_INDEX = [
     "url": "C/13-structures/04-padding-alignment-offsetof.html",
     "snippet": "04. Memory Padding, Struct Alignment & offsetof() - C Language Course &#128187; Learn Coding &#9776; Menu 04. Memory Padding, Struct Alignment &amp; offsetof() \ud83d\udd34 Difficulty: Advanced | CPU Data Alignment, Padding Bytes, Member Reordering &amp; offsetof() \ud83d\udcd6 Definition Memory align...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, breadcrumbs, real, english, explanation:, why, reordering, definition, intermediate, syntax, 0 4 8 c"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, offsets, int, works:, practical, pitfalls, byte, intermediate, breadcrumbs, challenge, measuring"
   },
   {
     "title": "Module 13: Structures &amp; Memory Alignment Guide - C Language",
@@ -652,7 +652,7 @@ window.SEARCH_INDEX = [
     "url": "C/13-structures/index.html",
     "snippet": "13. Structures & Memory Alignment Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 13: Structures &amp; Memory Alignment Guide \ud83d\udfe2 Difficulty: Beginner to Intermediate | Custom Data Types, Arrow Operator, Padding &amp; Alignment A structure ( struct ) in C is a ...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, navigation, 13:, subtopic, ptr field, memory, lessons, ptr- gt field, module, index, offsetof"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, 13:, ptr field, ptr- gt field, offsetof, structures, subtopic, module, memory, amp, this"
   },
   {
     "title": "01. Unions &amp; Shared Memory Layout in C - C Language",
@@ -662,7 +662,7 @@ window.SEARCH_INDEX = [
     "url": "C/14-unions-and-bit-fields/01-unions-shared-memory.html",
     "snippet": "01. Unions & Shared Memory Layout - C Language Course &#128187; Learn Coding &#9776; Menu 01. Unions &amp; Shared Memory Layout in C \ud83d\udfe1 Difficulty: Intermediate | Overlapping Memory Locations, Variant Data Types &amp; Tagged Unions \ud83d\udcd6 Definition A union in C is a user-defined compo...",
     "topic": "Unions & Bit Fields",
-    "keywords": "union, bit fields, shared memory, hardware registers, c, inspection, variant, breadcrumbs, overlap, ieee-754, english, allocation, why, explanation:, definition, intermediate, syntax, hindi"
+    "keywords": "union, bit fields, shared memory, hardware registers, c, production, type, int, bit, data f 220 5f, data i, works:, variant, practical, pitfalls, intermediate, breadcrumbs, challenge"
   },
   {
     "title": "02. Bit-Fields &amp; Hardware Register Mapping in C - C Language",
@@ -672,7 +672,7 @@ window.SEARCH_INDEX = [
     "url": "C/14-unions-and-bit-fields/02-bit-fields-hardware-registers.html",
     "snippet": "02. Bit-Fields & Hardware Register Mapping - C Language Course &#128187; Learn Coding &#9776; Menu 02. Bit-Fields &amp; Hardware Register Mapping in C \ud83d\udd34 Difficulty: Advanced | Explicit Bit Specification (: width), Memory Compaction &amp; Address Limitations \ud83d\udcd6 Definition A bit-fie...",
     "topic": "Unions & Bit Fields",
-    "keywords": "union, bit fields, shared memory, hardware registers, c, signed int, breadcrumbs, simple, packing, english, explanation:, why, challenge, definition, unsigned int read_perm : 1, intermediate, syntax, hindi"
+    "keywords": "union, bit fields, shared memory, hardware registers, c, unsigned int, compaction, standard, amp field, combining, practical, f1:1 f2:3 f3:4, pitfalls, intermediate, works, unpacked, breadcrumbs, unsigned int is_enabled : 1"
   },
   {
     "title": "Module 14: Unions &amp; Bit-Fields Guide - C Language",
@@ -682,7 +682,7 @@ window.SEARCH_INDEX = [
     "url": "C/14-unions-and-bit-fields/index.html",
     "snippet": "14. Unions & Bit-Fields Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 14: Unions &amp; Bit-Fields Guide \ud83d\udfe1 Difficulty: Intermediate to Advanced | Memory Re-use, Variant Types &amp; Hardware Register Bit-Packing A union in C is a special composite data type w...",
     "topic": "Unions & Bit Fields",
-    "keywords": "union, bit fields, shared memory, hardware registers, c, 14:, bit-fields, navigation, subtopic, unions, lessons, unsigned int flag : 1, module, index, guide, this, amp"
+    "keywords": "union, bit fields, shared memory, hardware registers, c, subtopic, 14:, unsigned int flag : 1, module, amp, index, this, bit-fields, unions, navigation, lessons, guide"
   },
   {
     "title": "01. Enumeration Constants (`enum`) &amp; Type Aliasing (`typedef`) - C Language",
@@ -692,7 +692,7 @@ window.SEARCH_INDEX = [
     "url": "C/15-enums/01-enum-basics-and-typedef.html",
     "snippet": "01. enum Basics &amp; typedef - C Language &#128187; Learn Coding &#9776; Menu 01. Enumeration Constants (`enum`) &amp; Type Aliasing (`typedef`) \ud83d\udfe2 Difficulty: Beginner | Named Integer Constants, Custom Type Aliases &amp; Explicit Value Assignments \ud83d\udcd6 Definition An enumeration ( e...",
     "topic": "01. Enumeration Constants (`enum`) &amp; Type Aliasing (`typedef`)",
-    "keywords": "c, 01 enum basics and typedef, aliasing, typedef enum loglevel, breadcrumbs, english, explanation:, definition, hindi, practical, roman, coding, navigation, questions, beginner, days, week, line-by-line"
+    "keywords": "c, 01 enum basics and typedef, type, practical, constants, breadcrumbs, challenge, practice, aliasing, explanation, multilingual, loglevel lvl, questions, roman, beginner, explanation:, navigation, log_level_info 1"
   },
   {
     "title": "02. Building Finite State Machines with Enums &amp; `switch` Dispatch - C Language",
@@ -702,7 +702,7 @@ window.SEARCH_INDEX = [
     "url": "C/15-enums/02-enum-state-machines.html",
     "snippet": "02. Enum State Machines - C Language &#128187; Learn Coding &#9776; Menu 02. Building Finite State Machines with Enums &amp; `switch` Dispatch \ud83d\udfe2 Difficulty: Beginner | State Machine Dispatch, Traffic Signal Control &amp; Exhaustive Switch Cases \ud83d\udcd6 Definition A Finite State Machine...",
     "topic": "02. Building Finite State Machines with Enums &amp; `switch` Dispatch",
-    "keywords": "c, 02 enum state machines, breadcrumbs, english, explanation:, definition, traffic, hindi, practical, roman, 02-enum-state-machines, with, order_created, coding, navigation, order_shipped, light, questions"
+    "keywords": "c, 02 enum state machines, building, switch current, light, practical, breadcrumbs, state, challenge, practice, traffic, explanation, multilingual, finite, questions, roman, beginner, dispatch"
   },
   {
     "title": "Module 15: C Enumerations (`enum`) - C Language",
@@ -712,7 +712,7 @@ window.SEARCH_INDEX = [
     "url": "C/15-enums/index.html",
     "snippet": "15. Enumerations (enums) - C Language Module &#128187; Learn Coding &#9776; Menu Module 15: C Enumerations (`enum`) \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master C language enumerations ( enum ) for defining type-safe user-named integer constants, combining enum with typedef...",
     "topic": "Module 15: C Enumerations (`enum`)",
-    "keywords": "c, index, navigation, module, enumerations, this, typedef, lessons, 15:, enum"
+    "keywords": "c, index, typedef, enum, module, this, navigation, enumerations, lessons, 15:"
   },
   {
     "title": "01. File Streams, fopen(), fclose() &amp; Access Modes - C Language",
@@ -722,7 +722,7 @@ window.SEARCH_INDEX = [
     "url": "C/16-file-handling/01-fopen-fclose-modes.html",
     "snippet": "01. File Streams, fopen(), fclose() & Access Modes - C Language Course &#128187; Learn Coding &#9776; Menu 01. File Streams, fopen(), fclose() &amp; Access Modes \ud83d\udfe2 Difficulty: Beginner | FILE* Pointers, Stream Handles, File Modes &amp; NULL Validation \ud83d\udcd6 Definition In C, a file st...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, writing, breadcrumbs, lt stdio h gt, english, explanation:, why, definition, handles"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, standard, works:, opening, practical, pitfalls, intermediate, breadcrumbs, stdout"
   },
   {
     "title": "02. Formatted Text File I/O in C - C Language",
@@ -732,7 +732,7 @@ window.SEARCH_INDEX = [
     "url": "C/16-file-handling/02-fprintf-fscanf-text-io.html",
     "snippet": "02. Formatted Text I/O (fprintf, fscanf, fgets, fputs) - C Language Course &#128187; Learn Coding &#9776; Menu 02. Formatted Text File I/O in C \ud83d\udfe2 Difficulty: Beginner | fprintf(), fscanf(), Line-by-Line Reading &amp; EOF Validation \ud83d\udcd6 Definition Formatted text file I/O in C uses f...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, writing, text, breadcrumbs, english, explanation:, why, fgets buf size fp, definition"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, feof, parser, works:, practical, pitfalls, intermediate, breadcrumbs, challenge"
   },
   {
     "title": "03. Binary File I/O (fread &amp; fwrite) in C - C Language",
@@ -742,7 +742,7 @@ window.SEARCH_INDEX = [
     "url": "C/16-file-handling/03-fread-fwrite-binary-io.html",
     "snippet": "03. Binary File I/O (fread & fwrite) - C Language Course &#128187; Learn Coding &#9776; Menu 03. Binary File I/O (fread &amp; fwrite) in C \ud83d\udfe1 Difficulty: Intermediate | Direct RAM Struct Persistence, Binary Streams &amp; Record Reading \ud83d\udcd6 Definition Binary file I/O writes and reads...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, mode, writing, record, text, breadcrumbs, database, integers, english"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, rb, works:, practical, pitfalls, intermediate, breadcrumbs, database, challenge"
   },
   {
     "title": "04. Random Access File Seeking (fseek, ftell, rewind) - C Language",
@@ -752,7 +752,7 @@ window.SEARCH_INDEX = [
     "url": "C/16-file-handling/04-fseek-ftell-random-access.html",
     "snippet": "04. Random Access File Seeking (fseek, ftell, rewind) - C Language Course &#128187; Learn Coding &#9776; Menu 04. Random Access File Seeking (fseek, ftell, rewind) \ud83d\udfe1 Difficulty: Intermediate | File Stream Cursor Positioning, File Size Measurement &amp; Direct Record Access \ud83d\udcd6 Defi...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, 04-fseek-ftell-random-access, record, breadcrumbs, fseek fp 100 seek_set, origin, fseek fp offset origin, long size ftell fp, english"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, measurement, fseek fp -10 seek_end, 04-fseek-ftell-random-access, works:, practical, pitfalls, random, intermediate"
   },
   {
     "title": "Module 16: File I/O Operations Guide - C Language",
@@ -762,7 +762,7 @@ window.SEARCH_INDEX = [
     "url": "C/16-file-handling/index.html",
     "snippet": "16. File I/O Operations Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 16: File I/O Operations Guide \ud83d\udfe1 Difficulty: Intermediate | File Streams (FILE*), Text vs Binary I/O &amp; Random Access Seek In C, File Handling provides persistent disk storage capabilit...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, rb, seek_cur, navigation, subtopic, lt stdio h gt, wb, seek_set, seek_end"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, rb, seek_set, seek_end, file, seek_cur, operations, subtopic, wb"
   },
   {
     "title": "01. #include, #define &amp; Function-Like Macros - C Language",
@@ -772,7 +772,7 @@ window.SEARCH_INDEX = [
     "url": "C/17-preprocessor/01-include-define-macros.html",
     "snippet": "01. #include, #define & Function-Like Macros - C Language Course &#128187; Learn Coding &#9776; Menu 01. #include, #define &amp; Function-Like Macros \ud83d\udfe2 Difficulty: Beginner to Intermediate | Text Replacement, Macro Parenthesization &amp; Multi-Statement Idioms \ud83d\udcd6 Definition The #i...",
     "topic": "01. #include, #define &amp; Function-Like Macros",
-    "keywords": "c, 01 include define macros, breadcrumbs, include my_header h, define max_buffer_size 1024, english, explanation:, why, definition, intermediate, syntax, include lt stdio h gt, hindi, practical, roman, if-else, expected, include header h"
+    "keywords": "c, 01 include define macros, define min a b a lt b a : b, works:, practical, constants, pitfalls, intermediate, breadcrumbs, include lt stdio h gt, challenge, practice, side-effect, idiom, explanation, important, if-else, 01-include-define-macros"
   },
   {
     "title": "02. Conditional Compilation &amp; Include Guards - C Language",
@@ -782,7 +782,7 @@ window.SEARCH_INDEX = [
     "url": "C/17-preprocessor/02-conditional-compilation.html",
     "snippet": "02. Conditional Compilation & Include Guards - C Language Course &#128187; Learn Coding &#9776; Menu 02. Conditional Compilation &amp; Include Guards \ud83d\udfe2 Difficulty: Beginner to Intermediate | #ifdef, #ifndef, Platform Independence &amp; Header Protection \ud83d\udcd6 Definition Conditional c...",
     "topic": "02. Conditional Compilation &amp; Include Guards",
-    "keywords": "c, 02 conditional compilation, __linux__, if, breadcrumbs, level, ifdef, english, explanation:, why, challenge, endif, definition, logging, my_types h, intermediate, syntax, hindi"
+    "keywords": "c, 02 conditional compilation, _win32, if, works:, adaptation, practical, ifdef, pitfalls, intermediate, breadcrumbs, __linux__, compilation, challenge, 02-conditional-compilation, practice, else, explanation"
   },
   {
     "title": "03. #pragma, Stringification (#) &amp; Token Concatenation (##) - C Language",
@@ -792,7 +792,7 @@ window.SEARCH_INDEX = [
     "url": "C/17-preprocessor/03-pragma-stringification-concatenation.html",
     "snippet": "03. #pragma, Stringification (#) & Token Concatenation (##) - C Language Course &#128187; Learn Coding &#9776; Menu 03. #pragma, Stringification (#) &amp; Token Concatenation (##) \ud83d\udd34 Difficulty: Advanced | Advanced Preprocessor Operators, Predefined Diagnostic Macros &amp; #pragma...",
     "topic": "03. #pragma, Stringification (#) &amp; Token Concatenation (##)",
-    "keywords": "c, 03 pragma stringification concatenation, stringification, pragma, location, breadcrumbs, 03-pragma-stringification-concatenation, built-in, english, explanation:, why, definition, logging, file, syntax, intermediate, hindi, practical"
+    "keywords": "c, 03 pragma stringification concatenation, token, diagnostic, pragma, standard, location, expressions, works:, stringification, practical, pitfalls, intermediate, breadcrumbs, __line__, challenge, practice, explanation"
   },
   {
     "title": "Module 17: C Preprocessor &amp; Macros Guide - C Language",
@@ -802,7 +802,7 @@ window.SEARCH_INDEX = [
     "url": "C/17-preprocessor/index.html",
     "snippet": "17. Preprocessor & Macros Guide - C Language Course &#128187; Learn Coding &#9776; Menu Module 17: C Preprocessor &amp; Macros Guide \ud83d\udfe1 Difficulty: Intermediate to Advanced | Text Substitution, Conditional Compilation &amp; Macro Operators (# / ##) The C Preprocessor is a text-pro...",
     "topic": "Module 17: C Preprocessor &amp; Macros Guide",
-    "keywords": "c, index, if, pragma, ifdef, module, endif, lessons, navigation, subtopic, else, include, this, amp, guide, ifndef, elif, macros"
+    "keywords": "c, index, pragma, if, ifdef, module, else, preprocessor, endif, ifndef, include, subtopic, macros, navigation, guide, 17:, elif, amp"
   },
   {
     "title": "18. Storage Classes (auto, register, static, extern) in C - C Language",
@@ -812,7 +812,7 @@ window.SEARCH_INDEX = [
     "url": "C/18-storage-classes.html",
     "snippet": "18. Storage Classes & Scope Qualifiers - C Language Course &#128187; Learn Coding &#9776; Menu 18. Storage Classes (auto, register, static, extern) in C \ud83d\udfe1 Difficulty: Intermediate | Variable Lifetime, Scope Visibility &amp; Linkage Rules \ud83d\udcd6 Definition A storage class in C defines ...",
     "topic": "Storage Classes in C",
-    "keywords": "storage classes, auto, register, static, extern, scope, lifetime, linkage, c, breadcrumbs, sharing, english, explanation:, why, definition, intermediate, syntax, file"
+    "keywords": "storage classes, auto, register, static, extern, scope, lifetime, linkage, c, encapsulation, works:, practical, pitfalls, intermediate, breadcrumbs, sharing, state, challenge"
   },
   {
     "title": "19. Command Line Arguments (argc, argv) in C - C Language",
@@ -822,7 +822,7 @@ window.SEARCH_INDEX = [
     "url": "C/19-command-line-arguments.html",
     "snippet": "19. Command Line Arguments (argc, argv) - C Language Course &#128187; Learn Coding &#9776; Menu 19. Command Line Arguments (argc, argv) in C \ud83d\udfe2 Difficulty: Beginner to Intermediate | Terminal Flag Parsing, Argument Conversion &amp; Validation \ud83d\udcd6 Definition Command line arguments ar...",
     "topic": "Command Line Arguments",
-    "keywords": "command line arguments, argc, argv, main parameters, CLI, c, structure, atoi, option, breadcrumbs, grep, english, explanation:, why, conversions, definition, argc 4, intermediate"
+    "keywords": "command line arguments, argc, argv, main parameters, CLI, c, gcc, arguments, parser, works:, practical, pitfalls, intermediate, robust, option, cli, breadcrumbs, challenge"
   },
   {
     "title": "20. Multi-File Projects, Header Files (.h) &amp; Makefiles - C Language",
@@ -832,7 +832,7 @@ window.SEARCH_INDEX = [
     "url": "C/20-multi-file-projects.html",
     "snippet": "20. Multi-File Projects & Header Files (.h) - C Language Course &#128187; Learn Coding &#9776; Menu 20. Multi-File Projects, Header Files (.h) &amp; Makefiles \ud83d\udfe1 Difficulty: Intermediate to Advanced | Translation Units, Separate Compilation &amp; Build Orchestration \ud83d\udcd6 Definition A...",
     "topic": "Multi-File Projects & Headers",
-    "keywords": "multi-file, header files, include guards, makefile, linking, translation units, c, structure, code, math_utils c, 20-multi-file-projects, breadcrumbs, english, explanation:, why, files, definition, header"
+    "keywords": "multi-file, header files, include guards, makefile, linking, translation units, c, header, works:, practical, pitfalls, breadcrumbs, compilation, challenge, practice, important, multilingual, projects"
   },
   {
     "title": "01. System Error Inspection (`errno`, `perror`, `strerror`) - C Language",
@@ -842,7 +842,7 @@ window.SEARCH_INDEX = [
     "url": "C/21-error-handling/01-errno-strerror-perror.html",
     "snippet": "01. System Errors errno &amp; perror - C Language &#128187; Learn Coding &#9776; Menu 01. System Error Inspection (`errno`, `perror`, `strerror`) \ud83d\udfe1 Difficulty: Intermediate | System Error Codes, Human-Readable Messages &amp; Standard Error Stream Output \ud83d\udcd6 Definition When C standa...",
     "topic": "01. System Error Inspection (`errno`, `perror`, `strerror`)",
-    "keywords": "c, 01 errno strerror perror, inspection, failure, breadcrumbs, english, explanation:, definition, file, hindi, open, roman, practical, error, enoent 2, coding, navigation, fopen"
+    "keywords": "c, 01 errno strerror perror, practical, breadcrumbs, perror, open, challenge, practice, explanation, multilingual, errno, questions, error, enoent 2, system, roman, stderr, beginner"
   },
   {
     "title": "02. Defensive Function Status Return Codes &amp; Resource Cleanup - C Language",
@@ -852,7 +852,7 @@ window.SEARCH_INDEX = [
     "url": "C/21-error-handling/02-defensive-error-returns.html",
     "snippet": "02. Defensive Error Returns - C Language &#128187; Learn Coding &#9776; Menu 02. Defensive Function Status Return Codes &amp; Resource Cleanup \ud83d\udfe1 Difficulty: Intermediate | Return Code Conventions, Defensive Checks &amp; Cleanup Labels \ud83d\udcd6 Definition In C, functions indicate executi...",
     "topic": "02. Defensive Function Status Return Codes &amp; Resource Cleanup",
-    "keywords": "c, 02 defensive error returns, breadcrumbs, english, explanation:, definition, hindi, practical, roman, resource, return, coding, navigation, questions, cleanup, beginner, line-by-line, amp"
+    "keywords": "c, 02 defensive error returns, cleanup, practical, breadcrumbs, challenge, practice, explanation, divide int a int b int result, multilingual, -1, questions, codes, roman, resource, beginner, checking, explanation:"
   },
   {
     "title": "Module 21: Error Handling in C (`errno`, `perror`, `strerror`) - C Language",
@@ -862,7 +862,7 @@ window.SEARCH_INDEX = [
     "url": "C/21-error-handling/index.html",
     "snippet": "21. Error Handling - C Language Module &#128187; Learn Coding &#9776; Menu Module 21: Error Handling in C (`errno`, `perror`, `strerror`) \ud83d\udfe1 Difficulty: Intermediate | 2 Detailed Lessons Master robust system-level error reporting and defensive error propagation in C using errno.h ...",
     "topic": "Module 21: Error Handling in C (`errno`, `perror`, `strerror`)",
-    "keywords": "c, index, error, navigation, 21:, errno, perror, errno h, module, this, handling, lessons, strerror"
+    "keywords": "c, index, errno, errno h, error, 21:, module, perror, this, handling, navigation, lessons, strerror"
   },
   {
     "title": "22. Debugging with GDB, Valgrind &amp; Compiler Sanitizers - C Language",
@@ -872,7 +872,7 @@ window.SEARCH_INDEX = [
     "url": "C/22-debugging-and-sanitizers.html",
     "snippet": "22. Debugging with GDB, Valgrind & Sanitizers - C Language Course &#128187; Learn Coding &#9776; Menu 22. Debugging with GDB, Valgrind &amp; Compiler Sanitizers \ud83d\udd34 Difficulty: Advanced | GDB Breakpoints, Backtraces, ASan (-fsanitize=address) &amp; UBSan \ud83d\udcd6 Definition Debugging is t...",
     "topic": "Debugging & Sanitizers",
-    "keywords": "debugging, gdb, valgrind, addresssanitizer, asan, memory leaks, segfault, c, code, run args, breadcrumbs, step, english, explanation:, why, definition, intermediate, hindi"
+    "keywords": "debugging, gdb, valgrind, addresssanitizer, asan, memory leaks, segfault, c, compiler, assert, invariant, works:, -g, practical, pitfalls, intermediate, checks, breadcrumbs"
   },
   {
     "title": "23. ISO C Standard Library Overview &amp; Essential Headers - C Language",
@@ -882,7 +882,7 @@ window.SEARCH_INDEX = [
     "url": "C/23-standard-library.html",
     "snippet": "23. C Standard Library Overview & Essential Headers - C Language Course &#128187; Learn Coding &#9776; Menu 23. ISO C Standard Library Overview &amp; Essential Headers \ud83d\udfe2 Difficulty: Beginner to Intermediate | ISO C Headers, Math, Pseudo-Random Numbers, Time &amp; Utilities \ud83d\udcd6 Defi...",
     "topic": "C Standard Library",
-    "keywords": "standard library, stdlib.h, stdio.h, string.h, math.h, time.h, c, code, breadcrumbs, lt math h gt, rand, walkthroughs, english, explanation:, why, definition, syntax, hindi"
+    "keywords": "standard library, stdlib.h, stdio.h, string.h, math.h, time.h, c, exit, standard, works:, practical, pitfalls, breadcrumbs, challenge, practice, important, srand, definition"
   },
   {
     "title": "24. Production C Mini-Projects &amp; Capstone Architectures - C Language",
@@ -892,7 +892,7 @@ window.SEARCH_INDEX = [
     "url": "C/24-mini-projects.html",
     "snippet": "24. Production C Mini-Projects - C Language Course &#128187; Learn Coding &#9776; Menu 24. Production C Mini-Projects &amp; Capstone Architectures \ud83d\udd34 Difficulty: Advanced | Comprehensive End-to-End Applications &amp; Capstone Implementations \ud83d\udcd6 Definition This capstone module synth...",
     "topic": "C Capstone Mini Projects",
-    "keywords": "mini projects, capstone, CLI applications, c, breadcrumbs, bank, english, explanation:, why, definition, hindi, practical, roman, expected, line, common, coding, navigation"
+    "keywords": "mini projects, capstone, CLI applications, c, production, parser, management, practical, pitfalls, breadcrumbs, architectures, challenge, practice, scanf d, bank_records dat, fseek, multilingual, fread"
   },
   {
     "title": "\ud83e\udde0 Learn C Programming: Master Syllabus - C Language",
@@ -902,7 +902,7 @@ window.SEARCH_INDEX = [
     "url": "C/index.html",
     "snippet": "C Master Syllabus - Learn C Programming &#128187; Learn Coding &#9776; Menu \ud83e\udde0 Learn C Programming: Master Syllabus \ud83d\udfe2 Beginner to Advanced: Complete 24-Module ISO C11/C17 Systems Curriculum C is a high-performance, system-level programming language that powers operating systems, c...",
     "topic": "\ud83e\udde0 Learn C Programming: Master Syllabus",
-    "keywords": "c, index, you, will, syllabus, master, programming:, course, navigation, learn, recommended, routine, roadmap, complete, practice, -fsanitize address undefined, 01 07 foundations, 24-module"
+    "keywords": "c, index, 01 07 foundations, roadmap, complete, what, practice, -fsanitize address undefined, learn, you, learning, course, will, navigation, 24-module, syllabus, routine, programming:"
   },
   {
     "title": "01. Set Up C++ Environment - C++ Curriculum",
@@ -912,7 +912,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/01-setup-cpp.html",
     "snippet": "01. Set Up C++ Environment - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu 01. Set Up C++ Environment \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Setting up the C++ environment involves installing an ISO-compliant C++ compiler (such as GCC g++ , Clang clang++ , or MSVC ) and configurin...",
     "topic": "C++ Development Setup",
-    "keywords": "c++, setup, g++, clang++, gnu, cmake, compiler, cpp, code, related, simple, instructions, why, definition, practical, example, common, topics"
+    "keywords": "c++, setup, g++, clang++, gnu, cmake, compiler, cpp, clang, practical, yourself, breakdown, across, challenge, systems, explanation, important, topics"
   },
   {
     "title": "02. Introduction to C++ Language &amp; ISO Standards - C++ Curriculum",
@@ -922,7 +922,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/02-introduction-to-cpp.html",
     "snippet": "02. Introduction to C++ Language & ISO Standards - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu 02. Introduction to C++ Language &amp; ISO Standards \ud83d\udfe2 Beginner \ud83d\udcd6 Definition C++ is a general-purpose, statically typed, compiled, systems-level programming language cre...",
     "topic": "Introduction to C++",
-    "keywords": "c++, introduction, bjarne stroustrup, OOP, compiled language, hello world, cpp, code, language, simple, std::set, practices, why, std::variant, include lt iostream gt, definition, practical, std::cout"
+    "keywords": "c++, introduction, bjarne stroustrup, OOP, compiled language, hello world, cpp, std::unordered_map, 02-introduction-to-cpp, practices, practical, yourself, breakdown, std::optional, explanation, include lt iostream gt, learn, multilingual"
   },
   {
     "title": "01. Variable Declarations, Scope &amp; Lifetime in C++ - C++ Curriculum",
@@ -932,7 +932,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/03-variables-and-data-types/01-variables.html",
     "snippet": "01. Variable Declarations, Scope & Lifetime - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu 01. Variable Declarations, Scope &amp; Lifetime in C++ \ud83d\udfe2 Difficulty: Beginner | Storage Allocation, Initializer Syntax &amp; Scope Rules \ud83d\udcd6 Definition A variable in C++ is a n...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, breadcrumbs, english, initialization, why, explanation:, scope, definition, intermediate, syntax, hindi"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, 21 8, persistence, int, declarations, practical, pitfalls, intermediate, works, across, breadcrumbs"
   },
   {
     "title": "Primitive Data Types in C++ - C++ Curriculum",
@@ -942,7 +942,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/03-variables-and-data-types/02-data-types.html",
     "snippet": "02. Primitive Data Types - C++ Standard Curriculum Primitive Data Types in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Primitive Types Table Type Size (Bytes) Description Example int 4 Signed integers 42 float 4 Single precision floating point 3.14f double 8 Double precision floating point 2.71828 char 1 S...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, int, char, code, float, double, 2 71828, 02-data-types, data, output, bool"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, output, int, example, table, float, 2 71828, types, 02-data-types, code, 42"
   },
   {
     "title": "Constants &amp; Qualifiers (const &amp; constexpr) - C++ Curriculum",
@@ -952,7 +952,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/03-variables-and-data-types/03-constants-and-qualifiers.html",
     "snippet": "03. Constants & Qualifiers - C++ Standard Curriculum Constants &amp; Qualifiers (const &amp; constexpr) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition In C++, const promises that a value will not change after initialization. constexpr enforces compile-time evaluation of constant expressions. \ud83d\udca1 Code Exa...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, code, output, constexpr, 03-constants-and-qualifiers, definition, constants, amp, example"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, constexpr, output, 03-constants-and-qualifiers, example, constants, code, amp, definition"
   },
   {
     "title": "Type Conversions &amp; Casting in C++ - C++ Curriculum",
@@ -962,7 +962,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/03-variables-and-data-types/04-type-conversion-and-casting.html",
     "snippet": "04. Type Conversion & Casting - C++ Standard Curriculum Type Conversions &amp; Casting in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Type casting converts a value from one data type to another. C++ provides compile-time safe explicit casting using static_cast&lt;T&gt;(expr) instead of unsafe C-...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, code, output, static_cast lt t gt expr, conversions, t expr, definition, type, amp, 04-type-conversion-and-casting, example"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, output, conversions, type, static_cast lt t gt expr, example, 04-type-conversion-and-casting, amp, code, definition, t expr"
   },
   {
     "title": "Module 03: Variables &amp; Data Types - C++ Curriculum",
@@ -972,7 +972,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/03-variables-and-data-types/index.html",
     "snippet": "Module 03: Variables & Data Types - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 03: Variables &amp; Data Types \ud83d\udfe2 Beginner Master how C++ manages computer memory through variable declarations, primitive types, type safety, const/constexpr qualifiers, and exp...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, 03:, data, lessons, variables, module, index, this, amp, types"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, variables, types, module, amp, index, this, data, lessons, 03:"
   },
   {
     "title": "01. Standard I/O Streams (std::cout &amp; std::cin) in C++ - C++ Curriculum",
@@ -982,7 +982,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/04-input-output/01-cout-and-cin.html",
     "snippet": "01. Standard I/O Streams (std::cout & std::cin) - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu 01. Standard I/O Streams (std::cout &amp; std::cin) in C++ \ud83d\udfe2 Difficulty: Beginner | Console Input, Output &amp; Stream Operators \ud83d\udcd6 Definition In C++, console Input and Ou...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, operator gt gt, breadcrumbs, english, explanation:, why, include lt iostream gt, definition, lt lt, streams"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::cin, standard, operator gt gt, pitfalls, breadcrumbs, works, practice, explanation, include lt iostream gt"
   },
   {
     "title": "Error &amp; Diagnostic Logging (std::cerr &amp; std::clog) - C++ Curriculum",
@@ -992,7 +992,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/04-input-output/02-cerr-and-clog.html",
     "snippet": "02. cerr & clog Streams - C++ Standard Curriculum Error &amp; Diagnostic Logging (std::cerr &amp; std::clog) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition std::cerr is an unbuffered output stream designed for immediate critical error messages. std::clog is a buffered stream designed for diagnostic and...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, code, error, 02-cerr-and-clog, std::clog, diagnostic, logging, std::cerr, definition, amp"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, diagnostic, logging, std::cerr, error, example, 02-cerr-and-clog, std::clog, code, amp"
   },
   {
     "title": "Stream Formatting with &lt;iomanip&gt; - C++ Curriculum",
@@ -1002,7 +1002,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/04-input-output/03-iomanip-formatting.html",
     "snippet": "03. Stream Formatting - C++ Standard Curriculum Stream Formatting with &lt;iomanip&gt; \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The &lt;iomanip&gt; header provides manipulators like std::setw , std::setprecision , std::fixed , and std::setfill to format tabular console output cleanly. \ud83d\udca1 Code Exam...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::setfill, code, std::setw, formatting, lt iomanip gt, output, 03-iomanip-formatting, stream, std::setprecision"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, output, std::setfill, example, std::setw, code, stream, std::setprecision, 03-iomanip-formatting, definition"
   },
   {
     "title": "String Input with std::getline() &amp; Buffer Flushing - C++ Curriculum",
@@ -1012,7 +1012,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/04-input-output/04-string-input-and-getline.html",
     "snippet": "04. getline & Buffer Flushing - C++ Standard Curriculum String Input with std::getline() &amp; Buffer Flushing \ud83d\udfe2 Beginner \ud83d\udcd6 Definition While std::cin &gt;&gt; stops reading at whitespace, std::getline(std::cin, str) reads an entire line including spaces up to a newline character....",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, code, std::getline, 04-string-input-and-getline, string, std::cin gt gt, buffer, definition, std::getline std::cin str, flushing"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, cin ignore, 04-string-input-and-getline, input, std::getline, example, code, amp, with, std::cin gt gt"
   },
   {
     "title": "Module 04: Input &amp; Output Streams - C++ Curriculum",
@@ -1022,7 +1022,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/04-input-output/index.html",
     "snippet": "Module 04: Input & Output Streams - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 04: Input &amp; Output Streams \ud83d\udfe2 Beginner Explore C++ stream abstractions in &lt;iostream&gt; and &lt;iomanip&gt; : std::cout , std::cin , std::cerr , std::clog , output formatt...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::getline, 04:, output, lessons, lt iostream gt, std::clog, module, index, std::cerr"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, output, streams, 04:, lt iostream gt, std::cin, std::cerr, input, std::getline, std::cout"
   },
   {
     "title": "Arithmetic Operators in C++ - C++ Curriculum",
@@ -1032,7 +1032,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/01-arithmetic.html",
     "snippet": "01. Arithmetic Operators - C++ Standard Curriculum Arithmetic Operators in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Definition C++ provides standard binary arithmetic operators: addition ( + ), subtraction ( - ), multiplication ( * ), division ( / ), and modulus ( % for integer remainder). Note that int...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, code, definition, 01-arithmetic, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, code, definition, 01-arithmetic"
   },
   {
     "title": "Relational &amp; Comparison Operators - C++ Curriculum",
@@ -1042,7 +1042,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/02-relational.html",
     "snippet": "02. Relational Operators - C++ Standard Curriculum Relational &amp; Comparison Operators \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Relational operators compare two operand expressions and return a bool ( true or false ): equal ( == ), not equal ( != ), greater than ( &gt; ), less than ( &lt; ), gr...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, gt, code, lt, bool, false, true, comparison, 02-relational, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, false, 02-relational, comparison, example, lt, code, amp, bool, gt"
   },
   {
     "title": "Logical Operators &amp; Short-Circuiting - C++ Curriculum",
@@ -1052,7 +1052,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/03-logical.html",
     "snippet": "03. Logical Operators - C++ Standard Curriculum Logical Operators &amp; Short-Circuiting \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Logical operators combine boolean expressions: AND ( &amp;&amp; ), OR ( || ), and NOT ( ! ). C++ evaluates boolean expressions using short-circuit evaluation (skipping...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, code, 03-logical, short-circuiting, definition, amp amp, amp, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, amp amp, 03-logical, example, short-circuiting, code, amp, definition"
   },
   {
     "title": "Bitwise Operators &amp; Bit Manipulation - C++ Curriculum",
@@ -1062,7 +1062,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/04-bitwise.html",
     "snippet": "04. Bitwise Operators - C++ Standard Curriculum Bitwise Operators &amp; Bit Manipulation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Bitwise operators manipulate individual binary bits: bitwise AND ( &amp; ), OR ( | ), XOR ( ^ ), NOT ( ~ ), left shift ( &lt;&lt; ), and right shift ( &gt;&gt; ). ...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, code, manipulation, 04-bitwise, gt gt, definition, lt lt, bit, amp, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, 04-bitwise, bit, example, lt lt, manipulation, code, amp, gt gt, definition"
   },
   {
     "title": "Assignment &amp; Compound Assignment Operators - C++ Curriculum",
@@ -1072,7 +1072,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/05-assignment.html",
     "snippet": "05. Assignment Operators - C++ Standard Curriculum Assignment &amp; Compound Assignment Operators \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Simple assignment ( = ) stores a right-hand value into a left-hand variable. Compound assignment operators ( += , -= , *= , /= , %= ) combine arithmetic with ...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, code, definition, compound, 05-assignment, amp, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, 05-assignment, code, amp, compound, definition"
   },
   {
     "title": "Increment & Decrement in C++ - C++ Curriculum",
@@ -1082,7 +1082,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/06-increment-decrement.html",
     "snippet": "06 Increment & Decrement - C++ &#128187; Learn Coding &#9776; Menu Increment & Decrement in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Increment ( ++ ) and Decrement ( -- ) Operators increase or decrease an integer variable's value by 1. \ud83c\udf0d Multilingual Summary English Pre-increment ( ++x ) incr...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, decrement, navigation, 06-increment-decrement, --, increment, multilingual, definition, summary, ode"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, decrement, 06-increment-decrement, ode, example, increment, navigation, definition, --, summary"
   },
   {
     "title": "Operator Precedence &amp; Order of Evaluation - C++ Curriculum",
@@ -1092,7 +1092,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/07-operator-precedence.html",
     "snippet": "07. Operator Precedence - C++ Standard Curriculum Operator Precedence &amp; Order of Evaluation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Operator precedence determines the grouping order of operators in complex expressions. When operators share equal precedence, associativity (Left-to-Right o...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, code, operator, order, definition, 07-operator-precedence, amp, evaluation, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, 07-operator-precedence, code, amp, evaluation, order, definition, operator"
   },
   {
     "title": "Module 05: Operators &amp; Precedence - C++ Curriculum",
@@ -1102,7 +1102,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/05-operators/index.html",
     "snippet": "Module 05: Operators & Precedence - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 05: Operators &amp; Precedence \ud83d\udfe2 Beginner Comprehensive guide to built-in C++ operators: arithmetic, relational, logical, bitwise manipulation, compound assignment, increment/de...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, lessons, module, index, this, 05:, amp"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, 05:, amp, module, index, this, lessons"
   },
   {
     "title": "The if Decision Statement - C++ Curriculum",
@@ -1112,7 +1112,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/01-if.html",
     "snippet": "01. if Statement - C++ Standard Curriculum The if Decision Statement \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The single-branch if statement evaluates a boolean expression. If true, the code block inside { ... } is executed; otherwise it is skipped. \ud83d\udca1 Code Example #include &lt;iostream&gt; int ma...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, 01-if, code, if, the, definition, statement, decision, example"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, statement, if, example, 01-if, code, decision, definition, the"
   },
   {
     "title": "The if-else Decision Statement - C++ Curriculum",
@@ -1122,7 +1122,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/02-if-else.html",
     "snippet": "02. if-else Statement - C++ Standard Curriculum The if-else Decision Statement \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The two-branch if-else statement executes the if block when the condition is true, or the else block when the condition is false. \ud83d\udca1 Code Example #include &lt;iostream&gt; int ma...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, code, if, the, else, 02-if-else, definition, statement, if-else, decision, example"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, the, statement, if, example, 02-if-else, code, decision, else, definition, if-else"
   },
   {
     "title": "The else-if Ladder - C++ Curriculum",
@@ -1132,7 +1132,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/03-else-if.html",
     "snippet": "03. else-if Ladder - C++ Standard Curriculum The else-if Ladder \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An else-if ladder tests multiple conditions sequentially from top to bottom. As soon as a condition evaluates to true, its block is executed and the remainder of the ladder is skipped. \ud83d\udca1 Code ...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, code, the, ladder, definition, 03-else-if, else-if, example"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, ladder, 03-else-if, example, else-if, code, definition, the"
   },
   {
     "title": "Nested Conditionals &amp; C++17 Initializers - C++ Curriculum",
@@ -1142,7 +1142,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/04-nested-conditionals.html",
     "snippet": "04. Nested Conditionals - C++ Standard Curriculum Nested Conditionals &amp; C++17 Initializers \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Nested conditionals place if statements inside other if blocks for hierarchical decisions. C++17 allows scoped initializers inside if statements ( if (init; ...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, code, if, initializers, if init condition, 04-nested-conditionals, definition, nested, amp, example"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, if init condition, nested, if, example, initializers, code, amp, definition, 04-nested-conditionals"
   },
   {
     "title": "The switch Statement &amp; Fallthrough Control - C++ Curriculum",
@@ -1152,7 +1152,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/05-switch.html",
     "snippet": "05. switch Statement - C++ Standard Curriculum The switch Statement &amp; Fallthrough Control \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A switch statement compares an integral/enum expression against case values. break statements prevent fallthrough to subsequent case labels. C++17 provides [[fall...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, code, the, control, break, 05-switch, definition, statement, fallthrough, amp, case, example"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, statement, break, example, fallthrough, code, amp, 05-switch, definition, control, the, case"
   },
   {
     "title": "Ternary Conditional Expression (?:) - C++ Curriculum",
@@ -1162,7 +1162,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/06-ternary.html",
     "snippet": "06. Ternary Operator - C++ Standard Curriculum Ternary Conditional Expression (?:) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The ternary operator ( condition ? expr1 : expr2 ) is C++'s only ternary operator, evaluating and returning expr1 if condition is true or expr2 if false. \ud83d\udca1 Code Example #inc...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, expression, code, condition expr1 : expr2, expr2, 06-ternary, definition, ternary, expr1, conditional, example"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, expr2, ternary, example, conditional, code, definition, expression, condition expr1 : expr2, 06-ternary, expr1"
   },
   {
     "title": "Module 06: Control Flow &amp; Conditionals - C++ Curriculum",
@@ -1172,7 +1172,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/06-conditionals/index.html",
     "snippet": "Module 06: Control Flow & Conditionals - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 06: Control Flow &amp; Conditionals \ud83d\udfe2 Beginner Master decision-making structures in C++: single-branch if , two-branch if-else , multi-branch else-if ladders, nested logic,...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, if, control, lessons, module, index, flow, this, if-else, else-if, amp, 06:"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, flow, if, else-if, amp, module, index, this, lessons, control, if-else, 06:"
   },
   {
     "title": "The C++ for Loop - C++ Curriculum",
@@ -1182,7 +1182,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/01-for-loop.html",
     "snippet": "01. for Loop - C++ Standard Curriculum The C++ for Loop \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A for loop provides an entry-controlled loop structure ideal for counter-driven iteration. It consists of three parts: initialization, condition, and increment/decrement expression. \ud83d\udca1 Code Example #in...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, the, output, loop, 01-for-loop, for, definition, example"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, output, 01-for-loop, example, code, definition, the, loop, for"
   },
   {
     "title": "The while Loop in C++ - C++ Curriculum",
@@ -1192,7 +1192,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/02-while-loop.html",
     "snippet": "The while Loop - C++ &#128187; Learn Coding &#9776; Menu The while Loop in C++ \ud83d\udfe2 Beginner Level | Pre-tested Conditional Execution \ud83d\udcd6 Definition The while loop in C++ evaluates a condition before every iteration. The loop body executes as long as the condition evaluates to true . ...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, the, loop, true, definition, while, 02-while-loop, example"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, example, while, code, 02-while-loop, true, definition, the, loop"
   },
   {
     "title": "The do-while Loop in C++ - C++ Curriculum",
@@ -1202,7 +1202,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/03-do-while-loop.html",
     "snippet": "The do-while Loop - C++ &#128187; Learn Coding &#9776; Menu The do-while Loop in C++ \ud83d\udfe2 Beginner Level | Post-tested Exit-controlled Loop \ud83d\udcd6 Definition The do-while loop in C++ executes the loop block first before evaluating the condition at the end. It guarantees at least one exec...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, the, do-while, loop, definition, 03-do-while-loop, example"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, do-while, example, code, 03-do-while-loop, definition, the, loop"
   },
   {
     "title": "Range-based for Loop (C++11) - C++ Curriculum",
@@ -1212,7 +1212,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/04-range-based-for.html",
     "snippet": "04. Range-based for Loop - C++ Standard Curriculum Range-based for Loop (C++11) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Introduced in C++11, the range-based for loop ( for (const auto&amp; element : range) ) cleanly iterates over elements of containers like arrays, std::vector , and initializer ...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, range-based, loop, 04-range-based-for, for, definition, std::vector, example"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, example, code, 04-range-based-for, definition, range-based, loop, for, std::vector"
   },
   {
     "title": "Nested Loops &amp; Grid Processing - C++ Curriculum",
@@ -1222,7 +1222,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/05-nested-loops.html",
     "snippet": "05. Nested Loops - C++ Standard Curriculum Nested Loops &amp; Grid Processing \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A nested loop is a loop placed inside the body of another loop. Outer loop iterations trigger complete runs of inner loops, commonly used for multi-dimensional matrices and grids...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, 05-nested-loops, grid, definition, processing, nested, amp, example"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, nested, example, 05-nested-loops, code, amp, grid, definition, processing"
   },
   {
     "title": "Loop Control: break &amp; continue - C++ Curriculum",
@@ -1232,7 +1232,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/06-break-and-continue.html",
     "snippet": "06. break & continue - C++ Standard Curriculum Loop Control: break &amp; continue \ud83d\udfe2 Beginner \ud83d\udcd6 Definition break immediately terminates the innermost enclosing loop. continue skips remaining statements in the current iteration and jumps directly to the loop condition evaluation. \ud83d\udca1...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, output, 06-break-and-continue, break, loop, continue, definition, control:, amp, example"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, output, 06-break-and-continue, break, example, control:, code, amp, definition, continue, loop"
   },
   {
     "title": "Module 07: Loops &amp; Iteration - C++ Curriculum",
@@ -1242,7 +1242,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/07-loops/index.html",
     "snippet": "Module 07: Loops & Iteration - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 07: Loops &amp; Iteration \ud83d\udfe2 Beginner Master iteration structures in C++: standard counter-based for loops, pre-condition while loops, post-condition do-while loops, modern range-base...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, lessons, do-while, break, iteration, module, continue, for, index, while, 07:, this"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, 07:, iteration, break, do-while, while, module, amp, index, this, lessons, continue"
   },
   {
     "title": "Function Declarations &amp; Definitions - C++ Curriculum",
@@ -1252,7 +1252,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/01-function-basics.html",
     "snippet": "01. Function Basics - C++ Standard Curriculum Function Declarations &amp; Definitions \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A function in C++ is a named block of code that executes a specific task. Prototypes declare a function's signature before its usage, while definitions supply the impleme...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, code, example, definitions, definition, declarations, amp, 01-function-basics, function"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, declarations, example, function, amp, definitions, code, definition, 01-function-basics"
   },
   {
     "title": "Pass-by-Value vs Pass-by-Reference in C++ - C++ Curriculum",
@@ -1262,7 +1262,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/02-pass-by-value-ref.html",
     "snippet": "02. Pass-by-Value & Pass-by-Reference - C++ Standard Curriculum Pass-by-Value vs Pass-by-Reference in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Pass-by-value creates a local copy of arguments. Pass-by-reference ( &amp; ) passes an alias to the original object, avoiding copy overhead and allowi...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, const t amp, code, pass-by-value, definition, 02-pass-by-value-ref, pass-by-reference, amp, example"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, example, pass-by-value, pass-by-reference, code, amp, definition, 02-pass-by-value-ref, const t amp"
   },
   {
     "title": "Function Overloading in C++ - C++ Curriculum",
@@ -1272,7 +1272,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/03-function-overloading.html",
     "snippet": "03. Function Overloading - C++ Standard Curriculum Function Overloading in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Function overloading allows multiple functions in the same scope to share the exact same name, provided their parameter types or parameter counts differ (compiler mangled signat...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, code, 03-function-overloading, function, definition, overloading, example"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, example, function, code, overloading, 03-function-overloading, definition"
   },
   {
     "title": "Default Function Arguments - C++ Curriculum",
@@ -1282,7 +1282,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/04-default-arguments.html",
     "snippet": "04. Default Arguments - C++ Standard Curriculum Default Function Arguments \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Default parameters allow function callers to omit trailing arguments. Default values must be specified starting from the rightmost parameter in the prototype signature. \ud83d\udca1 Code Examp...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, code, 04-default-arguments, example, function, definition, default, arguments"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, default, arguments, example, 04-default-arguments, function, code, definition"
   },
   {
     "title": "inline &amp; constexpr Functions - C++ Curriculum",
@@ -1292,7 +1292,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/05-inline-constexpr.html",
     "snippet": "05. inline & constexpr Functions - C++ Standard Curriculum inline &amp; constexpr Functions \ud83d\udfe2 Beginner \ud83d\udcd6 Definition inline hints to the compiler to substitute function calls inline to eliminate call-stack overhead. constexpr specifies that a function can be evaluated at compile t...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, code, constexpr, 05-inline-constexpr, definition, amp, inline, example"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, constexpr, 05-inline-constexpr, inline, example, code, amp, definition"
   },
   {
     "title": "C++ Lambda Expressions &amp; Closures - C++ Curriculum",
@@ -1302,7 +1302,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/06-lambda-expressions.html",
     "snippet": "06. Lambda Expressions - C++ Standard Curriculum C++ Lambda Expressions &amp; Closures \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in C++11, a lambda expression ( [captures](params) -&gt; return_type { body } ) creates an anonymous inline function object (closure) capable of capturing sur...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, code, 06-lambda-expressions, output, example, closures, definition, lambda, amp, expressions"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, closures, output, expressions, example, 06-lambda-expressions, code, amp, lambda, definition"
   },
   {
     "title": "Module 08: Functions &amp; Lambdas - C++ Curriculum",
@@ -1312,7 +1312,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/08-functions/index.html",
     "snippet": "Module 08: Functions & Lambdas - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 08: Functions &amp; Lambdas \ud83d\udfe2 Beginner Master subprogram modularity in C++: function prototypes, pass-by-value vs pass-by-reference ( &amp; ), function overloading, default argumen...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, lambdas, lessons, constexpr, module, 08:, index, this, amp, inline"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, constexpr, lambdas, inline, 08:, module, amp, index, this, lessons"
   },
   {
     "title": "Fixed-Size C-Style Arrays in C++ - C++ Curriculum",
@@ -1322,7 +1322,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/09-arrays-and-vectors/01-arrays.html",
     "snippet": "01. C-Style Fixed Arrays - C++ Standard Curriculum Fixed-Size C-Style Arrays in C++ \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A C-style array ( T arr[N] ) stores a fixed-length contiguous sequence of elements of the same type in memory. When passed to functions, raw arrays decay into pointers to t...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, code, fixed-size, t arr n, c-style, arrays, definition, 01-arrays, example"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, fixed-size, example, code, t arr n, 01-arrays, definition, arrays, c-style"
   },
   {
     "title": "Modern Fixed-Size std::array (C++11) - C++ Curriculum",
@@ -1332,7 +1332,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/09-arrays-and-vectors/02-std-array.html",
     "snippet": "02. std::array (C++11) - C++ Standard Curriculum Modern Fixed-Size std::array (C++11) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Provided in &lt;array&gt; , std::array&lt;T, N&gt; wraps C-style fixed arrays into an STL container supporting .size() , bounds-checked .at() , iterator traversal, and ze...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, code, fixed-size, modern, lt array gt, at, definition, std::array lt t n gt, size, 02-std-array, example"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, fixed-size, example, size, std::array lt t n gt, lt array gt, code, modern, at, 02-std-array, definition"
   },
   {
     "title": "Dynamic Arrays with std::vector - C++ Curriculum",
@@ -1342,7 +1342,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/09-arrays-and-vectors/03-std-vector-basics.html",
     "snippet": "03. std::vector Basics - C++ Standard Curriculum Dynamic Arrays with std::vector \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Provided in &lt;vector&gt; , std::vector&lt;T&gt; is a dynamic array class that automatically manages contiguous heap memory, resizing itself as elements are inserted or e...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, code, arrays, 03-std-vector-basics, definition, lt vector gt, std::vector lt t gt, dynamic, with, example"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, std::vector lt t gt, 03-std-vector-basics, example, dynamic, code, definition, arrays, with, lt vector gt"
   },
   {
     "title": "Vector Capacity, Reallocation &amp; Reserve - C++ Curriculum",
@@ -1352,7 +1352,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/09-arrays-and-vectors/04-vector-capacity-memory.html",
     "snippet": "04. Vector Capacity & Memory - C++ Standard Curriculum Vector Capacity, Reallocation &amp; Reserve \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A vector's .size() is the number of stored elements, while .capacity() is the size of currently allocated heap storage. When size exceeds capacity, the v...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, code, capacity, 04-vector-capacity-memory, definition, vector, reserve, size, amp, reallocation, example"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, reserve, reallocation, example, size, 04-vector-capacity-memory, code, amp, capacity, definition, vector"
   },
   {
     "title": "2D Arrays &amp; Matrix Grid Processing - C++ Curriculum",
@@ -1362,7 +1362,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/09-arrays-and-vectors/05-multidimensional-arrays.html",
     "snippet": "05. Multidimensional Grids - C++ Standard Curriculum 2D Arrays &amp; Matrix Grid Processing \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A 2D array ( T matrix[R][C] or std::vector&lt;std::vector&lt;T&gt;&gt; ) stores elements in row-major contiguous memory order, accessed via double subscript ind...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, code, arrays, definition, processing, t matrix r c, amp, matrix row col, 05-multidimensional-arrays, example"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, example, t matrix r c, 05-multidimensional-arrays, code, amp, matrix row col, definition, processing, arrays"
   },
   {
     "title": "Module 09: Arrays &amp; Dynamic Vectors - C++ Curriculum",
@@ -1372,7 +1372,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/09-arrays-and-vectors/index.html",
     "snippet": "Module 09: Arrays & Vectors - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 09: Arrays &amp; Dynamic Vectors \ud83d\udfe1 Intermediate Compare sequential memory collections in C++: raw C-style fixed arrays, modern fixed-size std::array wrappers, heap-backed dynamic std:...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, 09:, vectors, arrays, lessons, module, index, this, amp, dynamic"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, 09:, dynamic, module, amp, index, this, lessons, vectors, arrays"
   },
   {
     "title": "Pointer Basics &amp; Memory Addresses - C++ Curriculum",
@@ -1382,7 +1382,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/10-pointers/01-pointer-basics-addresses.html",
     "snippet": "01. Pointer Basics - C++ Standard Curriculum Pointer Basics &amp; Memory Addresses \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A pointer variable ( T* ptr ) holds the hexadecimal RAM address of another object. The address-of operator ( &amp; ) retrieves an object's memory address, while the dere...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, 01-pointer-basics-addresses, code, memory, basics, definition, t ptr, addresses, ptr, amp, example"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, basics, 01-pointer-basics-addresses, example, t ptr, code, amp, memory, ptr, definition, addresses"
   },
   {
     "title": "Pointer Arithmetic &amp; Array Traversal - C++ Curriculum",
@@ -1392,7 +1392,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/10-pointers/02-pointer-arithmetic.html",
     "snippet": "02. Pointer Arithmetic - C++ Standard Curriculum Pointer Arithmetic &amp; Array Traversal \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Adding an integer k to a pointer ptr increments the raw memory address by k * sizeof(T) bytes. This forms the foundation of raw array subscript indexing ( arr[i] ...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, code, arithmetic, 02-pointer-arithmetic, traversal, definition, k sizeof t, arr i, ptr, amp, array, example"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, arr i, 02-pointer-arithmetic, array, example, code, amp, k sizeof t, ptr, arithmetic, definition, traversal"
   },
   {
     "title": "const Pointers, Pointers to const &amp; void* - C++ Curriculum",
@@ -1402,7 +1402,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/10-pointers/03-const-and-void-pointers.html",
     "snippet": "03. const & void Pointers - C++ Standard Curriculum const Pointers, Pointers to const &amp; void* \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A pointer to const ( const T* ) prevents modifying the pointed-to object. A const pointer ( T* const ) prevents reassigning the pointer address. A generic...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, code, const, t const, const t, 03-const-and-void-pointers, definition, void, amp, pointers, example"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, 03-const-and-void-pointers, example, const t, code, amp, t const, const, void, definition, pointers"
   },
   {
     "title": "Pointers vs References Comparison - C++ Curriculum",
@@ -1412,7 +1412,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/10-pointers/04-pointers-and-references.html",
     "snippet": "04. Pointers vs References - C++ Standard Curriculum Pointers vs References Comparison \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A reference ( T&amp; ) is an immovable alias bound at initialization that cannot be null. A pointer ( T* ) is an independent variable that can be null, reassigned, o...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, code, t amp, 04-pointers-and-references, comparison, definition, references, pointers, example"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, t amp, comparison, example, references, 04-pointers-and-references, code, definition, pointers"
   },
   {
     "title": "Dynamic Allocation (new &amp; delete Hazards) - C++ Curriculum",
@@ -1422,7 +1422,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/10-pointers/05-dynamic-memory-allocation.html",
     "snippet": "05. Dynamic Memory Allocation - C++ Standard Curriculum Dynamic Allocation (new &amp; delete Hazards) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Raw dynamic allocation uses new to allocate heap storage and delete (or delete[] for arrays) to free it. Forgetting to deallocate results in memory le...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, code, delete, 05-dynamic-memory-allocation, hazards, allocation, definition, amp, dynamic, new, example"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, 05-dynamic-memory-allocation, example, hazards, dynamic, code, amp, delete, allocation, definition, new"
   },
   {
     "title": "Module 10: Pointers &amp; Memory Addresses - C++ Curriculum",
@@ -1432,7 +1432,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/10-pointers/index.html",
     "snippet": "Module 10: Pointers & Raw Memory - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 10: Pointers &amp; Memory Addresses \ud83d\udfe1 Intermediate Master direct memory address manipulation in C++: address-of ( &amp; ) and dereference ( * ) operators, pointer arithmetic, con...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, const, memory, lessons, module, index, this, addresses, amp, pointers, 10:"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, 10:, module, memory, amp, this, const, index, addresses, lessons, pointers"
   },
   {
     "title": "C-Style Char Arrays vs std::string - C++ Curriculum",
@@ -1442,7 +1442,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/11-strings/01-c-strings-vs-std-string.html",
     "snippet": "01. C-Strings vs std::string - C++ Standard Curriculum C-Style Char Arrays vs std::string \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition C-strings are raw null-terminated ( '\\0' ) character arrays ( char str[] = \"hello\"; ). ISO C++ provides std::string , a dynamic container wrapper that eliminates ...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, char, code, c-style, arrays, definition, char str hello, 01-c-strings-vs-std-string, example"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, 01-c-strings-vs-std-string, example, code, char str hello, char, definition, arrays, c-style"
   },
   {
     "title": "std::string Concatenation &amp; Methods - C++ Curriculum",
@@ -1452,7 +1452,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/11-strings/02-std-string-operations.html",
     "snippet": "02. std::string Operations - C++ Standard Curriculum std::string Concatenation &amp; Methods \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition std::string supports overloaded + and += concatenation operators, length inspection via .length() / .size() , .empty() checks, element addition via .push_back(...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, code, std::stod, conversions, table, definition, length, append, std::to_string, 02-std-string-operations, pop_back, amp, methods"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, pop_back, append, conversions, std::to_string, code, std::stod, number, methods, push_back, std::stof, table, size"
   },
   {
     "title": "Substring Searching &amp; String Manipulation - C++ Curriculum",
@@ -1462,7 +1462,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/11-strings/03-string-search-and-manipulation.html",
     "snippet": "03. Search & Manipulation - C++ Standard Curriculum Substring Searching &amp; String Manipulation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition std::string provides .find() and .rfind() to locate substring index offsets (returning std::string::npos on failure), .substr(pos, count) to slice substri...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, code, find sub pos 0, table, definition, size_t, erase, substring, manipulation, find, insertion, insert pos str, amp"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, substr pos count, 03-string-search-and-manipulation, string, rfind sub pos npos, erase, find sub pos 0, std::string::npos, manipulation, code, find, insertion, search"
   },
   {
     "title": "Non-Owning std::string_view (C++17) - C++ Curriculum",
@@ -1472,7 +1472,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/11-strings/04-std-string-view-cpp17.html",
     "snippet": "04. std::string_view (C++17) - C++ Standard Curriculum Non-Owning std::string_view (C++17) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Introduced in C++17, std::string_view (in &lt;string_view&gt; ) provides a non-owning read-only pointer + length reference to any sequence of characters (C-strin...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, code, std::string_view, 04-std-string-view-cpp17, non-owning, definition, lt string_view gt, example"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, example, non-owning, code, 04-std-string-view-cpp17, lt string_view gt, definition, std::string_view"
   },
   {
     "title": "Module 11: Strings &amp; Non-Owning String Views - C++ Curriculum",
@@ -1482,7 +1482,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/11-strings/index.html",
     "snippet": "Module 11: Strings & String View - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 11: Strings &amp; Non-Owning String Views \ud83d\udfe1 Intermediate Master text processing in C++: null-terminated C-style character arrays vs dynamic std::string objects, string concatenat...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, strings, std::string_view, 11:, string, views, non-owning, lessons, module, index, this, amp"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, non-owning, views, module, amp, std::string_view, this, index, strings, lessons, 11:, string"
   },
   {
     "title": "Classes &amp; Objects in C++ - C++ Curriculum",
@@ -1492,7 +1492,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/01-classes-and-objects.html",
     "snippet": "01. Classes & Objects - C++ Standard Curriculum Classes &amp; Objects in C++ \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A class defines a user-defined blueprint combining data members (state) and member functions (behavior). An object is an instantiated instance of a class occupying memory. \ud83d\udca1 C...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, classes, code, 01-classes-and-objects, definition, objects, amp, example"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, example, code, amp, classes, 01-classes-and-objects, definition, objects"
   },
   {
     "title": "Access Specifiers &amp; Encapsulation - C++ Curriculum",
@@ -1502,7 +1502,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/02-access-specifiers-encapsulation.html",
     "snippet": "02. Access Specifiers & Encapsulation - C++ Standard Curriculum Access Specifiers &amp; Encapsulation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Encapsulation bundles data and methods together while hiding implementation details behind private access specifiers, exposing controlled validation i...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, code, access, private, specifiers, public, 02-access-specifiers-encapsulation, definition, amp, example"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, specifiers, private, public, access, example, code, amp, 02-access-specifiers-encapsulation, definition"
   },
   {
     "title": "Constructors &amp; Member Initializer Lists - C++ Curriculum",
@@ -1512,7 +1512,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/03-constructors-initializer-lists.html",
     "snippet": "03. Constructors & Initializer Lists - C++ Standard Curriculum Constructors &amp; Member Initializer Lists \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A constructor initializes an object upon creation. Member initializer lists ( Class() : member1(val1) {} ) initialize members directly prior to t...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, code, lists, const, member, 03-constructors-initializer-lists, constructors, initializer, definition, class : member1 val1"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, 03-constructors-initializer-lists, example, initializer, code, amp, constructors, const, class : member1 val1, lists"
   },
   {
     "title": "Destructors &amp; RAII Lifecycle - C++ Curriculum",
@@ -1522,7 +1522,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/04-destructors-and-raii.html",
     "snippet": "04. Destructors & RAII - C++ Standard Curriculum Destructors &amp; RAII Lifecycle \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A destructor ( ~Class() ) automatically executes when an object leaves scope. Under RAII, resource cleanup (closing files, releasing heap memory) is bound to object destr...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, destructors, code, raii, lifecycle, 04-destructors-and-raii, definition, amp, example"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, destructors, example, 04-destructors-and-raii, code, amp, raii, definition, lifecycle"
   },
   {
     "title": "Inheritance Basics in C++ - C++ Curriculum",
@@ -1532,7 +1532,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/05-inheritance-basics.html",
     "snippet": "05. Inheritance Basics - C++ Standard Curriculum Inheritance Basics in C++ \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Inheritance ( class Derived : public Base ) enables a derived class to inherit member variables and methods from a base class, promoting code reuse and establishing \"is-a\" relat...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, code, basics, definition, 05-inheritance-basics, class derived : public base, example"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, basics, example, 05-inheritance-basics, code, class derived : public base, definition"
   },
   {
     "title": "Virtual Functions, Vtables &amp; Dynamic Polymorphism - C++ Curriculum",
@@ -1542,7 +1542,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/06-virtual-functions-polymorphism.html",
     "snippet": "06. Virtual Functions & Polymorphism - C++ Standard Curriculum Virtual Functions, Vtables &amp; Dynamic Polymorphism \ud83d\udd34 Advanced \ud83d\udcd6 Definition Declaring a base class function virtual enables dynamic dispatch at runtime via a virtual method table (vtable). Derived classes override i...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, code, override, functions, definition, vtables, virtual, 06-virtual-functions-polymorphism, amp, dynamic"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, virtual, virtual base default, functions, vtables, example, dynamic, code, amp, override"
   },
   {
     "title": "Abstract Classes &amp; Pure Virtual Interfaces - C++ Curriculum",
@@ -1552,7 +1552,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/07-abstract-classes-interfaces.html",
     "snippet": "07. Abstract Classes - C++ Standard Curriculum Abstract Classes &amp; Pure Virtual Interfaces \ud83d\udd34 Advanced \ud83d\udcd6 Definition A class containing at least one pure virtual function ( virtual void method() = 0; ) is an Abstract Class and cannot be instantiated directly. It defines a pure i...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, classes, code, abstract, virtual void method 0, interfaces, definition, pure, virtual, 07-abstract-classes-interfaces"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, virtual, interfaces, example, abstract, 07-abstract-classes-interfaces, code, amp, virtual void method 0, classes"
   },
   {
     "title": "Custom Operator Overloading - C++ Curriculum",
@@ -1562,7 +1562,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/08-operator-overloading.html",
     "snippet": "08. Operator Overloading - C++ Standard Curriculum Custom Operator Overloading \ud83d\udd34 Advanced \ud83d\udcd6 Definition Operator overloading allows user-defined classes to redefine standard C++ operators (e.g. + , == , &lt;&lt; , [] ) to provide intuitive syntax for custom domain types. \ud83d\udca1 Code Ex...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, 08-operator-overloading, code, operator, custom, definition, lt lt, overloading, example"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, lt lt, example, 08-operator-overloading, code, overloading, definition, operator, custom"
   },
   {
     "title": "Module 12: Object-Oriented Programming (OOP) - C++ Curriculum",
@@ -1572,7 +1572,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/12-object-oriented-programming/index.html",
     "snippet": "Module 12: Object-Oriented Programming - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 12: Object-Oriented Programming (OOP) \ud83d\udfe1 Intermediate Comprehensive guide to C++ OOP paradigms: classes, access specifiers ( public , private , protected ), constructors &am...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, 12:, public, override, object-oriented, programming, module, index, virtual, this"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, virtual, private, public, protected, 12:, module, index, object-oriented, this"
   },
   {
     "title": "Stack Frame vs Heap Dynamic Memory - C++ Curriculum",
@@ -1582,7 +1582,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/01-stack-vs-heap-memory.html",
     "snippet": "01. Stack vs Heap Memory - C++ Standard Curriculum Stack Frame vs Heap Dynamic Memory \ud83d\udd34 Advanced \ud83d\udcd6 Definition Stack memory manages local function variables automatically using push/pop stack frames with fast CPU register access and limited size. Heap memory provides large dynamic...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, code, 01-stack-vs-heap-memory, frame, memory, stack, heap, definition, dynamic, example"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, 01-stack-vs-heap-memory, stack, example, heap, dynamic, frame, code, memory, definition"
   },
   {
     "title": "Raw Dynamic Allocation: new &amp; delete - C++ Curriculum",
@@ -1592,7 +1592,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/02-new-and-delete.html",
     "snippet": "02. new & delete Expressions - C++ Standard Curriculum Raw Dynamic Allocation: new &amp; delete \ud83d\udd34 Advanced \ud83d\udcd6 Definition The new operator allocates heap memory and calls the object's constructor. The delete operator calls the object's destructor and frees heap memory. For arrays a...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, 02-new-and-delete, code, allocation:, definition, raw, amp, dynamic, example, new t n"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, raw, allocation:, example, dynamic, code, amp, 02-new-and-delete, new t n, definition"
   },
   {
     "title": "RAII (Resource Acquisition Is Initialization) - C++ Curriculum",
@@ -1602,7 +1602,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/03-raii-resource-management.html",
     "snippet": "03. RAII Resource Management - C++ Standard Curriculum RAII (Resource Acquisition Is Initialization) \ud83d\udd34 Advanced \ud83d\udcd6 Definition RAII is C++'s core memory management idiom: encapsulate resources (heap memory, file handles, mutex locks) inside stack-allocated wrapper objects whose con...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, code, raii, 03-raii-resource-management, initialization, acquisition, definition, resource, example"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, example, code, resource, raii, initialization, acquisition, definition, 03-raii-resource-management"
   },
   {
     "title": "std::unique_ptr Deep Dive (Exclusive Ownership) - C++ Curriculum",
@@ -1612,7 +1612,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/04-std-unique-ptr.html",
     "snippet": "04. std::unique_ptr Deep Dive - C++ Standard Curriculum std::unique_ptr Deep Dive (Exclusive Ownership) \ud83d\udd34 Advanced \ud83d\udcd6 Definition &amp; Core Mechanics std::unique_ptr&lt;T&gt; is a zero-overhead smart pointer that enforces Exclusive Ownership over a heap resource. It deleted its co...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, code, 04-std-unique-ptr, exclusive, mechanics, uptr reset newptr, definition, uptr get, expected, example"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, 04-std-unique-ptr, exclusive, complete, helper, expected, std::unique_ptr lt t gt, functions, example, code"
   },
   {
     "title": "std::shared_ptr Deep Dive (Shared Reference Counting) - C++ Curriculum",
@@ -1622,7 +1622,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/05-std-shared-ptr.html",
     "snippet": "05. std::shared_ptr Deep Dive - C++ Standard Curriculum std::shared_ptr Deep Dive (Shared Reference Counting) \ud83d\udd34 Advanced \ud83d\udcd6 Definition &amp; Control Block Architecture std::shared_ptr&lt;T&gt; manages shared ownership of a heap resource using a dynamically allocated Control Block ...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, code, use_count 1, 05-std-shared-ptr, counting, mechanics, definition, expected, example, output"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, sptr unique, std::shared_ptr lt t gt, architecture, complete, std::make_shared lt t gt args, helper, expected, 05-std-shared-ptr, example"
   },
   {
     "title": "std::weak_ptr Deep Dive (Non-Owning Observer & Cycle Breaking) - C++ Curriculum",
@@ -1632,7 +1632,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/06-std-weak-ptr.html",
     "snippet": "06. std::weak_ptr Deep Dive - C++ Standard Curriculum std::weak_ptr Deep Dive (Non-Owning Observer & Cycle Breaking) \ud83d\udd34 Advanced \ud83d\udcd6 Definition &amp; Why We Need It std::weak_ptr&lt;T&gt; holds a non-owning reference to an object managed by std::shared_ptr without incrementing the s...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, code, why, definition, expected, deadlocks, target, output, std::weak_ptr, wptr lock"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, cycle, safely, complete, expected, std::weak_ptr lt t gt, code, data, circular, output"
   },
   {
     "title": "Rule of Zero, Three, and Five - C++ Curriculum",
@@ -1642,7 +1642,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/07-rule-of-zero-three-five.html",
     "snippet": "07. Rule of Zero, Three, and Five - C++ Standard Curriculum Rule of Zero, Three, and Five \ud83d\udd34 Advanced \ud83d\udcd6 Definition The C++ Rule of Control: Rule of 3 (C++98): If a class defines a custom Destructor, Copy Constructor, or Copy Assignment operator, it must explicitly define all three...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, code, 07-rule-of-zero-three-five, five, definition, zero, rule, three, and, example"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, five, rule, example, 07-rule-of-zero-three-five, code, and, definition, three, zero"
   },
   {
     "title": "Module 13: Memory Management &amp; Smart Pointers - C++ Curriculum",
@@ -1652,7 +1652,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/13-memory-management/index.html",
     "snippet": "Module 13: Memory Management & Smart Pointers - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 13: Memory Management &amp; Smart Pointers \ud83d\udd34 Advanced Comprehensive guide to C++ memory management: stack vs heap architecture, raw new / delete allocation risks, RA...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, 13:, smart, memory, lessons, std::weak_ptr, module, std::unique_ptr, index, management"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, 13:, smart, std::unique_ptr, management, std::weak_ptr, module, memory, amp, this"
   },
   {
     "title": "C++ Structures (struct) - C++ Curriculum",
@@ -1662,7 +1662,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/14-structures-and-enums/01-struct-basics.html",
     "snippet": "01. C++ Structures - C++ Standard Curriculum C++ Structures (struct) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition In C++, a struct is identical to a class except that its members default to public access. It is primarily used for Plain Old Data (POD) aggregates. \ud83d\udca1 Code Example #include &lt;iostre...",
     "topic": "C++ Structures (struct)",
-    "keywords": "cpp, 01 struct basics, struct, code, 01-struct-basics, public, class, definition, structures, example"
+    "keywords": "cpp, 01 struct basics, 01-struct-basics, structures, public, example, code, class, struct, definition"
   },
   {
     "title": "Strongly Typed Enums (enum class) - C++ Curriculum",
@@ -1672,7 +1672,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/14-structures-and-enums/02-enums-and-scoped-enum-class.html",
     "snippet": "02. Enums & enum class - C++ Standard Curriculum Strongly Typed Enums (enum class) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition C++11 introduced enum class (strongly typed / scoped enumerations) to prevent scope pollution and accidental implicit conversions to integer types that occur with legacy...",
     "topic": "Strongly Typed Enums (enum class)",
-    "keywords": "cpp, 02 enums and scoped enum class, 02-enums-and-scoped-enum-class, code, typed, class, example, enum class, definition, enums, strongly, enum"
+    "keywords": "cpp, 02 enums and scoped enum class, enum, example, typed, 02-enums-and-scoped-enum-class, class, code, strongly, enums, enum class, definition"
   },
   {
     "title": "Module 14: Structures &amp; Enums - C++ Curriculum",
@@ -1682,7 +1682,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/14-structures-and-enums/index.html",
     "snippet": "Module 14: Structures & Enums - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 14: Structures &amp; Enums \ud83d\udfe1 Intermediate Explore user-defined composite types in C++: struct (public default accessibility vs class private default accessibility) and type-safe sco...",
     "topic": "Module 14: Structures &amp; Enums",
-    "keywords": "cpp, index, 14:, struct, lessons, module, enum class, this, amp, enums, structures"
+    "keywords": "cpp, index, structures, 14:, module, amp, this, struct, enums, enum class, lessons"
   },
   {
     "title": "C++ Standard Template Library (STL) Architecture - C++ Curriculum",
@@ -1692,7 +1692,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/01-stl-overview-containers.html",
     "snippet": "01. STL Overview - C++ Standard Curriculum C++ Standard Template Library (STL) Architecture \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The C++ Standard Template Library (STL) is a powerful collection of generic data structures, iterators, and algorithms. Its three pillars\u2014Containers (data stora...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, code, library, template, architecture, standard, definition, 01-stl-overview-containers, example"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, library, standard, 01-stl-overview-containers, example, code, architecture, template, definition"
   },
   {
     "title": "Sequence Containers: vector, deque &amp; list - C++ Curriculum",
@@ -1702,7 +1702,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/02-sequence-containers-vector-deque-list.html",
     "snippet": "02. Sequence Containers - C++ Standard Curriculum Sequence Containers: vector, deque &amp; list \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Sequence containers maintain sequential order: std::vector : Contiguous dynamic array (O(1) random access, fast push_back). std::deque : Double-ended queue ...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, sequence, code, containers:, std::deque, definition, std::vector, std::list, deque"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, sequence, 02-sequence-containers-vector-deque-list, std::deque, example, code, amp, deque, containers:"
   },
   {
     "title": "Associative Ordered Containers: std::map &amp; std::set - C++ Curriculum",
@@ -1712,7 +1712,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/03-associative-containers-map-set.html",
     "snippet": "03. Associative Containers - C++ Standard Curriculum Associative Ordered Containers: std::map &amp; std::set \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition std::map&lt;K, V&gt; (key-value dictionary) and std::set&lt;T&gt; (unique value collection) store sorted data structured internally as Red-Blac...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, code, o log n, containers:, std::set, ordered, std::set lt t gt, std::map lt k v gt, definition"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, ordered, o log n, std::map lt k v gt, 03-associative-containers-map-set, example, std::map, amp, std::set"
   },
   {
     "title": "Unordered Hash Containers: std::unordered_map &amp; set - C++ Curriculum",
@@ -1722,7 +1722,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/04-unordered-containers.html",
     "snippet": "04. Unordered Containers - C++ Standard Curriculum Unordered Hash Containers: std::unordered_map &amp; set \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Introduced in C++11, std::unordered_map&lt;K, V&gt; and std::unordered_set&lt;T&gt; store unsorted elements in hash tables, delivering average-ca...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, code, 04-unordered-containers, std::unordered_map lt k v gt, containers:, unordered, std::unordered_set lt t gt, example, std::unordered_map"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::unordered_map, example, std::unordered_map lt k v gt, 04-unordered-containers, code, amp, std::unordered_set lt t gt, containers:"
   },
   {
     "title": "Container Adapters: stack, queue &amp; priority_queue - C++ Curriculum",
@@ -1732,7 +1732,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/05-container-adapters-stack-queue.html",
     "snippet": "05. Container Adapters - C++ Standard Curriculum Container Adapters: stack, queue &amp; priority_queue \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Container adapters wrap underlying sequence containers to restrict access interfaces: std::stack : Last-In First-Out (LIFO) stack interface (push, po...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::stack, code, container, priority_queue, std::priority_queue, stack, std::queue, adapters:"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::priority_queue, stack, container, example, code, amp, std::stack, 05-container-adapters-stack-queue"
   },
   {
     "title": "Iterators &amp; Range Traversal - C++ Curriculum",
@@ -1742,7 +1742,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/06-iterators.html",
     "snippet": "06. Iterators - C++ Standard Curriculum Iterators &amp; Range Traversal \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Iterators are generalized pointer objects that connect STL containers with generic algorithms. Standard iterators include Input, Output, Forward, Bidirectional, and RandomAccess it...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, code, cend, end, begin, traversal, definition, cbegin, 06-iterators"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, 06-iterators, example, cbegin, begin, end, code, amp, definition"
   },
   {
     "title": "Generic STL Algorithms (&lt;algorithm&gt; &amp; &lt;numeric&gt;) - C++ Curriculum",
@@ -1752,7 +1752,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/07-stl-algorithms.html",
     "snippet": "07. STL Algorithms - C++ Standard Curriculum Generic STL Algorithms (&lt;algorithm&gt; &amp; &lt;numeric&gt;) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The &lt;algorithm&gt; and &lt;numeric&gt; headers supply optimized generic algorithms: std::sort , std::find , std::binary_search , std::lower...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, code, std::adjacent_find, std::lower_bound, table, definition, algorithm, 07-stl-algorithms, generic"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, lt algorithm gt, std::adjacent_find beg end, standard, std::find, quick, std::upper_bound beg end val, generic, code"
   },
   {
     "title": "Module 15: Standard Template Library (STL) - C++ Curriculum",
@@ -1762,7 +1762,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/15-stl/index.html",
     "snippet": "Module 15: Standard Template Library (STL) - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 15: Standard Template Library (STL) \ud83d\udfe1 Intermediate Master C++'s Standard Template Library (STL): sequence containers ( vector , deque , list ), associative ordered cont...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, template, accumulate, module, unordered_map, queue, lessons, priority_queue, stack"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, standard, module, index, accumulate, 15:, library, template, queue"
   },
   {
     "title": "Function Templates &amp; Type Deduction - C++ Curriculum",
@@ -1772,7 +1772,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/16-templates/01-function-templates.html",
     "snippet": "01. Function Templates - C++ Standard Curriculum Function Templates &amp; Type Deduction \ud83d\udd34 Advanced \ud83d\udcd6 Definition A function template ( template&lt;typename T&gt; void foo(T x) ) acts as a pattern from which the compiler generates concrete function instances based on argument type...",
     "topic": "Function Templates &amp; Type Deduction",
-    "keywords": "cpp, 01 function templates, code, 01-function-templates, templates, example, definition, type, amp, deduction, function"
+    "keywords": "cpp, 01 function templates, 01-function-templates, type, templates, example, function, amp, code, definition, deduction"
   },
   {
     "title": "Class Templates &amp; CTAD - C++ Curriculum",
@@ -1782,7 +1782,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/16-templates/02-class-templates.html",
     "snippet": "02. Class Templates - C++ Standard Curriculum Class Templates &amp; CTAD \ud83d\udd34 Advanced \ud83d\udcd6 Definition A class template ( template&lt;typename T&gt; class Box ) allows building generic classes operating on any data type. C++17 Class Template Argument Deduction (CTAD) allows inferring t...",
     "topic": "Class Templates &amp; CTAD",
-    "keywords": "cpp, 02 class templates, 02-class-templates, code, ctad, templates, class, definition, amp, example"
+    "keywords": "cpp, 02 class templates, templates, example, class, amp, code, 02-class-templates, definition, ctad"
   },
   {
     "title": "Template Specialization - C++ Curriculum",
@@ -1792,7 +1792,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/16-templates/03-template-specialization.html",
     "snippet": "03. Specialization - C++ Standard Curriculum Template Specialization \ud83d\udd34 Advanced \ud83d\udcd6 Definition Template specialization ( template&lt;&gt; class Box&lt;bool&gt; ) allows customizing a template's implementation specifically for a particular type or combination of types (e.g. std::vec...",
     "topic": "Template Specialization",
-    "keywords": "cpp, 03 template specialization, code, specialization, template, definition, 03-template-specialization, std::vector lt bool gt, example"
+    "keywords": "cpp, 03 template specialization, example, specialization, std::vector lt bool gt, code, template, definition, 03-template-specialization"
   },
   {
     "title": "Variadic Templates &amp; Fold Expressions (C++17) - C++ Curriculum",
@@ -1802,7 +1802,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/16-templates/04-variadic-templates.html",
     "snippet": "04. Variadic Templates - C++ Standard Curriculum Variadic Templates &amp; Fold Expressions (C++17) \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in C++11, variadic templates accept a variable number of template parameters via parameter packs ( typename... Args ). C++17 fold expressions ( (....",
     "topic": "Variadic Templates &amp; Fold Expressions (C++17)",
-    "keywords": "cpp, 04 variadic templates, variadic, fold, code, templates, example, typename args, definition, args, 04-variadic-templates, amp, expressions"
+    "keywords": "cpp, 04 variadic templates, variadic, args, fold, expressions, typename args, templates, example, code, amp, definition, 04-variadic-templates"
   },
   {
     "title": "Module 16: Templates &amp; Generic Programming - C++ Curriculum",
@@ -1812,7 +1812,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/16-templates/index.html",
     "snippet": "Module 16: Generic Programming & Templates - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 16: Templates &amp; Generic Programming \ud83d\udd34 Advanced Master compile-time generic programming in C++: function templates, class templates, full and partial template specia...",
     "topic": "Module 16: Templates &amp; Generic Programming",
-    "keywords": "cpp, index, generic, templates, lessons, programming, typename args, 16:, module, this, amp"
+    "keywords": "cpp, index, typename args, templates, generic, module, amp, this, lessons, programming, 16:"
   },
   {
     "title": "try, catch &amp; throw Basics - C++ Curriculum",
@@ -1822,7 +1822,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/17-exception-handling/01-try-catch-throw-basics.html",
     "snippet": "01. try-catch-throw - C++ Standard Curriculum try, catch &amp; throw Basics \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition C++ exception handling separates normal execution code inside a try block from error handling logic in a catch handler. An exception object is emitted using the throw keyword w...",
     "topic": "try, catch &amp; throw Basics",
-    "keywords": "cpp, 01 try catch throw basics, code, 01-try-catch-throw-basics, basics, definition, throw, try, catch, amp, example"
+    "keywords": "cpp, 01 try catch throw basics, basics, example, throw, catch, code, amp, try, 01-try-catch-throw-basics, definition"
   },
   {
     "title": "Standard Exceptions &amp; Custom Exception Classes - C++ Curriculum",
@@ -1832,7 +1832,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/17-exception-handling/02-standard-exceptions.html",
     "snippet": "02. Standard Exceptions - C++ Standard Curriculum Standard Exceptions &amp; Custom Exception Classes \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The &lt;stdexcept&gt; header defines standard exception classes inheriting from std::exception (e.g. std::runtime_error , std::invalid_argument , std::...",
     "topic": "Standard Exceptions &amp; Custom Exception Classes",
-    "keywords": "cpp, 02 standard exceptions, classes, 02-standard-exceptions, code, exception, std::out_of_range, standard, custom, lt stdexcept gt, definition, std::runtime_error, exceptions, std::invalid_argument, what, std::exception, amp, example"
+    "keywords": "cpp, 02 standard exceptions, std::invalid_argument, definition, lt stdexcept gt, standard, example, code, amp, std::exception, what, exceptions, exception, classes, std::runtime_error, 02-standard-exceptions, custom, std::out_of_range"
   },
   {
     "title": "Exception Safety Guarantees &amp; noexcept - C++ Curriculum",
@@ -1842,7 +1842,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/17-exception-handling/03-exception-safety-guarantees.html",
     "snippet": "03. Exception Safety Guarantees - C++ Standard Curriculum Exception Safety Guarantees &amp; noexcept \ud83d\udd34 Advanced \ud83d\udcd6 Definition Exception safety guarantees describe program integrity when an exception occurs: Basic Guarantee: No memory leaks occur; invariants are preserved. Strong G...",
     "topic": "Exception Safety Guarantees &amp; noexcept",
-    "keywords": "cpp, 03 exception safety guarantees, code, exception, safety, example, noexcept, 03-exception-safety-guarantees, definition, amp, guarantees"
+    "keywords": "cpp, 03 exception safety guarantees, 03-exception-safety-guarantees, noexcept, example, safety, amp, code, guarantees, exception, definition"
   },
   {
     "title": "Module 17: Exception Handling &amp; Safety - C++ Curriculum",
@@ -1852,7 +1852,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/17-exception-handling/index.html",
     "snippet": "Module 17: Exception Handling - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 17: Exception Handling &amp; Safety \ud83d\udfe1 Intermediate Master runtime error management in C++: try , catch , and throw keywords, standard exception class hierarchy ( std::exception , st...",
     "topic": "Module 17: Exception Handling &amp; Safety",
-    "keywords": "cpp, index, try, std::exception, exception, safety, lessons, noexcept, module, std::runtime_error, throw, this, std::invalid_argument, handling, 17:, catch, amp"
+    "keywords": "cpp, index, std::invalid_argument, noexcept, 17:, throw, catch, safety, module, amp, try, this, std::exception, handling, exception, std::runtime_error, lessons"
   },
   {
     "title": "Text File Streams (ifstream &amp; ofstream) - C++ Curriculum",
@@ -1862,7 +1862,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/18-file-handling/01-text-file-streams.html",
     "snippet": "01. Text File Streams - C++ Standard Curriculum Text File Streams (ifstream &amp; ofstream) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The &lt;fstream&gt; header provides std::ofstream (file output stream) to write formatted text to disk and std::ifstream (file input stream) to read text files ...",
     "topic": "Text File Streams (ifstream &amp; ofstream)",
-    "keywords": "cpp, 01 text file streams, std::ifstream, code, std::getline, text, ifstream, lt fstream gt, std::ofstream, 01-text-file-streams, definition, streams, file, ofstream, amp, example"
+    "keywords": "cpp, 01 text file streams, ifstream, streams, ofstream, file, text, std::ofstream, example, std::getline, code, amp, 01-text-file-streams, lt fstream gt, definition, std::ifstream"
   },
   {
     "title": "Binary File I/O (read &amp; write) - C++ Curriculum",
@@ -1872,7 +1872,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/18-file-handling/02-binary-file-io.html",
     "snippet": "02. Binary File I/O - C++ Standard Curriculum Binary File I/O (read &amp; write) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Opening files with std::ios::binary flag enables direct binary transfer of POD struct memory to disk using file.write(reinterpret_cast&lt;char*&gt;(&amp;obj), sizeof(obj))...",
     "topic": "Binary File I/O (read &amp; write)",
-    "keywords": "cpp, 02 binary file io, file read, code, binary, definition, std::ios::binary, file, read, write, 02-binary-file-io, amp, example"
+    "keywords": "cpp, 02 binary file io, write, read, file, example, binary, code, amp, file read, std::ios::binary, definition, 02-binary-file-io"
   },
   {
     "title": "File Stream Error Handling &amp; State Flags - C++ Curriculum",
@@ -1882,7 +1882,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/18-file-handling/03-stream-error-handling.html",
     "snippet": "03. Stream Error Handling - C++ Standard Curriculum File Stream Error Handling &amp; State Flags \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition C++ stream state flags monitor file I/O operations: file.is_open() : Verifies file opened successfully. file.fail() : Set when formatting or parsing errors...",
     "topic": "File Stream Error Handling &amp; State Flags",
-    "keywords": "cpp, 03 stream error handling, file eof, file fail, code, 03-stream-error-handling, error, flags, state, stream, file is_open, definition, file bad, file, handling, amp, example"
+    "keywords": "cpp, 03 stream error handling, flags, file bad, file is_open, file, error, file fail, example, file eof, 03-stream-error-handling, code, amp, stream, state, handling, definition"
   },
   {
     "title": "Module 18: File Handling &amp; Streams - C++ Curriculum",
@@ -1892,7 +1892,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/18-file-handling/index.html",
     "snippet": "Module 18: File Handling & Streams - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 18: File Handling &amp; Streams \ud83d\udfe1 Intermediate Master persistent storage I/O in C++ using &lt;fstream&gt; : text file input/output with std::ifstream and std::ofstream , raw bi...",
     "topic": "Module 18: File Handling &amp; Streams",
-    "keywords": "cpp, index, std::ifstream, lessons, lt fstream gt, fail, std::ofstream, module, write, file, 18:, handling, streams, this, amp, read, eof, bad"
+    "keywords": "cpp, index, 18:, streams, read, file, std::ofstream, write, fail, bad, module, amp, eof, this, handling, lt fstream gt, lessons, std::ifstream"
   },
   {
     "title": "Preprocessor Directives &amp; Macro Hazards - C++ Curriculum",
@@ -1902,7 +1902,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/19-preprocessor-and-build/01-preprocessor-directives-macros.html",
     "snippet": "01. Preprocessor Directives - C++ Standard Curriculum Preprocessor Directives &amp; Macro Hazards \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The preprocessor transforms source code text before actual compilation using directives ( #include , #define , #ifdef ). In modern C++, prefer constexpr c...",
     "topic": "Preprocessor Directives &amp; Macro Hazards",
-    "keywords": "cpp, 01 preprocessor directives macros, 01-preprocessor-directives-macros, macro, code, hazards, ifdef, constexpr, include, preprocessor, directives, definition, define, amp, inline, example"
+    "keywords": "cpp, 01 preprocessor directives macros, directives, constexpr, inline, include, example, hazards, ifdef, code, amp, 01-preprocessor-directives-macros, macro, define, definition, preprocessor"
   },
   {
     "title": "Header Files, Include Guards &amp; #pragma once - C++ Curriculum",
@@ -1912,7 +1912,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/19-preprocessor-and-build/02-header-files-and-guards.html",
     "snippet": "02. Header Files & Guards - C++ Standard Curriculum Header Files, Include Guards &amp; #pragma once \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Header files ( .hpp / .h ) declare class interfaces and function prototypes. Include guards ( #ifndef HEADER_H ... #endif ) or #pragma once prevent mult...",
     "topic": "Header Files, Include Guards &amp; #pragma once",
-    "keywords": "cpp, 02 header files and guards, code, pragma, ifndef header_h endif, include, 02-header-files-and-guards, files, definition, once, header, pragma once, hpp, amp, guards, example"
+    "keywords": "cpp, 02 header files and guards, hpp, pragma once, header, pragma, include, example, 02-header-files-and-guards, ifndef header_h endif, guards, code, amp, once, files, definition"
   },
   {
     "title": "Compilation Pipeline &amp; Linker Errors - C++ Curriculum",
@@ -1922,7 +1922,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/19-preprocessor-and-build/03-compilation-and-linking.html",
     "snippet": "03. Compilation & Linking - C++ Standard Curriculum Compilation Pipeline &amp; Linker Errors \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The C++ build pipeline converts source files ( .cpp ) into preprocessed files, then machine object code ( .o / .obj ), and finally links all object files and l...",
     "topic": "Compilation Pipeline &amp; Linker Errors",
-    "keywords": "cpp, 03 compilation and linking, code, example, 03-compilation-and-linking, undefined reference to, obj, errors, definition, linker, pipeline, amp, compilation"
+    "keywords": "cpp, 03 compilation and linking, undefined reference to, 03-compilation-and-linking, obj, example, linker, code, amp, compilation, pipeline, errors, definition"
   },
   {
     "title": "CMake Build System (CMakeLists.txt) - C++ Curriculum",
@@ -1932,7 +1932,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/19-preprocessor-and-build/04-cmake-build-system.html",
     "snippet": "04. CMake Build System - C++ Standard Curriculum CMake Build System (CMakeLists.txt) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition CMake is the industry-standard meta-build system for C++ projects. A CMakeLists.txt file specifies target executables, compiler flags, standards requirements, and thir...",
     "topic": "CMake Build System (CMakeLists.txt)",
-    "keywords": "cpp, 04 cmake build system, cmakelists, txt, code, cmakelists txt, 04-cmake-build-system, build, example, definition, system, cmake"
+    "keywords": "cpp, 04 cmake build system, 04-cmake-build-system, cmake, example, system, build, code, txt, definition, cmakelists txt, cmakelists"
   },
   {
     "title": "Module 19: Preprocessor Directives &amp; Build Systems - C++ Curriculum",
@@ -1942,7 +1942,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/19-preprocessor-and-build/index.html",
     "snippet": "Module 19: Preprocessor & Build Systems - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 19: Preprocessor Directives &amp; Build Systems \ud83d\udfe1 Intermediate Master multi-file project compilation: C++ preprocessor stage ( #include , #define , conditional compilation...",
     "topic": "Module 19: Preprocessor Directives &amp; Build Systems",
-    "keywords": "cpp, index, build, lessons, include, module, preprocessor, directives, 19:, systems, this, obj, pragma once, define, amp"
+    "keywords": "cpp, index, directives, pragma once, obj, 19:, include, build, module, amp, this, systems, lessons, define, preprocessor"
   },
   {
     "title": "Automatic Type Deduction (auto &amp; decltype) - C++ Curriculum",
@@ -1952,7 +1952,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/01-auto-and-decltype.html",
     "snippet": "01. auto & decltype - C++ Standard Curriculum Automatic Type Deduction (auto &amp; decltype) \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in C++11, auto deduces variable types at compile time from their initializer expressions. decltype(expr) inspects and yields the exact declared type of ...",
     "topic": "Automatic Type Deduction (auto &amp; decltype)",
-    "keywords": "cpp, 01 auto and decltype, code, decltype expr, auto, automatic, 01-auto-and-decltype, definition, decltype, type, amp, deduction, example"
+    "keywords": "cpp, 01 auto and decltype, type, example, decltype expr, code, amp, 01-auto-and-decltype, auto, automatic, decltype, definition, deduction"
   },
   {
     "title": "Move Semantics, Rvalues &amp; std::move Cast - C++ Curriculum",
@@ -1962,7 +1962,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/02-move-semantics-and-rvalue-references.html",
     "snippet": "02. Move Semantics - C++ Standard Curriculum Move Semantics, Rvalues &amp; std::move Cast \ud83d\udd34 Advanced \ud83d\udcd6 Definition &amp; Technical Accuracy Introduced in C++11, Move Semantics transfers internal heap resources from temporary or expiring objects (rvalues/xvalues) to new owners inst...",
     "topic": "Move Semantics, Rvalues &amp; std::move Cast",
-    "keywords": "cpp, 02 move semantics and rvalue references, std::move, cast, code, static_cast lt t amp amp gt x, 02-move-semantics-and-rvalue-references, definition, rvalues, accuracy, complete, t amp amp, std::move x, semantics, amp, move, example, technical"
+    "keywords": "cpp, 02 move semantics and rvalue references, technical, cast, t amp amp, example, rvalues, move, std::move x, static_cast lt t amp amp gt x, 02-move-semantics-and-rvalue-references, code, amp, complete, definition, accuracy, semantics, std::move"
   },
   {
     "title": "Compile-Time Evaluation (constexpr &amp; C++20 consteval) - C++ Curriculum",
@@ -1972,7 +1972,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/03-constexpr-and-consteval.html",
     "snippet": "03. constexpr & consteval - C++ Standard Curriculum Compile-Time Evaluation (constexpr &amp; C++20 consteval) \ud83d\udd34 Advanced \ud83d\udcd6 Definition constexpr functions can be evaluated at compile time if arguments are constant expressions. C++20 consteval defines an immediate function that MUS...",
     "topic": "Compile-Time Evaluation (constexpr &amp; C++20 consteval)",
-    "keywords": "cpp, 03 constexpr and consteval, code, 03-constexpr-and-consteval, constexpr, consteval, definition, amp, evaluation, example, compile-time"
+    "keywords": "cpp, 03 constexpr and consteval, constexpr, 03-constexpr-and-consteval, compile-time, example, code, amp, evaluation, consteval, definition"
   },
   {
     "title": "Modern Vocabulary Types: std::optional, std::variant &amp; std::any - C++ Curriculum",
@@ -1982,7 +1982,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/04-optional-variant-any.html",
     "snippet": "04. Vocabulary Types - C++ Standard Curriculum Modern Vocabulary Types: std::optional, std::variant &amp; std::any \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in C++17: std::optional&lt;T&gt; : Represents a value that may or may not exist (eliminating null pointers). std::variant&lt;T1, T...",
     "topic": "Modern Vocabulary Types: std::optional, std::variant &amp; std::any",
-    "keywords": "cpp, 04 optional variant any, code, modern, vocabulary, std::optional lt t gt, std::variant, std::optional, std::variant lt t1 t2 gt, definition, 04-optional-variant-any, std::any, types:, amp, example"
+    "keywords": "cpp, 04 optional variant any, vocabulary, std::variant lt t1 t2 gt, types:, example, std::optional, 04-optional-variant-any, code, amp, std::optional lt t gt, std::any, modern, std::variant, definition"
   },
   {
     "title": "Structured Bindings (C++17) - C++ Curriculum",
@@ -1992,7 +1992,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/05-structured-bindings.html",
     "snippet": "05. Structured Bindings - C++ Standard Curriculum Structured Bindings (C++17) \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in C++17, structured bindings ( auto [x, y] = expression; ) unpack tuple-like types, std::pair , C-style arrays, and public data member structs directly into distinct ...",
     "topic": "Structured Bindings (C++17)",
-    "keywords": "cpp, 05 structured bindings, code, bindings, 05-structured-bindings, structured, definition, auto x y expression, std::pair, example"
+    "keywords": "cpp, 05 structured bindings, std::pair, example, auto x y expression, code, 05-structured-bindings, structured, definition, bindings"
   },
   {
     "title": "C++20 Concepts &amp; Type Constraints (requires) - C++ Curriculum",
@@ -2002,7 +2002,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/06-cpp20-concepts.html",
     "snippet": "06. C++20 Concepts - C++ Standard Curriculum C++20 Concepts &amp; Type Constraints (requires) \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in ISO C++20, Concepts (in &lt;concepts&gt; ) constrain template arguments at compile time (e.g. template&lt;std::integral T&gt; ), replacing SFINAE wi...",
     "topic": "C++20 Concepts &amp; Type Constraints (requires)",
-    "keywords": "cpp, 06 cpp20 concepts, constraints, code, 06-cpp20-concepts, lt concepts gt, concepts, requires, definition, type, amp, example"
+    "keywords": "cpp, 06 cpp20 concepts, requires, constraints, type, 06-cpp20-concepts, example, lt concepts gt, code, amp, concepts, definition"
   },
   {
     "title": "C++20 Ranges &amp; Composable Views - C++ Curriculum",
@@ -2012,7 +2012,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/07-cpp20-ranges.html",
     "snippet": "07. C++20 Ranges - C++ Standard Curriculum C++20 Ranges &amp; Composable Views \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in ISO C++20, the Ranges library (in &lt;ranges&gt; ) allows composing lazy, zero-allocation algorithms using pipe syntax ( std::views::filter | std::views::transform...",
     "topic": "C++20 Ranges &amp; Composable Views",
-    "keywords": "cpp, 07 cpp20 ranges, lt ranges gt, code, views, composable, 07-cpp20-ranges, definition, ranges, amp, example"
+    "keywords": "cpp, 07 cpp20 ranges, lt ranges gt, 07-cpp20-ranges, composable, example, ranges, amp, views, code, definition"
   },
   {
     "title": "Module 20: Modern C++ Features (C++17 &amp; C++20) - C++ Curriculum",
@@ -2022,7 +2022,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/20-modern-cpp/index.html",
     "snippet": "Module 20: Modern C++ Features - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 20: Modern C++ Features (C++17 &amp; C++20) \ud83d\udd34 Advanced Explore modern ISO C++ evolution: type deduction ( auto , decltype ), move semantics &amp; rvalue references ( std::move cast...",
     "topic": "Module 20: Modern C++ Features (C++17 &amp; C++20)",
-    "keywords": "cpp, index, std::move, modern, lessons, constexpr, auto, features, consteval, module, std::optional, std::variant, this, std::any, decltype, amp, 20:"
+    "keywords": "cpp, index, constexpr, 20:, std::optional, consteval, module, amp, auto, this, features, decltype, modern, lessons, std::variant, std::any, std::move"
   },
   {
     "title": "Compiler Warning Flags (-Wall -Wextra -Wpedantic) - C++ Curriculum",
@@ -2032,7 +2032,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/21-debugging-and-testing/01-compiler-warnings-and-flags.html",
     "snippet": "01. Compiler Warning Flags - C++ Standard Curriculum Compiler Warning Flags (-Wall -Wextra -Wpedantic) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Compilers catch subtle bugs, uninitialized variables, narrow casts, and type mismatches prior to execution. Enabling strict compiler warning flags ( ...",
     "topic": "Compiler Warning Flags (-Wall -Wextra -Wpedantic)",
-    "keywords": "cpp, 01 compiler warnings and flags, code, -wextra, flags, compiler, -wall, definition, -wpedantic, 01-compiler-warnings-and-flags, warning, example"
+    "keywords": "cpp, 01 compiler warnings and flags, flags, compiler, example, code, warning, 01-compiler-warnings-and-flags, definition, -wall, -wpedantic, -wextra"
   },
   {
     "title": "Interactive Debugging with GDB &amp; LLDB - C++ Curriculum",
@@ -2042,7 +2042,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/21-debugging-and-testing/02-gdb-and-lldb-debugging.html",
     "snippet": "02. GDB & LLDB Debuggers - C++ Standard Curriculum Interactive Debugging with GDB &amp; LLDB \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Command-line debuggers (GDB/LLDB) allow stepping through C++ code line by line, inspecting variable memory values, setting breakpoints, and examining call-stac...",
     "topic": "Interactive Debugging with GDB &amp; LLDB",
-    "keywords": "cpp, 02 gdb and lldb debugging, code, -g, gdb, definition, interactive, debugging, lldb, bt, amp, 02-gdb-and-lldb-debugging, with, example"
+    "keywords": "cpp, 02 gdb and lldb debugging, lldb, example, -g, debugging, interactive, code, gdb, amp, definition, bt, with, 02-gdb-and-lldb-debugging"
   },
   {
     "title": "Runtime Sanitizers (ASan &amp; UBSan) - C++ Curriculum",
@@ -2052,7 +2052,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/21-debugging-and-testing/03-address-and-undefined-sanitizers.html",
     "snippet": "03. ASan & UBSan Sanitizers - C++ Standard Curriculum Runtime Sanitizers (ASan &amp; UBSan) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition AddressSanitizer ( -fsanitize=address ) instruments binary code to catch heap/stack buffer overflows, use-after-free, and memory leaks at runtime. UndefinedBeha...",
     "topic": "Runtime Sanitizers (ASan &amp; UBSan)",
-    "keywords": "cpp, 03 address and undefined sanitizers, runtime, code, 03-address-and-undefined-sanitizers, sanitizers, -fsanitize address, asan, -fsanitize undefined, definition, amp, ubsan, example"
+    "keywords": "cpp, 03 address and undefined sanitizers, ubsan, sanitizers, 03-address-and-undefined-sanitizers, runtime, -fsanitize address, example, code, asan, amp, definition, -fsanitize undefined"
   },
   {
     "title": "C++ Unit Testing Frameworks (GoogleTest) - C++ Curriculum",
@@ -2062,7 +2062,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/21-debugging-and-testing/04-unit-testing.html",
     "snippet": "04. Unit Testing - C++ Standard Curriculum C++ Unit Testing Frameworks (GoogleTest) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Unit testing frameworks like GoogleTest (gtest) or Catch2 automate verifying function return values and class behavior using assertions ( EXPECT_EQ , ASSERT_TRUE , EXPE...",
     "topic": "C++ Unit Testing Frameworks (GoogleTest)",
-    "keywords": "cpp, 04 unit testing, code, googletest, testing, 04-unit-testing, unit, assert_true, definition, expect_eq, frameworks, expect_throw, example"
+    "keywords": "cpp, 04 unit testing, googletest, assert_true, example, expect_eq, unit, testing, code, expect_throw, definition, 04-unit-testing, frameworks"
   },
   {
     "title": "Module 21: Debugging &amp; Unit Testing - C++ Curriculum",
@@ -2072,7 +2072,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/21-debugging-and-testing/index.html",
     "snippet": "Module 21: Debugging & Testing - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 21: Debugging &amp; Unit Testing \ud83d\udfe1 Intermediate Master C++ debugging and quality assurance: strict compiler warning flags ( -Wall -Wextra -Wpedantic -Werror ), command-line interac...",
     "topic": "Module 21: Debugging &amp; Unit Testing",
-    "keywords": "cpp, index, -fsanitize address, 21:, testing, lessons, unit, -fsanitize undefined, module, this, debugging, amp"
+    "keywords": "cpp, index, -fsanitize address, 21:, debugging, unit, module, amp, testing, this, lessons, -fsanitize undefined"
   },
   {
     "title": "Thread Creation &amp; Management (std::thread) - C++ Curriculum",
@@ -2082,7 +2082,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/22-concurrency/01-std-thread-basics.html",
     "snippet": "01. std::thread Basics - C++ Standard Curriculum Thread Creation &amp; Management (std::thread) \ud83d\udd34 Advanced \ud83d\udcd6 Definition Introduced in C++11, std::thread (in &lt;thread&gt; ) manages execution threads. Threads must either be joined ( t.join() ) before destruction to wait for compl...",
     "topic": "Thread Creation &amp; Management (std::thread)",
-    "keywords": "cpp, 01 std thread basics, std::thread, code, thread, 01-std-thread-basics, definition, lt thread gt, management, std::terminate, amp, t join, t detach, example, creation"
+    "keywords": "cpp, 01 std thread basics, std::terminate, t join, example, management, 01-std-thread-basics, code, amp, creation, std::thread, definition, thread, t detach, lt thread gt"
   },
   {
     "title": "Data Races, Mutexes &amp; std::scoped_lock (C++17) - C++ Curriculum",
@@ -2092,7 +2092,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/22-concurrency/02-mutex-and-locks.html",
     "snippet": "02. std::mutex & std::scoped_lock - C++ Standard Curriculum Data Races, Mutexes &amp; std::scoped_lock (C++17) \ud83d\udd34 Advanced \ud83d\udcd6 Definition A data race occurs when concurrent threads access shared memory simultaneously without synchronization and at least one access is a write. std::m...",
     "topic": "Data Races, Mutexes &amp; std::scoped_lock (C++17)",
-    "keywords": "cpp, 02 mutex and locks, mutexes, code, lt mutex gt, data, example, 02-mutex-and-locks, std::lock_guard, std::mutex, definition, amp, races, std::scoped_lock"
+    "keywords": "cpp, 02 mutex and locks, std::scoped_lock, mutexes, example, 02-mutex-and-locks, std::mutex, code, amp, races, lt mutex gt, std::lock_guard, data, definition"
   },
   {
     "title": "Lock-Free Atomic Types (std::atomic) - C++ Curriculum",
@@ -2102,7 +2102,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/22-concurrency/03-atomic-variables.html",
     "snippet": "03. std::atomic Operations - C++ Standard Curriculum Lock-Free Atomic Types (std::atomic) \ud83d\udd34 Advanced \ud83d\udcd6 Definition Provided in &lt;atomic&gt; , std::atomic&lt;T&gt; wraps primitive types into lock-free atomic variables that execute read-modify-write operations directly using hardw...",
     "topic": "Lock-Free Atomic Types (std::atomic)",
-    "keywords": "cpp, 03 atomic variables, code, 03-atomic-variables, std::atomic lt t gt, lt atomic gt, lock-free, definition, std::atomic, atomic, example, types"
+    "keywords": "cpp, 03 atomic variables, atomic, std::atomic lt t gt, lock-free, example, 03-atomic-variables, types, code, std::atomic, definition, lt atomic gt"
   },
   {
     "title": "Asynchronous Tasks (std::async &amp; std::future) - C++ Curriculum",
@@ -2112,7 +2112,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/22-concurrency/04-async-and-futures.html",
     "snippet": "04. std::async & futures - C++ Standard Curriculum Asynchronous Tasks (std::async &amp; std::future) \ud83d\udd34 Advanced \ud83d\udcd6 Definition The &lt;future&gt; header provides high-level task-based concurrency: std::async runs a function asynchronously and returns a std::future&lt;T&gt; handle. ...",
     "topic": "Asynchronous Tasks (std::async &amp; std::future)",
-    "keywords": "cpp, 04 async and futures, future get, code, std::async, tasks, std::future, definition, std::future lt t gt, 04-async-and-futures, amp, asynchronous, lt future gt, example"
+    "keywords": "cpp, 04 async and futures, 04-async-and-futures, std::future lt t gt, example, lt future gt, code, amp, std::async, tasks, definition, asynchronous, future get, std::future"
   },
   {
     "title": "Module 22: Concurrency &amp; Multithreading - C++ Curriculum",
@@ -2122,7 +2122,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/22-concurrency/index.html",
     "snippet": "Module 22: Concurrency & Multithreading - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 22: Concurrency &amp; Multithreading \ud83d\udd34 Advanced Master multithreaded concurrent programming in C++11/C++17: thread creation with std::thread , mutual exclusion and RAII lo...",
     "topic": "Module 22: Concurrency &amp; Multithreading",
-    "keywords": "cpp, index, std::thread, 22:, std::async, lessons, concurrency, module, std::mutex, std::future, this, std::atomic, amp, multithreading, std::scoped_lock"
+    "keywords": "cpp, index, std::future, concurrency, std::scoped_lock, std::mutex, module, amp, this, std::thread, std::atomic, lessons, 22:, multithreading, std::async"
   },
   {
     "title": "Bank Account Management System (Capstone Project 01) - C++ Curriculum",
@@ -2132,7 +2132,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/23-mini-projects/01-bank-management-system.html",
     "snippet": "01. Banking System - C++ Standard Curriculum Bank Account Management System (Capstone Project 01) \ud83d\udd34 Advanced \ud83d\udcd6 Project Architecture A full object-oriented C++ application demonstrating encapsulation, binary file storage ( std::fstream ), account deposits/withdrawals, and input va...",
     "topic": "Bank Account Management System (Capstone Project 01)",
-    "keywords": "cpp, 01 bank management system, project, code, architecture, bank, std::fstream, capstone, source, management, system, account, complete, 01-bank-management-system"
+    "keywords": "cpp, 01 bank management system, account, 01-bank-management-system, std::fstream, management, bank, system, project, architecture, complete, code, capstone, source"
   },
   {
     "title": "Student Record Management System (Capstone Project 02) - C++ Curriculum",
@@ -2142,7 +2142,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/23-mini-projects/02-student-record-system.html",
     "snippet": "02. Student Records - C++ Standard Curriculum Student Record Management System (Capstone Project 02) \ud83d\udd34 Advanced \ud83d\udcd6 Project Architecture A C++ system combining STL containers ( std::vector , std::unordered_map ), exception handling, and generic algorithms to manage student enrollme...",
     "topic": "Student Record Management System (Capstone Project 02)",
-    "keywords": "cpp, 02 student record system, 02-student-record-system, project, code, record, architecture, std::unordered_map, capstone, source, management, system, complete, std::vector, student"
+    "keywords": "cpp, 02 student record system, std::unordered_map, management, system, project, architecture, complete, code, 02-student-record-system, capstone, source, record, student, std::vector"
   },
   {
     "title": "Inventory &amp; Stock Management System (Capstone Project 03) - C++ Curriculum",
@@ -2152,7 +2152,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/23-mini-projects/03-inventory-management-system.html",
     "snippet": "03. Inventory System - C++ Standard Curriculum Inventory &amp; Stock Management System (Capstone Project 03) \ud83d\udd34 Advanced \ud83d\udcd6 Project Architecture A modern C++ inventory management application demonstrating smart pointer lifetime management ( std::unique_ptr ), polymorphic item categ...",
     "topic": "Inventory &amp; Stock Management System (Capstone Project 03)",
-    "keywords": "cpp, 03 inventory management system, 03-inventory-management-system, project, code, stock, architecture, inventory, capstone, std::unique_ptr, source, management, system, complete, amp"
+    "keywords": "cpp, 03 inventory management system, 03-inventory-management-system, stock, inventory, management, system, std::unique_ptr, project, amp, architecture, complete, code, capstone, source"
   },
   {
     "title": "Module 23: Capstone Mini Projects - C++ Curriculum",
@@ -2162,7 +2162,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/23-mini-projects/index.html",
     "snippet": "Module 23: Capstone Mini Projects - C++ Standard Curriculum &#128187; Learn Coding &#9776; Menu Module 23: Capstone Mini Projects \ud83d\udd34 Advanced Apply full C++ curriculum knowledge: object-oriented design, dynamic memory management, STL containers, binary file persistence, and robust...",
     "topic": "Module 23: Capstone Mini Projects",
-    "keywords": "cpp, index, 23:, module, capstone, projects, this, lessons, mini"
+    "keywords": "cpp, index, 23:, module, mini, this, capstone, lessons, projects"
   },
   {
     "title": "\ud83d\ude80 ISO C++17 / C++20 Master Curriculum - C++ Curriculum",
@@ -2172,7 +2172,7 @@ window.SEARCH_INDEX = [
     "url": "CPP/index.html",
     "snippet": "ISO C++17/C++20 Master Curriculum - Learn C++ &#128187; Learn Coding &#9776; Menu \ud83d\ude80 ISO C++17 / C++20 Master Curriculum C++ is a high-performance, object-oriented, systems-level programming language used in game engines (Unreal Engine), high-frequency trading systems, operating s...",
     "topic": "\ud83d\ude80 ISO C++17 / C++20 Master Curriculum",
-    "keywords": "cpp, index, structured, amp amp, 23-module, master, 23 projects, checklist, std::weak_ptr, std::unique_ptr, 19 22 modern c amp systems, curriculum, 12 14 oop amp memory safety, pathway, complete, std::shared_ptr, 01 07 foundations, -wall -wextra -wpedantic"
+    "keywords": "cpp, index, 15 18 stl amp streams, 01 07 foundations, complete, checklist, 23 projects, learning, g -wall -wextra -wpedantic, structured, 19 22 modern c amp systems, pathway, std::unique_ptr, 23-module, iso, -wall -wextra -wpedantic, std::weak_ptr, std::move"
   },
   {
     "title": "01. Setting Up the CSS Development Environment - CSS3 Curriculum",
@@ -2182,7 +2182,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/01-setup-css.html",
     "snippet": "01. Setup CSS Environment - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Setting Up the CSS Development Environment \ud83d\udfe2 Beginner 1. Definition A CSS Development Environment consists of the essential software tools\u2014a modern Code Editor (VS Code), local development server ...",
     "topic": "01. Setting Up the CSS Development Environment",
-    "keywords": "css, 01 setup css, code, related, href assets css custom css, rel, english, explanation:, why, definition, variants, syntax, intermediate, hindi, practical, roman, setting, expected"
+    "keywords": "css, 01 setup css, production, development, tool, practical, pitfalls, intermediate, works, challenge, practice, href assets css custom css, setting, explanation, important, topics, multilingual, 01-setup-css"
   },
   {
     "title": "02. Introduction to CSS &amp; The Rendering Pipeline - CSS3 Curriculum",
@@ -2192,7 +2192,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/02-introduction-to-css.html",
     "snippet": "02. Introduction to CSS - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Introduction to CSS &amp; The Rendering Pipeline \ud83d\udfe2 Beginner 1. Definition CSS (Cascading Style Sheets) is the standard stylesheet language used to specify the visual presentation, typography, colors...",
     "topic": "02. Introduction to CSS &amp; The Rendering Pipeline",
-    "keywords": "css, 02 introduction to css, dom, color: 2563eb, code, related, padding: 24px, 02-introduction-to-css, class card, tree, english, explanation:, why, definition, variants, pipeline, syntax, intermediate"
+    "keywords": "css, 02 introduction to css, practical, property, pitfalls, intermediate, works, challenge, practice, cssom, explanation, important, topics, multilingual, profile-box, expected, questions, example"
   },
   {
     "title": "03. History &amp; W3C Standards Evolution of CSS - CSS3 Curriculum",
@@ -2202,7 +2202,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/03-history-and-standards.html",
     "snippet": "03. History & Standards of CSS - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 03. History &amp; W3C Standards Evolution of CSS \ud83d\udfe2 Beginner 1. Definition CSS was proposed by H\u00e5kon Wium Lie on October 10, 1994 at CERN, developed with Bert Bos, and standardized by the World Wi...",
     "topic": "03. History &amp; W3C Standards Evolution of CSS",
-    "keywords": "css, 03 history and standards, w3c, code, related, lt font gt, english, explanation:, why, definition, oklch 0 98 0 01 240, intermediate, syntax, box-sizing: border-box, hindi, practical, theme, roman"
+    "keywords": "css, 03 history and standards, production, lt font gt, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, :has, topics, multilingual, clamp, expected, questions"
   },
   {
     "title": "04. Types of CSS (Inline, Internal, External &amp; @import) - CSS3 Curriculum",
@@ -2212,7 +2212,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/04-types-and-inclusion.html",
     "snippet": "04. Types of CSS & Inclusion Methods - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 04. Types of CSS (Inline, Internal, External &amp; @import) \ud83d\udfe2 Beginner 1. Definition CSS can be included in HTML documents via four distinct methods: Inline CSS ( style=\"...\" attribute), In...",
     "topic": "04. Types of CSS (Inline, Internal, External &amp; @import)",
-    "keywords": "css, 04 types and inclusion, code, related, style, modular, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, expected, example"
+    "keywords": "css, 04 types and inclusion, lt style gt, internal, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, link, expected, questions, example"
   },
   {
     "title": "05. CSS Syntax Rules, Declaration Blocks &amp; Comments - CSS3 Curriculum",
@@ -2222,7 +2222,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/05-syntax-and-comments.html",
     "snippet": "05. CSS Syntax & Comments - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 05. CSS Syntax Rules, Declaration Blocks &amp; Comments \ud83d\udfe2 Beginner 1. Definition A CSS Rule Set consists of a selector pointing to HTML elements and a declaration block enclosed in curly braces { ... ...",
     "topic": "05. CSS Syntax Rules, Declaration Blocks &amp; Comments",
-    "keywords": "css, 05 syntax and comments, code, related, border-width, position, 05-syntax-and-comments, english, explanation:, why, definition, background-color, intermediate, syntax, hindi, practical, roman, expected"
+    "keywords": "css, 05 syntax and comments, shorthand, production, rule, practical, image, pitfalls, intermediate, works, longhand, challenge, practice, border-color, explanation, important, topics, multilingual"
   },
   {
     "title": "02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS - CSS3 Curriculum",
@@ -2232,7 +2232,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/06-basic-selectors/02-class-and-id-selectors.html",
     "snippet": "02. Class &amp; ID Selectors - CSS3 &#128187; Learn Coding &#9776; Menu 02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS \ud83d\udfe2 Difficulty: Beginner | Reusable Classes, Unique IDs &amp; Specificity Weighting \ud83d\udcd6 Definition A Class Selector ( .classname ) targets elements...",
     "topic": "02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS",
-    "keywords": "css, 02 class and id selectors, hindi, navigation, challenge, main-nav, hero-banner, why, practical, and, beginner, btn, used, styling, roman, 02-class-and-id-selectors, amp, definition"
+    "keywords": "css, 02 class and id selectors, practical, breadcrumbs, challenge, practice, explanation, hero-banner, multilingual, questions, main-nav, roman, beginner, explanation:, classname, navigation, 02-class-and-id-selectors, script"
   },
   {
     "title": "03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining - CSS3 Curriculum",
@@ -2242,7 +2242,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/06-basic-selectors/03-grouping-and-chaining.html",
     "snippet": "03. Grouping &amp; Chaining Selectors - CSS3 &#128187; Learn Coding &#9776; Menu 03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining \ud83d\udfe2 Difficulty: Beginner | Selector Grouping, Compound Selectors &amp; Specificity Narrowing \ud83d\udcd6 Definition Selector Grouping uses comm...",
     "topic": "03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining",
-    "keywords": "css, 03 grouping and chaining, compound, hindi, navigation, h1 title active, challenge, comma, div box, why, btn-danger, h1 h2 h3 font-family: serif, practical, and, chaining, beginner, lt button gt, grouping"
+    "keywords": "css, 03 grouping and chaining, a b, practical, breadcrumbs, challenge, practice, explanation, multilingual, comma, questions, 03-grouping-and-chaining, roman, beginner, explanation:, navigation, button primary, rules"
   },
   {
     "title": "Module 06: Basic CSS Selectors - CSS3 Curriculum",
@@ -2252,7 +2252,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/06-basic-selectors/index.html",
     "snippet": "06. Basic CSS Selectors - CSS3 Module &#128187; Learn Coding &#9776; Menu Module 06: Basic CSS Selectors \ud83d\udfe2 Difficulty: Beginner | 3 Detailed Lessons Master fundamental CSS selectors for targeting HTML elements, including type selectors, universal selectors, class selectors ( .cla...",
     "topic": "Module 06: Basic CSS Selectors",
-    "keywords": "css, index, lessons, this, navigation, basic, module, class, id, selectors, 06:"
+    "keywords": "css, index, basic, id, module, class, this, selectors, navigation, lessons, 06:"
   },
   {
     "title": "07. Specificity Scoring, Cascade Order, Inheritance &amp; @layer - CSS3 Curriculum",
@@ -2262,7 +2262,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/07-specificity-and-cascade.html",
     "snippet": "07. Specificity & Cascade - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 07. Specificity Scoring, Cascade Order, Inheritance &amp; @layer \ud83d\udfe1 Intermediate 1. Definition The Cascade , Specificity , and Inheritance resolve property conflicts when multiple CSS rules target the ...",
     "topic": "07. Specificity Scoring, Cascade Order, Inheritance &amp; @layer",
-    "keywords": "css, 07 specificity and cascade, code, related, style, english, explanation:, why, table, 0 0 1 0, definition, unset, intermediate, syntax, hindi, practical, roman, layer"
+    "keywords": "css, 07 specificity and cascade, initial, practical, pitfalls, intermediate, works, main-header, layers, challenge, practice, explanation, important, topics, multilingual, expected, questions, scoring"
   },
   {
     "title": "01. The CSS Box Model: Content, Padding, Border &amp; Margin - CSS3 Curriculum",
@@ -2272,7 +2272,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/08-sizing-and-box-model/01-box-model-content-padding-border-margin.html",
     "snippet": "01. Box Model Components - CSS3 &#128187; Learn Coding &#9776; Menu 01. The CSS Box Model: Content, Padding, Border &amp; Margin \ud83d\udfe2 Difficulty: Beginner | Rectangular Boxes, Inner Padding, Outer Margins &amp; Dimensions \ud83d\udcd6 Definition In CSS, every HTML element is rendered as a rect...",
     "topic": "01. The CSS Box Model: Content, Padding, Border &amp; Margin",
-    "keywords": "css, 01 box model content padding border margin, hindi, script, navigation, box, challenge, practical, beginner, model, layer, styling, padding: 20px, 1px, roman, content, definition, amp"
+    "keywords": "css, 01 box model content padding border margin, practical, breadcrumbs, padding, challenge, practice, explanation, model:, multilingual, questions, border: 2px solid cbd5e1, roman, beginner, explanation:, navigation, 1px, 01-box-model-content-padding-border-margin"
   },
   {
     "title": "02. Predictable Sizing with `box-sizing: border-box` - CSS3 Curriculum",
@@ -2282,7 +2282,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/08-sizing-and-box-model/02-box-sizing-border-box.html",
     "snippet": "02. Box Sizing Border Box - CSS3 &#128187; Learn Coding &#9776; Menu 02. Predictable Sizing with `box-sizing: border-box` \ud83d\udfe2 Difficulty: Beginner | `content-box` vs `border-box` &amp; Global Sizing Resets \ud83d\udcd6 Definition By default, CSS uses box-sizing: content-box , where specified ...",
     "topic": "02. Predictable Sizing with `box-sizing: border-box`",
-    "keywords": "css, 02 box sizing border box, hindi, 02-box-sizing-border-box, with, navigation, challenge, content-box, predictable, width: 100, practical, beginner, global, padding: 20px, sizing, box-sizing:, reset, box-sizing: content-box"
+    "keywords": "css, 02 box sizing border box, width, practical, breadcrumbs, box-sizing:, challenge, box-sizing: content-box, practice, border-box, explanation, multilingual, predictable, global, questions, roman, height, beginner"
   },
   {
     "title": "03. Width, Height Constraints &amp; `overflow` Handling - CSS3 Curriculum",
@@ -2292,7 +2292,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/08-sizing-and-box-model/03-width-height-overflow.html",
     "snippet": "03. Width, Height &amp; Overflow Control - CSS3 &#128187; Learn Coding &#9776; Menu 03. Width, Height Constraints &amp; `overflow` Handling \ud83d\udfe2 Difficulty: Beginner | `max-width`, `min-height`, `overflow: hidden/auto/scroll` \ud83d\udcd6 Definition CSS properties min-width , max-width , min-h...",
     "topic": "03. Width, Height Constraints &amp; `overflow` Handling",
-    "keywords": "css, 03 width height overflow, overflow-y: auto, hindi, min-width, navigation, visible, challenge, scroll, responsive, practical, beginner, constraints, min-height, max-width, scrollable, roman, width"
+    "keywords": "css, 03 width height overflow, width, max-width: 600px, responsive, min-height, practical, breadcrumbs, overflow: auto, challenge, practice, max-height, explanation, multilingual, overflow, questions, constraints, roman"
   },
   {
     "title": "Module 08: Sizing &amp; Box Model in CSS - CSS3 Curriculum",
@@ -2302,7 +2302,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/08-sizing-and-box-model/index.html",
     "snippet": "08. Sizing &amp; Box Model - CSS3 Module &#128187; Learn Coding &#9776; Menu Module 08: Sizing &amp; Box Model in CSS \ud83d\udfe2 Difficulty: Beginner | 3 Detailed Lessons Master the fundamental CSS Box Model, content, padding, borders, margins, box-sizing sizing algorithms ( content-box v...",
     "topic": "Module 08: Sizing &amp; Box Model in CSS",
-    "keywords": "css, index, model, lessons, this, navigation, sizing, box, module, content-box, amp, border-box, 08:"
+    "keywords": "css, index, 08:, box, module, amp, model, this, navigation, border-box, lessons, content-box, sizing"
   },
   {
     "title": "01. Absolute Sizing Units (px, pt, cm, mm, in) - CSS3 Curriculum",
@@ -2312,7 +2312,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/09-css-units/01-absolute-units.html",
     "snippet": "01. Absolute Units - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Absolute Sizing Units (px, pt, cm, mm, in) \ud83d\udfe2 Beginner 1. Definition Absolute CSS Units have fixed physical length measurements regardless of screen resolution, viewport dimensions, or user browser zoom s...",
     "topic": "01. Absolute Sizing Units (px, pt, cm, mm, in)",
-    "keywords": "css, 01 absolute units, code, related, sizing, english, explanation:, why, table, definition, border: 1px solid cbd5e1, intermediate, syntax, hindi, practical, roman, expected, example"
+    "keywords": "css, 01 absolute units, ratio, font-size: 16px, practical, pitfalls, intermediate, works, media print, challenge, border: 1px solid cbd5e1, practice, explanation, important, rem, topics, multilingual, expected"
   },
   {
     "title": "02. Relative Font &amp; Parent Units (rem, em, ch, %) - CSS3 Curriculum",
@@ -2322,7 +2322,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/09-css-units/02-relative-font-units.html",
     "snippet": "02. Relative Font Units - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Relative Font &amp; Parent Units (rem, em, ch, %) \ud83d\udfe2 Beginner 1. Definition Relative Sizing Units scale dynamically based on font size or container dimensions: rem (root em = relative to &lt;html&gt;...",
     "topic": "02. Relative Font &amp; Parent Units (rem, em, ch, %)",
-    "keywords": "css, 02 relative font units, code, related, relative, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, expected, example, rem"
+    "keywords": "css, 02 relative font units, lt html gt, practical, pitfalls, intermediate, works, challenge, practice, parent, rem, explanation, important, topics, multilingual, font, expected, questions"
   },
   {
     "title": "03. Viewport &amp; Dynamic Units (vw, vh, dvh, svh, cqw) - CSS3 Curriculum",
@@ -2332,7 +2332,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/09-css-units/03-viewport-and-dynamic-units.html",
     "snippet": "03. Viewport & Dynamic Units - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Viewport &amp; Dynamic Units (vw, vh, dvh, svh, cqw) \ud83d\udfe2 Beginner 1. Definition Viewport Units scale relative to screen window dimensions: 1vw = 1% of viewport width, 1vh = 1% of viewport height....",
     "topic": "03. Viewport &amp; Dynamic Units (vw, vh, dvh, svh, cqw)",
-    "keywords": "css, 03 viewport and dynamic units, code, related, query, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, expected, example, 100svh"
+    "keywords": "css, 03 viewport and dynamic units, dvh, practical, pitfalls, intermediate, works, unit, challenge, practice, explanation, important, topics, multilingual, expected, questions, 03-viewport-and-dynamic-units, example"
   },
   {
     "title": "Module 09: CSS Sizing Units - CSS3 Curriculum",
@@ -2342,7 +2342,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/09-css-units/index.html",
     "snippet": "Module 09: CSS Units - CSS3 Curriculum Module 09: CSS Sizing Units \ud83d\udfe2 Beginner Explore absolute vs relative measurement units in CSS: fixed pixel units ( px ), relative font units ( rem , em , ch ), container percentage units ( % ), and modern dynamic viewport units ( vw , vh , dv...",
     "topic": "Module 09: CSS Sizing Units",
-    "keywords": "css, index, ch, 09:, units, sizing, lessons, em, svh, module, this, px, vh, vw, dvh, rem"
+    "keywords": "css, index, dvh, 09:, svh, vh, px, module, units, em, this, ch, lessons, rem, vw, sizing"
   },
   {
     "title": "01. CSS Color Systems (HEX, RGB, HSL, OKLCH, color-mix) - CSS3 Curriculum",
@@ -2352,7 +2352,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/10-colors-and-gradients/01-color-systems.html",
     "snippet": "01. Color Systems - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. CSS Color Systems (HEX, RGB, HSL, OKLCH, color-mix) \ud83d\udfe2 Beginner 1. Definition CSS supports multiple color models: HEX ( #2563eb ), RGB ( rgb(37 99 235 / 0.8) ), HSL ( hsl(222 83% 53%) ), modern wide-gamut ...",
     "topic": "01. CSS Color Systems (HEX, RGB, HSL, OKLCH, color-mix)",
-    "keywords": "css, 01 color systems, oklch, code, related, mixing, english, explanation:, why, table, definition, intermediate, syntax, oklch 0 6 0 25 250, hindi, practical, roman, expected"
+    "keywords": "css, 01 color systems, practical, pitfalls, intermediate, works, models, 01-color-systems, challenge, practice, systems, explanation, important, topics, multilingual, 2563eb, wide-gamut, expected"
   },
   {
     "title": "02. CSS Gradients (Linear, Radial &amp; Conic Gradients) - CSS3 Curriculum",
@@ -2362,7 +2362,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/10-colors-and-gradients/02-linear-radial-conic-gradients.html",
     "snippet": "02. CSS Gradients - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. CSS Gradients (Linear, Radial &amp; Conic Gradients) \ud83d\udfe2 Beginner 1. Definition CSS Gradients are image values generated by the browser rendering engine: linear-gradient() (transitions along a straight line...",
     "topic": "02. CSS Gradients (Linear, Radial &amp; Conic Gradients)",
-    "keywords": "css, 02 linear radial conic gradients, code, related, conic, conic-gradient 2563eb 0 60, english, explanation:, why, definition, intermediate, syntax, gradient, hindi, practical, roman, expected, example"
+    "keywords": "css, 02 linear radial conic gradients, conic-gradient, practical, property, conic, intermediate, works, pitfalls, to right bottom, challenge, practice, 02-linear-radial-conic-gradients, explanation, important, definition, topics, multilingual"
   },
   {
     "title": "Module 10: Color Systems &amp; CSS Gradients - CSS3 Curriculum",
@@ -2372,7 +2372,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/10-colors-and-gradients/index.html",
     "snippet": "Module 10: Color Systems & Gradients - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 10: Color Systems &amp; CSS Gradients \ud83d\udfe2 Beginner Explore modern color models (HEX, RGB, HSL, HWB, LCH, OKLCH, color-mix() ) and CSS3 background gradients (linear, radial, conic gradi...",
     "topic": "Module 10: Color Systems &amp; CSS Gradients",
-    "keywords": "css, index, gradients, color-mix, color, lessons, module, systems, this, amp, 10:"
+    "keywords": "css, index, gradients, 10:, color, module, amp, this, color-mix, systems, lessons"
   },
   {
     "title": "01. Background Images, Positioning, Sizing &amp; Multiple Backgrounds - CSS3 Curriculum",
@@ -2382,7 +2382,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/11-backgrounds-and-borders/01-background-properties.html",
     "snippet": "01. Background Properties - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Background Images, Positioning, Sizing &amp; Multiple Backgrounds \ud83d\udfe2 Beginner 1. Definition CSS Background properties style element backdrops: background-image , background-repeat , background-posi...",
     "topic": "01. Background Images, Positioning, Sizing &amp; Multiple Backgrounds",
-    "keywords": "css, 01 background properties, background-size, code, backgrounds, related, sizing, parallax, linear-gradient rgba rgba url, 01-background-properties, english, explanation:, why, table, definition, intermediate, syntax, options"
+    "keywords": "css, 01 background properties, practical, pitfalls, intermediate, works, challenge, lt img gt, practice, alt, explanation, important, topics, multilingual, expected, parallax, questions, fixed"
   },
   {
     "title": "02. Borders, Outlines, outline-offset &amp; Box/Text Shadows - CSS3 Curriculum",
@@ -2392,7 +2392,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/11-backgrounds-and-borders/02-borders-outlines-shadows.html",
     "snippet": "02. Borders & Shadows - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Borders, Outlines, outline-offset &amp; Box/Text Shadows \ud83d\udfe2 Beginner 1. Definition Borders frame element box boundaries. outline sits outside the border without consuming box-model space (ideal for acc...",
     "topic": "02. Borders, Outlines, outline-offset &amp; Box/Text Shadows",
-    "keywords": "css, 02 borders outlines shadows, code, related, border-radius, text, outlines, outline-offset, english, explanation:, why, table, definition, outline, intermediate, syntax, hindi, practical"
+    "keywords": "css, 02 borders outlines shadows, :focus-visible, outline-offset, practical, shadows, intermediate, works, outline, pitfalls, challenge, practice, explanation, important, topics, multilingual, expected, questions"
   },
   {
     "title": "Module 11: Backgrounds, Borders, Outlines &amp; Shadows - CSS3 Curriculum",
@@ -2402,7 +2402,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/11-backgrounds-and-borders/index.html",
     "snippet": "Module 11: Backgrounds & Borders - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 11: Backgrounds, Borders, Outlines &amp; Shadows \ud83d\udfe2 Beginner Master background image positioning, sizing, multiple backgrounds, border radius, outline offsets, elevation box-shadow , and ...",
     "topic": "Module 11: Backgrounds, Borders, Outlines &amp; Shadows",
-    "keywords": "css, index, backgrounds, 11:, outlines, lessons, module, shadows, borders, this, text-shadow, amp, box-shadow"
+    "keywords": "css, index, box-shadow, text-shadow, borders, shadows, module, amp, this, lessons, backgrounds, 11:, outlines"
   },
   {
     "title": "12. Margins, Padding &amp; Vertical Margin Collapse Rules - CSS3 Curriculum",
@@ -2412,7 +2412,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/12-margins-padding-collapse.html",
     "snippet": "12. Margins & Padding - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 12. Margins, Padding &amp; Vertical Margin Collapse Rules \ud83d\udfe2 Beginner 1. Definition Padding creates space inside an element's border. Margin creates transparent space outside the border to separate adjacen...",
     "topic": "12. Margins, Padding &amp; Vertical Margin Collapse Rules",
-    "keywords": "css, 12 margins padding collapse, collapse, lt span gt, code, related, margin-bottom: 20px, margins, margin, explanation:, why, table, english, definition, margin-inline: auto, intermediate, syntax, max-width: 960px"
+    "keywords": "css, 12 margins padding collapse, shorthand, display: flow-root, practical, pitfalls, padding, works, intermediate, preventing, values, challenge, margin-inline: auto, practice, margin: 20px, explanation, important, topics"
   },
   {
     "title": "13. The Display Property (block, inline, inline-block, none) - CSS3 Curriculum",
@@ -2422,7 +2422,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/13-display-property.html",
     "snippet": "13. Display Property - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 13. The Display Property (block, inline, inline-block, none) \ud83d\udfe2 Beginner 1. Definition The display property specifies an element's outer formatting context and inner layout rendering behavior: block , inlin...",
     "topic": "13. The Display Property (block, inline, inline-block, none)",
-    "keywords": "css, 13 display property, code, related, inline-block, flex, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, values, example"
+    "keywords": "css, 13 display property, display: none, lt a gt, practical, property, pitfalls, intermediate, works, grid, values, challenge, practice, explanation, important, topics, multilingual, expected"
   },
   {
     "title": "01. Static Flow &amp; Relative Positioning - CSS3 Curriculum",
@@ -2432,7 +2432,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/14-positioning-and-stacking/01-static-relative-positioning.html",
     "snippet": "01. Static & Relative Positioning - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Static Flow &amp; Relative Positioning \ud83d\udfe2 Beginner 1. Definition position: static is the default document layout flow. position: relative offsets an element from its normal static position ...",
     "topic": "01. Static Flow &amp; Relative Positioning",
-    "keywords": "css, 01 static relative positioning, position: absolute, code, related, relative, english, explanation:, why, table, definition, intermediate, syntax, left, hindi, practical, roman, expected"
+    "keywords": "css, 01 static relative positioning, practical, position: static, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected, questions, left, right, example"
   },
   {
     "title": "02. Absolute Overlay &amp; Fixed Viewport Positioning - CSS3 Curriculum",
@@ -2442,7 +2442,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/14-positioning-and-stacking/02-absolute-fixed-positioning.html",
     "snippet": "02. Absolute & Fixed Positioning - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Absolute Overlay &amp; Fixed Viewport Positioning \ud83d\udfe1 Intermediate 1. Definition position: absolute removes an element from normal document flow and places it relative to its nearest position...",
     "topic": "02. Absolute Overlay &amp; Fixed Viewport Positioning",
-    "keywords": "css, 02 absolute fixed positioning, inset: 0, position: absolute, code, related, relative, english, explanation:, why, table, overlay, definition, intermediate, syntax, hindi, practical, roman"
+    "keywords": "css, 02 absolute fixed positioning, inset: 0, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected, questions, fixed, example, roman"
   },
   {
     "title": "03. Sticky Headers, z-index &amp; Stacking Contexts (isolation) - CSS3 Curriculum",
@@ -2452,7 +2452,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/14-positioning-and-stacking/03-sticky-zindex-stacking.html",
     "snippet": "03. Sticky Positioning & z-index - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Sticky Headers, z-index &amp; Stacking Contexts (isolation) \ud83d\udfe1 Intermediate 1. Definition position: sticky acts as relative positioning until a scroll threshold is met, whereupon it sticks l...",
     "topic": "03. Sticky Headers, z-index &amp; Stacking Contexts (isolation)",
-    "keywords": "css, 03 sticky zindex stacking, position: sticky, code, related, english, explanation:, why, table, challenge, definition, intermediate, syntax, hindi, practical, roman, expected, example"
+    "keywords": "css, 03 sticky zindex stacking, card-component, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, z-index, position: sticky, sticky, expected, questions"
   },
   {
     "title": "Module 14: CSS Positioning, z-index &amp; Stacking Context - CSS3 Curriculum",
@@ -2462,7 +2462,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/14-positioning-and-stacking/index.html",
     "snippet": "Module 14: CSS Positioning - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 14: CSS Positioning, z-index &amp; Stacking Context \ud83d\udfe1 Intermediate Master element layout positioning modes: static flow, relative offsets, absolute overlay positioning, viewport fixed elements...",
     "topic": "Module 14: CSS Positioning, z-index &amp; Stacking Context",
-    "keywords": "css, index, 14:, context, lessons, positioning, module, amp, stacking, this, isolation: isolate, z-index"
+    "keywords": "css, index, positioning, 14:, context, stacking, module, amp, isolation: isolate, this, lessons, z-index"
   },
   {
     "title": "15. Float, Clear &amp; Legacy Clearfix Layouts - CSS3 Curriculum",
@@ -2472,7 +2472,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/15-floats-and-clears.html",
     "snippet": "15. Floats & Clears - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 15. Float, Clear &amp; Legacy Clearfix Layouts \ud83d\udfe2 Beginner 1. Definition float: left / right shifts an element box to the left or right margin, allowing text inline content to wrap around it. clear: both for...",
     "topic": "15. Float, Clear &amp; Legacy Clearfix Layouts",
-    "keywords": "css, 15 floats and clears, code, related, english, explanation:, why, table, definition, intermediate, syntax, left, hindi, practical, roman, expected, example, float"
+    "keywords": "css, 15 floats and clears, float: left right, clear: both, display: flow-root, practical, pitfalls, intermediate, works, properties, challenge, practice, explanation, important, topics, multilingual, expected, questions"
   },
   {
     "title": "01. Flex Container Properties (direction, justify, align, wrap, gap) - CSS3 Curriculum",
@@ -2482,7 +2482,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/16-flexbox/01-flex-container.html",
     "snippet": "01. Flex Container Properties - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Flex Container Properties (direction, justify, align, wrap, gap) \ud83d\udfe1 Intermediate 1. Definition Declaring display: flex converts an element into a 1-dimensional Flex Container. Container propert...",
     "topic": "01. Flex Container Properties (direction, justify, align, wrap, gap)",
-    "keywords": "css, 01 flex container, code, related, alignment, flex, english, explanation:, why, table, definition, intermediate, syntax, flex-direction: column, hindi, practical, roman, stretch"
+    "keywords": "css, 01 flex container, wrap, flex-direction: column, responsive, space-between, 01-flex-container, stretch, practical, pitfalls, intermediate, works, properties, grid, challenge, practice, justify-content, explanation"
   },
   {
     "title": "02. Flex Item Sizing (grow, shrink, basis, align-self, order) - CSS3 Curriculum",
@@ -2492,7 +2492,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/16-flexbox/02-flex-items.html",
     "snippet": "02. Flex Item Properties - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Flex Item Sizing (grow, shrink, basis, align-self, order) \ud83d\udfe1 Intermediate 1. Definition Flex Item properties control child element growth and alignment: flex-grow (expands into free space), flex-shr...",
     "topic": "02. Flex Item Sizing (grow, shrink, basis, align-self, order)",
-    "keywords": "css, 02 flex items, code, related, flex-basis, sizing, item, flex, english, explanation:, why, table, reordering, definition, intermediate, syntax, flex-shrink, hindi"
+    "keywords": "css, 02 flex items, basis, practical, pitfalls, intermediate, works, properties, challenge, flex-shrink, practice, 02-flex-items, explanation, important, topics, multilingual, align-self, expected"
   },
   {
     "title": "Module 16: Flexbox Layout System (Main &amp; Cross Axis) - CSS3 Curriculum",
@@ -2502,7 +2502,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/16-flexbox/index.html",
     "snippet": "Module 16: Flexbox Layout - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 16: Flexbox Layout System (Main &amp; Cross Axis) \ud83d\udfe1 Intermediate Master 1-dimensional layout alignment along main and cross axes: flex directions, flex wraps, content justification, item alignm...",
     "topic": "Module 16: Flexbox Layout System (Main &amp; Cross Axis)",
-    "keywords": "css, index, main, flex-basis, flexbox, lessons, 16:, axis, module, flex-grow, order, layout, cross, system, this, flex-shrink, amp"
+    "keywords": "css, index, axis, cross, main, layout, flex-grow, system, module, amp, this, flex-shrink, order, flex-basis, lessons, flexbox, 16:"
   },
   {
     "title": "01. Grid Container &amp; Track Sizing (fr, minmax, auto-fit, auto-fill) - CSS3 Curriculum",
@@ -2512,7 +2512,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/17-grid/01-grid-container.html",
     "snippet": "01. Grid Container & Track Sizing - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Grid Container &amp; Track Sizing (fr, minmax, auto-fit, auto-fill) \ud83d\udfe1 Intermediate 1. Definition CSS Grid Layout is a 2-dimensional grid-based layout engine designed to align content into ...",
     "topic": "01. Grid Container &amp; Track Sizing (fr, minmax, auto-fit, auto-fill)",
-    "keywords": "css, 01 grid container, structure, code, related, sizing, auto-fill, english, explanation:, why, table, definition, dashboard, intermediate, syntax, hindi, practical, roman"
+    "keywords": "css, 01 grid container, practical, pitfalls, intermediate, works, repeat auto-fit minmax, grid, auto-fill, challenge, practice, 1fr, explanation, important, topics, multilingual, display: grid, 01-grid-container"
   },
   {
     "title": "02. Grid Items, Spanning, Template Areas &amp; Subgrid - CSS3 Curriculum",
@@ -2522,7 +2522,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/17-grid/02-grid-items-and-areas.html",
     "snippet": "02. Grid Items & Subgrid - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Grid Items, Spanning, Template Areas &amp; Subgrid \ud83d\udfe1 Intermediate 1. Definition Grid Item properties place child elements across tracks: grid-column: span 2 (spans multiple columns), grid-template-...",
     "topic": "02. Grid Items, Spanning, Template Areas &amp; Subgrid",
-    "keywords": "css, 02 grid items and areas, areas, code, related, template, english, explanation:, why, table, grid-template-areas, definition, items, intermediate, syntax, grid-column, hindi, practical"
+    "keywords": "css, 02 grid items and areas, grid-template-rows: subgrid, grid-row: span n, practical, pitfalls, intermediate, works, grid, challenge, practice, explanation, important, topics, multilingual, subgrid, expected, questions"
   },
   {
     "title": "Module 17: CSS Grid Layout (2D Track Sizing &amp; Subgrid) - CSS3 Curriculum",
@@ -2532,7 +2532,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/17-grid/index.html",
     "snippet": "Module 17: CSS Grid Layout - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 17: CSS Grid Layout (2D Track Sizing &amp; Subgrid) \ud83d\udfe1 Intermediate Master 2-dimensional grid layouts: grid containers, track sizing with the fraction fr unit, repeat(auto-fit, minmax()) respon...",
     "topic": "Module 17: CSS Grid Layout (2D Track Sizing &amp; Subgrid)",
-    "keywords": "css, index, sizing, track, lessons, module, amp, grid, layout, grid-template-areas, subgrid, this, fr, 17:, repeat auto-fit minmax"
+    "keywords": "css, index, subgrid, grid-template-areas, layout, 17:, repeat auto-fit minmax, module, grid, amp, this, fr, lessons, sizing, track"
   },
   {
     "title": "01. Responsive Web Design Fundamentals &amp; Viewport Meta Tag - CSS3 Curriculum",
@@ -2542,7 +2542,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/18-responsive-design/01-responsive-fundamentals.html",
     "snippet": "01. Responsive Fundamentals - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Responsive Web Design Fundamentals &amp; Viewport Meta Tag \ud83d\udfe2 Beginner 1. Definition Responsive Web Design (RWD) is an architectural approach where web pages adapt layout, font sizing, and media ...",
     "topic": "01. Responsive Web Design Fundamentals &amp; Viewport Meta Tag",
-    "keywords": "css, 01 responsive fundamentals, code, related, 01-responsive-fundamentals, strategy, max-width: 100, picture, english, desktop-first, why, table, explanation:, web, definition, intermediate, syntax, hindi"
+    "keywords": "css, 01 responsive fundamentals, responsive, media max-width: 768px, practical, pitfalls, intermediate, works, picture, challenge, practice, max-width: 100, explanation, important, img responsive, topics, multilingual, desktop-first"
   },
   {
     "title": "02. Media Queries (@media, Breakpoints &amp; Accessibility) - CSS3 Curriculum",
@@ -2552,7 +2552,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/18-responsive-design/02-media-queries.html",
     "snippet": "02. Media Queries - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Media Queries (@media, Breakpoints &amp; Accessibility) \ud83d\udfe1 Intermediate 1. Definition Media Queries ( @media (min-width: 768px) { ... } ) apply conditional CSS rules based on device viewport width, orienta...",
     "topic": "02. Media Queries (@media, Breakpoints &amp; Accessibility)",
-    "keywords": "css, 02 media queries, code, related, english, breakpoint, why, table, explanation:, definition, intermediate, syntax, hindi, practical, roman, prefers-reduced-motion, expected, example"
+    "keywords": "css, 02 media queries, breakpoints, breakpoint, media hover: hover, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, accessible, topics, multilingual, prefers-reduced-motion, expected"
   },
   {
     "title": "03. CSS Container Queries (@container &amp; cqw) - CSS3 Curriculum",
@@ -2562,7 +2562,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/18-responsive-design/03-container-queries.html",
     "snippet": "03. Container Queries - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 03. CSS Container Queries (@container &amp; cqw) \ud83d\udd34 Advanced 1. Definition Container Queries ( @container (min-width: 400px) { ... } ) allow component cards to style themselves based on their parent contai...",
     "topic": "03. CSS Container Queries (@container &amp; cqw)",
-    "keywords": "css, 03 container queries, code, related, news-item, container-type: inline-size, 03-container-queries, english, explanation:, why, table, definition, intermediate, syntax, column, hindi, practical, roman"
+    "keywords": "css, 03 container queries, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, design, expected, questions, column, media, container"
   },
   {
     "title": "Module 18: Responsive Web Design &amp; Queries - CSS3 Curriculum",
@@ -2572,7 +2572,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/18-responsive-design/index.html",
     "snippet": "Module 18: Responsive Design - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 18: Responsive Web Design &amp; Queries \ud83d\udfe1 Intermediate Master mobile-first responsive web design principles: viewport meta configuration, media queries ( @media ), breakpoint strategy, hover...",
     "topic": "Module 18: Responsive Web Design &amp; Queries",
-    "keywords": "css, index, responsive, queries, container, lessons, module, prefers-reduced-motion, web, this, 18:, amp, design, media"
+    "keywords": "css, index, design, 18:, responsive, media, container, web, module, amp, this, lessons, prefers-reduced-motion, queries"
   },
   {
     "title": "01. Pseudo-classes (:hover, :focus-visible, :focus-within, :nth-child) - CSS3 Curriculum",
@@ -2582,7 +2582,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/19-pseudo-classes-and-elements/01-pseudo-classes.html",
     "snippet": "01. Pseudo-classes - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Pseudo-classes (:hover, :focus-visible, :focus-within, :nth-child) \ud83d\udfe1 Intermediate 1. Definition A Pseudo-class ( :selector ) targets elements based on state or position: user interaction ( :hover , :focu...",
     "topic": "01. Pseudo-classes (:hover, :focus-visible, :focus-within, :nth-child)",
-    "keywords": "css, 01 pseudo classes, code, related, pseudo-classes, english, explanation:, :nth-child, why, table, definition, intermediate, syntax, hindi, practical, roman, :focus-within, expected"
+    "keywords": "css, 01 pseudo classes, pseudo-classes, :focus-visible, :disabled, practical, pseudo-class, pitfalls, intermediate, works, challenge, :focus-within, practice, explanation, important, :selector, topics, multilingual"
   },
   {
     "title": "02. Pseudo-elements (::before, ::after, ::placeholder, ::marker) - CSS3 Curriculum",
@@ -2592,7 +2592,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/19-pseudo-classes-and-elements/02-pseudo-elements.html",
     "snippet": "02. Pseudo-elements - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Pseudo-elements (::before, ::after, ::placeholder, ::marker) \ud83d\udfe1 Intermediate 1. Definition A Pseudo-element ( ::selector ) styles specific parts of an element: inserting decorative content without extra ...",
     "topic": "02. Pseudo-elements (::before, ::after, ::placeholder, ::marker)",
-    "keywords": "css, 02 pseudo elements, code, related, ::selector, ::before, english, ::placeholder, why, table, explanation:, definition, overlay, intermediate, syntax, hindi, practical, roman"
+    "keywords": "css, 02 pseudo elements, practical, pitfalls, intermediate, works, tooltip, ::file-selector-button, challenge, content:, practice, explanation, important, topics, multilingual, ::after, expected, questions"
   },
   {
     "title": "Module 19: Pseudo-classes &amp; Pseudo-elements - CSS3 Curriculum",
@@ -2602,7 +2602,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/19-pseudo-classes-and-elements/index.html",
     "snippet": "Module 19: Pseudo Selectors - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 19: Pseudo-classes &amp; Pseudo-elements \ud83d\udfe1 Intermediate Master dynamic element states and decorative styling: user interaction pseudo-classes ( :hover , :focus , :focus-visible , :focus-withi...",
     "topic": "Module 19: Pseudo-classes &amp; Pseudo-elements",
-    "keywords": "css, index, pseudo-classes, ::before, ::placeholder, module, lessons, :focus-within, :first-child, :nth-child n of class, :focus, this, :hover, amp, :focus-visible, ::file-selector-button, :checked, pseudo-elements"
+    "keywords": "css, index, pseudo-classes, :focus-visible, :disabled, module, ::file-selector-button, :focus-within, :not, ::after, ::before, :hover, ::placeholder, :focus, :checked, :nth-child n of class, :first-child, ::selection"
   },
   {
     "title": "01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face` - CSS3 Curriculum",
@@ -2612,7 +2612,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/20-typography-and-fonts/01-font-family-and-web-fonts.html",
     "snippet": "01. Font Family &amp; Web Fonts - CSS3 &#128187; Learn Coding &#9776; Menu 01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face` \ud83d\udfe2 Difficulty: Beginner | System Font Stacks, Web Font Integration &amp; `@font-face` Custom Fonts \ud83d\udcd6 Definition The font-family property spec...",
     "topic": "01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face`",
-    "keywords": "css, 01 font family and web fonts, hindi, navigation, challenge, declaration, practical, beginner, roman, fonts, definition, amp, google, 01-font-family-and-web-fonts, font-family, font, body, questions"
+    "keywords": "css, 01 font family and web fonts, font-face, practical, breadcrumbs, challenge, practice, explanation, multilingual, font, questions, roman, google, fonts, beginner, explanation:, navigation, script"
   },
   {
     "title": "02. Font Size (`rem`), Weight (`font-weight`) &amp; Line Height - CSS3 Curriculum",
@@ -2622,7 +2622,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/20-typography-and-fonts/02-font-size-weight-style.html",
     "snippet": "02. Font Size, Weight &amp; Style - CSS3 &#128187; Learn Coding &#9776; Menu 02. Font Size (`rem`), Weight (`font-weight`) &amp; Line Height \ud83d\udfe2 Difficulty: Beginner | Relative Sizing, Numeric Font Weights &amp; Readable Line Spacing \ud83d\udcd6 Definition font-size sets text dimensions (usi...",
     "topic": "02. Font Size (`rem`), Weight (`font-weight`) &amp; Line Height",
-    "keywords": "css, 02 font size weight style, hindi, navigation, 02-font-size-weight-style, line-height: 1 5, challenge, 400, line-height: 1 6, typography, practical, em, rem, beginner, size, roman, 700, definition"
+    "keywords": "css, 02 font size weight style, 400, lt html gt, practical, 02-font-size-weight-style, breadcrumbs, challenge, practice, font-size, rem, explanation, multilingual, font, questions, roman, font-size: 2 25rem, height"
   },
   {
     "title": "03. Text Alignment, Letter Spacing &amp; Text Transformations - CSS3 Curriculum",
@@ -2632,7 +2632,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/20-typography-and-fonts/03-text-alignment-spacing.html",
     "snippet": "03. Text Alignment &amp; Spacing - CSS3 &#128187; Learn Coding &#9776; Menu 03. Text Alignment, Letter Spacing &amp; Text Transformations \ud83d\udfe2 Difficulty: Beginner | `text-align`, `letter-spacing`, `text-transform` &amp; `text-decoration` \ud83d\udcd6 Definition CSS provides properties to cont...",
     "topic": "03. Text Alignment, Letter Spacing &amp; Text Transformations",
-    "keywords": "css, 03 text alignment spacing, hindi, text-decoration, navigation, challenge, letter-spacing, heading, transformations, typography, practical, beginner, roman, definition, amp, text, text-align, questions"
+    "keywords": "css, 03 text alignment spacing, heading, practical, breadcrumbs, letter, challenge, practice, spacing, explanation, multilingual, text-decoration, questions, letter-spacing: 0 1em, roman, beginner, explanation:, navigation"
   },
   {
     "title": "Module 20: Typography &amp; Font Styling in CSS - CSS3 Curriculum",
@@ -2642,7 +2642,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/20-typography-and-fonts/index.html",
     "snippet": "20. Typography &amp; Fonts - CSS3 Module &#128187; Learn Coding &#9776; Menu Module 20: Typography &amp; Font Styling in CSS \ud83d\udfe2 Difficulty: Beginner | 3 Detailed Lessons Master web typography including font stacks ( font-family ), web font loading (Google Fonts, @font-face ), font...",
     "topic": "Module 20: Typography &amp; Font Styling in CSS",
-    "keywords": "css, index, font-family, font, lessons, rem, em, this, navigation, font-face, styling, 20:, module, typography, amp"
+    "keywords": "css, index, font, typography, font-face, 20:, styling, font-family, amp, module, em, this, navigation, lessons, rem"
   },
   {
     "title": "01. CSS Transitions (property, duration, timing-function, cubic-bezier) - CSS3 Curriculum",
@@ -2652,7 +2652,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/21-transitions-and-transforms/01-css-transitions.html",
     "snippet": "01. CSS Transitions - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. CSS Transitions (property, duration, timing-function, cubic-bezier) \ud83d\udfe2 Beginner 1. Definition CSS Transitions interpolate property values smoothly over time (e.g., transition: background-color 0.3s cubic...",
     "topic": "01. CSS Transitions (property, duration, timing-function, cubic-bezier)",
-    "keywords": "css, 01 css transitions, code, related, ease-in-out, english, explanation:, why, table, challenge, definition, margin, opacity, intermediate, syntax, hindi, practical, roman"
+    "keywords": "css, 01 css transitions, 01-css-transitions, practical, property, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected, questions, timing, transition"
   },
   {
     "title": "02. CSS Transforms (2D Translate, Scale, Rotate, 3D &amp; Perspective) - CSS3 Curriculum",
@@ -2662,7 +2662,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/21-transitions-and-transforms/02-2d-3d-transforms.html",
     "snippet": "02. 2D & 3D Transforms - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. CSS Transforms (2D Translate, Scale, Rotate, 3D &amp; Perspective) \ud83d\udfe1 Intermediate 1. Definition CSS Transforms modify element visual rendering geometry without affecting document layout flow: transla...",
     "topic": "02. CSS Transforms (2D Translate, Scale, Rotate, 3D &amp; Perspective)",
-    "keywords": "css, 02 2d 3d transforms, code, related, translate3d, rotate, rotate angle, english, explanation:, why, definition, skew, intermediate, syntax, hindi, practical, roman, translate x y"
+    "keywords": "css, 02 2d 3d transforms, rotate, practical, pitfalls, intermediate, works, challenge, translate x y, practice, translate3d, 02-2d-3d-transforms, explanation, important, topics, multilingual, transform-origin, rotatey"
   },
   {
     "title": "Module 21: Transitions, Transforms (2D/3D) &amp; Perspective - CSS3 Curriculum",
@@ -2672,7 +2672,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/21-transitions-and-transforms/index.html",
     "snippet": "Module 21: Transitions & Transforms - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 21: Transitions, Transforms (2D/3D) &amp; Perspective \ud83d\udfe1 Intermediate Master UI motion and interactive visual effects: CSS transitions (timing functions, cubic-bezier() ), 2D/3D hardwa...",
     "topic": "Module 21: Transitions, Transforms (2D/3D) &amp; Perspective",
-    "keywords": "css, index, backface-visibility, perspective, rotatey, 21:, lessons, rotate, module, transform-origin, scale, skew, this, cubic-bezier, translate, amp, transforms, transitions"
+    "keywords": "css, index, rotate, transform-origin, perspective, backface-visibility, transitions, 21:, transforms, module, amp, cubic-bezier, this, rotatey, translate, lessons, scale, skew"
   },
   {
     "title": "01. CSS Keyframe Animations (@keyframes, direction, fill-mode) - CSS3 Curriculum",
@@ -2682,7 +2682,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/22-animations/01-keyframes-animations.html",
     "snippet": "01. Keyframe Animations - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. CSS Keyframe Animations (@keyframes, direction, fill-mode) \ud83d\udfe1 Intermediate 1. Definition @keyframes rules define multi-step animation keyframes (from 0% to 100% ) controlled by properties like animat...",
     "topic": "01. CSS Keyframe Animations (@keyframes, direction, fill-mode)",
-    "keywords": "css, 01 keyframes animations, code, related, english, explanation:, why, table, forwards, definition, animation-fill-mode, keyframe, intermediate, syntax, hindi, practical, roman, 50"
+    "keywords": "css, 01 keyframes animations, 50, animation-name, practical, sub-properties, keyframe, intermediate, works, pitfalls, challenge, practice, forwards, explanation, important, topics, staggered, multilingual"
   },
   {
     "title": "02. Animation Performance &amp; GPU Layer Acceleration (will-change) - CSS3 Curriculum",
@@ -2692,7 +2692,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/22-animations/02-animation-performance.html",
     "snippet": "02. Animation Performance - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Animation Performance &amp; GPU Layer Acceleration (will-change) \ud83d\udfe1 Intermediate 1. Definition Smooth 60fps web animations require animating GPU-composite properties ( transform and opacity ) witho...",
     "topic": "02. Animation Performance &amp; GPU Layer Acceleration (will-change)",
-    "keywords": "css, 02 animation performance, performance, code, will-change, related, english, explanation:, why, table, margin, definition, phases, motion, intermediate, syntax, pipeline, hindi"
+    "keywords": "css, 02 animation performance, width, practical, 02-animation-performance, pitfalls, intermediate, works, will-change, challenge, practice, reduced, explanation, important, topics, multilingual, expected, questions"
   },
   {
     "title": "Module 22: CSS Animations (@keyframes &amp; Performance) - CSS3 Curriculum",
@@ -2702,7 +2702,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/22-animations/index.html",
     "snippet": "Module 22: CSS Animations - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 22: CSS Animations (@keyframes &amp; Performance) \ud83d\udfe1 Intermediate Master multi-step keyframe animation sequences ( @keyframes , animation-direction , fill-mode , iteration-count ) and 60fps perf...",
     "topic": "Module 22: CSS Animations (@keyframes &amp; Performance)",
-    "keywords": "css, index, performance, fill-mode, will-change, 22:, lessons, animation-direction, module, amp, animations, this, iteration-count, keyframes"
+    "keywords": "css, index, performance, animations, keyframes, fill-mode, module, amp, animation-direction, this, will-change, lessons, 22:, iteration-count"
   },
   {
     "title": "01. CSS Custom Properties (--variable-name, var(), Fallbacks &amp; Scoping) - CSS3 Curriculum",
@@ -2712,7 +2712,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/23-variables-and-functions/01-custom-properties.html",
     "snippet": "01. Custom Properties - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. CSS Custom Properties (--variable-name, var(), Fallbacks &amp; Scoping) \ud83d\udfe2 Beginner 1. Definition CSS Custom Properties (CSS Variables) store reusable design tokens prefixed with -- (e.g. --primary-col...",
     "topic": "01. CSS Custom Properties (--variable-name, var(), Fallbacks &amp; Scoping)",
-    "keywords": "css, 01 custom properties, code, related, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, expected, example, scoping, common"
+    "keywords": "css, 01 custom properties, token, :root, practical, pitfalls, intermediate, properties, works, challenge, practice, explanation, important, var --primary-color, topics, multilingual, preprocessor, 01-custom-properties"
   },
   {
     "title": "02. Mathematical Calculations &amp; Fluid Math (calc, min, max, clamp, env) - CSS3 Curriculum",
@@ -2722,7 +2722,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/23-variables-and-functions/02-css-functions.html",
     "snippet": "02. CSS Functions - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Mathematical Calculations &amp; Fluid Math (calc, min, max, clamp, env) \ud83d\udfe1 Intermediate 1. Definition Mathematical CSS functions perform dynamic calculations: calc() (mixes different units), min() (selects...",
     "topic": "02. Mathematical Calculations &amp; Fluid Math (calc, min, max, clamp, env)",
-    "keywords": "css, 02 css functions, code, related, 2rem, max, english, explanation:, why, table, definition, 2 5vw, mathematical, syntax, intermediate, area, min, hindi"
+    "keywords": "css, 02 css functions, 1rem, mathematical, practical, pitfalls, intermediate, works, area, challenge, 2 5vw, practice, clamp, explanation, safe, important, math, multilingual"
   },
   {
     "title": "Module 23: CSS Custom Properties &amp; Functions - CSS3 Curriculum",
@@ -2732,7 +2732,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/23-variables-and-functions/index.html",
     "snippet": "Module 23: CSS Variables & Functions - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 23: CSS Custom Properties &amp; Functions \ud83d\udfe1 Intermediate Master reusable design tokens and mathematical CSS functions: Custom Properties ( --variable-name , var() ), calculations wit...",
     "topic": "Module 23: CSS Custom Properties &amp; Functions",
-    "keywords": "css, index, 23:, calc, properties, max, custom, lessons, functions, --variable-name, module, amp, clamp, this, var, min"
+    "keywords": "css, index, max, functions, min, --variable-name, module, properties, amp, this, 23:, lessons, clamp, custom, calc, var"
   },
   {
     "title": "24. Logical Properties &amp; Writing Modes (margin-inline, padding-block) - CSS3 Curriculum",
@@ -2742,7 +2742,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/24-logical-properties-and-direction.html",
     "snippet": "24. Logical Properties - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 24. Logical Properties &amp; Writing Modes (margin-inline, padding-block) \ud83d\udfe1 Intermediate 1. Definition CSS Logical Properties ( margin-inline , padding-block , inset-inline , border-block ) control layou...",
     "topic": "24. Logical Properties &amp; Writing Modes (margin-inline, padding-block)",
-    "keywords": "css, 24 logical properties and direction, writing, code, related, inline-size, english, explanation:, why, table, definition, intermediate, syntax, 24-logical-properties-and-direction, hindi, practical, roman, expected"
+    "keywords": "css, 24 logical properties and direction, padding-top, width, writing-mode, practical, padding-block, pitfalls, intermediate, works, properties, challenge, practice, explanation, important, block-size, writing, mapping"
   },
   {
     "title": "25. CSS Filters (backdrop-filter), Masks &amp; Clip-Paths - CSS3 Curriculum",
@@ -2752,7 +2752,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/25-filters-masks-and-clipping.html",
     "snippet": "25. Filters & Masks - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 25. CSS Filters (backdrop-filter), Masks &amp; Clip-Paths \ud83d\udfe1 Intermediate 1. Definition CSS filters ( blur() , brightness() , contrast() , drop-shadow() ) apply graphical effects. backdrop-filter applies blu...",
     "topic": "25. CSS Filters (backdrop-filter), Masks &amp; Clip-Paths",
-    "keywords": "css, 25 filters masks and clipping, code, related, clip-path, english, explanation:, why, table, brightness, definition, header, intermediate, syntax, blur px, hindi, practical, roman"
+    "keywords": "css, 25 filters masks and clipping, header, graphical, practical, pitfalls, intermediate, works, challenge, practice, filter: blur 8px, explanation, important, filter, topics, multilingual, clip-path: circle 50, clip-path"
   },
   {
     "title": "26. The !important Rule &amp; Browser DevTools Inspection Debugging - CSS3 Curriculum",
@@ -2762,7 +2762,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/26-cascade-control-and-devtools.html",
     "snippet": "26. !important & DevTools - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 26. The !important Rule &amp; Browser DevTools Inspection Debugging \ud83d\udfe2 Beginner 1. Definition The !important flag overrides normal specificity scoring. Browser Developer Tools (opened via F12 ) allow i...",
     "topic": "26. The !important Rule &amp; Browser DevTools Inspection Debugging",
-    "keywords": "css, 26 cascade control and devtools, inspection, overridden, code, related, style, english, explanation:, why, table, definition, main-article p, intermediate, debugging, syntax, hindi, practical"
+    "keywords": "css, 26 cascade control and devtools, rule, practical, pitfalls, intermediate, works, 26-cascade-control-and-devtools, challenge, features, practice, important, explanation, topics, multilingual, expected, questions, example"
   },
   {
     "title": "01. Styling Forms, Inputs &amp; Custom Focus Rings - CSS3 Curriculum",
@@ -2772,7 +2772,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/27-ui-components/01-forms-and-inputs.html",
     "snippet": "01. Forms & Inputs - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Styling Forms, Inputs &amp; Custom Focus Rings \ud83d\udfe2 Beginner 1. Definition Styling form inputs ( input , textarea , select ) ensures visual consistency across operating systems while maintaining accessibili...",
     "topic": "01. Styling Forms, Inputs &amp; Custom Focus Rings",
-    "keywords": "css, 01 forms and inputs, code, related, place-content: center, english, explanation:, why, table, definition, 01-forms-and-inputs, forms, syntax, intermediate, hindi, practical, roman, id"
+    "keywords": "css, 01 forms and inputs, :focus-visible, states, :invalid, lt label for gt, :disabled, practical, pitfalls, intermediate, works, appearance: none, challenge, textarea, practice, explanation, important, topics"
   },
   {
     "title": "02. Card Layout Components &amp; Elevation Shadows - CSS3 Curriculum",
@@ -2782,7 +2782,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/27-ui-components/02-cards-and-elevation.html",
     "snippet": "02. Cards & Elevation - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Card Layout Components &amp; Elevation Shadows \ud83d\udfe2 Beginner 1. Definition Card Components encapsulate related media, titles, text descriptions, and action buttons into self-contained container blocks wi...",
     "topic": "02. Card Layout Components &amp; Elevation Shadows",
-    "keywords": "css, 02 cards and elevation, code, related, border-radius, overflow: hidden, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, expected, example"
+    "keywords": "css, 02 cards and elevation, grid-template-rows: subgrid, practical, shadows, intermediate, works, pitfalls, challenge, practice, explanation, components, important, topics, multilingual, display: grid, subgrid, expected"
   },
   {
     "title": "03. Responsive Navigation Bars &amp; Drawer Menus - CSS3 Curriculum",
@@ -2792,7 +2792,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/27-ui-components/03-navigation-bars.html",
     "snippet": "03. Navigation Bars - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Responsive Navigation Bars &amp; Drawer Menus \ud83d\udfe1 Intermediate 1. Definition Navigation Bars align brand logos, link lists, and search controls horizontally using Flexbox on desktop viewports, transformin...",
     "topic": "03. Responsive Navigation Bars &amp; Drawer Menus",
-    "keywords": "css, 03 navigation bars, position: sticky, code, related, 1000, backdrop-filter: blur 12px, mobile, english, explanation:, why, table, definition, navbar, intermediate, syntax, hindi, practical"
+    "keywords": "css, 03 navigation bars, navbar, active, bars, responsive, nav-header, 03-navigation-bars, menus, practical, pitfalls, intermediate, works, off-canvas, challenge, practice, explanation, important"
   },
   {
     "title": "Module 27: UI Component Library (Forms, Cards &amp; Navbars) - CSS3 Curriculum",
@@ -2802,7 +2802,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/27-ui-components/index.html",
     "snippet": "Module 27: UI Component Library - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 27: UI Component Library (Forms, Cards &amp; Navbars) \ud83d\udfe1 Intermediate Build production-ready web UI components: accessible form controls and custom focus rings, elevated card layouts with ...",
     "topic": "Module 27: UI Component Library (Forms, Cards &amp; Navbars)",
-    "keywords": "css, index, navbars, library, lessons, module, 27:, forms, this, cards, amp, component"
+    "keywords": "css, index, library, module, amp, cards, navbars, this, forms, lessons, component, 27:"
   },
   {
     "title": "28. Advanced Selectors (:is(), :where(), :has() Relational Parent Selector) - CSS3 Curriculum",
@@ -2812,7 +2812,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/28-advanced-selectors.html",
     "snippet": "28. Advanced Relational Selectors - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 28. Advanced Selectors (:is(), :where(), :has() Relational Parent Selector) \ud83d\udd34 Advanced 1. Definition Modern CSS introduces powerful relational pseudo-classes: :is() (groups selectors taking th...",
     "topic": "28. Advanced Selectors (:is(), :where(), :has() Relational Parent Selector)",
-    "keywords": "css, 28 advanced selectors, code, related, :is s1 s2, :where s1 s2, english, explanation:, why, table, definition, intermediate, syntax, hindi, practical, roman, 28-advanced-selectors, expected"
+    "keywords": "css, 28 advanced selectors, practical, pseudo-class, pitfalls, intermediate, works, state, challenge, lt img gt, practice, parent, :is s1 s2, explanation, :has, important, topics, multilingual"
   },
   {
     "title": "01. Modern Features (object-fit, object-position, aspect-ratio, Scroll Snap) - CSS3 Curriculum",
@@ -2822,7 +2822,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/29-modern-css/01-modern-features.html",
     "snippet": "01. Modern Features - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Modern Features (object-fit, object-position, aspect-ratio, Scroll Snap) \ud83d\udfe1 Intermediate 1. Definition object-fit: cover scales images proportionally inside aspect containers without distortion. aspect-r...",
     "topic": "01. Modern Features (object-fit, object-position, aspect-ratio, Scroll Snap)",
-    "keywords": "css, 01 modern features, code, related, aspect-ratio, snap, scroll-snap-align: center, english, explanation:, why, table, definition, intermediate, syntax, options, hindi, practical, roman"
+    "keywords": "css, 01 modern features, practical, pitfalls, intermediate, works, challenge, lt img gt, features, practice, touch, explanation, important, definition, topics, multilingual, expected, questions"
   },
   {
     "title": "02. Native CSS Nesting, Cascade Layers (@layer) &amp; @property Registration - CSS3 Curriculum",
@@ -2832,7 +2832,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/29-modern-css/02-css-nesting-and-layers.html",
     "snippet": "02. CSS Nesting & Layers - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Native CSS Nesting, Cascade Layers (@layer) &amp; @property Registration \ud83d\udd34 Advanced 1. Definition Native CSS Nesting allows nesting child rules inside parent blocks using &amp; . Cascade Layers ( @...",
     "topic": "02. Native CSS Nesting, Cascade Layers (@layer) &amp; @property Registration",
-    "keywords": "css, 02 css nesting and layers, code, related, nesting, property --gradient-angle, english, explanation:, why, table, definition, native, 0deg, intermediate, syntax, gradient, hindi, practical"
+    "keywords": "css, 02 css nesting and layers, 02-css-nesting-and-layers, practical, property, pitfalls, intermediate, works, layers, challenge, features, practice, explanation, important, topics, multilingual, expected, questions"
   },
   {
     "title": "03. View Transitions API, @starting-style &amp; CSS Anchor Positioning - CSS3 Curriculum",
@@ -2842,7 +2842,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/29-modern-css/03-view-transitions-and-anchors.html",
     "snippet": "03. View Transitions & Anchors - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 03. View Transitions API, @starting-style &amp; CSS Anchor Positioning \ud83d\udd34 Advanced 1. Definition The View Transitions API ( view-transition-name ) animates DOM state changes smoothly across page n...",
     "topic": "03. View Transitions API, @starting-style &amp; CSS Anchor Positioning",
-    "keywords": "css, 03 view transitions and anchors, code, related, english, explanation:, why, table, anchor-name, definition, intermediate, syntax, hindi, practical, roman, starting-style, expected, example"
+    "keywords": "css, 03 view transitions and anchors, anchor-name, practical, pitfalls, intermediate, works, challenge, features, practice, explanation, important, topics, multilingual, expected, questions, living, example"
   },
   {
     "title": "Module 29: Modern CSS Features &amp; Specifications - CSS3 Curriculum",
@@ -2852,7 +2852,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/29-modern-css/index.html",
     "snippet": "Module 29: Modern CSS - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 29: Modern CSS Features &amp; Specifications \ud83d\udd34 Advanced Explore bleeding-edge modern CSS capabilities: Native CSS Nesting ( &amp; ), Cascade Layers ( @layer ), Custom Property Registration ( @prope...",
     "topic": "Module 29: Modern CSS Features &amp; Specifications",
-    "keywords": "css, index, lessons, this, layer, modern, property, view-transition-name, specifications, scope, features, module, starting-style, amp, 29:"
+    "keywords": "css, index, starting-style, 29:, scope, specifications, property, layer, module, amp, this, features, modern, lessons, view-transition-name"
   },
   {
     "title": "01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`) - CSS3 Curriculum",
@@ -2862,7 +2862,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/30-architecture-and-dark-mode/01-css-methodologies-bem.html",
     "snippet": "01. BEM Methodology - CSS3 &#128187; Learn Coding &#9776; Menu 01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`) \ud83d\udfe1 Difficulty: Intermediate | Scalable Naming Conventions, Component Isolation &amp; BEM Rules \ud83d\udcd6 Definition BEM (Block Element Modifier) is a pop...",
     "topic": "01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`)",
-    "keywords": "css, 01 css methodologies bem, hindi, card__title, navigation, challenge, methodology, __, card, practical, button__icon, beginner, card--featured, button--primary, roman, definition, amp, button"
+    "keywords": "css, 01 css methodologies bem, practical, card--featured, breadcrumbs, button__icon, architecture, challenge, practice, explanation, multilingual, questions, block__element--modifier, button, roman, bem, beginner, explanation:"
   },
   {
     "title": "02. Dark Mode Theming with CSS Custom Properties &amp; `prefers-color-scheme` - CSS3 Curriculum",
@@ -2872,7 +2872,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/30-architecture-and-dark-mode/02-dark-mode-color-schemes.html",
     "snippet": "02. Dark Mode Theming - CSS3 &#128187; Learn Coding &#9776; Menu 02. Dark Mode Theming with CSS Custom Properties &amp; `prefers-color-scheme` \ud83d\udfe1 Difficulty: Intermediate | Responsive Dark Mode, Color Variables &amp; System Preferences \ud83d\udcd6 Definition Dark Mode Theming adapts webpage...",
     "topic": "02. Dark Mode Theming with CSS Custom Properties &amp; `prefers-color-scheme`",
-    "keywords": "css, 02 dark mode color schemes, custom, hindi, with, navigation, challenge, practical, beginner, theming, dark, roman, 02-dark-mode-color-schemes, definition, amp, variables, questions, multilingual"
+    "keywords": "css, 02 dark mode color schemes, practical, breadcrumbs, properties, challenge, automatic, practice, explanation, theming, multilingual, questions, variables, 02-dark-mode-color-schemes, roman, beginner, theme, prefers-color-scheme"
   },
   {
     "title": "Module 30: CSS Architecture &amp; Dark Mode Theming - CSS3 Curriculum",
@@ -2882,7 +2882,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/30-architecture-and-dark-mode/index.html",
     "snippet": "30. Architecture &amp; Dark Mode - CSS3 Module &#128187; Learn Coding &#9776; Menu Module 30: CSS Architecture &amp; Dark Mode Theming \ud83d\udfe1 Difficulty: Intermediate | 2 Detailed Lessons Master maintainable CSS organization using BEM (Block Element Modifier) methodology, CSS custom p...",
     "topic": "Module 30: CSS Architecture &amp; Dark Mode Theming",
-    "keywords": "css, index, architecture, lessons, theming, this, 30:, navigation, prefers-color-scheme, mode, dark, module, amp"
+    "keywords": "css, index, dark, mode, module, amp, 30:, architecture, this, navigation, prefers-color-scheme, lessons, theming"
   },
   {
     "title": "31. Overflow, Text Truncation, Lists &amp; Table Styling - CSS3 Curriculum",
@@ -2892,7 +2892,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/31-overflow-lists-tables.html",
     "snippet": "31. Overflow, Lists & Tables - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu 31. Overflow, Text Truncation, Lists &amp; Table Styling \ud83d\udfe2 Beginner 1. Definition overflow ( visible , hidden , scroll , auto ) controls box clipping. Text truncation ( text-overflow: ellipsis ) tr...",
     "topic": "31. Overflow, Text Truncation, Lists &amp; Table Styling",
-    "keywords": "css, 31 overflow lists tables, code, related, text, -webkit-line-clamp: 3, english, explanation:, why, table, border-collapse: collapse, definition, intermediate, syntax, hindi, practical, roman, values"
+    "keywords": "css, 31 overflow lists tables, list-style: none, practical, pitfalls, intermediate, works, values, challenge, practice, explanation, important, definition, topics, multilingual, overflow, expected, questions"
   },
   {
     "title": "01. Capstone Project: Responsive SaaS Landing Page - CSS3 Curriculum",
@@ -2902,7 +2902,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/32-mini-projects/01-responsive-landing-page.html",
     "snippet": "01. Responsive Landing Page - CSS3 Capstone &#128187; Learn Coding &#9776; Menu 01. Capstone Project: Responsive SaaS Landing Page \ud83d\udd34 Advanced 1. Definition This capstone project guides you through building a complete, production-grade Mobile-First Responsive SaaS Product Landing ...",
     "topic": "01. Capstone Project: Responsive SaaS Landing Page",
-    "keywords": "css, 01 responsive landing page, hindi, position: sticky, grid-template-columns, output, challenge, common, works, why, how, limitations, responsive, practical, beginner, related, project:, used"
+    "keywords": "css, 01 responsive landing page, page, project:, production, responsive, practical, landing, pitfalls, intermediate, works, hero-cta-group, challenge, practice, explanation, important, clamp, topics"
   },
   {
     "title": "02. Capstone Project: Analytics Dashboard Card UI Grid - CSS3 Curriculum",
@@ -2912,7 +2912,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/32-mini-projects/02-dashboard-card-ui.html",
     "snippet": "02. Dashboard Card UI - CSS3 Capstone &#128187; Learn Coding &#9776; Menu 02. Capstone Project: Analytics Dashboard Card UI Grid \ud83d\udd34 Advanced 1. Definition This capstone project guides you through building a 2D Auto-Responsive Analytics Dashboard Card UI Grid featuring 2D CSS Grid ...",
     "topic": "02. Capstone Project: Analytics Dashboard Card UI Grid",
-    "keywords": "css, 02 dashboard card ui, hindi, 02-dashboard-card-ui, output, challenge, subgrid, works, common, card, widget, how, why, grid-column: span 2, limitations, practical, related, beginner"
+    "keywords": "css, 02 dashboard card ui, project:, grid-template-rows: subgrid, grid-column: span 1, practical, pitfalls, intermediate, works, grid, challenge, practice, explanation, important, topics, multilingual, subgrid, expected"
   },
   {
     "title": "03. Capstone Project: Dark Mode Developer Portfolio - CSS3 Curriculum",
@@ -2922,7 +2922,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/32-mini-projects/03-dark-mode-portfolio.html",
     "snippet": "03. Dark Mode Portfolio - CSS3 Capstone &#128187; Learn Coding &#9776; Menu 03. Capstone Project: Dark Mode Developer Portfolio \ud83d\udd34 Advanced 1. Definition This capstone project guides you through building a Modern Developer Portfolio featuring light/dark theme switching using CSS c...",
     "topic": "03. Capstone Project: Dark Mode Developer Portfolio",
-    "keywords": "css, 03 dark mode portfolio, var --text-primary, hindi, output, challenge, common, works, 03-dark-mode-portfolio, project-card--featured, portfolio-hero, how, why, portfolio, limitations, practical, related, beginner"
+    "keywords": "css, 03 dark mode portfolio, project:, :root, practical, pitfalls, intermediate, works, architecture, --bg-primary, portfolio-hero, challenge, practice, portfolio-hero__avatar, explanation, important, 03-dark-mode-portfolio, topics"
   },
   {
     "title": "Module 32: Capstone CSS Mini Projects - CSS3 Curriculum",
@@ -2932,7 +2932,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/32-mini-projects/index.html",
     "snippet": "Module 32: Capstone Projects - CSS3 Curriculum &#128187; Learn Coding &#9776; Menu Module 32: Capstone CSS Mini Projects \ud83d\udd34 Advanced Apply everything you have learned to build complete real-world projects: a mobile-first responsive SaaS landing page, an analytical dashboard card U...",
     "topic": "Module 32: Capstone CSS Mini Projects",
-    "keywords": "css, index, capstone, 32:, this, mini, module, projects"
+    "keywords": "css, index, 32:, module, mini, this, capstone, projects"
   },
   {
     "title": "\ud83c\udfa8 Modern CSS3 &amp; Responsive Web Design Master Curriculum - CSS3 Curriculum",
@@ -2942,7 +2942,7 @@ window.SEARCH_INDEX = [
     "url": "CSS/index.html",
     "snippet": "Modern CSS3 & Responsive Web Design Curriculum - Learn CSS &#128187; Learn Coding &#9776; Menu \ud83c\udfa8 Modern CSS3 &amp; Responsive Web Design Master Curriculum CSS (Cascading Style Sheets) is the standard language used to control visual presentation, styling, layout, typography, color...",
     "topic": "\ud83c\udfa8 Modern CSS3 &amp; Responsive Web Design Master Curriculum",
-    "keywords": "css, index, structured, web, master, 32-module, checklist, minmax, responsive, amp, curriculum, pathway, lt link rel stylesheet gt, :has, complete, 01 08 core syntax amp sizing, 32 capstone projects, modern"
+    "keywords": "css, index, responsive, css3, complete, checklist, clamp, :has, design, learning, web, structured, modern, pathway, 32-module, minmax, master, 01 08 core syntax amp sizing"
   },
   {
     "title": "Introduction to Version Control & Git - Git & GitHub Curriculum",
@@ -2952,7 +2952,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/01-introduction-to-version-control.html",
     "snippet": "01 introduction to version control - Git and GitHub &#128187; Learn Coding &#9776; Menu Introduction to Version Control & Git \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Version Control System (VCS) is software that tracks and records changes made to files over time, allowing developers to recall ...",
     "topic": "Version Control Fundamentals",
-    "keywords": "git, version control, VCS, distributed, history tracking, related, try, simple, project_final_updated2, why, definition, diff, practical, example, common, topics, navigation, output"
+    "keywords": "git, version control, VCS, distributed, history tracking, practical, yourself, state, concepts, challenge, git --version, explanation, important, topics, multilingual, project_final, final_v2_final zip, centralized"
   },
   {
     "title": "Git Installation & Environment Setup - Git & GitHub Curriculum",
@@ -2962,7 +2962,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/02-installation-and-setup.html",
     "snippet": "02 installation and setup - Git and GitHub &#128187; Learn Coding &#9776; Menu Git Installation & Environment Setup \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Setting up Git involves installing the Git Command Line Interface (CLI) binary tools on your operating system (Windows, Linux, or macOS) and...",
     "topic": "Git Installation & Setup",
-    "keywords": "git, setup, installation, git bash, terminal, related, simple, pwd, instructions, why, definition, cat, path, common, topics, navigation, output, use"
+    "keywords": "git, setup, installation, git bash, terminal, yourself, breakdown, across, challenge, systems, git --version, explanation, important, verifying, multilingual, topics, ls, pwd"
   },
   {
     "title": "Git Configuration (git config) - Git & GitHub Curriculum",
@@ -2972,7 +2972,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/03-git-configuration.html",
     "snippet": "03 git configuration - Git and GitHub &#128187; Learn Coding &#9776; Menu Git Configuration ( git config ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition git config is the command used to customize Git's behavior, user identity settings, default editor preferences, line-ending conversions, and branch n...",
     "topic": "Git Configuration",
-    "keywords": "git, git config, user.name, user.email, global settings, related, --system, first-time, simple, why, definition, common, topics, navigation, output, use, breakdown, user name"
+    "keywords": "git, git config, user.name, user.email, global settings, yourself, breakdown, 03-git-configuration, challenge, explanation, important, definition, topics, multilingual, config, essential, mistakes, simple"
   },
   {
     "title": "Initializing a Repository (git init) - Git & GitHub Curriculum",
@@ -2982,7 +2982,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/04-initializing-a-repository.html",
     "snippet": "04 initializing a repository - Git and GitHub &#128187; Learn Coding &#9776; Menu Initializing a Repository ( git init ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition git init is the command used to initialize a brand-new Git repository. Executing git init creates a hidden .git directory inside your p...",
     "topic": "Initializing Repositories",
-    "keywords": "git, git init, repository, .git directory, related, simple, why, definition, under, syntax, practical, example, common, init, topics, navigation, output, use"
+    "keywords": "git, git init, repository, .git directory, practical, yourself, initializing, challenge, explanation, important, topics, multilingual, hood:, under, 04-initializing-a-repository, example, mistakes, simple"
   },
   {
     "title": "Git File States & The 3 Trees - Git & GitHub Curriculum",
@@ -2992,7 +2992,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/05-git-file-states-and-lifecycle.html",
     "snippet": "05 git file states and lifecycle - Git and GitHub &#128187; Learn Coding &#9776; Menu Git File States & The 3 Trees \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Git manages files through Three Architectural Areas (The Working Directory, The Staging Area, and The Commit Repository) and categorizes fil...",
     "topic": "Git File States & Lifecycle",
-    "keywords": "git, untracked, modified, staged, committed, git status, areas, related, simple, why, definition, file, app js, practical, example, trees, common, lifecycle"
+    "keywords": "git, untracked, modified, staged, committed, git status, states, practical, yourself, breakdown, challenge, explanation, important, topics, multilingual, app js, 05-git-file-states-and-lifecycle, example"
   },
   {
     "title": "01. The Staging Area Index &amp; `git add` Command - Git & GitHub Curriculum",
@@ -3002,7 +3002,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/06-staging-and-committing/01-git-add-staging-index.html",
     "snippet": "01. git add &amp; Staging Index - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 01. The Staging Area Index &amp; `git add` Command \ud83d\udfe2 Difficulty: Beginner | Staging Index, Atomic File Selection &amp; `git add .` \ud83d\udcd6 Definition The Staging Area (Index) is a middle holding grou...",
     "topic": "Git Staging & Commits",
-    "keywords": "git, git add, git commit, staging area, version control, breadcrumbs, 01-git-add-staging-index, english, explanation:, files, definition, area, hindi, practical, roman, add, coding, navigation"
+    "keywords": "git, git add, git commit, staging area, version control, practical, breadcrumbs, index, area, challenge, practice, explanation, multilingual, git add filename, questions, selective, roman, staging"
   },
   {
     "title": "02. Commit History Snapshots (`git commit`) &amp; Conventional Commit Messages - Git & GitHub Curriculum",
@@ -3012,7 +3012,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/06-staging-and-committing/02-git-commit-and-messages.html",
     "snippet": "02. git commit &amp; Messages - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 02. Commit History Snapshots (`git commit`) &amp; Conventional Commit Messages \ud83d\udfe2 Difficulty: Beginner | Repository Commit Snapshots, SHA-1 Hashes &amp; Message Best Practices \ud83d\udcd6 Definition The git...",
     "topic": "Git Staging & Commits",
-    "keywords": "git, git add, git commit, staging area, version control, snapshots, breadcrumbs, english, explanation:, challenge, definition, git commit -m message, hindi, practical, roman, coding, navigation, questions"
+    "keywords": "git, git add, git commit, staging area, version control, commit, practical, breadcrumbs, git commit -m message, challenge, practice, explanation, multilingual, commits, questions, roman, beginner, explanation:"
   },
   {
     "title": "Module 06: Git Staging Area (`git add`) &amp; Commit History (`git commit`) - Git & GitHub Curriculum",
@@ -3022,7 +3022,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/06-staging-and-committing/index.html",
     "snippet": "06. Staging &amp; Committing - Git &amp; GitHub Module &#128187; Learn Coding &#9776; Menu Module 06: Git Staging Area (`git add`) &amp; Commit History (`git commit`) \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master the fundamental Git workflow of moving changes from working di...",
     "topic": "Git Staging & Commits",
-    "keywords": "git, git add, git commit, staging area, version control, git commit -m msg, add, navigation, staging, history, lessons, commit, module, index, this, area, amp, 06:"
+    "keywords": "git, git add, git commit, staging area, version control, index, commit, history, module, area, staging, amp, this, navigation, add, lessons, git commit -m msg, 06:"
   },
   {
     "title": "01. Viewing Commit Logs (`git log`) &amp; One-Line Graph Formatting - Git & GitHub Curriculum",
@@ -3032,7 +3032,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/07-viewing-history-and-git-log/01-git-log-formatting.html",
     "snippet": "01. git log Formatting - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 01. Viewing Commit Logs (`git log`) &amp; One-Line Graph Formatting \ud83d\udfe2 Difficulty: Beginner | Log Inspection, One-Line Summaries &amp; ASCII Commit Graphs \ud83d\udcd6 Definition The git log command displays the ch...",
     "topic": "01. Viewing Commit Logs (`git log`) &amp; One-Line Graph Formatting",
-    "keywords": "git-and-github, 01 git log formatting, one-line, breadcrumbs, english, explanation:, definition, hindi, practical, roman, 01-git-log-formatting, log, git log --oneline, logs, coding, navigation, questions, beginner"
+    "keywords": "git-and-github, 01 git log formatting, --graph, commit, practical, breadcrumbs, challenge, practice, explanation, 01-git-log-formatting, multilingual, questions, --oneline, roman, one-line, beginner, explanation:, navigation"
   },
   {
     "title": "02. Filtering Commit Logs by Author, Date &amp; File Paths - Git & GitHub Curriculum",
@@ -3042,7 +3042,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/07-viewing-history-and-git-log/02-filtering-history-by-author-date.html",
     "snippet": "02. Filtering History by Author &amp; Date - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 02. Filtering Commit Logs by Author, Date &amp; File Paths \ud83d\udfe2 Difficulty: Beginner | History Search Filters, Author Scoping &amp; Date Ranges \ud83d\udcd6 Definition Git allows filtering histori...",
     "topic": "02. Filtering Commit Logs by Author, Date &amp; File Paths",
-    "keywords": "git-and-github, 02 filtering history by author date, 02-filtering-history-by-author-date, --since, filtering, breadcrumbs, --author name, english, explanation:, definition, file, options, hindi, practical, roman, log, --since 1 week ago, logs"
+    "keywords": "git-and-github, 02 filtering history by author date, git log -- index html, --since, commit, practical, breadcrumbs, challenge, practice, explanation, multilingual, questions, paths, roman, beginner, explanation:, navigation, log"
   },
   {
     "title": "Module 07: Viewing Repository History (`git log`) - Git & GitHub Curriculum",
@@ -3052,7 +3052,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/07-viewing-history-and-git-log/index.html",
     "snippet": "07. Viewing History &amp; git log - Git &amp; GitHub Module &#128187; Learn Coding &#9776; Menu Module 07: Viewing Repository History (`git log`) \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master inspecting commit history using git log , formatting commit graphs ( --oneline --gr...",
     "topic": "Module 07: Viewing Repository History (`git log`)",
-    "keywords": "git-and-github, index, viewing, log, git log, git, navigation, --oneline --graph, history, module, 07:, this, repository, lessons"
+    "keywords": "git-and-github, index, 07:, --oneline --graph, log, history, viewing, module, this, navigation, lessons, repository, git log, git"
   },
   {
     "title": "Ignoring Files (.gitignore) - Git & GitHub Curriculum",
@@ -3062,7 +3062,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/08-ignoring-files-with-gitignore.html",
     "snippet": "08 ignoring files with gitignore - Git and GitHub &#128187; Learn Coding &#9776; Menu Ignoring Files ( .gitignore ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A .gitignore file is a plain text configuration file placed in your repository root directory that tells Git which specific files, directori...",
     "topic": "Ignoring Files (.gitignore)",
-    "keywords": "git, gitignore, pattern matching, exclusion rules, related, simple, why, files, definition, syntax, practical, env, example, 08-ignoring-files-with-gitignore, common, topics, navigation, output"
+    "keywords": "git, gitignore, pattern matching, exclusion rules, practical, yourself, breakdown, challenge, explanation, important, definition, topics, multilingual, example, mistakes, simple, syntax, node_modules"
   },
   {
     "title": "Inspecting Changes (git diff) - Git & GitHub Curriculum",
@@ -3072,7 +3072,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/09-git-diff-and-inspecting-changes.html",
     "snippet": "09 git diff and inspecting changes - Git and GitHub &#128187; Learn Coding &#9776; Menu Inspecting Changes ( git diff ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition git diff is the command used to inspect line-by-line changes made to files across your Working Directory, Staging Area, previous commits...",
     "topic": "Inspecting Changes (git diff)",
-    "keywords": "git, git diff, unstaged changes, staged diff, head, related, try, simple, why, definition, diff, practical, 09-git-diff-and-inspecting-changes, example, git diff --staged, inspecting, common, topics"
+    "keywords": "git, git diff, unstaged changes, staged diff, unified, 09-git-diff-and-inspecting-changes, practical, yourself, challenge, explanation, important, topics, multilingual, head, example, inspecting, mistakes, modes"
   },
   {
     "title": "Undoing Local Changes (git restore) - Git & GitHub Curriculum",
@@ -3082,7 +3082,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/10-undoing-changes-and-git-restore.html",
     "snippet": "10 undoing changes and git restore - Git and GitHub &#128187; Learn Coding &#9776; Menu Undoing Local Changes ( git restore ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition git restore is a modern Git command (introduced in Git 2.23) designed specifically to discard uncommitted modifications in your Wo...",
     "topic": "Undoing Changes (git restore)",
-    "keywords": "git, git restore, discard changes, unstage, git restore filename, related, try, simple, why, definition, practical, git restore --staged filename, example, undoing, common, topics, navigation, output"
+    "keywords": "git, git restore, discard changes, unstage, danger, practical, yourself, breakdown, challenge, warning, explanation, important, git restore filename, topics, multilingual, example, git add, mistakes"
   },
   {
     "title": "01. Local History Rewriting: `git reset` (`--soft`, `--mixed`, `--hard`) - Git & GitHub Curriculum",
@@ -3092,7 +3092,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/11-git-reset-and-git-revert/01-git-reset-soft-mixed-hard.html",
     "snippet": "01. git reset Modes - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 01. Local History Rewriting: `git reset` (`--soft`, `--mixed`, `--hard`) \ud83d\udfe1 Difficulty: Intermediate | HEAD Pointer Movement, Staging Index Manipulation &amp; Destructive Resets \ud83d\udcd6 Definition The git reset c...",
     "topic": "Git History Rewriting",
-    "keywords": "git, git reset, git revert, head pointer, version control, head, breadcrumbs, comparing, rewriting:, english, --soft, explanation:, --soft head 1, definition, hindi, practical, roman, --hard head 1"
+    "keywords": "git, git reset, git revert, head pointer, version control, git reset --hard, practical, breadcrumbs, challenge, --hard, practice, explanation, multilingual, questions, head, 01-git-reset-soft-mixed-hard, roman, modes"
   },
   {
     "title": "02. Non-Destructive Shared History Undos (`git revert`) - Git & GitHub Curriculum",
@@ -3102,7 +3102,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/11-git-reset-and-git-revert/02-git-revert-safe-undo.html",
     "snippet": "02. git revert Safe Undos - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 02. Non-Destructive Shared History Undos (`git revert`) \ud83d\udfe1 Difficulty: Intermediate | Inverse Commits, Shared Team History &amp; Non-Destructive Inversion \ud83d\udcd6 Definition The git revert command safely un...",
     "topic": "Git History Rewriting",
-    "keywords": "git, git reset, git revert, head pointer, version control, public, breadcrumbs, english, explanation:, reverting, definition, hindi, practical, roman, git log --oneline, coding, navigation, questions"
+    "keywords": "git, git reset, git revert, head pointer, version control, commit, practical, breadcrumbs, challenge, practice, explanation, multilingual, reverting, questions, revert, public, roman, shared"
   },
   {
     "title": "Module 11: History Manipulation: `git reset` vs `git revert` - Git & GitHub Curriculum",
@@ -3112,7 +3112,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/11-git-reset-and-git-revert/index.html",
     "snippet": "11. git reset &amp; git revert - Git &amp; GitHub Module &#128187; Learn Coding &#9776; Menu Module 11: History Manipulation: `git reset` vs `git revert` \ud83d\udfe1 Difficulty: Intermediate | 2 Detailed Lessons Master resetting HEAD positions locally using git reset ( --soft , --mixed , -...",
     "topic": "Git History Rewriting",
-    "keywords": "git, git reset, git revert, head pointer, version control, revert, 11:, navigation, history, reset, --soft, module, index, --hard, this, --mixed, lessons, manipulation:"
+    "keywords": "git, git reset, git revert, head pointer, version control, manipulation:, revert, --soft, history, module, reset, index, this, navigation, --hard, lessons, 11:, --mixed"
   },
   {
     "title": "Branching Basics (git branch, git switch) - Git & GitHub Curriculum",
@@ -3122,7 +3122,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/12-branching-basics.html",
     "snippet": "12 branching basics - Git and GitHub &#128187; Learn Coding &#9776; Menu Branching Basics ( git branch , git switch ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Branch in Git is a lightweight, moveable pointer to a specific commit. Branching enables developers to diverge from the main line of dev...",
     "topic": "Git Branching",
-    "keywords": "git, git branch, git switch, git checkout, feature branches, related, try, simple, branching, why, definition, practical, example, common, topics, navigation, output, use"
+    "keywords": "git, git branch, git switch, git checkout, feature branches, basics, branch, practical, yourself, breakdown, challenge, explanation, important, topics, multilingual, example, mistakes, simple"
   },
   {
     "title": "Merging Branches (git merge) - Git & GitHub Curriculum",
@@ -3132,7 +3132,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/13-merging-branches.html",
     "snippet": "13 merging branches - Git and GitHub &#128187; Learn Coding &#9776; Menu Merging Branches ( git merge ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition git merge is the command used to integrate independent commit histories from a source branch (e.g. feature-login ) into a target branch (e.g. main )...",
     "topic": "Merging Branches",
-    "keywords": "git, git merge, fast-forward merge, 3-way merge, related, try, simple, why, git merge feature, definition, practical, example, branches, 13-merging-branches, common, topics, navigation, merge"
+    "keywords": "git, git merge, fast-forward merge, 3-way merge, practical, yourself, breakdown, challenge, git switch main, explanation, important, topics, multilingual, feature, example, mistakes, simple, merging"
   },
   {
     "title": "Understanding Git Conflict Markers - Git & GitHub Curriculum",
@@ -3142,7 +3142,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/14-merge-conflicts/conflict-markers.html",
     "snippet": "Understanding Conflict Markers - Git & GitHub &#128187; Learn Coding &#9776; Menu Understanding Git Conflict Markers \ud83d\udfe2 Intermediate Level | Version Control Anatomy \ud83d\udcd6 Definition Conflict Markers are textual boundaries inserted into source files by Git when an automatic merge fails...",
     "topic": "Git Merge Conflicts",
-    "keywords": "git, git merge, merge conflicts, resolution, version control, exercises, head, code, git diff, tiered, cases, lt lt lt lt lt lt lt head, definition, syntax, practical, expected, common, explanations"
+    "keywords": "git, git merge, merge conflicts, resolution, version control, markers, practical, breakdown, practice, gt gt gt gt gt gt gt, multilingual, exercises, expected, purpose, head, mistakes, code, syntax"
   },
   {
     "title": "Handling Merge Conflicts in Git - Git & GitHub Curriculum",
@@ -3152,7 +3152,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/14-merge-conflicts/index.html",
     "snippet": "Merge Conflicts - Git & GitHub &#128187; Learn Coding &#9776; Menu Handling Merge Conflicts in Git \ud83d\udfe2 Module Overview: Master conflict markers, 3-way merge resolution, and staging resolved commits. \ud83d\udcd6 What are Merge Conflicts? A Merge Conflict occurs when Git is unable to automatic...",
     "topic": "Git Merge Conflicts",
-    "keywords": "git, git merge, merge conflicts, resolution, version control, are, merge, gt gt gt gt gt gt gt branch, lt lt lt lt lt lt lt head, module, git add, conflicts, index, what, handling, lessons"
+    "keywords": "git, git merge, merge conflicts, resolution, version control, lt lt lt lt lt lt lt head, are, gt gt gt gt gt gt gt branch, module, index, conflicts, what, handling, git add, lessons, merge"
   },
   {
     "title": "Git Merge Conflict Resolution Workflow - Git & GitHub Curriculum",
@@ -3162,7 +3162,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/14-merge-conflicts/resolution-workflow.html",
     "snippet": "Resolution Workflow - Git & GitHub &#128187; Learn Coding &#9776; Menu Git Merge Conflict Resolution Workflow \ud83d\udfe2 Intermediate Level | Version Control DevOps \ud83d\udcd6 Definition A Git Merge Conflict Resolution Workflow is the systematic process of identifying conflicting file blocks marke...",
     "topic": "Git Merge Conflicts",
-    "keywords": "git, git merge, merge conflicts, resolution, version control, exercises, code, tiered, cases, definition, syntax, practical, git status, resolution-workflow, expected, lt lt lt lt lt lt lt, common, explanations"
+    "keywords": "git, git merge, merge conflicts, resolution, version control, lt lt lt lt lt lt lt, git status, resolution-workflow, practical, breakdown, practice, gt gt gt gt gt gt gt, workflow, multilingual, exercises, expected, purpose, git add"
   },
   {
     "title": "Git Rebase (git rebase) - Git & GitHub Curriculum",
@@ -3172,7 +3172,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/15-git-rebase.html",
     "snippet": "15 git rebase - Git and GitHub &#128187; Learn Coding &#9776; Menu Git Rebase ( git rebase ) \ud83d\udd34 Advanced \ud83d\udcd6 Definition git rebase is an advanced Git command that takes all commits from a feature branch and re-applies them one by one on top of another base branch's latest commit, cr...",
     "topic": "Git Rebase",
-    "keywords": "git, git rebase, linear history, interactive rebase, rebasing, related, try, simple, why, golden, definition, topics, navigation, merge, output, use, comparison, breakdown"
+    "keywords": "git, git rebase, linear history, interactive rebase, rule, rebasing, yourself, breakdown, challenge, git merge, explanation, important, topics, multilingual, simple, navigation, related, the"
   },
   {
     "title": "Git Stash (git stash) - Git & GitHub Curriculum",
@@ -3182,7 +3182,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/16-git-stash.html",
     "snippet": "16 git stash - Git and GitHub &#128187; Learn Coding &#9776; Menu Git Stash ( git stash ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition git stash is a command used to temporarily shelve (save aside) uncommitted local modifications in your Working Directory and Staging Area into a temporary clipboa...",
     "topic": "Git Stash",
-    "keywords": "git, git stash, stash pop, temporary save, head, git stash pop, related, try, simple, why, definition, practical, example, common, topics, navigation, output, use"
+    "keywords": "git, git stash, stash pop, temporary save, git stash apply, practical, yourself, breakdown, challenge, explanation, important, definition, topics, multilingual, head, 16-git-stash, example, mistakes"
   },
   {
     "title": "Remote Repositories (git remote) - Git & GitHub Curriculum",
@@ -3192,7 +3192,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/17-remote-repositories-and-remotes.html",
     "snippet": "17 remote repositories and remotes - Git and GitHub &#128187; Learn Coding &#9776; Menu Remote Repositories ( git remote ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Remote Repository is a version of your Git repository hosted on the internet, a private network server, or a cloud platform (such a...",
     "topic": "Remote Repositories",
-    "keywords": "git, git remote, origin, github remotes, related, try, simple, why, definition, practical, example, repositories, common, topics, navigation, output, use, breakdown"
+    "keywords": "git, git remote, origin, github remotes, git remote add origin, practical, yourself, breakdown, challenge, explanation, important, definition, topics, multilingual, example, mistakes, simple, git remote -v"
   },
   {
     "title": "Syncing Remotes (git push, git pull) - Git & GitHub Curriculum",
@@ -3202,7 +3202,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/18-git-push-and-git-pull.html",
     "snippet": "18 git push and git pull - Git and GitHub &#128187; Learn Coding &#9776; Menu Syncing Remotes ( git push , git pull ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition git push uploads local repository commits to a remote server (like GitHub). git pull fetches latest commits from a remote server and autom...",
     "topic": "Git Push & Git Pull",
-    "keywords": "git, git push, git pull, remote sync, origin main, related, 18-git-push-and-git-pull, simple, --set-upstream, why, definition, syntax, practical, -u, rejection, example, syncing, pull"
+    "keywords": "git, git push, git pull, remote sync, origin main, remotes, --set-upstream, pull, practical, yourself, breakdown, challenge, explanation, important, topics, multilingual, example, mistakes"
   },
   {
     "title": "Remote Tracking & Fetching (git fetch) - Git & GitHub Curriculum",
@@ -3212,7 +3212,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/19-git-fetch-and-remote-branches.html",
     "snippet": "19 git fetch and remote branches - Git and GitHub &#128187; Learn Coding &#9776; Menu Remote Tracking & Fetching ( git fetch ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition git fetch is a safe inspection command that downloads new commits, files, and branch references from a remote server into you...",
     "topic": "Git Fetch & Tracking Branches",
-    "keywords": "git, git fetch, tracking branches, upstream, related, fetch, try, git diff, origin, simple, why, definition, practical, branches, example, common, topics, navigation"
+    "keywords": "git, git fetch, tracking branches, upstream, practical, yourself, challenge, git merge, explanation, important, 19-git-fetch-and-remote-branches, topics, multilingual, fetching, git diff main origin main, tracking, example, mistakes"
   },
   {
     "title": "Introduction to GitHub Platform - Git & GitHub Curriculum",
@@ -3222,7 +3222,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/20-introduction-to-github.html",
     "snippet": "20 introduction to github - Git and GitHub &#128187; Learn Coding &#9776; Menu Introduction to GitHub Platform \ud83d\udfe2 Beginner \ud83d\udcd6 Definition GitHub is a cloud-based web hosting platform for Git repositories that provides a graphical interface, collaboration tools, access controls, code...",
     "topic": "Introduction to GitHub",
-    "keywords": "github, cloud repository, web interface, developer profile, related, readme md, github-practice, git-practice, 20-introduction-to-github, origin, simple, git branch -m main, why, definition, web, env, tabs, common"
+    "keywords": "github, cloud repository, web interface, developer profile, failed to push some refs, git remote add origin, yourself, breakdown, challenge, explanation, important, platform, topics, multilingual, git-practice, navigating, web, simple"
   },
   {
     "title": "01. Repository Forking &amp; Configuring `upstream` Remotes - Git & GitHub Curriculum",
@@ -3232,7 +3232,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/21-forking-and-pull-requests/01-forking-and-upstream-remotes.html",
     "snippet": "01. Forking &amp; Upstream Remotes - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 01. Repository Forking &amp; Configuring `upstream` Remotes \ud83d\udfe1 Difficulty: Intermediate | GitHub Forking, Upstream Synchronization &amp; Open Source Workflows \ud83d\udcd6 Definition A Fork creates a pe...",
     "topic": "01. Repository Forking &amp; Configuring `upstream` Remotes",
-    "keywords": "git-and-github, 01 forking and upstream remotes, breadcrumbs, english, explanation:, git remote add upstream, definition, hindi, practical, roman, setting, syncing, coding, navigation, questions, beginner, line-by-line, amp"
+    "keywords": "git-and-github, 01 forking and upstream remotes, remotes, practical, breadcrumbs, challenge, practice, setting, explanation, git merge upstream main, multilingual, questions, roman, 01-forking-and-upstream-remotes, git remote -v, beginner, explanation:, navigation"
   },
   {
     "title": "02. Creating Pull Requests (PRs), Code Reviews &amp; Merging - Git & GitHub Curriculum",
@@ -3242,7 +3242,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/21-forking-and-pull-requests/02-pull-requests-and-code-reviews.html",
     "snippet": "02. Pull Requests &amp; Code Reviews - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 02. Creating Pull Requests (PRs), Code Reviews &amp; Merging \ud83d\udfe1 Difficulty: Intermediate | GitHub PR Creation, Code Review Discussion &amp; Squash Merges \ud83d\udcd6 Definition A Pull Request (PR) pr...",
     "topic": "02. Creating Pull Requests (PRs), Code Reviews &amp; Merging",
-    "keywords": "git-and-github, 02 pull requests and code reviews, code, breadcrumbs, english, explanation:, definition, hindi, practical, roman, pull, coding, navigation, questions, beginner, line-by-line, reviews, creating"
+    "keywords": "git-and-github, 02 pull requests and code reviews, branch, pull, practical, breadcrumbs, challenge, practice, creating, explanation, workflow, multilingual, questions, requests, feature, roman, code, merging"
   },
   {
     "title": "Module 21: Forking Repositories &amp; GitHub Pull Requests (PRs) - Git & GitHub Curriculum",
@@ -3252,7 +3252,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/21-forking-and-pull-requests/index.html",
     "snippet": "21. Forking &amp; Pull Requests - Git &amp; GitHub Module &#128187; Learn Coding &#9776; Menu Module 21: Forking Repositories &amp; GitHub Pull Requests (PRs) \ud83d\udfe1 Difficulty: Intermediate | 2 Detailed Lessons Master open source collaboration workflows using GitHub repository Forkin...",
     "topic": "Module 21: Forking Repositories &amp; GitHub Pull Requests (PRs)",
-    "keywords": "git-and-github, index, pull, upstream, navigation, 21:, prs, lessons, module, github, requests, this, forking, amp, repositories"
+    "keywords": "git-and-github, index, requests, forking, repositories, 21:, pull, prs, github, amp, module, this, navigation, lessons, upstream"
   },
   {
     "title": "SSH Keys & GitHub Authentication - Git & GitHub Curriculum",
@@ -3262,7 +3262,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/22-ssh-keys-and-github-authentication.html",
     "snippet": "22 ssh keys and github authentication - Git and GitHub &#128187; Learn Coding &#9776; Menu SSH Keys & GitHub Authentication \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition SSH (Secure Shell) authentication uses an asymmetric cryptographic key pair \u2014 a Private Key kept secure on your local computer a...",
     "topic": "SSH Keys & GitHub Auth",
-    "keywords": "github, ssh keys, authentication, security, id_rsa, pub, related, simple, ssh id_ed25519, 22-ssh-keys-and-github-authentication, why, definition, common, topics, navigation, output, use, ed25519"
+    "keywords": "github, ssh keys, authentication, security, id_rsa, pub, yourself, breakdown, work laptop, challenge, explanation, important, definition, topics, multilingual, ed25519, ssh, mistakes"
   },
   {
     "title": "GitHub Issues, Projects & Discussions - Git & GitHub Curriculum",
@@ -3272,7 +3272,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/23-github-issues-and-project-boards.html",
     "snippet": "23 github issues and project boards - Git and GitHub &#128187; Learn Coding &#9776; Menu GitHub Issues, Projects & Discussions \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition GitHub Issues is an integrated bug tracking and feature request system built directly into GitHub repositories. GitHub Projec...",
     "topic": "GitHub Issues & Projects",
-    "keywords": "github, issues, project boards, kanban, tracking, closes, related, interface, simple, 23-github-issues-and-project-boards, them, why, definition, projects, closes 45, practical, documentation, example"
+    "keywords": "github, issues, project boards, kanban, tracking, labels, discussions, closes 45, commit, bug, practical, yourself, fixes, challenge, magic, explanation, workflow, important"
   },
   {
     "title": "Free Hosting with GitHub Pages - Git & GitHub Curriculum",
@@ -3282,7 +3282,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/24-github-pages-and-hosting.html",
     "snippet": "24 github pages and hosting - Git and GitHub &#128187; Learn Coding &#9776; Menu Free Hosting with GitHub Pages \ud83d\udfe2 Beginner \ud83d\udcd6 Definition GitHub Pages is a free static web hosting service provided directly by GitHub that takes HTML, CSS, JavaScript, and asset files from a repositor...",
     "topic": "GitHub Pages Hosting",
-    "keywords": "github pages, hosting, static deployment, web hosting, gh-pages, related, simple, why, publishing, definition, yourname com, 24-github-pages-and-hosting, free, with, common, topics, navigation, use"
+    "keywords": "github pages, hosting, static deployment, web hosting, gh-pages, yourself, domains, pages, challenge, settings, explanation, important, topics, multilingual, yourname com, github, mistakes, simple"
   },
   {
     "title": "Git Tags & GitHub Releases - Git & GitHub Curriculum",
@@ -3292,7 +3292,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/25-git-tags-and-releases.html",
     "snippet": "25 git tags and releases - Git and GitHub &#128187; Learn Coding &#9776; Menu Git Tags & GitHub Releases \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A Git Tag is a reference pointer that marks a specific commit in history with a human-readable release version label (such as v1.0.0 ). A GitHub Re...",
     "topic": "Git Tags & GitHub Releases",
-    "keywords": "git, git tag, releases, versioning, semver, related, try, 25-git-tags-and-releases, simple, v1 0 0, them, why, publishing, definition, v2 0 0, v1 2 0, git push origin v1 0 0, release"
+    "keywords": "git, git tag, releases, versioning, semver, standard, release, yourself, vmajor minor patch, challenge, explanation, important, topics, multilingual, v1 2 0, github, mistakes, simple"
   },
   {
     "title": "01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`) - Git & GitHub Curriculum",
@@ -3302,7 +3302,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/26-github-actions-and-ci-cd/01-workflow-yaml-syntax.html",
     "snippet": "01. Workflow YAML Syntax - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`) \ud83d\udd34 Difficulty: Advanced | Workflow Declarations, Job Steps &amp; Action Market Place Tools \ud83d\udcd6 Definition GitHub Actions is a bui...",
     "topic": "01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`)",
-    "keywords": "git-and-github, 01 workflow yaml syntax, node, main yml, breadcrumbs, on: push pull_request, english, explanation:, yaml, test, github workflows yml, definition, hindi, practical, roman, uses: actions checkout v4, github workflows, coding"
+    "keywords": "git-and-github, 01 workflow yaml syntax, yml, github workflows, practical, breadcrumbs, architecture, challenge, practice, explanation, actions, workflow, multilingual, workflows, questions, basic, github workflows yml, test"
   },
   {
     "title": "02. Event Triggers, Matrix Builds &amp; Repository Secrets - Git & GitHub Curriculum",
@@ -3312,7 +3312,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/26-github-actions-and-ci-cd/02-action-triggers-and-jobs.html",
     "snippet": "02. Action Triggers &amp; Jobs - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 02. Event Triggers, Matrix Builds &amp; Repository Secrets \ud83d\udd34 Difficulty: Advanced | Workflow Events, Matrix Cross-Platform Testing &amp; Encrypted Secrets \ud83d\udcd6 Definition Workflows trigger on speci...",
     "topic": "02. Event Triggers, Matrix Builds &amp; Repository Secrets",
-    "keywords": "git-and-github, 02 action triggers and jobs, breadcrumbs, english, explanation:, definition, matrix: os: node-version:, schedule, hindi, practical, roman, with, cross-platform, coding, navigation, push, questions, beginner"
+    "keywords": "git-and-github, 02 action triggers and jobs, schedule, practical, breadcrumbs, 02-action-triggers-and-jobs, challenge, practice, explanation, multilingual, secrets prod_api_key, questions, builds, matrix: os: node-version:, roman, secrets key, beginner, explanation:"
   },
   {
     "title": "Module 26: GitHub Actions &amp; Automated CI/CD Workflows - Git & GitHub Curriculum",
@@ -3322,7 +3322,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/26-github-actions-and-ci-cd/index.html",
     "snippet": "26. GitHub Actions &amp; CI/CD - Git &amp; GitHub Module &#128187; Learn Coding &#9776; Menu Module 26: GitHub Actions &amp; Automated CI/CD Workflows \ud83d\udd34 Difficulty: Advanced | 2 Detailed Lessons Master automating build testing, linting, and automated deployments using GitHub Acti...",
     "topic": "Module 26: GitHub Actions &amp; Automated CI/CD Workflows",
-    "keywords": "git-and-github, index, automated, github workflows, navigation, workflows, lessons, actions, module, github, this, amp, 26:"
+    "keywords": "git-and-github, index, github workflows, github, module, 26:, amp, automated, this, navigation, lessons, actions, workflows"
   },
   {
     "title": "Terminal Productivity & Git Aliases - Git & GitHub Curriculum",
@@ -3332,7 +3332,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/27-git-aliases-and-shortcuts.html",
     "snippet": "27 git aliases and shortcuts - Git and GitHub &#128187; Learn Coding &#9776; Menu Terminal Productivity & Git Aliases \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Git Aliases are custom keyboard shortcuts and command abbreviations configured inside your Git configuration ( git config ) that repla...",
     "topic": "Git Aliases & Productivity Shortcuts",
-    "keywords": "git, aliases, shortcuts, terminal workflow, related, simple, them, why, definition, under, file, practical, git status, git checkout, example, common, topics, navigation"
+    "keywords": "git, aliases, shortcuts, terminal workflow, git status, 27-git-aliases-and-shortcuts, practical, yourself, challenge, explanation, important, topics, multilingual, git checkout, hood:, under, example, mistakes"
   },
   {
     "title": "Industry Workflows (GitFlow & Trunk-Based) - Git & GitHub Curriculum",
@@ -3342,7 +3342,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/28-git-workflows-gitflow-and-trunk-based.html",
     "snippet": "28 git workflows gitflow and trunk based - Git and GitHub &#128187; Learn Coding &#9776; Menu Industry Workflows (GitFlow & Trunk-Based) \ud83d\udd34 Advanced \ud83d\udcd6 Definition A Git Workflow (or Branching Strategy) is a standardized set of team conventions and rules defining how branches are cr...",
     "topic": "Git Workflows (GitFlow & Trunk-Based)",
-    "keywords": "git, gitflow, trunk-based development, branching strategies, related, trunk, simple, them, why, definition, summary, hotfix, hotfix bug, release, common, topics, navigation, compared"
+    "keywords": "git, gitflow, trunk-based development, branching strategies, develop, hotfix, release, trunk, yourself, trunk-based, feature login, architectures, challenge, explanation, workflow, definition, important, multilingual"
   },
   {
     "title": "Security Best Practices & Secret Protection - Git & GitHub Curriculum",
@@ -3352,7 +3352,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/29-git-best-practices-and-security.html",
     "snippet": "29 git best practices and security - Git and GitHub &#128187; Learn Coding &#9776; Menu Security Best Practices & Secret Protection \ud83d\udd34 Advanced \ud83d\udcd6 Definition Git Security & Best Practices encompass engineering standards, credential protection, repository hygiene, atomic commit conv...",
     "topic": "Git Best Practices & Security",
-    "keywords": "git, security, commit messages, secret scanning, best practices, related, simple, practices, why, definition, secret, practical, env, checklist, topics, navigation, use, response"
+    "keywords": "git, security, commit messages, secret scanning, best practices, gitignore, emergency, response, practices, practical, yourself, checklist, challenge, secret, git-filter-repo, explanation, protection, definition"
   },
   {
     "title": "01. Hands-on Project: Team Feature Branch Workflow - Git & GitHub Curriculum",
@@ -3362,7 +3362,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/30-practical-projects/01-feature-branch-workflow.html",
     "snippet": "01. Feature Branch Workflow Project - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 01. Hands-on Project: Team Feature Branch Workflow \ud83d\udd34 Difficulty: Advanced | Branch Isolation, Pull Requests &amp; Team Collaboration \ud83d\udcd6 Project Overview This project walks through isolating ...",
     "topic": "01. Hands-on Project: Team Feature Branch Workflow",
-    "keywords": "git-and-github, 01 feature branch workflow, sequence, hands-on, project, navigation, breadcrumbs, project:, command, branch, overview, team, complete, workflow, feature, amp, 01-feature-branch-workflow"
+    "keywords": "git-and-github, 01 feature branch workflow, sequence, project:, team, hands-on, feature, branch, overview, command, breadcrumbs, project, complete, amp, 01-feature-branch-workflow, navigation, workflow"
   },
   {
     "title": "02. Hands-on Project: Open Source Forking &amp; PR Workflow - Git & GitHub Curriculum",
@@ -3372,7 +3372,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/30-practical-projects/02-open-source-contribution-workflow.html",
     "snippet": "02. Open Source Contribution Workflow Project - Git &amp; GitHub &#128187; Learn Coding &#9776; Menu 02. Hands-on Project: Open Source Forking &amp; PR Workflow \ud83d\udd34 Difficulty: Advanced | GitHub Forking, Upstream Remotes &amp; Cross-Repo PRs \ud83d\udcd6 Project Overview This project guides y...",
     "topic": "02. Hands-on Project: Open Source Forking &amp; PR Workflow",
-    "keywords": "git-and-github, 02 open source contribution workflow, sequence, hands-on, project, 02-open-source-contribution-workflow, navigation, breadcrumbs, project:, command, overview, source, complete, workflow, open, forking, amp"
+    "keywords": "git-and-github, 02 open source contribution workflow, sequence, project:, forking, hands-on, command, overview, 02-open-source-contribution-workflow, breadcrumbs, project, amp, complete, open, navigation, source, workflow"
   },
   {
     "title": "Module 30: Practical Git &amp; GitHub End-to-End Projects - Git & GitHub Curriculum",
@@ -3382,7 +3382,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/30-practical-projects/index.html",
     "snippet": "30. Practical Projects &amp; Workflows - Git &amp; GitHub Module &#128187; Learn Coding &#9776; Menu Module 30: Practical Git &amp; GitHub End-to-End Projects \ud83d\udd34 Difficulty: Advanced | 2 Complete Hands-on Projects Master real-world Git software workflows by walking step-by-step th...",
     "topic": "Module 30: Practical Git &amp; GitHub End-to-End Projects",
-    "keywords": "git-and-github, index, git, navigation, lessons, module, end-to-end, projects, github, this, practical, amp, 30:"
+    "keywords": "git-and-github, index, practical, github, module, amp, 30:, end-to-end, this, navigation, lessons, git, projects"
   },
   {
     "title": "\ud83d\udd00 Learn Git &amp; GitHub \u2014 Version Control &amp; Collaboration Masterclass - Git & GitHub Curriculum",
@@ -3392,7 +3392,7 @@ window.SEARCH_INDEX = [
     "url": "Git-and-GitHub/index.html",
     "snippet": "Git-and-GitHub Master Syllabus - Git and GitHub &#128187; Learn Coding &#9776; Menu \ud83d\udd00 Learn Git &amp; GitHub \u2014 Version Control &amp; Collaboration Masterclass Git is the world's most popular distributed version control system, and GitHub is the premier cloud platform for code hos...",
     "topic": "\ud83d\udd00 Learn Git &amp; GitHub \u2014 Version Control &amp; Collaboration Masterclass",
-    "keywords": "git-and-github, index, you, git diff, will, master, syllabus, git status, checklist, path, git checkout, git switch, navigation, git stash, git rebase, git config, learn, amp"
+    "keywords": "git-and-github, index, git switch, git status, gitignore, checklist, what, collaboration, learn, git checkout, git stash, you, learning, github, git restore, will, navigation, progress"
   },
   {
     "title": "Set Up VS Code for HTML - HTML5 Curriculum",
@@ -3402,7 +3402,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/01-setup-vs-code.html",
     "snippet": "01 setup vs code - HTML5 &#128187; Learn Coding &#9776; Menu Set Up VS Code for HTML \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Visual Studio Code (commonly called VS Code ) is a free, lightweight, and powerful code editor developed by Microsoft. It is used by web developers to write, format, save,...",
     "topic": "Set Up VS Code for HTML",
-    "keywords": "html, 01 setup vs code, code, you, related, lt h1 gt, simple, 01-setup-vs-code, will, why, definition, syntax, summary, example, boilerplate, common, topics, navigation"
+    "keywords": "html, 01 setup vs code, extensions, 01-setup-vs-code, boilerplate, yourself, complete, what, explanation, topics, multilingual, you, ctrl s, example, remember, mistakes, my-first-site, code"
   },
   {
     "title": "Introduction to HTML - HTML5 Curriculum",
@@ -3412,7 +3412,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/02-introduction.html",
     "snippet": "02 introduction - HTML5 &#128187; Learn Coding &#9776; Menu Introduction to HTML \ud83d\udfe2 Beginner \ud83d\udcd6 Definition HTML stands for HyperText Markup Language . It is the standard markup language used to create, structure, and define the content displayed on web pages across the World Wide W...",
     "topic": "Introduction to HTML",
-    "keywords": "html, 02 introduction, code, you, try, related, lt h1 gt, simple, concepts:, will, why, definition, summary, restaurant html, common, topics, navigation, output"
+    "keywords": "html, 02 introduction, yourself, what, explanation, topics, multilingual, analogy, elements, you, remember, mistakes, code, simple, will, navigation, lt h1 gt, lt h2 gt"
   },
   {
     "title": "HTML Document Structure & Metadata - HTML5 Curriculum",
@@ -3422,7 +3422,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/03-html-document-structure.html",
     "snippet": "03 html document structure - HTML5 &#128187; Learn Coding &#9776; Menu HTML Document Structure & Metadata \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Every standard HTML5 document follows a mandatory structural boilerplate. The document is split into two primary sections: the &lt;head&gt; section (w...",
     "topic": "HTML Document Structure & Metadata",
-    "keywords": "html, 03 html document structure, structure, you, related, will, why, definition, summary, example, boilerplate, common, topics, navigation, output, use, breakdown, lt html gt"
+    "keywords": "html, 03 html document structure, lt html gt, standard, boilerplate, yourself, breakdown, complete, what, metadata, topics, multilingual, elements, you, example, remember, mistakes, will"
   },
   {
     "title": "Headings (&lt;h1&gt; to &lt;h6&gt;) - HTML5 Curriculum",
@@ -3432,7 +3432,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/04-headings.html",
     "snippet": "04 headings - HTML5 &#128187; Learn Coding &#9776; Menu Headings ( &lt;h1&gt; to &lt;h6&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition HTML provides six heading elements, &lt;h1&gt; through &lt;h6&gt; , which establish the document hierarchy and structural outline of a webpage. &lt;h1&gt; represe...",
     "topic": "Headings (&lt;h1&gt; to &lt;h6&gt;)",
-    "keywords": "html, 04 headings, code, you, related, lt h6 gt, lt h1 gt, heading, them, why, will, definition, syntax, hierarchy, summary, example, common, topics"
+    "keywords": "html, 04 headings, 04-headings, heading, yourself, what, practice, font-size, lt h3 gt, topics, multilingual, font, you, example, remember, mistakes, code, lt h6 gt"
   },
   {
     "title": "Paragraphs (&lt;p&gt;) - HTML5 Curriculum",
@@ -3442,7 +3442,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/05-paragraphs.html",
     "snippet": "05 paragraphs - HTML5 &#128187; Learn Coding &#9776; Menu Paragraphs ( &lt;p&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The &lt;p&gt; element defines a paragraph of text. Browsers automatically treat paragraphs as block-level elements, adding vertical margin spacing before and after each para...",
     "topic": "Paragraphs (&lt;p&gt;)",
-    "keywords": "html, 05 paragraphs, code, you, related, lt h1 gt, will, why, definition, syntax, summary, example, line, common, 05-paragraphs, topics, navigation, output"
+    "keywords": "html, 05 paragraphs, yourself, lt br gt, what, paragraphs, topics, multilingual, lt br gt lt br gt lt br gt, you, basic, example, remember, mistakes, code, syntax, will, navigation"
   },
   {
     "title": "Semantic Text Formatting (&lt;strong&gt;, &lt;em&gt;, &lt;mark&gt;, &lt;ins&gt;, &lt;del&gt;) - HTML5 Curriculum",
@@ -3452,7 +3452,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/06-text-formatting/01-semantic-formatting.html",
     "snippet": "01 Semantic Formatting - HTML5 &#128187; Learn Coding &#9776; Menu Semantic Text Formatting ( &lt;strong&gt; , &lt;em&gt; , &lt;mark&gt; , &lt;ins&gt; , &lt;del&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Semantic Text Formatting uses elements like &lt;strong&gt; , &lt;em&gt; , &lt;mark&gt; , ...",
     "topic": "Semantic Text Formatting (&lt;strong&gt;, &lt;em&gt;, &lt;mark&gt;, &lt;ins&gt;, &lt;del&gt;)",
-    "keywords": "html, 01 semantic formatting, code, text, definition, lt em gt, strong, 01-semantic-formatting, lt ins gt, summary, example, navigation, lt strong gt, lt del gt, lt mark gt, mark, formatting, del"
+    "keywords": "html, 01 semantic formatting, del, lt strong gt, strong, multilingual, example, code, navigation, lt del gt, semantic, lt em gt, 01-semantic-formatting, mark, lt ins gt, text, ins, summary"
   },
   {
     "title": "Presentational Text Formatting (&lt;b&gt;, &lt;i&gt;, &lt;u&gt;, &lt;small&gt;, &lt;s&gt;) - HTML5 Curriculum",
@@ -3462,7 +3462,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/06-text-formatting/02-presentational-formatting.html",
     "snippet": "02 Presentational Formatting - HTML5 &#128187; Learn Coding &#9776; Menu Presentational Text Formatting ( &lt;b&gt; , &lt;i&gt; , &lt;u&gt; , &lt;small&gt; , &lt;s&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Presentational Text Formatting elements like &lt;b&gt; , &lt;i&gt; , &lt;u&gt; , &lt;s...",
     "topic": "Presentational Text Formatting (&lt;b&gt;, &lt;i&gt;, &lt;u&gt;, &lt;small&gt;, &lt;s&gt;)",
-    "keywords": "html, 02 presentational formatting, code, small, formatting, text, navigation, lt i gt, 02-presentational-formatting, lt s gt, multilingual, lt u gt, presentational, definition, lt small gt, lt b gt, summary, example"
+    "keywords": "html, 02 presentational formatting, small, lt small gt, text, example, lt i gt, presentational, lt s gt, code, 02-presentational-formatting, lt b gt, lt u gt, navigation, definition, summary, formatting, multilingual"
   },
   {
     "title": "Subscripts &amp; Superscripts (&lt;sub&gt;, &lt;sup&gt;, &lt;abbr&gt;) - HTML5 Curriculum",
@@ -3472,7 +3472,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/06-text-formatting/03-subscripts-superscripts.html",
     "snippet": "03 Subscripts & Superscripts - HTML5 &#128187; Learn Coding &#9776; Menu Subscripts &amp; Superscripts ( &lt;sub&gt; , &lt;sup&gt; , &lt;abbr&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Subscripts and Superscripts ( &lt;sub&gt; , &lt;sup&gt; ) render character text below or above the baseline,...",
     "topic": "Subscripts &amp; Superscripts (&lt;sub&gt;, &lt;sup&gt;, &lt;abbr&gt;)",
-    "keywords": "html, 03 subscripts superscripts, code, lt sub gt, navigation, superscripts, 03-subscripts-superscripts, example, summary, multilingual, definition, lt sup gt, lt abbr gt, sup, sub, amp, abbr, subscripts"
+    "keywords": "html, 03 subscripts superscripts, superscripts, sub, lt abbr gt, abbr, lt sub gt, example, lt sup gt, summary, code, amp, subscripts, 03-subscripts-superscripts, navigation, sup, definition, multilingual"
   },
   {
     "title": "06. Text Formatting Module - HTML5 Curriculum",
@@ -3482,7 +3482,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/06-text-formatting/index.html",
     "snippet": "06. Text Formatting Module - HTML5 &#128187; Learn Coding &#9776; Menu 06. Text Formatting Module Welcome to the 06. Text Formatting Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Semantic Text Formatting \ud83d\udfe2 Beginner Open less...",
     "topic": "06. Text Formatting Module",
-    "keywords": "html, index, formatting, navigation, text, module, lessons"
+    "keywords": "html, index, text, module, navigation, lessons, formatting"
   },
   {
     "title": "01. Anchor Tag Basics (`&lt;a&gt;`), `href` &amp; Protocol Links - HTML5 Curriculum",
@@ -3492,7 +3492,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/07-links/01-anchor-basics.html",
     "snippet": "01. Anchor Tag Basics &amp; Hyperlinks - HTML5 &#128187; Learn Coding &#9776; Menu 01. Anchor Tag Basics (`&lt;a&gt;`), `href` &amp; Protocol Links \ud83d\udfe2 Difficulty: Beginner | Hyperlinks, Descriptive Link Text &amp; `mailto:` / `tel:` Protocols \ud83d\udcd6 Definition The anchor element ( &lt;...",
     "topic": "01. Anchor Tag Basics (`&lt;a&gt;`), `href` &amp; Protocol Links",
-    "keywords": "html, 01 anchor basics, href tel: 919876543210, breadcrumbs, simple, href about html, english, explanation:, why, href mailto:help example com, 01-anchor-basics, definition, hindi, practical, roman, href, expected, tel:"
+    "keywords": "html, 01 anchor basics, basics, lt a gt, href tel: 919876543210, practical, href about html, pitfalls, breadcrumbs, works, 01-anchor-basics, challenge, practice, explanation, definition, mailto:, multilingual, expected"
   },
   {
     "title": "02. Relative vs Absolute URLs &amp; Directory Traversal - HTML5 Curriculum",
@@ -3502,7 +3502,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/07-links/02-relative-vs-absolute-urls.html",
     "snippet": "02. Relative vs Absolute URLs - HTML5 &#128187; Learn Coding &#9776; Menu 02. Relative vs Absolute URLs &amp; Directory Traversal \ud83d\udfe2 Difficulty: Beginner | Relative Paths, Absolute URLs &amp; Directory Operators (`/`, `./`, `../`) \ud83d\udcd6 Definition An Absolute URL provides the full web...",
     "topic": "02. Relative vs Absolute URLs &amp; Directory Traversal",
-    "keywords": "html, 02 relative vs absolute urls, href assets style css, breadcrumbs, relative, operators, href about html, english, explanation:, why, traversal, definition, hindi, practical, roman, path, https: developer mozilla org, https:"
+    "keywords": "html, 02 relative vs absolute urls, practical, href about html, breadcrumbs, challenge, practice, about html, explanation, images pic png, multilingual, https: developer mozilla org, link, questions, href index html, href pages contact html, operators, roman"
   },
   {
     "title": "03. Link Targets (`target=\"_blank\"`), Security (`rel=\"noopener\"`) &amp; Downloads - HTML5 Curriculum",
@@ -3512,7 +3512,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/07-links/03-link-targets-and-download.html",
     "snippet": "03. Link Targets, Security &amp; Downloads - HTML5 &#128187; Learn Coding &#9776; Menu 03. Link Targets (`target=\"_blank\"`), Security (`rel=\"noopener\"`) &amp; Downloads \ud83d\udfe2 Difficulty: Beginner | Target Tabs, Security Best Practices, Fragment `#id` Jumps &amp; File Downloads \ud83d\udcd6 Defi...",
     "topic": "03. Link Targets (`target=",
-    "keywords": "html, 03 link targets and download, breadcrumbs, security, rel, downloads, download resume pdf, english, explanation:, why, table, definition, fragment, hindi, practical, roman, common, coding"
+    "keywords": "html, 03 link targets and download, _blank, targets, practical, pitfalls, breadcrumbs, download, challenge, 03-link-targets-and-download, practice, explanation, noopener, multilingual, link, questions, roman, mistakes"
   },
   {
     "title": "Module 07: Links &amp; Hyperlinks (``) - HTML5 Curriculum",
@@ -3522,7 +3522,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/07-links/index.html",
     "snippet": "07. Links &amp; Hyperlinks - HTML5 Module &#128187; Learn Coding &#9776; Menu Module 07: Links &amp; Hyperlinks (` `) \ud83d\udfe2 Difficulty: Beginner | 3 Detailed Lessons Master HTML hyperlinks using the &lt;a&gt; element, covering anchor tags, relative vs absolute URLs, page fragment jum...",
     "topic": "Module 07: Links &amp; Hyperlinks (``)",
-    "keywords": "html, index, navigation, hyperlinks, lessons, module, links, 07:, this, target _blank rel noopener, lt a gt, id, amp"
+    "keywords": "html, index, 07:, hyperlinks, links, lt a gt, id, module, amp, this, navigation, lessons, target _blank rel noopener"
   },
   {
     "title": "01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions - HTML5 Curriculum",
@@ -3532,7 +3532,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/08-images/01-img-tag-and-src.html",
     "snippet": "01. Image Tag, `src` &amp; Dimensions - HTML5 &#128187; Learn Coding &#9776; Menu 01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions \ud83d\udfe2 Difficulty: Beginner | Embedded Media, Intrinsic Dimensions &amp; Cumulative Layout Shift (CLS) \ud83d\udcd6 Definition The &lt;img&g...",
     "topic": "01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions",
-    "keywords": "html, 01 img tag and src, img, breadcrumbs, lt img src gt, height 450, english, explanation:, why, definition, hindi, practical, roman, src, src images hero png, coding, navigation, intrinsic"
+    "keywords": "html, 01 img tag and src, width, standard, practical, image, breadcrumbs, works, challenge, lt img gt, practice, alt, explanation, multilingual, attribute, questions, intrinsic, essential"
   },
   {
     "title": "02. Alt Text Accessibility &amp; Captioned Figures (`&lt;figure&gt;`, `&lt;figcaption&gt;`) - HTML5 Curriculum",
@@ -3542,7 +3542,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/08-images/02-alt-text-and-accessibility.html",
     "snippet": "02. Alt Text &amp; Captioned Figures - HTML5 &#128187; Learn Coding &#9776; Menu 02. Alt Text Accessibility &amp; Captioned Figures (`&lt;figure&gt;`, `&lt;figcaption&gt;`) \ud83d\udfe2 Difficulty: Beginner | Screen Reader Accessibility, Decorative Images &amp; Captioned Figure Blocks \ud83d\udcd6 Def...",
     "topic": "02. Alt Text Accessibility &amp; Captioned Figures (`&lt;figure&gt;`, `&lt;figcaption&gt;`)",
-    "keywords": "html, 02 alt text and accessibility, text, breadcrumbs, practices, english, explanation:, why, definition, hindi, practical, roman, figure, figures, coding, navigation, questions, beginner"
+    "keywords": "html, 02 alt text and accessibility, lt figcaption gt, practices, practical, figcaption, breadcrumbs, challenge, practice, alt, explanation, lt figure gt, definition, multilingual, questions, figure, roman, accessibility"
   },
   {
     "title": "03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization - HTML5 Curriculum",
@@ -3552,7 +3552,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/08-images/03-image-formats.html",
     "snippet": "03. Web Image Formats &amp; Performance - HTML5 &#128187; Learn Coding &#9776; Menu 03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization \ud83d\udfe2 Difficulty: Beginner | Raster vs Vector, Modern WebP Compression &amp; &lt;picture&gt; Responsive Images \ud83d\udcd6 Definition ...",
     "topic": "03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization",
-    "keywords": "html, 03 image formats, performance, breadcrumbs, hero webp, english, explanation:, why, table, web, definition, png, formats, hindi, roman, webp, practical, optimization"
+    "keywords": "html, 03 image formats, jpeg, practical, image, breadcrumbs, embedding, svg, challenge, practice, explanation, multilingual, questions, hero webp, roman, optimization, web, beginner"
   },
   {
     "title": "Module 08: Images, Figures &amp; Captions (`&lt;img&gt;`, `&lt;figure&gt;`) - HTML5 Curriculum",
@@ -3562,7 +3562,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/08-images/index.html",
     "snippet": "08. Images &amp; Media - HTML5 Module &#128187; Learn Coding &#9776; Menu Module 08: Images, Figures &amp; Captions (`&lt;img&gt;`, `&lt;figure&gt;`) \ud83d\udfe2 Difficulty: Beginner | 3 Detailed Lessons Master image embedding in HTML5 using the &lt;img&gt; element, accessible alternative ...",
     "topic": "Module 08: Images, Figures &amp; Captions (`&lt;img&gt;`, `&lt;figure&gt;`)",
-    "keywords": "html, index, captions, lt figure gt, figures, img, navigation, alt, lt img gt, height, lessons, width, lt figcaption gt, module, 08:, this, amp, figure"
+    "keywords": "html, index, width, lt figcaption gt, images, 08:, figure, height, amp, module, this, lt img gt, figures, navigation, alt, lessons, lt figure gt, img"
   },
   {
     "title": "Unordered Lists (&lt;ul&gt;, &lt;li&gt;) - HTML5 Curriculum",
@@ -3572,7 +3572,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/09-lists/01-unordered-lists.html",
     "snippet": "01 Unordered Lists - HTML5 &#128187; Learn Coding &#9776; Menu Unordered Lists ( &lt;ul&gt; , &lt;li&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An Unordered List ( &lt;ul&gt; ) groups items into bulleted list points where sequence order does not matter. \ud83c\udf0d Multilingual Summary English Use &lt;...",
     "topic": "Unordered Lists (&lt;ul&gt;, &lt;li&gt;)",
-    "keywords": "html, 01 unordered lists, code, 01-unordered-lists, lists, navigation, unordered, lt ul gt, multilingual, definition, lt li gt, summary, example"
+    "keywords": "html, 01 unordered lists, example, 01-unordered-lists, summary, code, lt ul gt, unordered, navigation, lists, lt li gt, definition, multilingual"
   },
   {
     "title": "Ordered Lists (&lt;ol&gt;, &lt;li&gt;, type, start) - HTML5 Curriculum",
@@ -3582,7 +3582,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/09-lists/02-ordered-lists.html",
     "snippet": "02 Ordered Lists - HTML5 &#128187; Learn Coding &#9776; Menu Ordered Lists ( &lt;ol&gt; , &lt;li&gt; , type , start ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An Ordered List ( &lt;ol&gt; ) groups items into numbered or alphabetical sequences where step order is essential. \ud83c\udf0d Multilingual Summary ...",
     "topic": "Ordered Lists (&lt;ol&gt;, &lt;li&gt;, type, start)",
-    "keywords": "html, 02 ordered lists, code, start, lists, navigation, reversed, lt ol gt, ordered, multilingual, definition, lt li gt, type, summary, 02-ordered-lists, example"
+    "keywords": "html, 02 ordered lists, ordered, start, reversed, type, example, lt ol gt, summary, code, 02-ordered-lists, navigation, lt li gt, lists, definition, multilingual"
   },
   {
     "title": "Description Lists (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;) - HTML5 Curriculum",
@@ -3592,7 +3592,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/09-lists/03-description-lists.html",
     "snippet": "03 Description Lists - HTML5 &#128187; Learn Coding &#9776; Menu Description Lists ( &lt;dl&gt; , &lt;dt&gt; , &lt;dd&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Description List ( &lt;dl&gt; ) pairs term names ( &lt;dt&gt; ) with term descriptions ( &lt;dd&gt; ), ideal for glossaries, metad...",
     "topic": "Description Lists (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;)",
-    "keywords": "html, 03 description lists, lt dd gt, code, lists, navigation, multilingual, 03-description-lists, definition, description, lt dl gt, lt dt gt, summary, example"
+    "keywords": "html, 03 description lists, 03-description-lists, description, example, lt dl gt, summary, code, lt dt gt, lt dd gt, navigation, lists, definition, multilingual"
   },
   {
     "title": "09. HTML Lists Module - HTML5 Curriculum",
@@ -3602,7 +3602,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/09-lists/index.html",
     "snippet": "09. HTML Lists Module - HTML5 &#128187; Learn Coding &#9776; Menu 09. HTML Lists Module Welcome to the 09. HTML Lists Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Unordered Lists \ud83d\udfe2 Beginner Open lesson 02 Ordered Lists \ud83d\udfe2 Be...",
     "topic": "09. HTML Lists Module",
-    "keywords": "html, index, lists, navigation, module, lessons"
+    "keywords": "html, index, module, navigation, lists, lessons"
   },
   {
     "title": "Table Structure (&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;) - HTML5 Curriculum",
@@ -3612,7 +3612,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/10-tables/01-table-structure.html",
     "snippet": "01 Table Structure - HTML5 &#128187; Learn Coding &#9776; Menu Table Structure ( &lt;table&gt; , &lt;tr&gt; , &lt;td&gt; , &lt;th&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition HTML Tables ( &lt;table&gt; ) organize structured data into grid rows ( &lt;tr&gt; ), header cells ( &lt;th&gt; ), and d...",
     "topic": "Table Structure (&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;)",
-    "keywords": "html, 01 table structure, structure, code, navigation, lt th gt, table, multilingual, definition, lt tr gt, lt table gt, 01-table-structure, summary, lt td gt, example"
+    "keywords": "html, 01 table structure, lt tr gt, lt th gt, example, table, 01-table-structure, structure, code, lt td gt, lt table gt, navigation, definition, summary, multilingual"
   },
   {
     "title": "Table Sections (&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;caption&gt;) - HTML5 Curriculum",
@@ -3622,7 +3622,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/10-tables/02-table-headers-sections.html",
     "snippet": "02 Table Sections - HTML5 &#128187; Learn Coding &#9776; Menu Table Sections ( &lt;thead&gt; , &lt;tbody&gt; , &lt;tfoot&gt; , &lt;caption&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Semantic table section tags\u2014 &lt;thead&gt; , &lt;tbody&gt; , &lt;tfoot&gt; , and &lt;caption&gt; \u2014structure lon...",
     "topic": "Table Sections (&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;caption&gt;)",
-    "keywords": "html, 02 table headers sections, lt caption gt, code, tbody, lt thead gt, navigation, 02-table-headers-sections, tfoot, lt tbody gt, caption, sections, table, multilingual, definition, lt tfoot gt, thead, summary"
+    "keywords": "html, 02 table headers sections, example, table, thead, caption, lt tbody gt, summary, code, lt tfoot gt, lt caption gt, navigation, tbody, tfoot, lt thead gt, definition, 02-table-headers-sections, multilingual"
   },
   {
     "title": "Colspan &amp; Rowspan Attributes (colspan, rowspan) - HTML5 Curriculum",
@@ -3632,7 +3632,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/10-tables/03-colspan-and-rowspan.html",
     "snippet": "03 Colspan & Rowspan - HTML5 &#128187; Learn Coding &#9776; Menu Colspan &amp; Rowspan Attributes ( colspan , rowspan ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The colspan and rowspan attributes span table cells across multiple columns or rows, enabling complex multi-cell table layouts. \ud83c\udf0d Multil...",
     "topic": "Colspan &amp; Rowspan Attributes (colspan, rowspan)",
-    "keywords": "html, 03 colspan and rowspan, code, attributes, navigation, colspan n, summary, multilingual, rowspan, definition, 03-colspan-and-rowspan, amp, rowspan n, example, colspan"
+    "keywords": "html, 03 colspan and rowspan, rowspan n, colspan, 03-colspan-and-rowspan, example, rowspan, code, amp, colspan n, navigation, definition, attributes, summary, multilingual"
   },
   {
     "title": "10. HTML Tables Module - HTML5 Curriculum",
@@ -3642,7 +3642,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/10-tables/index.html",
     "snippet": "10. HTML Tables Module - HTML5 &#128187; Learn Coding &#9776; Menu 10. HTML Tables Module Welcome to the 10. HTML Tables Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Table Structure \ud83d\udfe2 Beginner Open lesson 02 Table Sections ...",
     "topic": "10. HTML Tables Module",
-    "keywords": "html, index, navigation, module, lessons, tables"
+    "keywords": "html, index, module, navigation, lessons, tables"
   },
   {
     "title": "HTML5 Form Basics & User Input - HTML5 Curriculum",
@@ -3652,7 +3652,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/11-forms/form-basics.html",
     "snippet": "Form Basics - HTML5 &#128187; Learn Coding &#9776; Menu HTML5 Form Basics & User Input \ud83d\udfe2 Beginner Level | HTML Forms Architecture \ud83d\udcd6 Definition An HTML Form is defined using the &lt;form&gt; element. It contains interactive controls (such as text fields, buttons, and checkboxes) t...",
     "topic": "HTML5 Form Basics & User Input",
-    "keywords": "html, form basics, exercises, code, tiered, cases, definition, syntax, practical, get, label, expected, action, form-basics, lt label for id gt, lt button type submit gt, common, explanations"
+    "keywords": "html, form basics, name, basics, lt label for id gt, post, practical, breakdown, lt form gt, practice, form-basics, multilingual, exercises, expected, purpose, form, lt label for element-id gt, input"
   },
   {
     "title": "HTML5 Forms & User Input - HTML5 Curriculum",
@@ -3662,7 +3662,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/11-forms/index.html",
     "snippet": "Forms & User Input - HTML5 &#128187; Learn Coding &#9776; Menu HTML5 Forms & User Input \ud83d\udfe2 Module Overview: Master interactive web forms, input elements, labels, and validation. \ud83d\udcd6 What are HTML Forms? Forms capture user input on web pages and submit data to a backend server using ...",
     "topic": "HTML5 Forms & User Input",
-    "keywords": "html, index, user, are, method, module, lt form gt, action, what, forms, html5, lessons, input, lt label gt"
+    "keywords": "html, index, are, action, input, user, html5, lt form gt, module, what, forms, method, lt label gt, lessons"
   },
   {
     "title": "HTML5 Input Types & Attributes - HTML5 Curriculum",
@@ -3672,7 +3672,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/11-forms/input-types.html",
     "snippet": "Input Types - HTML5 &#128187; Learn Coding &#9776; Menu HTML5 Input Types & Attributes \ud83d\udfe2 Beginner Level | Form Controls \ud83d\udcd6 Definition HTML5 provides a variety of specialized &lt;input type=\"...\"&gt; attributes (such as email , password , number , date , checkbox , and radio ) that...",
     "topic": "HTML5 Input Types & Attributes",
-    "keywords": "html, input types, exercises, code, tiered, cases, definition, tel, syntax, practical, expected, common, explanations, output, breakdown, beginner, line-by-line, mistakes"
+    "keywords": "html, input types, type, practical, breakdown, practice, radio, type email, multilingual, exercises, expected, type password, purpose, input, checkbox, mistakes, code, syntax"
   },
   {
     "title": "HTML5 Built-in Form Validation - HTML5 Curriculum",
@@ -3682,7 +3682,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/11-forms/validation.html",
     "snippet": "Form Validation - HTML5 &#128187; Learn Coding &#9776; Menu HTML5 Built-in Form Validation \ud83d\udfe2 Intermediate Level | Client-Side Form Constraints \ud83d\udcd6 Definition HTML5 Form Validation checks user input data against constraints defined by attributes (such as required , pattern , min , m...",
     "topic": "HTML5 Built-in Form Validation",
-    "keywords": "html, validation, exercises, code, pattern 0-9 10, built-in, cases, tiered, max, definition, syntax, practical, min, expected, common, explanations, output, breakdown"
+    "keywords": "html, validation, novalidate, practical, breakdown, practice, multilingual, exercises, expected, purpose, required, form, pattern, min, mistakes, code, syntax, beginner"
   },
   {
     "title": "Input Types (text, email, password, date, etc.) - HTML5 Curriculum",
@@ -3692,7 +3692,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/12-input-types.html",
     "snippet": "12 input types - HTML5 &#128187; Learn Coding &#9776; Menu Input Types ( text , email , password , date , etc.) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The &lt;input&gt; element is the most versatile form control in HTML. Its behavior, visual presentation, validation rules, and mobile keyboard l...",
     "topic": "Input Types (text, email, password, date, etc.)",
-    "keywords": "html, 12 input types, code, you, related, text, button, them, why, will, definition, tel, file, summary, example, grouping, common, topics"
+    "keywords": "html, 12 input types, rule, type, etc, yourself, lt input gt, what, radio, topics, multilingual, you, button, input, essential, example, remember, mistakes"
   },
   {
     "title": "Buttons (&lt;button&gt;, type=\"submit\", type=\"button\") - HTML5 Curriculum",
@@ -3702,7 +3702,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/13-buttons.html",
     "snippet": "13 buttons - HTML5 &#128187; Learn Coding &#9776; Menu Buttons ( &lt;button&gt; , type=\"submit\" , type=\"button\" ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The &lt;button&gt; element creates clickable interactive buttons used to submit forms, reset form fields, or trigger custom JavaScript actions...",
     "topic": "Buttons (&lt;button&gt;, type=",
-    "keywords": "html, 13 buttons, code, you, related, lt button gt, button, lt button type button gt, will, why, definition, summary, href, example, lt button type submit gt, common, topics, navigation"
+    "keywords": "html, 13 buttons, type, lt a gt, yourself, what, topics, multilingual, you, 13-buttons, button, input, example, remember, mistakes, code, behaviors, will"
   },
   {
     "title": "01. The Block Container `&lt;div&gt;` in HTML5 - HTML5 Curriculum",
@@ -3712,7 +3712,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/14-containers/01-div-block-container.html",
     "snippet": "01. Block Container div - HTML5 &#128187; Learn Coding &#9776; Menu 01. The Block Container `&lt;div&gt;` in HTML5 \ud83d\udfe2 Beginner Level | Generic Block-level Wrapper &amp; Flexbox/Grid Parent \ud83d\udcd6 What is `&lt;div&gt;`? The &lt;div&gt; (division) element is a generic block-level contain...",
     "topic": "01. The Block Container `&lt;div&gt;` in HTML5",
-    "keywords": "html, 01 div block container, code, the, container, 01-div-block-container, div, what, html5, lt div gt, block, example"
+    "keywords": "html, 01 div block container, block, container, example, html5, code, what, 01-div-block-container, the, div, lt div gt"
   },
   {
     "title": "02. The Inline Container `&lt;span&gt;` in HTML5 - HTML5 Curriculum",
@@ -3722,7 +3722,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/14-containers/02-span-inline-container.html",
     "snippet": "02. Inline Container span - HTML5 &#128187; Learn Coding &#9776; Menu 02. The Inline Container `&lt;span&gt;` in HTML5 \ud83d\udfe2 Beginner Level | Generic Inline Wrapper &amp; Text Hooks \ud83d\udcd6 What is `&lt;span&gt;`? The &lt;span&gt; element is a generic inline container used to group text or...",
     "topic": "02. The Inline Container `&lt;span&gt;` in HTML5",
-    "keywords": "html, 02 span inline container, lt span gt, code, the, span, container, what, html5, 02-span-inline-container, inline, example"
+    "keywords": "html, 02 span inline container, inline, container, example, html5, code, lt span gt, span, what, 02-span-inline-container, the"
   },
   {
     "title": "14. Generic HTML Containers Module - HTML5 Curriculum",
@@ -3732,7 +3732,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/14-containers/index.html",
     "snippet": "14 Containers Module - HTML5 &#128187; Learn Coding &#9776; Menu 14. Generic HTML Containers Module Learn when to use generic block containers ( &lt;div&gt; ) vs inline containers ( &lt;span&gt; ) for structural styling and layout wrapping. \ud83d\udcda Module Lessons 01. Block Container &l...",
     "topic": "14. Generic HTML Containers Module",
-    "keywords": "html, index, lt span gt, generic, module, lt div gt, lessons, containers"
+    "keywords": "html, index, generic, module, lt span gt, lessons, containers, lt div gt"
   },
   {
     "title": "Generic Containers (&lt;div&gt; and &lt;span&gt;) - HTML5 Curriculum",
@@ -3742,7 +3742,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/14-div-and-span.html",
     "snippet": "14 div and span - HTML5 &#128187; Learn Coding &#9776; Menu Generic Containers ( &lt;div&gt; and &lt;span&gt; ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition &lt;div&gt; (Division) is a generic block-level container used to group elements for layout styling, wrappers, or scripting. &lt;span&gt; is...",
     "topic": "Generic Containers (&lt;div&gt; and &lt;span&gt;)",
-    "keywords": "html, 14 div and span, lt span gt, code, you, related, them, why, will, definition, lt div gt, summary, example, common, generic, topics, output, explained"
+    "keywords": "html, 14 div and span, lt strong gt, yourself, what, topics, multilingual, elements, you, lt header gt, example, remember, mistakes, generic, code, lt span gt, will, navigation"
   },
   {
     "title": "HTML Attributes (id, class, title, Global Attributes) - HTML5 Curriculum",
@@ -3752,7 +3752,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/15-html-attributes.html",
     "snippet": "15 html attributes - HTML5 &#128187; Learn Coding &#9776; Menu HTML Attributes ( id , class , title , Global Attributes) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Attributes provide additional configuration, metadata, properties, or styling instructions to HTML elements. Attributes are always writ...",
     "topic": "HTML Attributes (id, class, title, Global Attributes)",
-    "keywords": "html, 15 html attributes, code, you, related, crucial, difference, why, will, definition, id, summary, global, example, 15-html-attributes, common, topics, navigation"
+    "keywords": "html, 15 html attributes, yourself, what, definition, topics, multilingual, 15-html-attributes, global, you, example, remember, mistakes, code, will, navigation, related, attributes"
   },
   {
     "title": "HTML Comments (&lt;!-- --&gt;) - HTML5 Curriculum",
@@ -3762,7 +3762,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/16-html-comments.html",
     "snippet": "16 html comments - HTML5 &#128187; Learn Coding &#9776; Menu HTML Comments ( &lt;!-- --&gt; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition HTML comments are developer notes written inside the HTML document. Web browsers completely ignore comments during page rendering, so they are not displayed on th...",
     "topic": "HTML Comments (&lt;!-- --&gt;)",
-    "keywords": "html, 16 html comments, code, you, related, 16-html-comments, security, ctrl u, will, why, definition, syntax, summary, example, common, topics, comments, output"
+    "keywords": "html, 16 html comments, yourself, warning, what, topics, multilingual, you, lt -- comment -- gt, example, remember, mistakes, code, syntax, will, navigation, related, use"
   },
   {
     "title": "HTML & CSS Colors (HEX, RGB, HSL, Contrast) - HTML5 Curriculum",
@@ -3772,7 +3772,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/17-html-colors.html",
     "snippet": "17 html colors - HTML5 &#128187; Learn Coding &#9776; Menu HTML & CSS Colors (HEX, RGB, HSL, Contrast) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Colors bring visual structure to webpages. While HTML defines structural elements, CSS properties ( color for text color, background-color for background...",
     "topic": "HTML & CSS Colors (HEX, RGB, HSL, Contrast)",
-    "keywords": "html, 17 html colors, code, you, related, blue, will, why, definition, background-color, formats, summary, example, hex, 17-html-colors, common, topics, navigation"
+    "keywords": "html, 17 html colors, darkslategray, color: 007bff, red, yourself, css, what, topics, multilingual, you, color, blue, example, remember, mistakes, 007bff, rgb"
   },
   {
     "title": "HTML Entities (&lt;, &gt;, &amp;, &copy;) - HTML5 Curriculum",
@@ -3782,7 +3782,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/18-html-entities.html",
     "snippet": "18 html entities - HTML5 &#128187; Learn Coding &#9776; Menu HTML Entities ( &lt; , &gt; , &amp; , &copy; ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition HTML Entities are special code sequences used to display reserved HTML syntax characters (like &lt; or &gt; ) that browsers would otherwise interpre...",
     "topic": "HTML Entities (&lt;, &gt;, &amp;, &copy;)",
-    "keywords": "html, 18 html entities, code, entities, you, related, amp gt, will, why, 18-html-entities, definition, amp amp, summary, example, gt, common, are, topics"
+    "keywords": "html, 18 html entities, copy, are, yourself, gt, what, definition, topics, multilingual, you, example, remember, mistakes, lt, code, will, navigation"
   },
   {
     "title": "Audio (&lt;audio&gt;) - HTML5 Curriculum",
@@ -3792,7 +3792,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/19-audio.html",
     "snippet": "19 audio - HTML5 &#128187; Learn Coding &#9776; Menu Audio ( &lt;audio&gt; ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The &lt;audio&gt; element embeds playable sound files (MP3, OGG, or WAV audio tracks, podcasts, or music) directly into a webpage without requiring external plugins. \ud83c\udf0d Multili...",
     "topic": "Audio (&lt;audio&gt;)",
-    "keywords": "html, 19 audio, muted, you, related, lt source gt, will, why, definition, sources, summary, transcripts, common, topics, navigation, output, use, lt audio gt"
+    "keywords": "html, 19 audio, preload auto metadata none, yourself, audio, what, muted, topics, multilingual, transcripts, you, 19-audio, lt audio controls gt, remember, mistakes, accessibility, will, navigation"
   },
   {
     "title": "Video (&lt;video&gt;) - HTML5 Curriculum",
@@ -3802,7 +3802,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/20-video.html",
     "snippet": "20 video - HTML5 &#128187; Learn Coding &#9776; Menu Video ( &lt;video&gt; ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The &lt;video&gt; element embeds playable video files (such as MP4 or WebM videos) directly into a webpage with native play, pause, volume, seek timeline, and fullscreen contr...",
     "topic": "Video (&lt;video&gt;)",
-    "keywords": "html, 20 video, poster, code, subtitles, you, try, related, will, why, definition, summary, with, example, lt video controls gt, common, topics, navigation"
+    "keywords": "html, 20 video, width, subtitles, yourself, lt track gt, what, topics, multilingual, captions, you, example, lt video gt, remember, mistakes, code, will, navigation"
   },
   {
     "title": "Inline Frames (&lt;iframe&gt;) - HTML5 Curriculum",
@@ -3812,7 +3812,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/21-iframes.html",
     "snippet": "21 iframes - HTML5 &#128187; Learn Coding &#9776; Menu Inline Frames ( &lt;iframe&gt; ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition An Inline Frame ( &lt;iframe&gt; ) embeds an external HTML document, web page, or interactive widget (such as Google Maps, YouTube video players, or external widget...",
     "topic": "Inline Frames (&lt;iframe&gt;)",
-    "keywords": "html, 21 iframes, code, you, try, related, security, will, why, iframe, definition, restrictions, frames, summary, 21-iframes, example, src, common"
+    "keywords": "html, 21 iframes, 21-iframes, width, lt iframe gt, yourself, iframe, what, topics, multilingual, loading lazy, you, example, remember, mistakes, height, code, will"
   },
   {
     "title": "01. Core Page Landmarks: `&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;` &amp; `&lt;footer&gt;` - HTML5 Curriculum",
@@ -3822,7 +3822,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/22-semantic-html/01-header-nav-main-footer.html",
     "snippet": "01. Header, Nav, Main &amp; Footer Landmarks - HTML5 &#128187; Learn Coding &#9776; Menu 01. Core Page Landmarks: `&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;` &amp; `&lt;footer&gt;` \ud83d\udfe1 Difficulty: Intermediate | Page Layout Architecture, Accessibility Landmarks &amp; Structural...",
     "topic": "01. Core Page Landmarks: `&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;` &amp; `&lt;footer&gt;`",
-    "keywords": "html, 01 header nav main footer, template, breadcrumbs, english, explanation:, why, definition, header, hindi, practical, roman, lt header gt, macro-layout, coding, navigation, questions, landmarks:"
+    "keywords": "html, 01 header nav main footer, page, header, standard, landmarks:, nav, practical, breadcrumbs, lt footer gt, challenge, practice, 01-header-nav-main-footer, explanation, multilingual, questions, lt header gt, footer"
   },
   {
     "title": "02. Content Containers: `&lt;article&gt;`, `&lt;section&gt;` &amp; `&lt;aside&gt;` - HTML5 Curriculum",
@@ -3832,7 +3832,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/22-semantic-html/02-article-section-aside.html",
     "snippet": "02. Article, Section &amp; Aside Elements - HTML5 &#128187; Learn Coding &#9776; Menu 02. Content Containers: `&lt;article&gt;`, `&lt;section&gt;` &amp; `&lt;aside&gt;` \ud83d\udfe1 Difficulty: Intermediate | Self-Contained Units, Thematic Sections &amp; Sidebar Content \ud83d\udcd6 Definition HTML5 p...",
     "topic": "02. Content Containers: `&lt;article&gt;`, `&lt;section&gt;` &amp; `&lt;aside&gt;`",
-    "keywords": "html, 02 article section aside, lt h6 gt, section, sidebar, breadcrumbs, english, explanation:, why, definition, hindi, practical, roman, with, coding, navigation, lt section gt, questions"
+    "keywords": "html, 02 article section aside, lt aside gt, article, post, practical, breadcrumbs, challenge, practice, explanation, multilingual, sidebar, questions, blog, roman, 02-article-section-aside, lt h6 gt, beginner"
   },
   {
     "title": "03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`) - HTML5 Curriculum",
@@ -3842,7 +3842,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/22-semantic-html/03-semantic-document-flow.html",
     "snippet": "03. Semantic Document Flow &amp; Accordion Widget - HTML5 &#128187; Learn Coding &#9776; Menu 03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`) \ud83d\udfe1 Difficulty: Intermediate | Machine-Readable Timestamps, Native Interact...",
     "topic": "03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`)",
-    "keywords": "html, 03 semantic document flow, collapsible, breadcrumbs, timestamp, datetime yyyy-mm-dd, english, explanation:, why, lt details gt, accordion, definition, native, hindi, practical, summary, roman, widget"
+    "keywords": "html, 03 semantic document flow, details, lt summary gt, practical, lt time datetime gt, breadcrumbs, challenge, practice, explanation, multilingual, questions, roman, dates, beginner, explanation:, navigation, native"
   },
   {
     "title": "Module 22: Semantic HTML5 Architecture (`&lt;header&gt;`, `&lt;main&gt;`, `&lt;article&gt;`) - HTML5 Curriculum",
@@ -3852,7 +3852,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/22-semantic-html/index.html",
     "snippet": "22. Semantic HTML5 - HTML5 Module &#128187; Learn Coding &#9776; Menu Module 22: Semantic HTML5 Architecture (`&lt;header&gt;`, `&lt;main&gt;`, `&lt;article&gt;`) \ud83d\udfe1 Difficulty: Intermediate | 3 Detailed Lessons Master modern semantic HTML5 page layout architecture, replacing unla...",
     "topic": "Module 22: Semantic HTML5 Architecture (`&lt;header&gt;`, `&lt;main&gt;`, `&lt;article&gt;`)",
-    "keywords": "html, index, module, header, lt div gt, lessons, 22:, navigation, lt section gt, lt aside gt, this, lt time gt, lt main gt, lt article gt, architecture, lt nav gt, main, semantic"
+    "keywords": "html, index, lt aside gt, header, article, lt footer gt, module, architecture, lt header gt, navigation, semantic, lt section gt, lt nav gt, 22:, lt div gt, main, html5, lt main gt"
   },
   {
     "title": "Modern HTML Features & Built-in Validation - HTML5 Curriculum",
@@ -3862,7 +3862,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/23-html5-features.html",
     "snippet": "23 html5 features - HTML5 &#128187; Learn Coding &#9776; Menu Modern HTML Features & Built-in Validation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The term \"HTML5\" refers to the major generation of HTML specifications introduced around the 2010s that brought semantic structural elements, nativ...",
     "topic": "Modern HTML Features & Built-in Validation",
-    "keywords": "html, 23 html5 features, code, you, try, related, security, built-in, innovations, will, why, definition, summary, lt header gt, client, example, common, 23-html5-features"
+    "keywords": "html, 23 html5 features, yourself, what, features, important, topics, built-in, multilingual, type email, you, required, lt header gt, form, example, pattern, remember, mistakes"
   },
   {
     "title": "Web Accessibility (a11y) & HTML Validation - HTML5 Curriculum",
@@ -3872,7 +3872,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/24-accessibility-basics.html",
     "snippet": "24 accessibility basics - HTML5 &#128187; Learn Coding &#9776; Menu Web Accessibility (a11y) & HTML Validation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Web Accessibility (a11y) means building webpages so that everyone\u2014including people with visual, auditory, physical, speech, or cognitive disa...",
     "topic": "Web Accessibility (a11y) & HTML Validation",
-    "keywords": "html, 24 accessibility basics, code, you, related, lt h6 gt, lt h1 gt, will, why, web, definition, native, summary, example, lt label for id gt, aria-expanded, common, topics"
+    "keywords": "html, 24 accessibility basics, quality:, role, a11y, lt label for id gt, yourself, what, alt, accessible, topics, multilingual, pillars, you, example, remember, mistakes, web"
   },
   {
     "title": "01. Mini Project: Developer Portfolio Resume Page - HTML5 Curriculum",
@@ -3882,7 +3882,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/25-mini-projects/01-profile-card-ui.html",
     "snippet": "01. Developer Portfolio Resume Page - HTML5 Project &#128187; Learn Coding &#9776; Menu 01. Mini Project: Developer Portfolio Resume Page \ud83d\udfe1 Difficulty: Intermediate | Complete Semantic Resume Page Structure \ud83d\udcd6 Overview This mini-project combines semantic landmarks ( &lt;header&gt;...",
     "topic": "01. Mini Project: Developer Portfolio Resume Page",
-    "keywords": "html, 01 profile card ui, code, breadcrumbs, portfolio, navigation, lt section gt, 01-profile-card-ui, resume, amp, mini, lt main gt, page, lt article gt, project:, overview, complete, lt nav gt"
+    "keywords": "html, 01 profile card ui, page, project:, 01-profile-card-ui, breadcrumbs, lt footer gt, complete, lt header gt, project, code, navigation, portfolio, lt section gt, overview, lt nav gt, resume, lt main gt"
   },
   {
     "title": "02. Mini Project: Restaurant Recipe Showcase Page - HTML5 Curriculum",
@@ -3892,7 +3892,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/25-mini-projects/02-survey-form.html",
     "snippet": "02. Recipe Showcase Page - HTML5 Project &#128187; Learn Coding &#9776; Menu 02. Mini Project: Restaurant Recipe Showcase Page \ud83d\udfe1 Difficulty: Intermediate | &lt;figure&gt;, &lt;figcaption&gt;, Description Lists &amp; Ordered Steps \ud83d\udcd6 Overview This mini-project demonstrates media an...",
     "topic": "02. Mini Project: Restaurant Recipe Showcase Page",
-    "keywords": "html, 02 survey form, code, breadcrumbs, 02-survey-form, navigation, lt figcaption gt, amp, mini, page, lt figure gt, project:, lt ol gt, overview, complete, lt dl gt, project, recipe"
+    "keywords": "html, 02 survey form, page, project:, lt figcaption gt, lt dl gt, breadcrumbs, complete, lt figure gt, recipe, project, code, navigation, showcase, overview, lt ol gt, restaurant, 02-survey-form"
   },
   {
     "title": "03. Mini Project: Workshop Registration Form Page - HTML5 Curriculum",
@@ -3902,7 +3902,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/25-mini-projects/03-documentation-page.html",
     "snippet": "03. Registration Form Page - HTML5 Project &#128187; Learn Coding &#9776; Menu 03. Mini Project: Workshop Registration Form Page \ud83d\udfe1 Difficulty: Intermediate | Fieldsets, Accessible Form Controls &amp; Input Validation \ud83d\udcd6 Overview This mini-project combines &lt;fieldset&gt; , &lt;le...",
     "topic": "03. Mini Project: Workshop Registration Form Page",
-    "keywords": "html, 03 documentation page, 03-documentation-page, page, project, code, navigation, breadcrumbs, project:, overview, lt fieldset gt, form, lt legend gt, complete, amp, workshop, mini, registration"
+    "keywords": "html, 03 documentation page, page, project:, lt fieldset gt, workshop, form, registration, overview, breadcrumbs, project, complete, mini, code, amp, lt legend gt, navigation, 03-documentation-page"
   },
   {
     "title": "Module 25: HTML5 Production Mini Projects - HTML5 Curriculum",
@@ -3912,7 +3912,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/25-mini-projects/index.html",
     "snippet": "25. HTML5 Mini Projects - HTML5 Module &#128187; Learn Coding &#9776; Menu Module 25: HTML5 Production Mini Projects \ud83d\udfe1 Difficulty: Intermediate | 3 Complete Hands-on Projects Combine all learned HTML5 concepts\u2014document structure, headings, lists, tables, images, media, accessible...",
     "topic": "Module 25: HTML5 Production Mini Projects",
-    "keywords": "html, index, navigation, 25:, production, module, projects, this, html5, lessons, mini"
+    "keywords": "html, index, 25:, production, html5, module, mini, this, navigation, lessons, projects"
   },
   {
     "title": "History, Evolution & Standards of HTML - HTML5 Curriculum",
@@ -3922,7 +3922,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/26-html-history.html",
     "snippet": "26 html history - HTML5 &#128187; Learn Coding &#9776; Menu History, Evolution & Standards of HTML \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition HTML (HyperText Markup Language) was invented by British computer scientist Sir Tim Berners-Lee in 1989\u20131991 at CERN (European Organization for Nuclear R...",
     "topic": "History, Evolution & Standards of HTML",
-    "keywords": "html, 26 html history, exercises, w3c, related, try, lt dialog gt, lt details gt, lt popover gt, definition, timeline, capabilities, topics, navigation, lt section gt, whatwg, lt p gt, lt audio gt"
+    "keywords": "html, 26 html history, 26-html-history, standard, yourself, lt footer gt, practice, explanation, topics, multilingual, exercises, lt popover gt, lt header gt, living, lt video gt, revolution, navigation, related"
   },
   {
     "title": "Meta Tags & Head Metadata - HTML5 Curriculum",
@@ -3932,7 +3932,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/27-meta-tags.html",
     "snippet": "27 meta tags - HTML5 &#128187; Learn Coding &#9776; Menu Meta Tags & Head Metadata \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Meta tags are &lt;meta&gt; elements placed inside the &lt;head&gt; section of an HTML document. They provide structured machine-readable metadata about the webpage\u2014such ...",
     "topic": "Meta Tags & Head Metadata",
-    "keywords": "html, 27 meta tags, head, you, related, will, why, definition, open, summary, twitter:, example, og:title, common, og:image, topics, navigation, output"
+    "keywords": "html, 27 meta tags, twitter:, og:image, yourself, sharing, complete, open, what, metadata, social, topics, multilingual, you, head, media, example, essential"
   },
   {
     "title": "Advanced Form Controls & HTML Validation - HTML5 Curriculum",
@@ -3942,7 +3942,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/28-advanced-form-controls.html",
     "snippet": "28 advanced form controls - HTML5 &#128187; Learn Coding &#9776; Menu Advanced Form Controls & HTML Validation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition HTML provides advanced form controls\u2014including &lt;fieldset&gt; , &lt;legend&gt; , &lt;select&gt; , &lt;optgroup&gt; , &lt;textarea&gt; , and...",
     "topic": "Advanced Form Controls & HTML Validation",
-    "keywords": "html, 28 advanced form controls, code, you, related, max, step, will, why, lt textarea gt, autofocus, definition, native, min, summary, example, lt datalist gt, common"
+    "keywords": "html, 28 advanced form controls, yourself, what, topics, multilingual, autocomplete, step, lt textarea gt, elements, you, lt optgroup gt, form, example, lt select gt, min, remember, mistakes"
   },
   {
     "title": "Responsive Images & Art Direction (&lt;picture&gt;, srcset, sizes, loading=\"lazy\") - HTML5 Curriculum",
@@ -3952,7 +3952,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/29-responsive-images.html",
     "snippet": "29 responsive images - HTML5 &#128187; Learn Coding &#9776; Menu Responsive Images & Art Direction ( &lt;picture&gt; , srcset , sizes , loading=\"lazy\" ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Responsive Images in HTML enable web browsers to select and download the optimal image file based o...",
     "topic": "Responsive Images & Art Direction (&lt;picture&gt;, srcset, sizes, loading=",
-    "keywords": "html, 29 responsive images, performance, code, you, related, picture, will, why, definition, resolution, summary, with, optimization, example, common, topics, responsive"
+    "keywords": "html, 29 responsive images, lazy, srcset, responsive, art, direction, yourself, picture, what, lt img gt, source, topics, multilingual, resolution, loading lazy, you, example"
   },
   {
     "title": "Interactive HTML5 Elements (&lt;details&gt;, &lt;summary&gt;, &lt;dialog&gt;, &lt;progress&gt;, &lt;meter&gt;, &lt;template&gt;) - HTML5 Curriculum",
@@ -3962,7 +3962,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/30-interactive-elements.html",
     "snippet": "30 interactive elements - HTML5 &#128187; Learn Coding &#9776; Menu Interactive HTML5 Elements ( &lt;details&gt; , &lt;summary&gt; , &lt;dialog&gt; , &lt;progress&gt; , &lt;meter&gt; , &lt;template&gt; ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Modern HTML provides built-in interactive elemen...",
     "topic": "Interactive HTML5 Elements (&lt;details&gt;, &lt;summary&gt;, &lt;dialog&gt;, &lt;progress&gt;, &lt;meter&gt;, &lt;template&gt;)",
-    "keywords": "html, 30 interactive elements, code, you, related, template, lt dialog gt, lt details gt, lt meter gt, will, why, 30-interactive-elements, definition, summary, example, common, topics, navigation"
+    "keywords": "html, 30 interactive elements, dialog, lt meter gt, meter, details, lt summary gt, yourself, what, 30-interactive-elements, topics, multilingual, elements, you, example, remember, mistakes, code"
   },
   {
     "title": "Global Attributes & Custom Data Attributes (data-*, tabindex, contenteditable) - HTML5 Curriculum",
@@ -3972,7 +3972,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/31-global-and-data-attributes.html",
     "snippet": "31 global and data attributes - HTML5 &#128187; Learn Coding &#9776; Menu Global Attributes & Custom Data Attributes ( data-* , tabindex , contenteditable ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Global Attributes are attributes that can be applied to ANY HTML element. Custom data-* attribu...",
     "topic": "Global Attributes & Custom Data Attributes (data-*, tabindex, contenteditable)",
-    "keywords": "html, 31 global and data attributes, code, you, try, related, will, why, definition, spellcheck, id, summary, global, example, common, topics, navigation, output"
+    "keywords": "html, 31 global and data attributes, yourself, tabindex, what, topics, multilingual, global, you, example, remember, mistakes, code, 31-global-and-data-attributes, will, navigation, data, related"
   },
   {
     "title": "HTML SEO & Open Graph Metadata - HTML5 Curriculum",
@@ -3982,7 +3982,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/32-html-seo-and-open-graph.html",
     "snippet": "32 html seo and open graph - HTML5 &#128187; Learn Coding &#9776; Menu HTML SEO & Open Graph Metadata \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition HTML SEO (Search Engine Optimization) and Open Graph (OG) metadata involve structuring your HTML markup, head tags, semantic elements, and social card...",
     "topic": "HTML SEO & Open Graph Metadata",
-    "keywords": "html, 32 html seo and open graph, code, you, related, lt h6 gt, lt h1 gt, practices, will, why, seo, definition, open, summary, og:title, example, lt title gt, common"
+    "keywords": "html, 32 html seo and open graph, og:image, practices, seo, yourself, open, what, metadata, alt, definition, topics, twitter, multilingual, technical, you, example, remember"
   },
   {
     "title": "\ud83c\udf10 Learn HTML \u2014 Complete HTML5 &amp; Web Fundamentals - HTML5 Curriculum",
@@ -3992,7 +3992,7 @@ window.SEARCH_INDEX = [
     "url": "HTML/index.html",
     "snippet": "HTML Master Syllabus - HTML5 &#128187; Learn Coding &#9776; Menu \ud83c\udf10 Learn HTML \u2014 Complete HTML5 &amp; Web Fundamentals Welcome to the HTML Learning Path ! HTML (HyperText Markup Language) is the standard markup language used to structure web pages and display content on the intern...",
     "topic": "\ud83c\udf10 Learn HTML \u2014 Complete HTML5 &amp; Web Fundamentals",
-    "keywords": "html, index, you, lt h6 gt, lt h1 gt, will, web, summary, checklist, path, fundamentals, navigation, lt html gt, learn, lesson, lt doctype html gt, amp, lt a gt"
+    "keywords": "html, index, lt html gt, lt a gt, lt dl gt, lt form gt, complete, checklist, what, lt img gt, lt table gt, lt figure gt, multilingual, learn, you, learning, web, lt h6 gt"
   },
   {
     "title": "Set Up Java Development Environment (JDK 25) - Java SE Curriculum",
@@ -4002,7 +4002,7 @@ window.SEARCH_INDEX = [
     "url": "Java/01-setup-java.html",
     "snippet": "01 Set Up Java Environment - Java &#128187; Learn Coding &#9776; Menu Set Up Java Development Environment (JDK 25) \ud83d\udfe2 Beginner Level | Setup \ud83d\udcd6 Definition &amp; Purpose Setting up the Java Development Kit (JDK 25) provides the tools needed to develop, compile, and execute Java prog...",
     "topic": "Java Environment Setup",
-    "keywords": "java, jdk, jre, javac, environment variables, setup, navigation, output, tiered, jvm, interactive, common, environment, path, set, comparison, execution, javac -version"
+    "keywords": "java, jdk, jre, javac, environment variables, setup, production, development, pitfalls, architecture, compilation, practice, java_home, multilingual, flow:, exercises, expected, purpose"
   },
   {
     "title": "Java Program Structure & Main Method - Java SE Curriculum",
@@ -4012,7 +4012,7 @@ window.SEARCH_INDEX = [
     "url": "Java/02-java-program-structure.html",
     "snippet": "02 Java Program Structure - Java &#128187; Learn Coding &#9776; Menu Java Program Structure & Main Method \ud83d\udfe2 Beginner Level | Core Fundamentals \ud83d\udcd6 Definition &amp; Purpose A Java Program consists of class declarations containing the special public static void main(String[] args) en...",
     "topic": "Java Program Structure",
-    "keywords": "java, main method, class structure, public static void main, packages, void, navigation, output, tiered, 02-java-program-structure, common, program, signature, method, production, string args, amp, definition"
+    "keywords": "java, main method, class structure, public static void main, packages, program, production, breakdown, pitfalls, practice, void, definition, multilingual, 02-java-program-structure, exercises, expected, purpose, public"
   },
   {
     "title": "Variables & The 8 Primitive Data Types - Java SE Curriculum",
@@ -4022,7 +4022,7 @@ window.SEARCH_INDEX = [
     "url": "Java/03-variables-and-data-types/01-variables-and-primitives.html",
     "snippet": "01 Variables & Primitive Data Types - Java &#128187; Learn Coding &#9776; Menu Variables & The 8 Primitive Data Types \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition A Variable is a named location in memory used to store data values. Java is a statically typed language featuring...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, short, navigation, tiered, common, 01-variables-and-primitives, long, byte, char, definition, variables"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, pitfalls, byte, practice, primitive, definition, multilingual, exercises, variables, example, float"
   },
   {
     "title": "Type Casting & Type Conversion in Java - Java SE Curriculum",
@@ -4032,7 +4032,7 @@ window.SEARCH_INDEX = [
     "url": "Java/03-variables-and-data-types/02-type-casting-and-conversion.html",
     "snippet": "02 Type Casting & Conversion - Java &#128187; Learn Coding &#9776; Menu Type Casting & Type Conversion in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Type Casting is the process of converting a variable from one primitive data type to another. Java supports Widening Cas...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, casting, conversion, navigation, tiered, 02-type-casting-and-conversion, common, type, long, definition, multilingual"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, type, pitfalls, practice, definition, multilingual, exercises, example, casting, code, integer max_value"
   },
   {
     "title": "Wrapper Classes, Autoboxing & Unboxing - Java SE Curriculum",
@@ -4042,7 +4042,7 @@ window.SEARCH_INDEX = [
     "url": "Java/03-variables-and-data-types/03-wrapper-classes-and-autoboxing.html",
     "snippet": "03 Wrapper Classes & Autoboxing - Java &#128187; Learn Coding &#9776; Menu Wrapper Classes, Autoboxing & Unboxing \ud83d\udfe1 Intermediate Level | Java Core Syntax \ud83d\udcd6 Definition Wrapper Classes ( Integer , Double , Boolean , Character , etc.) wrap primitive data types inside object wrappers...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, navigation, tiered, common, 250, integer val null int num val, wrapper, integer, 03-wrapper-classes-and-autoboxing, autoboxing, classes"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, pitfalls, integer, practice, autoboxing, definition, multilingual, unboxing, exercises, example, nullpointerexception"
   },
   {
     "title": "03. Java Variables & Data Types Module - Java SE Curriculum",
@@ -4052,7 +4052,7 @@ window.SEARCH_INDEX = [
     "url": "Java/03-variables-and-data-types/index.html",
     "snippet": "03. Java Variables & Data Types Module - Java &#128187; Learn Coding &#9776; Menu 03. Java Variables & Data Types Module Welcome to the 03. Java Variables & Data Types Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Variables & Primitiv...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, variables, lessons, index, navigation, data, module, types"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, variables, types, module, index, navigation, data, lessons"
   },
   {
     "title": "01. Reading Console Input with `java.util.Scanner` - Java SE Curriculum",
@@ -4062,7 +4062,7 @@ window.SEARCH_INDEX = [
     "url": "Java/04-input-and-output/01-scanner-input.html",
     "snippet": "01. Scanner Input - Java &#128187; Learn Coding &#9776; Menu 01. Reading Console Input with `java.util.Scanner` \ud83d\udfe2 Difficulty: Beginner | `System.in` Stream, Scanner Methods &amp; `nextLine()` Buffer Flushing \ud83d\udcd6 Definition The Scanner class in java.util parses primitive types and s...",
     "topic": "Input & Output in Java",
-    "keywords": "scanner, system.out.println, system.err, formatting, java, hindi, reading, script, with, navigation, student, challenge, scanner nextline, practical, beginner, input, nextline, console"
+    "keywords": "scanner, system.out.println, system.err, formatting, java, java util, details, practical, breadcrumbs, challenge, nextline, practice, reading, explanation, console, multilingual, scanner nextint, questions"
   },
   {
     "title": "02. Formatted Console Output (`System.out.printf`) - Java SE Curriculum",
@@ -4072,7 +4072,7 @@ window.SEARCH_INDEX = [
     "url": "Java/04-input-and-output/02-formatted-output-printf.html",
     "snippet": "02. Formatted Output printf - Java &#128187; Learn Coding &#9776; Menu 02. Formatted Console Output (`System.out.printf`) \ud83d\udfe2 Difficulty: Beginner | Format Specifiers (`%d`, `%f`, `%s`), Precision &amp; Width Padding \ud83d\udcd6 Definition The System.out.printf() method formats and prints te...",
     "topic": "Input & Output in Java",
-    "keywords": "scanner, system.out.println, system.err, formatting, java, hindi, navigation, output, challenge, formatted, floating, out, system, printf, practical, and, beginner, 02-formatted-output-printf"
+    "keywords": "scanner, system.out.println, system.err, formatting, java, 02-formatted-output-printf, 2f, practical, system out println, breadcrumbs, values, challenge, practice, explanation, console, multilingual, questions, system"
   },
   {
     "title": "Module 04: Java Standard I/O (Scanner &amp; `System.out.printf`) - Java SE Curriculum",
@@ -4082,7 +4082,7 @@ window.SEARCH_INDEX = [
     "url": "Java/04-input-and-output/index.html",
     "snippet": "04. Input &amp; Output - Java Module &#128187; Learn Coding &#9776; Menu Module 04: Java Standard I/O (Scanner &amp; `System.out.printf`) \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master Java standard input and output stream operations using java.util.Scanner for console input ...",
     "topic": "Input & Output in Java",
-    "keywords": "scanner, system.out.println, system.err, formatting, java, 04:, lessons, index, this, navigation, system out printf, module, java util scanner, standard, out, amp, system, printf"
+    "keywords": "scanner, system.out.println, system.err, formatting, java, java util scanner, 04:, standard, out, system, system out printf, module, amp, index, this, navigation, lessons, printf"
   },
   {
     "title": "Arithmetic Operators in Java - Java SE Curriculum",
@@ -4092,7 +4092,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/01-arithmetic-operators.html",
     "snippet": "01 Arithmetic Operators - Java &#128187; Learn Coding &#9776; Menu Arithmetic Operators in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Arithmetic Operators perform mathematical calculations such as addition, subtraction, multiplication, division, and modulo. \ud83c\udf0d Multilingual Summary English Use +...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, 01-arithmetic-operators, javaode, multilingual, example, navigation, definition, summary"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, javaode, example, 01-arithmetic-operators, navigation, definition, summary, multilingual"
   },
   {
     "title": "Relational Operators in Java - Java SE Curriculum",
@@ -4102,7 +4102,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/02-relational-operators.html",
     "snippet": "02 Relational Operators - Java &#128187; Learn Coding &#9776; Menu Relational Operators in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Relational Operators compare two values and return a boolean true (1) or false (0). \ud83c\udf0d Multilingual Summary English Use == , != , &lt; , &gt; , &lt;= , and &gt;=...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, lt, javaode, multilingual, example, navigation, gt, 02-relational-operators, definition, summary"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, javaode, example, lt, gt, 02-relational-operators, navigation, definition, summary, multilingual"
   },
   {
     "title": "Logical Operators in Java - Java SE Curriculum",
@@ -4112,7 +4112,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/03-logical-operators.html",
     "snippet": "03 Logical Operators - Java &#128187; Learn Coding &#9776; Menu Logical Operators in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Logical Operators combine multiple conditions using AND ( &amp;&amp; ), OR ( || ), and NOT ( ! ). \ud83c\udf0d Multilingual Summary English &amp;&amp; requires both true, || req...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, javaode, multilingual, example, navigation, 03-logical-operators, definition, summary, amp amp"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, javaode, amp amp, example, 03-logical-operators, navigation, definition, summary, multilingual"
   },
   {
     "title": "Bitwise & Shift Operators in Java - Java SE Curriculum",
@@ -4122,7 +4122,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/04-bitwise-operators.html",
     "snippet": "04 Bitwise & Shift Operators - Java &#128187; Learn Coding &#9776; Menu Bitwise & Shift Operators in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Bitwise &amp; Shift Operators in Java include bitwise AND ( &amp; ), OR ( | ), XOR ( ^ ), complement ( ~ ), signed left shift ( &lt;&lt; ), signed rig...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, hindi, navigation, shift, roman, amp, definition, gt gt, example, multilingual, lt lt, code"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, multilingual, lt lt, example, roman, code, explanation:, navigation, shift, script, english, hindi"
   },
   {
     "title": "Assignment Operators in Java - Java SE Curriculum",
@@ -4132,7 +4132,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/05-assignment-operators.html",
     "snippet": "05 Assignment Operators - Java &#128187; Learn Coding &#9776; Menu Assignment Operators in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Assignment Operators assign values to variables, including compound operators like += and -= . \ud83c\udf0d Multilingual Summary English Use = for assignment and += , -= f...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, javaode, multilingual, example, navigation, definition, 05-assignment-operators, summary"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, 05-assignment-operators, javaode, example, navigation, definition, summary, multilingual"
   },
   {
     "title": "Increment & Decrement in Java - Java SE Curriculum",
@@ -4142,7 +4142,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/06-increment-decrement.html",
     "snippet": "06 Increment & Decrement - Java &#128187; Learn Coding &#9776; Menu Increment & Decrement in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Increment ( ++ ) and Decrement ( -- ) Operators increase or decrease an integer variable's value by 1. \ud83c\udf0d Multilingual Summary English Pre-increment ( ++x ) in...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, 06-increment-decrement, increment, decrement, javaode, multilingual, example, navigation, --, definition, summary"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, decrement, javaode, 06-increment-decrement, example, increment, navigation, definition, --, summary, multilingual"
   },
   {
     "title": "Special Java Operators in Java - Java SE Curriculum",
@@ -4152,7 +4152,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/07-special-java-operators.html",
     "snippet": "07 Special Java Operators - Java &#128187; Learn Coding &#9776; Menu Special Java Operators in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Special Java Operators include the instanceof type comparison operator and the ternary conditional operator ( ?: ). \u26a1 Code Example String str = \"Hello Java\"...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, hindi, marathi, example, multilingual, navigation, english, special, roman, 07-special-java-operators, instanceof, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, script, example, special, roman, instanceof, code, english, hindi, marathi, explanation:, navigation"
   },
   {
     "title": "05. Operators in Java - Java SE Curriculum",
@@ -4162,7 +4162,7 @@ window.SEARCH_INDEX = [
     "url": "Java/05-operators/index.html",
     "snippet": "05. Operators in Java - Java &#128187; Learn Coding &#9776; Menu 05. Operators in Java Welcome to the 05. Operators in Java ! Explore each individual operator type lesson below. \ud83d\udcda Operators Lessons # Operator Type Level Link 01 Arithmetic Operators \ud83d\udfe2 Beginner Open lesson 02 Relat...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, lessons, index, navigation"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, index, navigation, lessons"
   },
   {
     "title": "If Statement in Java in Java - Java SE Curriculum",
@@ -4172,7 +4172,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/01-if-statement.html",
     "snippet": "01 If Statement in Java - Java &#128187; Learn Coding &#9776; Menu If Statement in Java in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An if statement in Java strictly evaluates a boolean expression. \u26a1 Code Example public class IfDemo { public static void main(String[] args) { boolean isReady =...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, statement, hindi, marathi, example, multilingual, navigation, english, boolean, roman, 01-if-statement, definition, code, script"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, script, boolean, statement, 01-if-statement, example, roman, code, english, hindi, marathi, explanation:, navigation, definition"
   },
   {
     "title": "If-Else Statement in Java in Java - Java SE Curriculum",
@@ -4182,7 +4182,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/02-if-else-statement.html",
     "snippet": "02 If-Else Statement in Java - Java &#128187; Learn Coding &#9776; Menu If-Else Statement in Java in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An if-else statement provides binary decision branching in Java. \u26a1 Code Example public class IfElseDemo { public static void main(String[] args) { int...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, statement, hindi, marathi, example, multilingual, navigation, english, roman, if-else, 02-if-else-statement, definition, code, script"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, script, statement, example, roman, code, english, hindi, marathi, explanation:, 02-if-else-statement, navigation, definition, if-else"
   },
   {
     "title": "Else-If Ladder in Java in Java - Java SE Curriculum",
@@ -4192,7 +4192,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/03-else-if-ladder.html",
     "snippet": "03 Else-If Ladder in Java - Java &#128187; Learn Coding &#9776; Menu Else-If Ladder in Java in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An else-if ladder tests sequential conditions in Java. \u26a1 Code Example public class LadderDemo { public static void main(String[] args) { int score = 85; if ...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, ladder, hindi, marathi, example, else-if, multilingual, navigation, english, roman, definition, code, script, explanation:"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, ladder, script, example, roman, else-if, code, english, hindi, marathi, explanation:, navigation, definition, 03-else-if-ladder"
   },
   {
     "title": "04. Switch Statements, Switch Expressions (`->`) &amp; Pattern Matching - Java SE Curriculum",
@@ -4202,7 +4202,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/04-switch-statements-and-expressions.html",
     "snippet": "04 Switch Statements & Expressions - Java &#128187; Learn Coding &#9776; Menu 04. Switch Statements, Switch Expressions (`->`) &amp; Pattern Matching \ud83d\udfe2 Difficulty: Beginner to Intermediate | Multi-Way Branching, Yield Expressions &amp; Pattern Matching \ud83d\udcd6 Definition A switch state...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, hindi, navigation, output, challenge, break, practical, modern, case, switch, roman, definition, amp, expected"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, expressions, seasonfinder java, practical, challenge, yield, practice, multilingual, expected, questions, roman, code, 04-switch-statements-and-expressions, traditional"
   },
   {
     "title": "Nested Conditionals in Java in Java - Java SE Curriculum",
@@ -4212,7 +4212,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/05-nested-conditionals.html",
     "snippet": "05 Nested Conditionals in Java - Java &#128187; Learn Coding &#9776; Menu Nested Conditionals in Java in Java \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Nested conditionals place if blocks inside outer if blocks. Guard clauses simplify nested logic. \u26a1 Code Example public class NestedDemo { publ...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, nested, hindi, if, marathi, example, multilingual, navigation, english, roman, 05-nested-conditionals, definition, code, script"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, script, nested, if, 05-nested-conditionals, example, multilingual, roman, code, english, hindi, marathi, explanation:, navigation"
   },
   {
     "title": "Ternary Operator in Java in Java - Java SE Curriculum",
@@ -4222,7 +4222,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/06-ternary-operator.html",
     "snippet": "06 Ternary Operator in Java - Java &#128187; Learn Coding &#9776; Menu Ternary Operator in Java in Java \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The Ternary Operator ( cond ? val1 : val2 ) provides inline conditional assignment in Java. \u26a1 Code Example public class TernaryDemo { public static void...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, hindi, marathi, operator, example, multilingual, navigation, english, 06-ternary-operator, roman, cond val1 : val2, definition, code, script"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, script, ternary, cond val1 : val2, example, roman, code, english, hindi, marathi, explanation:, 06-ternary-operator, navigation, definition"
   },
   {
     "title": "06. Java Conditionals Module - Java SE Curriculum",
@@ -4232,7 +4232,7 @@ window.SEARCH_INDEX = [
     "url": "Java/06-conditionals/index.html",
     "snippet": "06. Java Conditionals Module - Java &#128187; Learn Coding &#9776; Menu 06. Java Conditionals Module Welcome to the 06. Java Conditionals Module ! Explore each decision construct lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 If Statement in Java \ud83d\udfe2 Beginner Open less...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, lessons, index, navigation, module"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, module, index, navigation, lessons"
   },
   {
     "title": "01. Standard For Loop &amp; Counter Iteration - Java SE Curriculum",
@@ -4242,7 +4242,7 @@ window.SEARCH_INDEX = [
     "url": "Java/07-loops/01-for-loop.html",
     "snippet": "01. Standard For Loop in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 01. Standard For Loop &amp; Counter Iteration \ud83d\udfe2 Difficulty: Beginner | Entry-Controlled Iteration, Loop Control Variables &amp; Steps \ud83d\udcd6 Definition A standard for loop in Java is an entry-controlle...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, hindi, 01-for-loop, navigation, output, challenge, works, standard, true, how, why, practical, factorialcalculator java"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, n 5, standard, practical, works, challenge, practice, multilingual, false, expected, questions, iteration, example"
   },
   {
     "title": "02. While Loop &amp; Condition-Driven Iteration - Java SE Curriculum",
@@ -4252,7 +4252,7 @@ window.SEARCH_INDEX = [
     "url": "Java/07-loops/02-while-loop.html",
     "snippet": "02. While Loop in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 02. While Loop &amp; Condition-Driven Iteration \ud83d\udfe2 Difficulty: Beginner | Entry-Controlled Condition Checking &amp; Sentinel Loops \ud83d\udcd6 Definition The while loop is an entry-controlled loop that continues ex...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, hindi, navigation, output, challenge, true, why, 02-while-loop, practical, condition-driven, used, roman, definition"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, reversenumber java, practical, 02-while-loop, challenge, practice, multilingual, expected, questions, iteration, example, roman, code"
   },
   {
     "title": "03. Do-While Loop &amp; Exit-Controlled Iteration - Java SE Curriculum",
@@ -4262,7 +4262,7 @@ window.SEARCH_INDEX = [
     "url": "Java/07-loops/03-do-while-loop.html",
     "snippet": "03. Do-While Loop in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 03. Do-While Loop &amp; Exit-Controlled Iteration \ud83d\udfe2 Difficulty: Beginner | Exit-Controlled Execution &amp; Guaranteed Single Pass \ud83d\udcd6 Definition The do-while loop is an exit-controlled loop in Java that...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, do-while, hindi, interactivemenu java, exit-controlled, navigation, output, challenge, why, practical, used, 03-do-while-loop, while condition"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, do-while, practical, challenge, practice, multilingual, interactivemenu java, expected, questions, iteration, example, roman, code"
   },
   {
     "title": "04. Enhanced For-Each Loop (`for (Type item : collection)`) - Java SE Curriculum",
@@ -4272,7 +4272,7 @@ window.SEARCH_INDEX = [
     "url": "Java/07-loops/04-enhanced-for-loop.html",
     "snippet": "04. Enhanced For-Each Loop in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 04. Enhanced For-Each Loop (`for (Type item : collection)`) \ud83d\udfe2 Difficulty: Beginner | Clean Array &amp; Collection Traversal, Read-Only Iteration \ud83d\udcd6 Definition The Enhanced For-Each loop (intro...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, hindi, navigation, output, 04-enhanced-for-loop, challenge, 12 5 45 0 67 8 89 2, why, type, practical, used, iterable, roman"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, type, iterable, practical, challenge, practice, multilingual, enhanced, 04-enhanced-for-loop, expected, questions, item, example"
   },
   {
     "title": "07. Java Loops &amp; Iteration Module - Java SE Curriculum",
@@ -4282,7 +4282,7 @@ window.SEARCH_INDEX = [
     "url": "Java/07-loops/index.html",
     "snippet": "07. Java Loops &amp; Iteration Module - Java Curriculum &#128187; Learn Coding &#9776; Menu 07. Java Loops &amp; Iteration Module Master entry-controlled loops, exit-controlled loops, sentinel conditions, and clean collection traversal in Java. \ud83d\udcda Module Lessons # Lesson Title Dif...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, lessons, index, navigation, module, iteration, amp"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, iteration, amp, module, index, navigation, lessons"
   },
   {
     "title": "Method Declarations & Syntax in Java - Java SE Curriculum",
@@ -4292,7 +4292,7 @@ window.SEARCH_INDEX = [
     "url": "Java/08-methods/01-method-declarations.html",
     "snippet": "01 Method Declarations & Syntax - Java &#128187; Learn Coding &#9776; Menu Method Declarations & Syntax in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition A Java Method is a reusable block of statements that performs a specific operation when invoked. A method declaration d...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, hindi, syntax, marathi, example, multilingual, navigation, method, english, roman, declarations, 01-method-declarations, definition"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, script, 01-method-declarations, declarations, example, roman, code, english, hindi, syntax, explanation:, marathi, navigation"
   },
   {
     "title": "Method Overloading in Java - Java SE Curriculum",
@@ -4302,7 +4302,7 @@ window.SEARCH_INDEX = [
     "url": "Java/08-methods/02-method-overloading.html",
     "snippet": "02 Method Overloading - Java &#128187; Learn Coding &#9776; Menu Method Overloading in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Method Overloading allows a class to define multiple methods sharing the exact same name as long as their parameter lists differ in type, c...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, 02-method-overloading, hindi, marathi, example, multilingual, navigation, method, overloading, english, roman, definition, code"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, script, example, roman, code, english, hindi, overloading, explanation:, marathi, navigation, method, definition"
   },
   {
     "title": "Pass-by-Value & Varargs in Java - Java SE Curriculum",
@@ -4312,7 +4312,7 @@ window.SEARCH_INDEX = [
     "url": "Java/08-methods/03-pass-by-value-and-varargs.html",
     "snippet": "03 Pass-by-Value & Varargs - Java &#128187; Learn Coding &#9776; Menu Pass-by-Value & Varargs in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Java is strictly pass-by-value . For primitives, copies of values are passed. For objects, copies of memory references are passed...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, hindi, 03-pass-by-value-and-varargs, marathi, example, multilingual, navigation, type args, pass-by-value, english, roman, definition, code"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, script, example, pass-by-value, roman, code, english, hindi, marathi, explanation:, navigation, type args, definition"
   },
   {
     "title": "Recursion in Java in Java - Java SE Curriculum",
@@ -4322,7 +4322,7 @@ window.SEARCH_INDEX = [
     "url": "Java/08-methods/04-recursion.html",
     "snippet": "04 Recursion in Java - Java &#128187; Learn Coding &#9776; Menu Recursion in Java in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Recursion occurs when a method invokes itself. Every recursive method requires a well-defined base case to terminate execution and prevent St...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, hindi, marathi, example, multilingual, navigation, 04-recursion, english, roman, stackoverflowerror, definition, code, script"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, script, 04-recursion, example, stackoverflowerror, roman, code, english, hindi, marathi, explanation:, navigation, definition"
   },
   {
     "title": "08. Java Methods Module - Java SE Curriculum",
@@ -4332,7 +4332,7 @@ window.SEARCH_INDEX = [
     "url": "Java/08-methods/index.html",
     "snippet": "08. Java Methods Module - Java &#128187; Learn Coding &#9776; Menu 08. Java Methods Module Welcome to the 08. Java Methods Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Method Declarations & Syntax \ud83d\udfe2 Beginner Open lesson 02 Method Ove...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, lessons, index, navigation, module"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, module, index, navigation, lessons"
   },
   {
     "title": "Single-Dimensional Arrays in Java - Java SE Curriculum",
@@ -4342,7 +4342,7 @@ window.SEARCH_INDEX = [
     "url": "Java/09-arrays/01-single-dimensional-arrays.html",
     "snippet": "01 Single-Dimensional Arrays - Java &#128187; Learn Coding &#9776; Menu Single-Dimensional Arrays in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition A Java Array is a fixed-length contiguous memory container holding elements of a single data type. Array elements are zero-in...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, hindi, single-dimensional, marathi, example, multilingual, navigation, 01-single-dimensional-arrays, english, roman, arrays, definition, code"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, script, example, roman, 01-single-dimensional-arrays, code, english, hindi, marathi, explanation:, navigation, definition, arrays"
   },
   {
     "title": "Multidimensional & Jagged Arrays in Java - Java SE Curriculum",
@@ -4352,7 +4352,7 @@ window.SEARCH_INDEX = [
     "url": "Java/09-arrays/02-multidimensional-arrays.html",
     "snippet": "02 Multidimensional & Jagged Arrays - Java &#128187; Learn Coding &#9776; Menu Multidimensional & Jagged Arrays in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Multidimensional Arrays are arrays of arrays (e.g. 2D grid matrix). Jagged Arrays are multidimensional arrays w...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, jagged, hindi, marathi, example, multilingual, navigation, 02-multidimensional-arrays, english, roman, arrays, multidimensional, definition"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, multidimensional, script, 02-multidimensional-arrays, example, roman, code, english, hindi, marathi, explanation:, navigation, definition"
   },
   {
     "title": "Arrays Utility Class in Java - Java SE Curriculum",
@@ -4362,7 +4362,7 @@ window.SEARCH_INDEX = [
     "url": "Java/09-arrays/03-arrays-utility-class.html",
     "snippet": "03 Arrays Utility Class - Java &#128187; Learn Coding &#9776; Menu Arrays Utility Class in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The java.util.Arrays class provides static utility methods for sorting ( Arrays.sort() ), binary searching ( Arrays.binarySearch() ), c...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, arrays copyofrange, hindi, 03-arrays-utility-class, void, navigation, arrays mismatch, methods, util, arrays sort, arrays binarysearch arr key, roman, definition"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, arrays mismatch arr1 arr2, int, arrays sort arr, void, multilingual, util, roman, code, arrays deepequals, arrays binarysearch arr key, explanation:, java util arrays"
   },
   {
     "title": "09. Java Arrays Module - Java SE Curriculum",
@@ -4372,7 +4372,7 @@ window.SEARCH_INDEX = [
     "url": "Java/09-arrays/index.html",
     "snippet": "09. Java Arrays Module - Java &#128187; Learn Coding &#9776; Menu 09. Java Arrays Module Welcome to the 09. Java Arrays Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Single-Dimensional Arrays \ud83d\udfe2 Beginner Open lesson 02 Multidimensional...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, lessons, index, navigation, module, arrays"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, module, index, navigation, lessons, arrays"
   },
   {
     "title": "01. String Class, Immutability &amp; String Constant Pool - Java SE Curriculum",
@@ -4382,7 +4382,7 @@ window.SEARCH_INDEX = [
     "url": "Java/10-strings/01-string-class-and-immutability.html",
     "snippet": "01 String Class & Immutability - Java &#128187; Learn Coding &#9776; Menu 01. String Class, Immutability &amp; String Constant Pool \ud83d\udfe2 Difficulty: Beginner to Intermediate | String Constant Pool, Reference Equality vs Content Equality, `intern()` Method \ud83d\udcd6 Definition In Java, Strin...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, hindi, built-in, pool, navigation, output, challenge, charat int index, startswith pre, practical, methods, roman, char"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, charat int index, int, practical, endswith suf, challenge, practice, multilingual, expected, questions, roman, constant, code"
   },
   {
     "title": "StringBuilder Class in Java - Java SE Curriculum",
@@ -4392,7 +4392,7 @@ window.SEARCH_INDEX = [
     "url": "Java/10-strings/02-stringbuilder.html",
     "snippet": "02 StringBuilder Class - Java &#128187; Learn Coding &#9776; Menu StringBuilder Class in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition StringBuilder is a mutable, non-thread-safe character sequence container designed for efficient string modification inside single-threade...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, hindi, navigation, reverse, 02-stringbuilder, operations, key, setcharat index ch, methods, append data, roman, definition, multilingual"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, insert offset data, multilingual, roman, append data, code, 02-stringbuilder, explanation:, navigation, script, methods, table, english"
   },
   {
     "title": "StringBuffer Class in Java - Java SE Curriculum",
@@ -4402,7 +4402,7 @@ window.SEARCH_INDEX = [
     "url": "Java/10-strings/03-stringbuffer.html",
     "snippet": "03 StringBuffer Class - Java &#128187; Learn Coding &#9776; Menu StringBuffer Class in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition StringBuffer is a thread-safe, synchronized mutable character sequence container for multi-threaded applications. \u26a1 Code Example StringBuff...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, hindi, marathi, example, multilingual, navigation, english, roman, 03-stringbuffer, definition, class, code, script"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, script, example, roman, 03-stringbuffer, class, code, english, hindi, explanation:, marathi, navigation, definition"
   },
   {
     "title": "10. Java Strings Module - Java SE Curriculum",
@@ -4412,7 +4412,7 @@ window.SEARCH_INDEX = [
     "url": "Java/10-strings/index.html",
     "snippet": "10. Java Strings Module - Java &#128187; Learn Coding &#9776; Menu 10. Java Strings Module Welcome to the 10. Java Strings Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 String Class & Immutability \ud83d\udfe1 Intermediate Open lesson 02 StringB...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, lessons, index, strings, navigation, module"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, module, index, navigation, strings, lessons"
   },
   {
     "title": "List Interface & Classes in Java - Java SE Curriculum",
@@ -4422,7 +4422,7 @@ window.SEARCH_INDEX = [
     "url": "Java/11-collections-framework/01-list-interface.html",
     "snippet": "01 List Interface & Classes - Java &#128187; Learn Coding &#9776; Menu List Interface & Classes in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The List interface represents an ordered collection allowing duplicate elements. Implementations include ArrayList (dynamic arr...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, hindi, navigation, algorithms, collections rotate, collections reverse, collections disjoint, methods, util, collections disjoint c1 c2"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, collections disjoint c1 c2, collections frequency, collections shuffle, int, collections disjoint, multilingual, algorithms, util, 01-list-interface"
   },
   {
     "title": "Set Interface & Classes in Java - Java SE Curriculum",
@@ -4432,7 +4432,7 @@ window.SEARCH_INDEX = [
     "url": "Java/11-collections-framework/02-set-interface.html",
     "snippet": "02 Set Interface & Classes - Java &#128187; Learn Coding &#9776; Menu Set Interface & Classes in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The Set interface represents an unordered collection enforcing unique elements. Implementations include HashSet (hashing) and Tre...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, hindi, 02-set-interface, marathi, example, multilingual, navigation, treeset, english, roman"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, script, treeset, example, roman, 02-set-interface, code, english, hindi, marathi"
   },
   {
     "title": "Map Interface & Classes in Java - Java SE Curriculum",
@@ -4442,7 +4442,7 @@ window.SEARCH_INDEX = [
     "url": "Java/11-collections-framework/03-map-interface.html",
     "snippet": "03 Map Interface & Classes - Java &#128187; Learn Coding &#9776; Menu Map Interface & Classes in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The Map interface stores key-value pairs with unique keys. Implementations include HashMap , LinkedHashMap , and TreeMap . \u26a1 Code...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, hindi, navigation, linkedhashmap, roman, classes, interface, definition, example, multilingual"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, multilingual, example, roman, code, explanation:, navigation, interface, script, english"
   },
   {
     "title": "Generics & Bounded Wildcards in Java - Java SE Curriculum",
@@ -4452,7 +4452,7 @@ window.SEARCH_INDEX = [
     "url": "Java/11-collections-framework/04-generics.html",
     "snippet": "04 Generics & Bounded Wildcards - Java &#128187; Learn Coding &#9776; Menu Generics & Bounded Wildcards in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Generics ( &lt;T&gt; ) enforce compile-time type safety for collections. Bounded wildcards ( ? extends T , ? super T ) ...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, hindi, navigation, bounded, lt t gt, roman, definition, generics, example, multilingual"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, 04-generics, lt t gt, multilingual, example, roman, code, explanation:, generics, bounded"
   },
   {
     "title": "Comparable & Comparator Sorting in Java - Java SE Curriculum",
@@ -4462,7 +4462,7 @@ window.SEARCH_INDEX = [
     "url": "Java/11-collections-framework/05-comparable-and-comparator.html",
     "snippet": "05 Comparable & Comparator Sorting - Java &#128187; Learn Coding &#9776; Menu Comparable & Comparator Sorting in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Comparable defines natural sorting order via compareTo() . Comparator defines custom external sorting strategies....",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, sorting, hindi, comparable, example, multilingual, marathi, navigation, compareto, english"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, script, comparator, compareto, sorting, example, roman, comparable, code, english"
   },
   {
     "title": "11. Java Collections Framework & Generics - Java SE Curriculum",
@@ -4472,7 +4472,7 @@ window.SEARCH_INDEX = [
     "url": "Java/11-collections-framework/index.html",
     "snippet": "11. Java Collections Framework & Generics - Java &#128187; Learn Coding &#9776; Menu 11. Java Collections Framework & Generics Welcome to the 11. Java Collections Framework & Generics ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 List Interf...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, framework, lessons, index, navigation, module, generics"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, module, index, generics, navigation, lessons, framework"
   },
   {
     "title": "Java Enums in Java - Java SE Curriculum",
@@ -4482,7 +4482,7 @@ window.SEARCH_INDEX = [
     "url": "Java/12-enums-and-records/01-java-enums.html",
     "snippet": "01 Java Enums - Java &#128187; Learn Coding &#9776; Menu Java Enums in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition A Java enum is a special class type representing a fixed group of type-safe constants, supporting custom fields, constructors, and methods. \u26a1 Code Example ...",
     "topic": "Java Enums in Java",
-    "keywords": "java, 01 java enums, hindi, marathi, example, multilingual, navigation, english, enum, roman, enums, definition, code, script, explanation:, 01-java-enums"
+    "keywords": "java, 01 java enums, script, enum, example, roman, 01-java-enums, code, english, hindi, marathi, explanation:, enums, navigation, definition, multilingual"
   },
   {
     "title": "Java Records in Java - Java SE Curriculum",
@@ -4492,7 +4492,7 @@ window.SEARCH_INDEX = [
     "url": "Java/12-enums-and-records/02-java-records.html",
     "snippet": "02 Java Records - Java &#128187; Learn Coding &#9776; Menu Java Records in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Java 14+ Records ( record ) are transparent, immutable data-carrier classes that automatically generate getters, equals() , hashCode() , and toString()...",
     "topic": "Java Records in Java",
-    "keywords": "java, 02 java records, records, hindi, marathi, example, multilingual, navigation, tostring, record, english, roman, hashcode, 02-java-records, equals, definition, code, script"
+    "keywords": "java, 02 java records, script, 02-java-records, example, hashcode, roman, equals, tostring, code, english, hindi, marathi, explanation:, navigation, definition, records, record"
   },
   {
     "title": "12. Java Enums & Records Module - Java SE Curriculum",
@@ -4502,7 +4502,7 @@ window.SEARCH_INDEX = [
     "url": "Java/12-enums-and-records/index.html",
     "snippet": "12. Java Enums & Records Module - Java &#128187; Learn Coding &#9776; Menu 12. Java Enums & Records Module Welcome to the 12. Java Enums & Records Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Java Enums \ud83d\udfe1 Intermediate Open lesson 02 ...",
     "topic": "12. Java Enums & Records Module",
-    "keywords": "java, index, lessons, records, navigation, module, enums"
+    "keywords": "java, index, module, lessons, enums, navigation, records"
   },
   {
     "title": "01. Inner Classes &amp; Static Nested Classes in Java - Java SE Curriculum",
@@ -4512,7 +4512,7 @@ window.SEARCH_INDEX = [
     "url": "Java/13-inner-classes-and-nested-types/01-inner-and-static-nested-classes.html",
     "snippet": "01. Inner Classes &amp; Static Nested Classes - Java Curriculum &#128187; Learn Coding &#9776; Menu 01. Inner Classes &amp; Static Nested Classes in Java \ud83d\udfe1 Difficulty: Intermediate | Member Inner Classes, Static Nested Classes, Scope &amp; Encapsulation \ud83d\udcd6 Definition In Java, a ne...",
     "topic": "01. Inner Classes &amp; Static Nested Classes in Java",
-    "keywords": "java, 01 inner and static nested classes, nested, hindi, navigation, output, challenge, inner, instantiation, computer, processor, how, why, practical, usbport, works:, computer java, used"
+    "keywords": "java, 01 inner and static nested classes, instantiation, 01-inner-and-static-nested-classes, works:, practical, challenge, practice, multilingual, expected, questions, usbport, example, roman, code, how, syntax, explanation:"
   },
   {
     "title": "02. Anonymous Inner Classes &amp; Transition to Functional Lambdas - Java SE Curriculum",
@@ -4522,7 +4522,7 @@ window.SEARCH_INDEX = [
     "url": "Java/13-inner-classes-and-nested-types/02-anonymous-classes-and-lambdas.html",
     "snippet": "02. Anonymous Inner Classes &amp; Lambdas in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 02. Anonymous Inner Classes &amp; Transition to Functional Lambdas \ud83d\udfe1 Difficulty: Intermediate | Local Classes, Anonymous Class Instantiation &amp; Single Abstract Method Interf...",
     "topic": "02. Anonymous Inner Classes &amp; Transition to Functional Lambdas",
-    "keywords": "java, 02 anonymous classes and lambdas, hindi, effectively final, navigation, output, challenge, inner, actionlistener, why, practical, comparatordemo java, used, roman, classes, lambdas, definition, amp"
+    "keywords": "java, 02 anonymous classes and lambdas, lambdas, runnable, practical, challenge, comparator lt string gt, practice, multilingual, expected, questions, transition, example, roman, actionlistener, functional, code, explanation:"
   },
   {
     "title": "13. Inner Classes &amp; Nested Types Module - Java SE Curriculum",
@@ -4532,7 +4532,7 @@ window.SEARCH_INDEX = [
     "url": "Java/13-inner-classes-and-nested-types/index.html",
     "snippet": "13. Inner Classes &amp; Nested Types Module - Java Curriculum &#128187; Learn Coding &#9776; Menu 13. Inner Classes &amp; Nested Types Module Master member inner classes, static nested classes, local classes, anonymous inner classes, and functional lambda callbacks in Java. \ud83d\udcda Mod...",
     "topic": "13. Inner Classes &amp; Nested Types Module",
-    "keywords": "java, index, lessons, nested, navigation, inner, module, classes, amp, types"
+    "keywords": "java, index, nested, types, inner, amp, module, classes, navigation, lessons"
   },
   {
     "title": "Classes & Objects in Java - Java SE Curriculum",
@@ -4542,7 +4542,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/01-classes-and-objects.html",
     "snippet": "01 Classes & Objects - Java &#128187; Learn Coding &#9776; Menu Classes & Objects in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition A Class is a blueprint defining fields and methods. An Object is a concrete instance of a class instantiated in Heap memory using new . \u26a1 Cod...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, hindi, marathi, example, multilingual, navigation, english, objects, classes, roman"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, example, multilingual, roman, code, english, hindi, marathi, explanation:"
   },
   {
     "title": "Encapsulation in Java - Java SE Curriculum",
@@ -4552,7 +4552,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/02-encapsulation.html",
     "snippet": "02 Encapsulation - Java &#128187; Learn Coding &#9776; Menu Encapsulation in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Encapsulation hides internal object data by declaring fields private and providing public getter and setter validation methods. \u26a1 Code Example public...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, hindi, private, marathi, example, multilingual, navigation, english, roman, 02-encapsulation"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, 02-encapsulation, private, example, roman, code, english, hindi, marathi"
   },
   {
     "title": "Composition in Java - Java SE Curriculum",
@@ -4562,7 +4562,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/03-composition.html",
     "snippet": "03 Composition - Java &#128187; Learn Coding &#9776; Menu Composition in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Composition represents a HAS-A relationship where a class contains instances of other classes as fields rather than extending them. \u26a1 Code Example public...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, composition, hindi, marathi, example, multilingual, navigation, english, 03-composition, roman"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, example, composition, roman, code, english, hindi, marathi, explanation:"
   },
   {
     "title": "Inheritance in Java - Java SE Curriculum",
@@ -4572,7 +4572,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/04-inheritance.html",
     "snippet": "04 Inheritance - Java &#128187; Learn Coding &#9776; Menu Inheritance in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Inheritance enables a child class to inherit fields and methods from a parent class using extends and override methods using @Override . \u26a1 Code Example p...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, hindi, marathi, example, multilingual, navigation, english, extends, roman, override"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, extends, example, roman, code, english, hindi, marathi, explanation:"
   },
   {
     "title": "Polymorphism in Java - Java SE Curriculum",
@@ -4582,7 +4582,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/05-polymorphism.html",
     "snippet": "05 Polymorphism - Java &#128187; Learn Coding &#9776; Menu Polymorphism in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Polymorphism allows objects to take multiple forms\u2014either compile-time method overloading or runtime dynamic method dispatch via overriding. \u26a1 Code Exa...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, hindi, marathi, example, multilingual, navigation, 05-polymorphism, english, roman, definition"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, 05-polymorphism, example, roman, code, english, hindi, marathi, explanation:"
   },
   {
     "title": "Interfaces in Java - Java SE Curriculum",
@@ -4592,7 +4592,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/06-interfaces.html",
     "snippet": "06 Interfaces - Java &#128187; Learn Coding &#9776; Menu Interfaces in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition An interface defines a contract that implementing classes must fulfill using implements , supporting default and static methods. \u26a1 Code Example public inte...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, implements, hindi, marathi, example, multilingual, navigation, english, roman, 06-interfaces"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, interfaces, example, roman, implements, code, english, hindi, marathi"
   },
   {
     "title": "Abstract Classes in Java - Java SE Curriculum",
@@ -4602,7 +4602,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/07-abstract-classes.html",
     "snippet": "07 Abstract Classes - Java &#128187; Learn Coding &#9776; Menu Abstract Classes in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition An abstract class cannot be instantiated directly and serves as a partial template containing abstract and concrete methods. \u26a1 Code Example pub...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, hindi, abstract, example, multilingual, marathi, navigation, english, roman, classes"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, script, example, abstract, roman, code, english, hindi, marathi, explanation:"
   },
   {
     "title": "14. Java Object-Oriented Programming (OOP) Module - Java SE Curriculum",
@@ -4612,7 +4612,7 @@ window.SEARCH_INDEX = [
     "url": "Java/14-oop-concepts/index.html",
     "snippet": "14. Java Object-Oriented Programming (OOP) Module - Java &#128187; Learn Coding &#9776; Menu 14. Java Object-Oriented Programming (OOP) Module Welcome to the 14. Java Object-Oriented Programming (OOP) Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title L...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, object-oriented, lessons, index, navigation, programming, module"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, module, index, object-oriented, navigation, lessons, programming"
   },
   {
     "title": "01. Threads, Runnable Interface &amp; Thread Lifecycle - Java SE Curriculum",
@@ -4622,7 +4622,7 @@ window.SEARCH_INDEX = [
     "url": "Java/15-concurrency-and-multithreading/01-threads-and-runnable.html",
     "snippet": "01. Threads &amp; Runnable Interface in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 01. Threads, Runnable Interface &amp; Thread Lifecycle \ud83d\udd34 Difficulty: Advanced | Multithreading, Concurrent Execution, Thread States &amp; Joining \ud83d\udcd6 Definition A thread in Java is an...",
     "topic": "01. Threads, Runnable Interface &amp; Thread Lifecycle",
-    "keywords": "java, 01 threads and runnable, hindi, navigation, output, start, states, challenge, threads, how, why, new, timed_waiting, practical, works:, waiting, used, roman"
+    "keywords": "java, 01 threads and runnable, timed_waiting, states, runnable, works:, practical, challenge, practice, thread, waiting, multilingual, expected, questions, start, example, roman, code"
   },
   {
     "title": "02. Thread Synchronization, Race Conditions &amp; `ReentrantLock` - Java SE Curriculum",
@@ -4632,7 +4632,7 @@ window.SEARCH_INDEX = [
     "url": "Java/15-concurrency-and-multithreading/02-synchronization-and-locks.html",
     "snippet": "02. Synchronization &amp; Locks in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 02. Thread Synchronization, Race Conditions &amp; `ReentrantLock` \ud83d\udd34 Difficulty: Advanced | Mutual Exclusion, Synchronized Blocks, Race Conditions &amp; Atomic Safety \ud83d\udcd6 Definition Thread ...",
     "topic": "02. Thread Synchronization, Race Conditions &amp; `ReentrantLock`",
-    "keywords": "java, 02 synchronization and locks, conditions, hindi, navigation, output, challenge, synchronization, why, practical, race, used, synchronized, roman, amp, definition, expected, questions"
+    "keywords": "java, 02 synchronization and locks, safecounter java, practical, challenge, practice, thread, multilingual, expected, questions, example, roman, synchronized, code, explanation:, navigation, synchronization, output"
   },
   {
     "title": "03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`) - Java SE Curriculum",
@@ -4642,7 +4642,7 @@ window.SEARCH_INDEX = [
     "url": "Java/15-concurrency-and-multithreading/03-executors-and-futures.html",
     "snippet": "03. ExecutorService &amp; Futures in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`) \ud83d\udd34 Difficulty: Advanced | Thread Pools, Asynchronous Result Futures &amp; Task Delegation \ud83d\udcd6 Definition The Java...",
     "topic": "03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`)",
-    "keywords": "java, 03 executors and futures, hindi, callable, void, navigation, output, callable lt v gt, challenge, high-level, java util concurrent, why, practical, used, roman, definition, amp, new thread"
+    "keywords": "java, 03 executors and futures, 03-executors-and-futures, new thread, future lt v gt, practical, challenge, practice, void, multilingual, expected, questions, concurrency, java util concurrent, example, roman, future, code"
   },
   {
     "title": "15. Concurrency &amp; Multithreading Module - Java SE Curriculum",
@@ -4652,7 +4652,7 @@ window.SEARCH_INDEX = [
     "url": "Java/15-concurrency-and-multithreading/index.html",
     "snippet": "15. Concurrency &amp; Multithreading Module - Java Curriculum &#128187; Learn Coding &#9776; Menu 15. Concurrency &amp; Multithreading Module Master multithreaded task execution, Thread states, synchronized monitor locks, race condition prevention, ExecutorService thread pools, a...",
     "topic": "15. Concurrency &amp; Multithreading Module",
-    "keywords": "java, index, lessons, multithreading, navigation, concurrency, module, amp"
+    "keywords": "java, index, concurrency, amp, module, navigation, lessons, multithreading"
   },
   {
     "title": "01. Java Database Connectivity (JDBC) &amp; Relational Connections - Java SE Curriculum",
@@ -4662,7 +4662,7 @@ window.SEARCH_INDEX = [
     "url": "Java/16-jdbc-database-connectivity/01-jdbc-basics-and-connections.html",
     "snippet": "01. JDBC Architecture &amp; Database Connections - Java Curriculum &#128187; Learn Coding &#9776; Menu 01. Java Database Connectivity (JDBC) &amp; Relational Connections \ud83d\udfe1 Difficulty: Intermediate | Relational DB Drivers, Connection Lifecycle, SQL Statements &amp; ResultSet \ud83d\udcd6 Def...",
     "topic": "01. Java Database Connectivity (JDBC) &amp; Relational Connections",
-    "keywords": "java, 01 jdbc basics and connections, hindi, navigation, output, challenge, database, in-memory, relational, connections, why, practical, statement, used, connection, connectivity, roman, java sql"
+    "keywords": "java, 01 jdbc basics and connections, connectivity, practical, database, challenge, practice, drivermanager getconnection, multilingual, expected, questions, java sql, resultset next, roman, code, explanation:, navigation, connections"
   },
   {
     "title": "02. PreparedStatement, SQL Injection Prevention &amp; Transactions - Java SE Curriculum",
@@ -4672,7 +4672,7 @@ window.SEARCH_INDEX = [
     "url": "Java/16-jdbc-database-connectivity/02-preparedstatement-and-transactions.html",
     "snippet": "02. PreparedStatement &amp; Transactions in JDBC - Java Curriculum &#128187; Learn Coding &#9776; Menu 02. PreparedStatement, SQL Injection Prevention &amp; Transactions \ud83d\udd34 Difficulty: Advanced | Parameterized Placeholders, SQL Injection Security &amp; ACID Transactions \ud83d\udcd6 Definiti...",
     "topic": "02. PreparedStatement, SQL Injection Prevention &amp; Transactions",
-    "keywords": "java, 02 preparedstatement and transactions, hindi, transactions, navigation, output, conn commit, challenge, prevention, sql, why, practical, injection, 02-preparedstatement-and-transactions, used, roman, definition, amp"
+    "keywords": "java, 02 preparedstatement and transactions, conn commit, commit, practical, challenge, practice, multilingual, expected, questions, conn rollback, example, roman, sql, code, explanation:, navigation, output"
   },
   {
     "title": "16. Database Connectivity with JDBC Module - Java SE Curriculum",
@@ -4682,7 +4682,7 @@ window.SEARCH_INDEX = [
     "url": "Java/16-jdbc-database-connectivity/index.html",
     "snippet": "16. JDBC Database Connectivity Module - Java Curriculum &#128187; Learn Coding &#9776; Menu 16. Database Connectivity with JDBC Module Master relational database connections, DriverManager, Statement, ResultSet CRUD operations, PreparedStatement SQL injection security, and ACID t...",
     "topic": "16. Database Connectivity with JDBC Module",
-    "keywords": "java, index, lessons, with, jdbc, navigation, module, database, connectivity"
+    "keywords": "java, index, connectivity, jdbc, module, database, navigation, lessons, with"
   },
   {
     "title": "01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler - Java SE Curriculum",
@@ -4692,7 +4692,7 @@ window.SEARCH_INDEX = [
     "url": "Java/17-jvm-architecture-and-memory/01-jvm-components-and-execution-engine.html",
     "snippet": "01. JVM Architecture &amp; Execution Engine - Java Curriculum &#128187; Learn Coding &#9776; Menu 01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler \ud83d\udd34 Difficulty: Advanced | Java Virtual Machine Internals, Class Loading Subsystem, JIT Compilation &amp; Execution Engine \ud83d\udcd6...",
     "topic": "01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler",
-    "keywords": "java, 01 jvm components and execution engine, hindi, navigation, output, challenge, jvm, jit, 01-jvm-components-and-execution-engine, how, why, practical, works:, used, roman, string class getclassloader, definition, amp"
+    "keywords": "java, 01 jvm components and execution engine, compiler, classloader, works:, internal, practical, architecture, challenge, practice, multilingual, expected, questions, example, roman, code, how, explanation:"
   },
   {
     "title": "02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics - Java SE Curriculum",
@@ -4702,7 +4702,7 @@ window.SEARCH_INDEX = [
     "url": "Java/17-jvm-architecture-and-memory/02-heap-stack-and-garbage-collection.html",
     "snippet": "02. JVM Heap vs Stack &amp; Garbage Collection - Java Curriculum &#128187; Learn Coding &#9776; Menu 02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics \ud83d\udd34 Difficulty: Advanced | Heap Space, Stack Frames, Generational GC &amp; Memory Leak Prevention \ud83d\udcd6 Definitio...",
     "topic": "02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics",
-    "keywords": "java, 02 heap stack and garbage collection, hindi, navigation, output, challenge, jvm, comparison, how, why, practical, model, works:, used, roman, java lang outofmemoryerror, definition, amp"
+    "keywords": "java, 02 heap stack and garbage collection, java lang stackoverflowerror, works:, practical, challenge, practice, multilingual, expected, questions, java lang outofmemoryerror, 02-heap-stack-and-garbage-collection, example, heap, roman, memoryleakprevention java, code, how"
   },
   {
     "title": "17. JVM Architecture &amp; Memory Management Module - Java SE Curriculum",
@@ -4712,7 +4712,7 @@ window.SEARCH_INDEX = [
     "url": "Java/17-jvm-architecture-and-memory/index.html",
     "snippet": "17. JVM Architecture &amp; Memory Management Module - Java Curriculum &#128187; Learn Coding &#9776; Menu 17. JVM Architecture &amp; Memory Management Module Master JVM internal subsystems, ClassLoader, JIT compiler, Execution Engine, Heap vs Stack memory model, and Generational ...",
     "topic": "17. JVM Architecture &amp; Memory Management Module",
-    "keywords": "java, index, architecture, lessons, navigation, jvm, module, amp, memory, management"
+    "keywords": "java, index, management, architecture, memory, amp, module, navigation, lessons, jvm"
   },
   {
     "title": "Throwable Hierarchy in Java - Java SE Curriculum",
@@ -4722,7 +4722,7 @@ window.SEARCH_INDEX = [
     "url": "Java/18-exceptions/01-throwable-hierarchy.html",
     "snippet": "01 Throwable Hierarchy - Java &#128187; Learn Coding &#9776; Menu Throwable Hierarchy in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The Throwable class is the superclass of all JVM errors and exceptions. Error indicates fatal system issues; Exception indicates recovera...",
     "topic": "Throwable Hierarchy in Java",
-    "keywords": "java, 01 throwable hierarchy, hierarchy, hindi, marathi, example, multilingual, navigation, error, exception, english, roman, throwable, definition, code, script, 01-throwable-hierarchy, explanation:"
+    "keywords": "java, 01 throwable hierarchy, script, hierarchy, error, example, roman, code, english, hindi, marathi, explanation:, navigation, exception, definition, throwable, 01-throwable-hierarchy, multilingual"
   },
   {
     "title": "Checked vs Unchecked Exceptions in Java - Java SE Curriculum",
@@ -4732,7 +4732,7 @@ window.SEARCH_INDEX = [
     "url": "Java/18-exceptions/02-checked-vs-unchecked-exceptions.html",
     "snippet": "02 Checked vs Unchecked Exceptions - Java &#128187; Learn Coding &#9776; Menu Checked vs Unchecked Exceptions in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Checked Exceptions (e.g. IOException ) are verified at compile-time. Unchecked Exceptions (e.g. NullPointerExcept...",
     "topic": "Checked vs Unchecked Exceptions in Java",
-    "keywords": "java, 02 checked vs unchecked exceptions, unchecked, hindi, 02-checked-vs-unchecked-exceptions, marathi, example, multilingual, navigation, exceptions, english, roman, nullpointerexception, checked, definition, code, script, explanation:"
+    "keywords": "java, 02 checked vs unchecked exceptions, script, checked, ioexception, example, roman, nullpointerexception, code, english, hindi, marathi, explanation:, 02-checked-vs-unchecked-exceptions, exceptions, navigation, definition, unchecked"
   },
   {
     "title": "Try-Catch-Finally Blocks in Java - Java SE Curriculum",
@@ -4742,7 +4742,7 @@ window.SEARCH_INDEX = [
     "url": "Java/18-exceptions/03-try-catch-finally.html",
     "snippet": "03 Try-Catch-Finally Blocks - Java &#128187; Learn Coding &#9776; Menu Try-Catch-Finally Blocks in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition try blocks wrap risky code, catch blocks handle specific exception types, and finally blocks execute guaranteed cleanup actions...",
     "topic": "Try-Catch-Finally Blocks in Java",
-    "keywords": "java, 03 try catch finally, try, hindi, catch, 03-try-catch-finally, marathi, example, multilingual, navigation, finally, english, try-catch-finally, roman, blocks, definition, code, script"
+    "keywords": "java, 03 try catch finally, script, try-catch-finally, blocks, finally, example, roman, catch, code, english, hindi, marathi, explanation:, try, navigation, 03-try-catch-finally, definition"
   },
   {
     "title": "Try-With-Resources in Java - Java SE Curriculum",
@@ -4752,7 +4752,7 @@ window.SEARCH_INDEX = [
     "url": "Java/18-exceptions/04-try-with-resources.html",
     "snippet": "04 Try-With-Resources - Java &#128187; Learn Coding &#9776; Menu Try-With-Resources in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition try-with-resources automatically closes declared AutoCloseable stream resources upon block completion. \u26a1 Code Example try (Scanner scanner ...",
     "topic": "Try-With-Resources in Java",
-    "keywords": "java, 04 try with resources, hindi, marathi, example, multilingual, navigation, english, roman, autocloseable, 04-try-with-resources, definition, try-with-resources, code, script, explanation:"
+    "keywords": "java, 04 try with resources, script, try-with-resources, example, roman, code, english, hindi, marathi, explanation:, navigation, autocloseable, definition, 04-try-with-resources, multilingual"
   },
   {
     "title": "Custom Exceptions in Java - Java SE Curriculum",
@@ -4762,7 +4762,7 @@ window.SEARCH_INDEX = [
     "url": "Java/18-exceptions/05-custom-exceptions.html",
     "snippet": "05 Custom Exceptions - Java &#128187; Learn Coding &#9776; Menu Custom Exceptions in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Custom exceptions extend Exception or RuntimeException to represent domain-specific application errors. \u26a1 Code Example public class Insuffici...",
     "topic": "Custom Exceptions in Java",
-    "keywords": "java, 05 custom exceptions, custom, runtimeexception, hindi, 05-custom-exceptions, marathi, example, multilingual, navigation, exceptions, exception, english, roman, definition, code, script, explanation:"
+    "keywords": "java, 05 custom exceptions, script, exception, runtimeexception, example, roman, code, english, hindi, marathi, explanation:, exceptions, navigation, definition, 05-custom-exceptions, custom, multilingual"
   },
   {
     "title": "18. Java Exception Handling & Validation Module - Java SE Curriculum",
@@ -4772,7 +4772,7 @@ window.SEARCH_INDEX = [
     "url": "Java/18-exceptions/index.html",
     "snippet": "18. Java Exception Handling & Validation Module - Java &#128187; Learn Coding &#9776; Menu 18. Java Exception Handling & Validation Module Welcome to the 18. Java Exception Handling & Validation Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level L...",
     "topic": "18. Java Exception Handling & Validation Module",
-    "keywords": "java, index, lessons, validation, navigation, handling, exception, module"
+    "keywords": "java, index, module, validation, handling, exception, navigation, lessons"
   },
   {
     "title": "Java Packages & Imports in Java - Java SE Curriculum",
@@ -4782,7 +4782,7 @@ window.SEARCH_INDEX = [
     "url": "Java/19-packages/01-java-packages.html",
     "snippet": "01 Java Packages & Imports - Java &#128187; Learn Coding &#9776; Menu Java Packages & Imports in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Packages group related classes and interfaces into distinct namespaces using reverse domain naming (e.g. com.company.project ). \u26a1...",
     "topic": "Java Packages & Imports in Java",
-    "keywords": "java, 01 java packages, packages, hindi, marathi, example, multilingual, script, navigation, com company project, english, roman, 01-java-packages, definition, code, imports, explanation:"
+    "keywords": "java, 01 java packages, script, example, packages, roman, code, english, hindi, marathi, explanation:, com company project, navigation, 01-java-packages, definition, imports, multilingual"
   },
   {
     "title": "Access Modifiers & Visibility Matrix in Java - Java SE Curriculum",
@@ -4792,7 +4792,7 @@ window.SEARCH_INDEX = [
     "url": "Java/19-packages/02-access-modifiers-and-visibility.html",
     "snippet": "02 Access Modifiers & Visibility Matrix - Java &#128187; Learn Coding &#9776; Menu Access Modifiers & Visibility Matrix in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Java access modifiers ( public , protected , default, private ) control cross-package visibility. \u26a1 Cod...",
     "topic": "Access Modifiers & Visibility Matrix in Java",
-    "keywords": "java, 02 access modifiers and visibility, hindi, navigation, matrix, protected, 02-access-modifiers-and-visibility, modifiers, roman, access, definition, example, multilingual, public, code, private, marathi, visibility"
+    "keywords": "java, 02 access modifiers and visibility, multilingual, public, example, protected, roman, code, explanation:, navigation, script, private, access, english, hindi, matrix, modifiers, marathi"
   },
   {
     "title": "19. Java Packages & Access Control Module - Java SE Curriculum",
@@ -4802,7 +4802,7 @@ window.SEARCH_INDEX = [
     "url": "Java/19-packages/index.html",
     "snippet": "19. Java Packages & Access Control Module - Java &#128187; Learn Coding &#9776; Menu 19. Java Packages & Access Control Module Welcome to the 19. Java Packages & Access Control Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Java Packag...",
     "topic": "19. Java Packages & Access Control Module",
-    "keywords": "java, index, packages, lessons, navigation, module, access, control"
+    "keywords": "java, index, access, packages, module, lessons, navigation, control"
   },
   {
     "title": "File I/O & NIO.2 in Java - Java SE Curriculum",
@@ -4812,7 +4812,7 @@ window.SEARCH_INDEX = [
     "url": "Java/20-streams-and-io/01-file-io-and-nio.html",
     "snippet": "01 File I/O & NIO.2 - Java &#128187; Learn Coding &#9776; Menu File I/O & NIO.2 in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Java NIO.2 ( java.nio.file.Files , Path ) provides modern asynchronous file reading, writing, and directory operations. \u26a1 Code Example Path pat...",
     "topic": "File I/O & NIO.2 in Java",
-    "keywords": "java, 01 file io and nio, nio, file, hindi, marathi, example, multilingual, navigation, java nio file files, english, roman, path, 01-file-io-and-nio, definition, code, script, explanation:"
+    "keywords": "java, 01 file io and nio, script, java nio file files, 01-file-io-and-nio, file, example, roman, path, code, nio, english, hindi, explanation:, marathi, navigation, definition, multilingual"
   },
   {
     "title": "Lambda Expressions in Java - Java SE Curriculum",
@@ -4822,7 +4822,7 @@ window.SEARCH_INDEX = [
     "url": "Java/20-streams-and-io/02-lambda-expressions.html",
     "snippet": "02 Lambda Expressions - Java &#128187; Learn Coding &#9776; Menu Lambda Expressions in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Lambda Expressions ( () -&gt; {} ) provide concise functional implementations for single-abstract-method @FunctionalInterface targets. \u26a1 Co...",
     "topic": "Lambda Expressions in Java",
-    "keywords": "java, 02 lambda expressions, hindi, expressions, lambda, example, multilingual, marathi, navigation, - gt, english, roman, functionalinterface, 02-lambda-expressions, definition, code, script, explanation:"
+    "keywords": "java, 02 lambda expressions, script, expressions, functionalinterface, example, 02-lambda-expressions, roman, code, english, hindi, lambda, explanation:, marathi, navigation, definition, - gt, multilingual"
   },
   {
     "title": "Stream API in Java - Java SE Curriculum",
@@ -4832,7 +4832,7 @@ window.SEARCH_INDEX = [
     "url": "Java/20-streams-and-io/03-stream-api.html",
     "snippet": "03 Stream API - Java &#128187; Learn Coding &#9776; Menu Stream API in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The Stream API ( java.util.stream ) enables declarative, functional transformations on collection sequences using filter() , map() , and collect() . \u26a1 Code...",
     "topic": "Stream API in Java",
-    "keywords": "java, 03 stream api, hindi, 03-stream-api, navigation, java util stream, roman, definition, stream, example, multilingual, filter, code, map, marathi, collect, english, api"
+    "keywords": "java, 03 stream api, filter, multilingual, example, roman, code, explanation:, navigation, script, api, collect, java util stream, english, hindi, stream, 03-stream-api, map"
   },
   {
     "title": "20. Java Streams API & File I/O Module - Java SE Curriculum",
@@ -4842,7 +4842,7 @@ window.SEARCH_INDEX = [
     "url": "Java/20-streams-and-io/index.html",
     "snippet": "20. Java Streams API & File I/O Module - Java &#128187; Learn Coding &#9776; Menu 20. Java Streams API & File I/O Module Welcome to the 20. Java Streams API & File I/O Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 File I/O & NIO.2 \ud83d\udd34 A...",
     "topic": "20. Java Streams API & File I/O Module",
-    "keywords": "java, index, file, lessons, navigation, streams, module, api"
+    "keywords": "java, index, streams, file, api, module, navigation, lessons"
   },
   {
     "title": "01. Java Reflection API &amp; Dynamic Runtime Inspection - Java SE Curriculum",
@@ -4852,7 +4852,7 @@ window.SEARCH_INDEX = [
     "url": "Java/21-reflection-and-annotations/01-reflection-api.html",
     "snippet": "01. Java Reflection API - Java Curriculum &#128187; Learn Coding &#9776; Menu 01. Java Reflection API &amp; Dynamic Runtime Inspection \ud83d\udd34 Difficulty: Advanced | Class&lt;T&gt; , Runtime Method Invocation, Private Field Access &amp; Introspection \ud83d\udcd6 Definition The Java Reflection AP...",
     "topic": "01. Java Reflection API &amp; Dynamic Runtime Inspection",
-    "keywords": "java, 01 reflection api, hindi, navigation, output, challenge, dynamic, runtime, why, reflectioninspector java, reflection, practical, inspection, used, roman, amp, definition, expected"
+    "keywords": "java, 01 reflection api, practical, challenge, practice, multilingual, expected, questions, class lt t gt, example, roman, code, 01-reflection-api, inspection, explanation:, navigation, output, script"
   },
   {
     "title": "02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention` - Java SE Curriculum",
@@ -4862,7 +4862,7 @@ window.SEARCH_INDEX = [
     "url": "Java/21-reflection-and-annotations/02-custom-annotations.html",
     "snippet": "02. Custom Annotations in Java - Java Curriculum &#128187; Learn Coding &#9776; Menu 02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention` \ud83d\udd34 Difficulty: Advanced | Declarative Metadata, Meta-Annotations &amp; Runtime Processing \ud83d\udcd6 Definition Java Annotations are...",
     "topic": "02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention`",
-    "keywords": "java, 02 custom annotations, custom, retention, hindi, entity, navigation, output, challenge, key, how, why, type, elementtype method, retentionpolicy runtime, practical, 02-custom-annotations, works:"
+    "keywords": "java, 02 custom annotations, type, works:, practical, challenge, practice, source, elementtype method, multilingual, expected, questions, example, roman, test, entity, retentionpolicy runtime, code"
   },
   {
     "title": "21. Reflection &amp; Custom Annotations Module - Java SE Curriculum",
@@ -4872,7 +4872,7 @@ window.SEARCH_INDEX = [
     "url": "Java/21-reflection-and-annotations/index.html",
     "snippet": "21. Reflection &amp; Annotations Module - Java Curriculum &#128187; Learn Coding &#9776; Menu 21. Reflection &amp; Custom Annotations Module Master dynamic runtime inspection using Java Reflection API, Class&lt;T&gt;, private field access, custom @interface annotations, meta-anno...",
     "topic": "21. Reflection &amp; Custom Annotations Module",
-    "keywords": "java, index, custom, lessons, navigation, module, amp, reflection, annotations"
+    "keywords": "java, index, amp, module, reflection, lessons, navigation, annotations, custom"
   },
   {
     "title": "LocalDate, LocalTime & LocalDateTime in Java - Java SE Curriculum",
@@ -4882,7 +4882,7 @@ window.SEARCH_INDEX = [
     "url": "Java/22-dates-and-time/01-localdate-localtime-localdatetime.html",
     "snippet": "01 LocalDate, LocalTime & LocalDateTime - Java &#128187; Learn Coding &#9776; Menu LocalDate, LocalTime & LocalDateTime in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition The modern java.time API provides thread-safe, immutable classes: LocalDate , LocalTime , and LocalDate...",
     "topic": "LocalDate, LocalTime & LocalDateTime in Java",
-    "keywords": "java, 01 localdate localtime localdatetime, hindi, localtime, marathi, example, multilingual, navigation, 01-localdate-localtime-localdatetime, localdate, english, roman, definition, localdatetime, code, script, java time, explanation:"
+    "keywords": "java, 01 localdate localtime localdatetime, script, localtime, 01-localdate-localtime-localdatetime, example, roman, code, english, hindi, localdatetime, explanation:, marathi, navigation, localdate, definition, java time, multilingual"
   },
   {
     "title": "Instant, Duration & Period in Java - Java SE Curriculum",
@@ -4892,7 +4892,7 @@ window.SEARCH_INDEX = [
     "url": "Java/22-dates-and-time/02-instant-duration-period.html",
     "snippet": "02 Instant, Duration & Period - Java &#128187; Learn Coding &#9776; Menu Instant, Duration & Period in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Instant represents machine timestamps, Duration measures time in seconds/nanos, and Period measures date units (years/month...",
     "topic": "Instant, Duration & Period in Java",
-    "keywords": "java, 02 instant duration period, hindi, marathi, example, multilingual, period, duration, instant, navigation, english, roman, 02-instant-duration-period, definition, code, script, explanation:"
+    "keywords": "java, 02 instant duration period, script, 02-instant-duration-period, period, instant, example, roman, duration, code, english, hindi, marathi, explanation:, navigation, definition, multilingual"
   },
   {
     "title": "DateTimeFormatter & Timezones in Java - Java SE Curriculum",
@@ -4902,7 +4902,7 @@ window.SEARCH_INDEX = [
     "url": "Java/22-dates-and-time/03-datetimeformatter-and-timezones.html",
     "snippet": "03 DateTimeFormatter & Timezones - Java &#128187; Learn Coding &#9776; Menu DateTimeFormatter & Timezones in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition DateTimeFormatter formats date strings, while ZonedDateTime and ZoneId handle timezone conversions. \u26a1 Code Example Da...",
     "topic": "DateTimeFormatter & Timezones in Java",
-    "keywords": "java, 03 datetimeformatter and timezones, 03-datetimeformatter-and-timezones, hindi, marathi, example, multilingual, navigation, zoneid, datetimeformatter, english, zoneddatetime, roman, definition, code, script, explanation:, timezones"
+    "keywords": "java, 03 datetimeformatter and timezones, script, timezones, 03-datetimeformatter-and-timezones, zoneid, example, roman, zoneddatetime, code, english, hindi, marathi, explanation:, navigation, definition, datetimeformatter, multilingual"
   },
   {
     "title": "22. Java Date & Time API Module - Java SE Curriculum",
@@ -4912,7 +4912,7 @@ window.SEARCH_INDEX = [
     "url": "Java/22-dates-and-time/index.html",
     "snippet": "22. Java Date & Time API Module - Java &#128187; Learn Coding &#9776; Menu 22. Java Date & Time API Module Welcome to the 22. Java Date & Time API Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 LocalDate, LocalTime & LocalDateTime \ud83d\udfe1 In...",
     "topic": "22. Java Date & Time API Module",
-    "keywords": "java, index, lessons, navigation, module, api, date, time"
+    "keywords": "java, index, api, time, module, navigation, lessons, date"
   },
   {
     "title": "JUnit 5 Unit Testing in Java - Java SE Curriculum",
@@ -4922,7 +4922,7 @@ window.SEARCH_INDEX = [
     "url": "Java/23-testing-and-debugging/01-junit5-unit-testing.html",
     "snippet": "01 JUnit 5 Unit Testing - Java &#128187; Learn Coding &#9776; Menu JUnit 5 Unit Testing in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition JUnit 5 is the standard testing framework for writing automated unit tests using annotations ( @Test , @BeforeEach , assertEquals ). \u26a1 ...",
     "topic": "JUnit 5 Unit Testing in Java",
-    "keywords": "java, 01 junit5 unit testing, hindi, beforeeach, navigation, junit, roman, definition, test, 01-junit5-unit-testing, example, multilingual, assertequals, code, marathi, testing, english, explanation:"
+    "keywords": "java, 01 junit5 unit testing, unit, beforeeach, multilingual, example, roman, test, code, testing, explanation:, navigation, assertequals, script, english, hindi, 01-junit5-unit-testing, junit"
   },
   {
     "title": "Debugging & Logging in Java - Java SE Curriculum",
@@ -4932,7 +4932,7 @@ window.SEARCH_INDEX = [
     "url": "Java/23-testing-and-debugging/02-debugging-and-logging.html",
     "snippet": "02 Debugging & Logging - Java &#128187; Learn Coding &#9776; Menu Debugging & Logging in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition IDE debugging tools (breakpoints, variable inspection) and java.util.logging enable runtime troubleshooting. \u26a1 Code Example Logger logger...",
     "topic": "Debugging & Logging in Java",
-    "keywords": "java, 02 debugging and logging, hindi, marathi, example, logging, multilingual, navigation, 02-debugging-and-logging, java util logging, english, debugging, roman, definition, code, script, explanation:"
+    "keywords": "java, 02 debugging and logging, script, 02-debugging-and-logging, logging, example, roman, java util logging, debugging, code, english, hindi, marathi, explanation:, navigation, definition, multilingual"
   },
   {
     "title": "23. Java Unit Testing & Debugging Module - Java SE Curriculum",
@@ -4942,7 +4942,7 @@ window.SEARCH_INDEX = [
     "url": "Java/23-testing-and-debugging/index.html",
     "snippet": "23. Java Unit Testing & Debugging Module - Java &#128187; Learn Coding &#9776; Menu 23. Java Unit Testing & Debugging Module Welcome to the 23. Java Unit Testing & Debugging Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 JUnit 5 Unit T...",
     "topic": "23. Java Unit Testing & Debugging Module",
-    "keywords": "java, index, lessons, navigation, testing, debugging, module, unit"
+    "keywords": "java, index, debugging, unit, module, testing, navigation, lessons"
   },
   {
     "title": "Apache Maven & pom.xml in Java - Java SE Curriculum",
@@ -4952,7 +4952,7 @@ window.SEARCH_INDEX = [
     "url": "Java/24-build-tools/01-maven-and-pom-xml.html",
     "snippet": "01 Apache Maven & pom.xml - Java &#128187; Learn Coding &#9776; Menu Apache Maven & pom.xml in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Apache Maven uses pom.xml to manage dependencies, compilation lifecycles, and automated artifact builds. \u26a1 Code Example &lt;depende...",
     "topic": "Apache Maven & pom.xml in Java",
-    "keywords": "java, 01 maven and pom xml, hindi, pom, marathi, xml, example, multilingual, apache, navigation, english, maven, roman, 01-maven-and-pom-xml, definition, code, script, explanation:"
+    "keywords": "java, 01 maven and pom xml, script, pom, pom xml, xml, apache, example, roman, code, english, hindi, marathi, explanation:, navigation, 01-maven-and-pom-xml, definition, multilingual"
   },
   {
     "title": "Gradle Build Automation in Java - Java SE Curriculum",
@@ -4962,7 +4962,7 @@ window.SEARCH_INDEX = [
     "url": "Java/24-build-tools/02-gradle-builds.html",
     "snippet": "02 Gradle Build Automation - Java &#128187; Learn Coding &#9776; Menu Gradle Build Automation in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Gradle uses Groovy/Kotlin DSL scripts ( build.gradle ) for fast incremental builds and dependency management. \u26a1 Code Example depe...",
     "topic": "Gradle Build Automation in Java",
-    "keywords": "java, 02 gradle builds, hindi, marathi, example, multilingual, navigation, gradle, 02-gradle-builds, build, english, build gradle, roman, definition, code, script, explanation:, automation"
+    "keywords": "java, 02 gradle builds, script, 02-gradle-builds, example, build, gradle, roman, code, english, hindi, marathi, explanation:, navigation, definition, automation, build gradle, multilingual"
   },
   {
     "title": "Java Mini Projects in Java - Java SE Curriculum",
@@ -4972,7 +4972,7 @@ window.SEARCH_INDEX = [
     "url": "Java/24-build-tools/03-java-mini-projects.html",
     "snippet": "03 Java Mini Projects - Java &#128187; Learn Coding &#9776; Menu Java Mini Projects in Java \ud83d\udfe2 Beginner Level | Java Core Syntax \ud83d\udcd6 Definition Capstone Java projects combining OOP, Collections, File I/O, Exceptions, and Maven into production CLI tools. \u26a1 Code Example // Student Man...",
     "topic": "Java Mini Projects in Java",
-    "keywords": "java, 03 java mini projects, hindi, marathi, example, multilingual, navigation, mini, english, roman, 03-java-mini-projects, projects, definition, code, script, explanation:"
+    "keywords": "java, 03 java mini projects, script, 03-java-mini-projects, example, roman, code, english, mini, hindi, explanation:, marathi, navigation, definition, multilingual, projects"
   },
   {
     "title": "24. Java Build Tools & Capstone Projects Module - Java SE Curriculum",
@@ -4982,7 +4982,7 @@ window.SEARCH_INDEX = [
     "url": "Java/24-build-tools/index.html",
     "snippet": "24. Java Build Tools & Capstone Projects Module - Java &#128187; Learn Coding &#9776; Menu 24. Java Build Tools & Capstone Projects Module Welcome to the 24. Java Build Tools & Capstone Projects Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level L...",
     "topic": "24. Java Build Tools & Capstone Projects Module",
-    "keywords": "java, index, lessons, capstone, tools, navigation, build, module, projects"
+    "keywords": "java, index, build, module, navigation, capstone, lessons, tools, projects"
   },
   {
     "title": "\u2615 Learn Java Programming (Java SE / JDK 25) - Java SE Curriculum",
@@ -4992,7 +4992,7 @@ window.SEARCH_INDEX = [
     "url": "Java/index.html",
     "snippet": "Java Master Syllabus - Java SE &#128187; Learn Coding &#9776; Menu \u2615 Learn Java Programming (Java SE / JDK 25) Java is a high-performance, object-oriented, strongly-typed programming language that powers enterprise microservices, cloud applications, backend systems, financial too...",
     "topic": "\u2615 Learn Java Programming (Java SE / JDK 25)",
-    "keywords": "java, index, stringbuilder, scanner, queue, checklist, learning, navigation, syllabus, will, 01 05 java fundamentals, path, set, lessons, progress, system out printf, learn, amp"
+    "keywords": "java, index, java time, checklist, what, practice, learn, you, learning, suggested, 01 05 java fundamentals, will, navigation, programming, progress, syllabus, stringbuilder, queue"
   },
   {
     "title": "Set Up JavaScript Environment - JavaScript Curriculum",
@@ -5002,7 +5002,7 @@ window.SEARCH_INDEX = [
     "url": "JS/01-setup-js.html",
     "snippet": "01 setup js - JavaScript &#128187; Learn Coding &#9776; Menu Set Up JavaScript Environment \ud83d\udfe2 Beginner \ud83d\udcd6 Definition JavaScript can run directly inside any modern web browser or in a standalone runtime environment like Node.js . Setting up your environment involves learning how to ...",
     "topic": "JavaScript Environment Setup",
-    "keywords": "javascript, setup, node.js, console, developer tools, script tag, js, 01-setup-js, hindi, index html, navigation, placement, common, environment, use, set, why, enter"
+    "keywords": "javascript, setup, node.js, console, developer tools, script tag, js, yourself, important, explanation, definition, script js, set, remember, mistakes, defer, simple, navigation"
   },
   {
     "title": "\u26a1 Introduction to JavaScript & Engine Architecture - JavaScript Curriculum",
@@ -5012,7 +5012,7 @@ window.SEARCH_INDEX = [
     "url": "JS/02-introduction-to-js.html",
     "snippet": "02 introduction to js - JavaScript &#128187; Learn Coding &#9776; Menu \u26a1 Introduction to JavaScript & Engine Architecture \ud83d\udfe2 Beginner \ud83d\udcd6 Definition JavaScript (JS) is a high-level, dynamic, interpreted (JIT-compiled), single-threaded, multi-paradigm programming language that powers...",
     "topic": "Introduction to JavaScript",
-    "keywords": "javascript, introduction, ECMAScript, dynamic language, web development, js, engine, ctrl shift i, navigation, common, jit, analogy:, practical, related, enter, compilation, misconceptions, mistakes"
+    "keywords": "javascript, introduction, ECMAScript, dynamic language, web development, js, 125 8, building, engine, practical, yourself, architecture, complete, compilation, practice, explanation, let x 10 x hello, definition"
   },
   {
     "title": "01. Variable Declarations: Scope &amp; Mutability (`var`, `let`, `const`) - JavaScript Curriculum",
@@ -5022,7 +5022,7 @@ window.SEARCH_INDEX = [
     "url": "JS/03-variables/01-var-let-const.html",
     "snippet": "01. var, let &amp; const Scope Rules - JS &#128187; Learn Coding &#9776; Menu 01. Variable Declarations: Scope &amp; Mutability (`var`, `let`, `const`) \ud83d\udfe2 Difficulty: Beginner | Function vs Block Scope, Reassignment &amp; Immutability \ud83d\udcd6 Definition JavaScript provides three keyword...",
     "topic": "Variables in JavaScript",
-    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, hindi, script, navigation, challenge, practical, and, beginner, roman, definition, amp"
+    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, practical, breadcrumbs, challenge, practice, explanation, multilingual, const maxlimit 500, questions, roman, beginner"
   },
   {
     "title": "02. Hoisting Mechanics &amp; The Temporal Dead Zone (TDZ) - JavaScript Curriculum",
@@ -5032,7 +5032,7 @@ window.SEARCH_INDEX = [
     "url": "JS/03-variables/02-variable-hoisting-and-tdz.html",
     "snippet": "02. Variable Hoisting &amp; TDZ - JS &#128187; Learn Coding &#9776; Menu 02. Hoisting Mechanics &amp; The Temporal Dead Zone (TDZ) \ud83d\udfe2 Difficulty: Beginner | Creation Phase, Uninitialized TDZ &amp; ReferenceErrors \ud83d\udcd6 Definition Hoisting is JavaScript's default behavior of moving var...",
     "topic": "Variables in JavaScript",
-    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, hindi, script, navigation, challenge, letvariable, comparison, zone, practical, beginner, referenceerror"
+    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, tdz, practical, breadcrumbs, referenceerror, challenge, practice, explanation, multilingual, questions, roman"
   },
   {
     "title": "Module 03: JavaScript Variable Declarations (`var`, `let`, `const`) - JavaScript Curriculum",
@@ -5042,7 +5042,7 @@ window.SEARCH_INDEX = [
     "url": "JS/03-variables/index.html",
     "snippet": "03. Variables &amp; Declarations - JS Module &#128187; Learn Coding &#9776; Menu Module 03: JavaScript Variable Declarations (`var`, `let`, `const`) \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master variable declarations in modern JavaScript, comparing function-scoped var agains...",
     "topic": "Variables in JavaScript",
-    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, lessons, index, this, navigation, module, declarations, 03:"
+    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, declarations, module, index, this, navigation, lessons, 03:"
   },
   {
     "title": "Primitive Data Types in JavaScript - JavaScript Curriculum",
@@ -5052,7 +5052,7 @@ window.SEARCH_INDEX = [
     "url": "JS/04-data-types/01-primitive-types.html",
     "snippet": "01 Primitive Data Types - JavaScript &#128187; Learn Coding &#9776; Menu Primitive Data Types in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Primitive Data Types represent immutable single values stored directly on the V8 Engine Call Stack. JavaScript featur...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, navigation, startswith pre, methods, lastindexof sub, 01-primitive-types, hi length - gt 2, amp, definition, banana lastindexof a - gt 5, string, multilingual, example:"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, banana lastindexof a - gt 5, lastindexof sub, hi length - gt 2, primitive, string, multilingual, 01-primitive-types, bigint, code, navigation, data, includes sub"
   },
   {
     "title": "Reference Data Types & Heap Memory in JavaScript - JavaScript Curriculum",
@@ -5062,7 +5062,7 @@ window.SEARCH_INDEX = [
     "url": "JS/04-data-types/02-reference-types.html",
     "snippet": "02 Reference Data Types & Heap Memory - JavaScript &#128187; Learn Coding &#9776; Menu Reference Data Types & Heap Memory in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Reference Data Types (Objects, Arrays, Functions) are mutable data structures stored in t...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, multilingual, example, reference, navigation, data, 02-reference-types, heap, definition, code, memory, summary, types"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, example, heap, types, summary, code, memory, reference, navigation, data, 02-reference-types, definition, multilingual"
   },
   {
     "title": "Type Coercion & Truthy/Falsy in JavaScript - JavaScript Curriculum",
@@ -5072,7 +5072,7 @@ window.SEARCH_INDEX = [
     "url": "JS/04-data-types/03-type-coercion-and-conversion.html",
     "snippet": "03 Type Coercion & Truthy/Falsy - JavaScript &#128187; Learn Coding &#9776; Menu Type Coercion & Truthy/Falsy in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Type Coercion is the automatic/implicit conversion of values from one data type to another during ope...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, false, navigation, nan, type, definition, truthy, string, multilingual, example, boolean, code, -0"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, coercion, type, nan, -0, 0n, string, multilingual, false, example, code, navigation, null"
   },
   {
     "title": "04. JavaScript Data Types Module - JavaScript Curriculum",
@@ -5082,7 +5082,7 @@ window.SEARCH_INDEX = [
     "url": "JS/04-data-types/index.html",
     "snippet": "04. JavaScript Data Types Module - JavaScript &#128187; Learn Coding &#9776; Menu 04. JavaScript Data Types Module Welcome to the 04. JavaScript Data Types Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Primitive Data Types \ud83d\udfe2 Beginner ...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, lessons, index, navigation, data, module, types"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, types, module, index, navigation, data, lessons"
   },
   {
     "title": "Arithmetic & Exponentiation in JavaScript - JavaScript Curriculum",
@@ -5092,7 +5092,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/01-arithmetic-operators.html",
     "snippet": "01 Arithmetic & Exponentiation - JavaScript &#128187; Learn Coding &#9776; Menu Arithmetic & Exponentiation in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Arithmetic Operators in JS include addition, subtraction, multiplication, division, modulo, and ES6 exponentiation ( ** ). \u26a1 Code Exam...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, exponentiation, 01-arithmetic-operators, example, navigation, definition, code"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, exponentiation, example, 01-arithmetic-operators, code, navigation, definition"
   },
   {
     "title": "Relational & Strict Equality in JavaScript - JavaScript Curriculum",
@@ -5102,7 +5102,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/02-relational-operators.html",
     "snippet": "02 Relational & Strict Equality - JavaScript &#128187; Learn Coding &#9776; Menu Relational & Strict Equality in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition JavaScript provides loose equality ( == ) and strict equality ( === ) which checks both value and data type. \u26a1 Code Example console....",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, strict, example, equality, navigation, 02-relational-operators, relational, definition, code"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, strict, equality, example, code, relational, 02-relational-operators, navigation, definition"
   },
   {
     "title": "Logical & Nullish Coalescing in JavaScript - JavaScript Curriculum",
@@ -5112,7 +5112,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/03-logical-operators.html",
     "snippet": "03 Logical & Nullish Coalescing - JavaScript &#128187; Learn Coding &#9776; Menu Logical & Nullish Coalescing in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Includes logical AND ( &amp;&amp; ), OR ( || ), NOT ( ! ), and ES2020 Nullish Coalescing ( ?? ) . \u26a1 Code Example let user = null; le...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, coalescing, example, navigation, 03-logical-operators, definition, code, nullish, amp amp"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, amp amp, example, 03-logical-operators, code, nullish, navigation, coalescing, definition"
   },
   {
     "title": "Bitwise Operators in JavaScript - JavaScript Curriculum",
@@ -5122,7 +5122,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/04-bitwise-operators.html",
     "snippet": "04 Bitwise Operators - JavaScript &#128187; Learn Coding &#9776; Menu Bitwise Operators in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Bitwise Operators perform bit-level operations directly on binary representations of integers. \ud83c\udf0d Multilingual Summary English Use &amp; , | , ^ (XOR), ~ (...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, gt gt, amp, multilingual, example, navigation, 04-bitwise-operators, bitwise, lt lt, javascriptode, definition"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, 04-bitwise-operators, bitwise, example, lt lt, gt gt, amp, javascriptode, navigation, definition, summary"
   },
   {
     "title": "Assignment Operators in JavaScript - JavaScript Curriculum",
@@ -5132,7 +5132,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/05-assignment-operators.html",
     "snippet": "05 Assignment Operators - JavaScript &#128187; Learn Coding &#9776; Menu Assignment Operators in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition JS includes assignment ( = ), compound math ( += ), and logical assignment operators ( &amp;&amp;= , ||= , ??= ). \u26a1 Code Example let x = 10; x += 5;...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, definition, code, 05-assignment-operators, amp amp"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, 05-assignment-operators, amp amp, example, code, navigation, definition"
   },
   {
     "title": "Increment & Decrement in JavaScript - JavaScript Curriculum",
@@ -5142,7 +5142,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/06-increment-decrement.html",
     "snippet": "06 Increment & Decrement - JavaScript &#128187; Learn Coding &#9776; Menu Increment & Decrement in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Increment ( ++ ) and Decrement ( -- ) Operators increase or decrease an integer variable's value by 1. \ud83c\udf0d Multilingual Summary English Pre-incremen...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, 06-increment-decrement, increment, decrement, multilingual, example, navigation, --, javascriptode, definition, summary"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, decrement, 06-increment-decrement, example, increment, javascriptode, navigation, definition, --, summary, multilingual"
   },
   {
     "title": "Special JS Operators in JavaScript - JavaScript Curriculum",
@@ -5152,7 +5152,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/07-special-js-operators.html",
     "snippet": "07 Special JS Operators - JavaScript &#128187; Learn Coding &#9776; Menu Special JS Operators in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Special JS operators include typeof , instanceof , in , optional chaining ( ?. ), and delete . \u26a1 Code Example let user = { profile: { name: \"Alex\" }...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, special, typeof, in, delete, instanceof, definition, code, 07-special-js-operators"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, special, instanceof, code, in, 07-special-js-operators, delete, navigation, definition, typeof"
   },
   {
     "title": "05. Operators in JavaScript - JavaScript Curriculum",
@@ -5162,7 +5162,7 @@ window.SEARCH_INDEX = [
     "url": "JS/05-operators/index.html",
     "snippet": "05. Operators in JavaScript - JavaScript &#128187; Learn Coding &#9776; Menu 05. Operators in JavaScript Welcome to the 05. Operators in JavaScript ! Explore each individual operator type lesson below. \ud83d\udcda Operators Lessons # Operator Type Level Link 01 Arithmetic & Exponentiation ...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, lessons, index, navigation"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, index, navigation, lessons"
   },
   {
     "title": "If Statement in JS in JavaScript - JavaScript Curriculum",
@@ -5172,7 +5172,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/01-if-statement.html",
     "snippet": "01 If Statement in JS - JavaScript &#128187; Learn Coding &#9776; Menu If Statement in JS in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An if statement in JS tests boolean expressions and Truthy/Falsy values. \u26a1 Code Example let name = \"Alex\"; if (name) { console.log(\"Hello \" + name); } \ud83e\udded...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, example, navigation, 01-if-statement, definition, code"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, 01-if-statement, example, code, navigation, definition"
   },
   {
     "title": "If-Else Statement in JS in JavaScript - JavaScript Curriculum",
@@ -5182,7 +5182,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/02-if-else-statement.html",
     "snippet": "02 If-Else Statement in JS - JavaScript &#128187; Learn Coding &#9776; Menu If-Else Statement in JS in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An if-else statement executes alternative blocks in JavaScript. \u26a1 Code Example let num = 10; if (num % 2 === 0) { console.log(\"Even\"); } else ...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, example, navigation, if-else, 02-if-else-statement, definition, code"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, example, code, 02-if-else-statement, navigation, definition, if-else"
   },
   {
     "title": "Else-If Ladder in JS in JavaScript - JavaScript Curriculum",
@@ -5192,7 +5192,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/03-else-if-ladder.html",
     "snippet": "03 Else-If Ladder in JS - JavaScript &#128187; Learn Coding &#9776; Menu Else-If Ladder in JS in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An else-if ladder checks sequential conditions in JavaScript. \u26a1 Code Example let score = 85; if (score >= 90) console.log(\"A\"); else if (score >= 80...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, ladder, example, else-if, navigation, definition, code, 03-else-if-ladder"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, ladder, example, else-if, code, navigation, definition, 03-else-if-ladder"
   },
   {
     "title": "Switch Statement in JS in JavaScript - JavaScript Curriculum",
@@ -5202,7 +5202,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/04-switch-statement.html",
     "snippet": "04 Switch Statement in JS - JavaScript &#128187; Learn Coding &#9776; Menu Switch Statement in JS in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A switch statement in JS uses strict equality ( === ) for matching case expressions. \u26a1 Code Example let role = \"admin\"; switch (role) { case \"ad...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, example, navigation, 04-switch-statement, definition, code"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, 04-switch-statement, statement, example, code, navigation, definition"
   },
   {
     "title": "Nested Conditionals in JS in JavaScript - JavaScript Curriculum",
@@ -5212,7 +5212,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/05-nested-conditionals.html",
     "snippet": "05 Nested Conditionals in JS - JavaScript &#128187; Learn Coding &#9776; Menu Nested Conditionals in JS in JavaScript \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Nested conditionals check multi-level criteria in JS. Use guard clauses (`if (!valid) return;`) for clean code. \u26a1 Code Example functio...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, nested, example, navigation, 05-nested-conditionals, definition, code"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, nested, 05-nested-conditionals, example, code, navigation, definition"
   },
   {
     "title": "Ternary Operator in JS in JavaScript - JavaScript Curriculum",
@@ -5222,7 +5222,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/06-ternary-operator.html",
     "snippet": "06 Ternary Operator in JS - JavaScript &#128187; Learn Coding &#9776; Menu Ternary Operator in JS in JavaScript \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The Ternary Operator ( cond ? a : b ) assigns inline values in JS. \u26a1 Code Example let age = 20; let status = (age >= 18) ? \"Adult\" : \"Minor\"; co...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, cond a : b, operator, example, navigation, 06-ternary-operator, definition, code, ternary"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, ternary, example, code, 06-ternary-operator, navigation, definition, cond a : b, operator"
   },
   {
     "title": "06. JavaScript Conditionals Module - JavaScript Curriculum",
@@ -5232,7 +5232,7 @@ window.SEARCH_INDEX = [
     "url": "JS/06-conditionals/index.html",
     "snippet": "06. JavaScript Conditionals Module - JavaScript &#128187; Learn Coding &#9776; Menu 06. JavaScript Conditionals Module Welcome to the 06. JavaScript Conditionals Module ! Explore each decision construct lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 If Statement in J...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, lessons, index, navigation, module"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, module, index, navigation, lessons"
   },
   {
     "title": "The do...while Loop in JavaScript - JavaScript Curriculum",
@@ -5242,7 +5242,7 @@ window.SEARCH_INDEX = [
     "url": "JS/07-loops/do-while-loop.html",
     "snippet": "The do...while Loop - JavaScript &#128187; Learn Coding &#9776; Menu The do...while Loop in JavaScript \ud83d\udfe2 Beginner Level | Post-Tested Condition Loop \ud83d\udcd6 Definition The do...while loop executes its body statements first before evaluating the condition. Consequently, the loop body is...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, parameters, output, tiered, common, do-while-loop, condition, variations, practical, beginner"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, practical, breakdown, practice, do while condition, 11 5, multilingual, exercises, expected, do while"
   },
   {
     "title": "The for...in Loop in JavaScript - JavaScript Curriculum",
@@ -5252,7 +5252,7 @@ window.SEARCH_INDEX = [
     "url": "JS/07-loops/for-in-loop.html",
     "snippet": "for...in Loop - JavaScript &#128187; Learn Coding &#9776; Menu The for...in Loop in JavaScript \ud83d\udfe2 Beginner Level | Object Key Enumeration \ud83d\udcd6 Definition The for...in loop iterates over all enumerable string properties of an object, yielding the **key names** (property keys) in arbit...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, parameters, output, tiered, common, variations, practical, beginner, execution, edge"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, user key, for const key in user, practical, breakdown, for in, for-in-loop, practice, for const key in obj, for const key in object"
   },
   {
     "title": "The for Loop in JavaScript - JavaScript Curriculum",
@@ -5262,7 +5262,7 @@ window.SEARCH_INDEX = [
     "url": "JS/07-loops/for-loop.html",
     "snippet": "The for Loop - JavaScript &#128187; Learn Coding &#9776; Menu The for Loop in JavaScript \ud83d\udfe2 Beginner Level | Counter Iteration \ud83d\udcd6 Definition The for loop repeats a block of code a specific number of times using an initialization variable, a termination condition, and a step increme...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, parameters, output, tiered, common, condition, variations, practical, beginner, execution"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, for-loop, let i 0, for let i 0 i n i, practical, breakdown, initialization, practice, multilingual, i 5"
   },
   {
     "title": "The for...of Loop in JavaScript - JavaScript Curriculum",
@@ -5272,7 +5272,7 @@ window.SEARCH_INDEX = [
     "url": "JS/07-loops/for-of-loop.html",
     "snippet": "for...of Loop - JavaScript &#128187; Learn Coding &#9776; Menu The for...of Loop in JavaScript \ud83d\udfe2 Beginner Level | Iterable Value Iteration \ud83d\udcd6 Definition Introduced in **ES6**, the for...of loop creates a loop iterating over iterable objects (Arrays, Strings, Maps, Sets, NodeLists)...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, parameters, output, tiered, for-of-loop, common, variations, practical, beginner, execution"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, for const color of colors, for-of-loop, practical, breakdown, for const value of iterable, for in, practice, multilingual, exercises"
   },
   {
     "title": "Loops & Iteration in JavaScript - JavaScript Curriculum",
@@ -5282,7 +5282,7 @@ window.SEARCH_INDEX = [
     "url": "JS/07-loops/index.html",
     "snippet": "Loops & Iteration - JavaScript &#128187; Learn Coding &#9776; Menu Loops & Iteration in JavaScript \ud83d\udfe2 Module Overview: Master repetitive execution, index iteration, and data traversal. \ud83d\udcd6 What are Loops? Loops repeatedly execute a block of code automatically as long as a specified ...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, are, lessons, index, for, for of, do while, module, for in, iteration"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, do while, iteration, are, while, module, for, for in, index, what"
   },
   {
     "title": "The while Loop in JavaScript - JavaScript Curriculum",
@@ -5292,7 +5292,7 @@ window.SEARCH_INDEX = [
     "url": "JS/07-loops/while-loop.html",
     "snippet": "The while Loop - JavaScript &#128187; Learn Coding &#9776; Menu The while Loop in JavaScript \ud83d\udfe2 Beginner Level | Pre-Tested Condition Loop \ud83d\udcd6 Definition The while loop evaluates a test condition before each iteration. The loop body executes repeatedly as long as the condition evalu...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, parameters, count--, output, tiered, common, while-loop, condition, true, let count 3"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, practical, breakdown, while count 5 count, count, practice, let count 3, multilingual, exercises, expected"
   },
   {
     "title": "Function Declarations & Expressions in JavaScript - JavaScript Curriculum",
@@ -5302,7 +5302,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/01-function-declarations-and-expressions.html",
     "snippet": "01 Function Declarations & Expressions - JavaScript &#128187; Learn Coding &#9776; Menu Function Declarations & Expressions in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition A Function Declaration uses the function keyword to define a named, hoisted block of co...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, engine, navigation, tiered, uninitialized, common, multiply a b, 01-function-declarations-and-expressions, execution, production, declarations, amp"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, uninitialized, production, expressions, if, declarations, engine, pitfalls, const, practice, definition, multilingual"
   },
   {
     "title": "Arrow Functions & Lexical 'this' in JavaScript - JavaScript Curriculum",
@@ -5312,7 +5312,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/02-arrow-functions.html",
     "snippet": "02 Arrow Functions & Lexical 'this' - JavaScript &#128187; Learn Coding &#9776; Menu Arrow Functions & Lexical 'this' in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Arrow Functions (introduced in ES6) offer a compact syntax for writing function expressions a...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, lexical, navigation, tiered, matrix, common, const add a b gt a b, 02-arrow-functions, args, prototype, production, arguments"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, production, arguments, pitfalls, gt, practice, prototype, definition, multilingual, const name gt, exercises, example"
   },
   {
     "title": "Parameters, Default Values & Rest Syntax in JavaScript - JavaScript Curriculum",
@@ -5322,7 +5322,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/03-parameters-and-arguments.html",
     "snippet": "03 Parameters, Default Values & Rest Syntax - JavaScript &#128187; Learn Coding &#9776; Menu Parameters, Default Values & Rest Syntax in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition JavaScript function parameters support Default Parameters (fallback values fo...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, navigation, tiered, common, args, array reduce, production, values, arguments, definition, sumall numbers, syntax"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, production, arguments, pitfalls, values, rest, practice, definition, multilingual, exercises, example, code"
   },
   {
     "title": "First-Class & Higher-Order Functions in JavaScript - JavaScript Curriculum",
@@ -5332,7 +5332,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/04-first-class-and-higher-order-functions.html",
     "snippet": "04 First-Class & Higher-Order Functions - JavaScript &#128187; Learn Coding &#9776; Menu First-Class & Higher-Order Functions in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition In JavaScript, functions are First-Class Citizens , meaning they can be stored in var...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, higher-order, navigation, tiered, repeataction n action, common, array prototype map, createlogger prefix, settimeout myfunc 1000, production, definition, 04-first-class-and-higher-order-functions"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, production, pitfalls, settimeout myfunc 1000, practice, filter, definition, multilingual, exercises, example, repeataction n action, createlogger prefix"
   },
   {
     "title": "Function Scope, Closures & IIFE in JavaScript - JavaScript Curriculum",
@@ -5342,7 +5342,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/05-function-scope-closures-and-iife.html",
     "snippet": "05 Function Scope, Closures & IIFE - JavaScript &#128187; Learn Coding &#9776; Menu Function Scope, Closures & IIFE in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition A Closure is the combination of a function bundled together with references to its surrounding ...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, navigation, tiered, common, 05-function-scope-closures-and-iife, production, definition, multilingual, example, scope, iife, closures"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, production, pitfalls, practice, definition, multilingual, exercises, let, example, code, navigation, closures"
   },
   {
     "title": "Explicit Binding (call, apply, bind) & 'this' in JavaScript - JavaScript Curriculum",
@@ -5352,7 +5352,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/06-call-apply-bind-and-this.html",
     "snippet": "06 Explicit Binding (call, apply, bind) & 'this' - JavaScript &#128187; Learn Coding &#9776; Menu Explicit Binding (call, apply, bind) & 'this' in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition JavaScript provides three explicit methods\u2014 .call() , .apply() , an...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, explicit, navigation, tiered, matrix, apply, call, call thisarg arg1 arg2, common, comparison, apply thisarg args, method"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, production, pitfalls, practice, explicit, definition, multilingual, exercises, example, code, navigation, 06-call-apply-bind-and-this"
   },
   {
     "title": "08. Functions in JavaScript Module - JavaScript Curriculum",
@@ -5362,7 +5362,7 @@ window.SEARCH_INDEX = [
     "url": "JS/08-functions/index.html",
     "snippet": "08 Functions Module - JavaScript &#128187; Learn Coding &#9776; Menu 08. Functions in JavaScript Module Welcome to the comprehensive JavaScript Functions Module ! In this module, you will master every core function concept in JavaScript\u2014from declarations and arrow functions to hi...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, lessons, index, this, navigation, apply, call, module, bind"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, call, apply, module, index, this, navigation, bind, lessons"
   },
   {
     "title": "Array Basics & Mutating Methods in JavaScript - JavaScript Curriculum",
@@ -5372,7 +5372,7 @@ window.SEARCH_INDEX = [
     "url": "JS/09-arrays/01-array-basics-and-mutating-methods.html",
     "snippet": "01 Array Basics & Mutating Methods - JavaScript &#128187; Learn Coding &#9776; Menu Array Basics & Mutating Methods in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Arrays in JavaScript are ordered collections. Mutating Methods modify the original array in-pla...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, arr reverse, basics, navigation, with, arr sort, es2023, copy-by-value"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, copy, basics, arr reverse, tosorted, arr toreversed, code, copy-by-value"
   },
   {
     "title": "Searching & Non-Mutating Methods in JavaScript - JavaScript Curriculum",
@@ -5382,7 +5382,7 @@ window.SEARCH_INDEX = [
     "url": "JS/09-arrays/02-searching-and-iterating.html",
     "snippet": "02 Searching & Non-Mutating Methods - JavaScript &#128187; Learn Coding &#9776; Menu Searching & Non-Mutating Methods in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Non-Mutating Search Methods inspect arrays and return boolean test results or elements withou...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, 02-searching-and-iterating, navigation, searching, search, indexof, includes, methods"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, findlastindex, includes, non-mutating, findindex predicate, test, code, some predicate"
   },
   {
     "title": "Functional Array Transformations in JavaScript - JavaScript Curriculum",
@@ -5392,7 +5392,7 @@ window.SEARCH_INDEX = [
     "url": "JS/09-arrays/03-functional-array-methods.html",
     "snippet": "03 Functional Array Transformations - JavaScript &#128187; Learn Coding &#9776; Menu Functional Array Transformations in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Functional array methods ( map , filter , reduce , flat , flatMap ) transform and flatten dat...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, reduce fn init, navigation, map fn, fn, transformations, flat depth 1, filter fn"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, flatmap, reduction, mapping, filter fn, flatmap fn, functional, code"
   },
   {
     "title": "09. JavaScript Arrays Module - JavaScript Curriculum",
@@ -5402,7 +5402,7 @@ window.SEARCH_INDEX = [
     "url": "JS/09-arrays/index.html",
     "snippet": "09. JavaScript Arrays Module - JavaScript &#128187; Learn Coding &#9776; Menu 09. JavaScript Arrays Module Welcome to the 09. JavaScript Arrays Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Array Basics & Mutating Methods \ud83d\udfe2 Beginner O...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, lessons, index, navigation, module, arrays"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, module, index, navigation, lessons, arrays"
   },
   {
     "title": "Object Literals & Static Methods in JavaScript - JavaScript Curriculum",
@@ -5412,7 +5412,7 @@ window.SEARCH_INDEX = [
     "url": "JS/10-objects/01-object-literals-and-properties.html",
     "snippet": "01 Object Literals & Static Methods - JavaScript &#128187; Learn Coding &#9776; Menu Object Literals & Static Methods in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Objects store key-value properties. Static methods like Object.keys() , Object.values() , Obj...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, object entries, object freeze, example, navigation, object keys, object values, object assign, literals, 01-object-literals-and-properties, static"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, object keys, 01-object-literals-and-properties, object values, example, object freeze, code, object entries, navigation, literals, definition"
   },
   {
     "title": "Maps & Sets Keyed Collections in JavaScript - JavaScript Curriculum",
@@ -5422,7 +5422,7 @@ window.SEARCH_INDEX = [
     "url": "JS/10-objects/02-maps-and-sets.html",
     "snippet": "02 Maps & Sets Keyed Collections - JavaScript &#128187; Learn Coding &#9776; Menu Maps & Sets Keyed Collections in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Map is an ordered dictionary supporting arbitrary key types. Set stores unique primitive or object ...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, collections, code, map, sets, example, navigation, maps, set, definition, keyed"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, collections, 02-maps-and-sets, example, map, keyed, code, maps, navigation, definition, set"
   },
   {
     "title": "Date & RegExp Pattern Matching in JavaScript - JavaScript Curriculum",
@@ -5432,7 +5432,7 @@ window.SEARCH_INDEX = [
     "url": "JS/10-objects/03-date-and-regexp.html",
     "snippet": "03 Date & RegExp Pattern Matching - JavaScript &#128187; Learn Coding &#9776; Menu Date & RegExp Pattern Matching in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition The Date object parses and formats date/time stamps. RegExp handles regular expression pattern ma...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, example, navigation, 03-date-and-regexp, regexp, pattern, date, definition, code, matching"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, matching, regexp, example, code, 03-date-and-regexp, navigation, definition, pattern, date"
   },
   {
     "title": "10. JavaScript Objects & Collections Module - JavaScript Curriculum",
@@ -5442,7 +5442,7 @@ window.SEARCH_INDEX = [
     "url": "JS/10-objects/index.html",
     "snippet": "10. JavaScript Objects & Collections Module - JavaScript &#128187; Learn Coding &#9776; Menu 10. JavaScript Objects & Collections Module Welcome to the 10. JavaScript Objects & Collections Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, collections, lessons, index, navigation, module, objects"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, collections, module, index, navigation, lessons, objects"
   },
   {
     "title": "Scope, Hoisting & Temporal Dead Zone in JavaScript - JavaScript Curriculum",
@@ -5452,7 +5452,7 @@ window.SEARCH_INDEX = [
     "url": "JS/11-es6-scope-and-features/01-scope-hoisting-and-tdz.html",
     "snippet": "01 Scope, Hoisting & Temporal Dead Zone - JavaScript &#128187; Learn Coding &#9776; Menu Scope, Hoisting & Temporal Dead Zone in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition JavaScript supports Global, Function, and Block scope ( {} ). var is function-scoped ...",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, hoisting, example, navigation, undefined, dead, scope, const, 01-scope-hoisting-and-tdz, var, temporal"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, let, 01-scope-hoisting-and-tdz, scope, example, dead, code, const, navigation, temporal, definition"
   },
   {
     "title": "Destructuring & Rest/Spread Operators in JavaScript - JavaScript Curriculum",
@@ -5462,7 +5462,7 @@ window.SEARCH_INDEX = [
     "url": "JS/11-es6-scope-and-features/02-destructuring-and-rest-spread.html",
     "snippet": "02 Destructuring & Rest/Spread Operators - JavaScript &#128187; Learn Coding &#9776; Menu Destructuring & Rest/Spread Operators in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Destructuring unpacks values from arrays or objects into distinct variables. The Sp...",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, 02-destructuring-and-rest-spread, spread, example, navigation, operators, rest, definition, code"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, 02-destructuring-and-rest-spread, example, operators, spread, code, rest, navigation, definition"
   },
   {
     "title": "Template Literals & Optional Chaining in JavaScript - JavaScript Curriculum",
@@ -5472,7 +5472,7 @@ window.SEARCH_INDEX = [
     "url": "JS/11-es6-scope-and-features/03-template-literals-and-optional-chaining.html",
     "snippet": "03 Template Literals & Optional Chaining - JavaScript &#128187; Learn Coding &#9776; Menu Template Literals & Optional Chaining in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Template Literals enable string interpolation ( `${expr}` ). Optional Chaining ( ?....",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, chaining, example, navigation, undefined, 03-template-literals-and-optional-chaining, optional, literals, expr, template, null"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, expr, chaining, example, optional, code, 03-template-literals-and-optional-chaining, template, navigation, literals, definition"
   },
   {
     "title": "11. ES6+ Scope & Syntax Module - JavaScript Curriculum",
@@ -5482,7 +5482,7 @@ window.SEARCH_INDEX = [
     "url": "JS/11-es6-scope-and-features/index.html",
     "snippet": "11. ES6+ Scope & Syntax Module - JavaScript &#128187; Learn Coding &#9776; Menu 11. ES6+ Scope & Syntax Module Welcome to the 11. ES6+ Scope & Syntax Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Scope, Hoisting & Temporal Dead Zone \ud83d\udfe1...",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, lessons, index, syntax, navigation, scope, module"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, scope, module, index, syntax, navigation, lessons"
   },
   {
     "title": "01. First-Class Functions, Callbacks &amp; Higher-Order Functions (HOFs) - JavaScript Curriculum",
@@ -5492,7 +5492,7 @@ window.SEARCH_INDEX = [
     "url": "JS/14-closures-and-callbacks/01-callbacks-and-higher-order-functions.html",
     "snippet": "01. Callbacks &amp; Higher-Order Functions - JS &#128187; Learn Coding &#9776; Menu 01. First-Class Functions, Callbacks &amp; Higher-Order Functions (HOFs) \ud83d\udfe1 Difficulty: Intermediate | Functions as First-Class Citizens, Callback Arguments &amp; HOF Execution \ud83d\udcd6 Definition In Java...",
     "topic": "01. First-Class Functions, Callbacks &amp; Higher-Order Functions (HOFs)",
-    "keywords": "js, 01 callbacks and higher order functions, higher-order, hindi, callbacks, navigation, repeat n actioncallback, challenge, processor, foreach, practical, beginner, roman, 01-callbacks-and-higher-order-functions, definition, amp, questions, multilingual"
+    "keywords": "js, 01 callbacks and higher order functions, practical, breadcrumbs, challenge, practice, 01-callbacks-and-higher-order-functions, explanation, filter, multilingual, questions, functions, repeat n actioncallback, roman, hofs, beginner, callbacks, explanation:"
   },
   {
     "title": "02. Closures, Lexical Scoping &amp; Private State Encapsulation - JavaScript Curriculum",
@@ -5502,7 +5502,7 @@ window.SEARCH_INDEX = [
     "url": "JS/14-closures-and-callbacks/02-closures-and-lexical-environment.html",
     "snippet": "02. Closures &amp; Lexical Environment - JS &#128187; Learn Coding &#9776; Menu 02. Closures, Lexical Scoping &amp; Private State Encapsulation \ud83d\udfe1 Difficulty: Intermediate | Lexical Scope Chain, Retained Outer References &amp; Counter Functions \ud83d\udcd6 Definition A Closure is the combin...",
     "topic": "02. Closures, Lexical Scoping &amp; Private State Encapsulation",
-    "keywords": "js, 02 closures and lexical environment, hindi, lexical, navigation, createsecretholder secret, challenge, 02-closures-and-lexical-environment, practical, count, beginner, countera, counterb, scoping, roman, definition, amp, questions"
+    "keywords": "js, 02 closures and lexical environment, encapsulation, practical, breadcrumbs, state, challenge, count, practice, counterb, createcounter, explanation, multilingual, questions, 02-closures-and-lexical-environment, roman, createsecretholder secret, beginner"
   },
   {
     "title": "Module 14: Closures, Lexical Environment &amp; Callback Functions - JavaScript Curriculum",
@@ -5512,7 +5512,7 @@ window.SEARCH_INDEX = [
     "url": "JS/14-closures-and-callbacks/index.html",
     "snippet": "14. Closures &amp; Callbacks - JS Module &#128187; Learn Coding &#9776; Menu Module 14: Closures, Lexical Environment &amp; Callback Functions \ud83d\udfe1 Difficulty: Intermediate | 2 Detailed Lessons Master core functional programming concepts in JavaScript: Callback functions passed to H...",
     "topic": "Module 14: Closures, Lexical Environment &amp; Callback Functions",
-    "keywords": "js, index, lessons, this, lexical, navigation, module, callback, environment, 14:, functions, closures, amp"
+    "keywords": "js, index, closures, environment, functions, 14:, module, amp, this, navigation, lexical, lessons, callback"
   },
   {
     "title": "Asynchronous JS, Promises & Async/Await - JavaScript Curriculum",
@@ -5522,7 +5522,7 @@ window.SEARCH_INDEX = [
     "url": "JS/15-async-javascript/01-promises-and-async-await.html",
     "snippet": "15 promises and async await - JavaScript &#128187; Learn Coding &#9776; Menu Asynchronous JS, Promises & Async/Await \ud83d\udd34 Advanced \ud83d\udcd6 Definition JavaScript is single-threaded. To prevent time-consuming operations (API calls, timers, file I/O) from freezing the user interface, JavaScr...",
     "topic": "Async JavaScript",
-    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, hindi, navigation, output, reject, states, common, rejected, comparison, pending, asynchronous"
+    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, rejected, states, yourself, definition, remember, mistakes, syntax, navigation, then, the"
   },
   {
     "title": "Fetch API & Working with JSON - JavaScript Curriculum",
@@ -5532,7 +5532,7 @@ window.SEARCH_INDEX = [
     "url": "JS/15-async-javascript/02-fetch-api-and-json.html",
     "snippet": "16 fetch api and json - JavaScript &#128187; Learn Coding &#9776; Menu Fetch API & Working with JSON \ud83d\udd34 Advanced \ud83d\udcd6 Definition JSON (JavaScript Object Notation): A lightweight, text-based data format used to transmit structured data between client web applications and backend serve...",
     "topic": "Async JavaScript",
-    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, hindi, with, navigation, output, post, request, common, json stringify, remember, methods"
+    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, json, post, put, response status, yourself, complete, json parse, requests, error, critical:"
   },
   {
     "title": "15. Asynchronous JavaScript Module - JavaScript Curriculum",
@@ -5542,7 +5542,7 @@ window.SEARCH_INDEX = [
     "url": "JS/15-async-javascript/index.html",
     "snippet": "15. Asynchronous JavaScript Module - JavaScript &#128187; Learn Coding &#9776; Menu 15. Asynchronous JavaScript Module Welcome to the 15. Asynchronous JavaScript Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Asynchronous JS,...",
     "topic": "Async JavaScript",
-    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, asynchronous, lessons, index, navigation, module"
+    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, module, index, navigation, lessons, asynchronous"
   },
   {
     "title": "Prototypes, this Keyword & Explicit Binding - JavaScript Curriculum",
@@ -5552,7 +5552,7 @@ window.SEARCH_INDEX = [
     "url": "JS/18-object-oriented-js/01-prototypes-and-this.html",
     "snippet": "17 prototypes and this - JavaScript &#128187; Learn Coding &#9776; Menu Prototypes, this Keyword & Explicit Binding \ud83d\udd34 Advanced \ud83d\udcd6 Definition this Keyword: Refers to the execution context object that calls the current function. Its value is determined by how the function is invoked...",
     "topic": "Prototypes, this Keyword & Explicit Binding",
-    "keywords": "js, 01 prototypes and this, explicit, hindi, navigation, output, apply, call, common, 01-prototypes-and-this, remember, methods, usage, rules, bind, mistakes, definition, keyword"
+    "keywords": "js, 01 prototypes and this, yourself, complete, __proto__, explicit, definition, behavior, remember, mistakes, 01-prototypes-and-this, navigation, rules, prototypes, output, call, methods, apply"
   },
   {
     "title": "ES6 Classes & Object-Oriented JS - JavaScript Curriculum",
@@ -5562,7 +5562,7 @@ window.SEARCH_INDEX = [
     "url": "JS/18-object-oriented-js/02-classes-and-oop.html",
     "snippet": "18 classes and oop - JavaScript &#128187; Learn Coding &#9776; Menu ES6 Classes & Object-Oriented JS \ud83d\udd34 Advanced \ud83d\udcd6 Definition ES6 Classes provide modern, clean syntactic sugar over JavaScript's prototype-based inheritance model. Classes encapsulate state (properties), behavior (me...",
     "topic": "ES6 Classes & Object-Oriented JS",
-    "keywords": "js, 02 classes and oop, inheritance, hindi, navigation, car, output, start, brand, common, constructor, es6, fields, remember, usage, mistakes, classes, definition"
+    "keywords": "js, 02 classes and oop, oop, super, brand, fields, yourself, complete, es6, object-oriented, concepts, car, definition, javascript, start, 02-classes-and-oop, extends, remember"
   },
   {
     "title": "18. Object-Oriented JavaScript Module - JavaScript Curriculum",
@@ -5572,7 +5572,7 @@ window.SEARCH_INDEX = [
     "url": "JS/18-object-oriented-js/index.html",
     "snippet": "18. Object-Oriented JavaScript Module - JavaScript &#128187; Learn Coding &#9776; Menu 18. Object-Oriented JavaScript Module Welcome to the 18. Object-Oriented JavaScript Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Prototy...",
     "topic": "18. Object-Oriented JavaScript Module",
-    "keywords": "js, index, object-oriented, lessons, navigation, module, javascript"
+    "keywords": "js, index, module, object-oriented, navigation, lessons, javascript"
   },
   {
     "title": "\ud83c\udf33 DOM Selection, Modification & Dynamic Node Manipulation - JavaScript Curriculum",
@@ -5582,7 +5582,7 @@ window.SEARCH_INDEX = [
     "url": "JS/19-dom-and-events/01-dom-manipulation.html",
     "snippet": "19 dom manipulation - JavaScript &#128187; Learn Coding &#9776; Menu \ud83c\udf33 DOM Selection, Modification & Dynamic Node Manipulation \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The Document Object Model (DOM) is an object-oriented representation of an HTML document structured as a logical tree of node...",
     "topic": "DOM & Event Engine",
-    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, navigation, document createelement, challenge, common, tree, dynamic, node, textcontent, innerhtml, practical, related"
+    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, production, selection, practical, yourself, challenge, practice, explanation, definition, topics, multilingual, modification"
   },
   {
     "title": "Event Bubbling, Delegation & Web APIs - JavaScript Curriculum",
@@ -5592,7 +5592,7 @@ window.SEARCH_INDEX = [
     "url": "JS/19-dom-and-events/02-event-delegation-and-web-apis.html",
     "snippet": "20 event delegation and web apis - JavaScript &#128187; Learn Coding &#9776; Menu Event Bubbling, Delegation & Web APIs \ud83d\udd34 Advanced \ud83d\udcd6 Definition Event Listener: A function attached to a DOM node that executes when a specific event (like click , submit , keydown ) occurs. Event Bub...",
     "topic": "DOM & Event Engine",
-    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, event, hindi, submit, navigation, common, event preventdefault, capturing, apis, 02-event-delegation-and-web-apis, remember, web"
+    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, yourself, complete, definition, apis, event currenttarget, remember, mistakes, web, capturing, event target, event"
   },
   {
     "title": "19. DOM & Events Module - JavaScript Curriculum",
@@ -5602,7 +5602,7 @@ window.SEARCH_INDEX = [
     "url": "JS/19-dom-and-events/index.html",
     "snippet": "19. DOM & Events Module - JavaScript &#128187; Learn Coding &#9776; Menu 19. DOM & Events Module Welcome to the 19. DOM & Events Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 DOM Selection & Manipulation \ud83d\udfe1 Intermediate Open ...",
     "topic": "DOM & Event Engine",
-    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, lessons, index, navigation, events, module"
+    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, events, module, index, navigation, lessons"
   },
   {
     "title": "Persistent Storage with localStorage in JavaScript - JavaScript Curriculum",
@@ -5612,7 +5612,7 @@ window.SEARCH_INDEX = [
     "url": "JS/21-web-storage/01-local-storage.html",
     "snippet": "01 Persistent Storage with localStorage - JavaScript &#128187; Learn Coding &#9776; Menu Persistent Storage with localStorage in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition localStorage provides persistent same-origin key-value storage (up to ~5MB) that rema...",
     "topic": "Persistent Storage with localStorage in JavaScript",
-    "keywords": "js, 01 local storage, javascript, example, persistent, with, navigation, 01-local-storage, storage, definition, code, localstorage"
+    "keywords": "js, 01 local storage, definition, 01-local-storage, example, code, navigation, storage, localstorage, with, javascript, persistent"
   },
   {
     "title": "Temporary Storage with sessionStorage in JavaScript - JavaScript Curriculum",
@@ -5622,7 +5622,7 @@ window.SEARCH_INDEX = [
     "url": "JS/21-web-storage/02-session-storage.html",
     "snippet": "02 Temporary Storage with sessionStorage - JavaScript &#128187; Learn Coding &#9776; Menu Temporary Storage with sessionStorage in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition sessionStorage maintains a separate storage area for each given origin that is avai...",
     "topic": "Temporary Storage with sessionStorage in JavaScript",
-    "keywords": "js, 02 session storage, 02-session-storage, example, with, sessionstorage, navigation, storage, definition, code, temporary, javascript"
+    "keywords": "js, 02 session storage, sessionstorage, definition, temporary, example, code, navigation, storage, 02-session-storage, with, javascript"
   },
   {
     "title": "Cookies vs Web Storage & Security in JavaScript - JavaScript Curriculum",
@@ -5632,7 +5632,7 @@ window.SEARCH_INDEX = [
     "url": "JS/21-web-storage/03-cookies-vs-storage.html",
     "snippet": "03 Cookies vs Web Storage & Security - JavaScript &#128187; Learn Coding &#9776; Menu Cookies vs Web Storage & Security in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition HTTP Cookies store small data sent with every HTTP request. Combining HttpOnly and SameSite...",
     "topic": "Cookies vs Web Storage & Security in JavaScript",
-    "keywords": "js, 03 cookies vs storage, samesite, example, navigation, web, 03-cookies-vs-storage, security, cookies, httponly, storage, definition, code, javascript"
+    "keywords": "js, 03 cookies vs storage, example, samesite, web, code, 03-cookies-vs-storage, navigation, cookies, storage, security, definition, javascript, httponly"
   },
   {
     "title": "21. Web Storage & Cookies Module - JavaScript Curriculum",
@@ -5642,7 +5642,7 @@ window.SEARCH_INDEX = [
     "url": "JS/21-web-storage/index.html",
     "snippet": "21. Web Storage & Cookies Module - JavaScript &#128187; Learn Coding &#9776; Menu 21. Web Storage & Cookies Module Welcome to the 21. Web Storage & Cookies Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Persistent Storage with localSto...",
     "topic": "21. Web Storage & Cookies Module",
-    "keywords": "js, index, lessons, navigation, web, cookies, module, storage"
+    "keywords": "js, index, web, module, navigation, cookies, storage, lessons"
   },
   {
     "title": "Try-Catch-Finally Blocks in JavaScript - JavaScript Curriculum",
@@ -5652,7 +5652,7 @@ window.SEARCH_INDEX = [
     "url": "JS/22-error-handling/01-try-catch-finally.html",
     "snippet": "01 Try-Catch-Finally Blocks - JavaScript &#128187; Learn Coding &#9776; Menu Try-Catch-Finally Blocks in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition try...catch...finally handles runtime errors gracefully, preventing uncaught exceptions from crashing your ap...",
     "topic": "Try-Catch-Finally Blocks in JavaScript",
-    "keywords": "js, 01 try catch finally, example, navigation, try catch finally, try-catch-finally, 01-try-catch-finally, blocks, definition, code, javascript"
+    "keywords": "js, 01 try catch finally, try-catch-finally, try catch finally, blocks, example, 01-try-catch-finally, code, navigation, definition, javascript"
   },
   {
     "title": "Built-in Error Types in JavaScript - JavaScript Curriculum",
@@ -5662,7 +5662,7 @@ window.SEARCH_INDEX = [
     "url": "JS/22-error-handling/02-built-in-error-types.html",
     "snippet": "02 Built-in Error Types - JavaScript &#128187; Learn Coding &#9776; Menu Built-in Error Types in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition JavaScript features native error objects: TypeError , ReferenceError , SyntaxError , RangeError , and URIError . \u26a1 Co...",
     "topic": "Built-in Error Types in JavaScript",
-    "keywords": "js, 02 built in error types, referenceerror, built-in, example, navigation, error, rangeerror, 02-built-in-error-types, syntaxerror, urierror, definition, code, typeerror, javascript, types"
+    "keywords": "js, 02 built in error types, urierror, error, example, types, referenceerror, code, typeerror, 02-built-in-error-types, rangeerror, navigation, definition, built-in, javascript, syntaxerror"
   },
   {
     "title": "Custom Error Classes in JavaScript - JavaScript Curriculum",
@@ -5672,7 +5672,7 @@ window.SEARCH_INDEX = [
     "url": "JS/22-error-handling/03-custom-error-classes.html",
     "snippet": "03 Custom Error Classes - JavaScript &#128187; Learn Coding &#9776; Menu Custom Error Classes in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Custom Error classes extend native Error to provide domain-specific error attributes and stack traces. \u26a1 Code Example...",
     "topic": "Custom Error Classes in JavaScript",
-    "keywords": "js, 03 custom error classes, custom, example, navigation, error, 03-custom-error-classes, classes, definition, code, javascript"
+    "keywords": "js, 03 custom error classes, error, example, code, classes, navigation, definition, custom, javascript, 03-custom-error-classes"
   },
   {
     "title": "22. JavaScript Error Handling Module - JavaScript Curriculum",
@@ -5682,7 +5682,7 @@ window.SEARCH_INDEX = [
     "url": "JS/22-error-handling/index.html",
     "snippet": "22. JavaScript Error Handling Module - JavaScript &#128187; Learn Coding &#9776; Menu 22. JavaScript Error Handling Module Welcome to the 22. JavaScript Error Handling Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01 Try-Catch-Finally Bl...",
     "topic": "22. JavaScript Error Handling Module",
-    "keywords": "js, index, lessons, navigation, error, handling, module, javascript"
+    "keywords": "js, index, error, module, handling, navigation, lessons, javascript"
   },
   {
     "title": "ES Modules (import / export) in JavaScript - JavaScript Curriculum",
@@ -5692,7 +5692,7 @@ window.SEARCH_INDEX = [
     "url": "JS/23-modules/01-es-modules-import-export.html",
     "snippet": "01 ES Modules (import / export) - JavaScript &#128187; Learn Coding &#9776; Menu ES Modules (import / export) in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition ES Modules (ESM) offer standard browser &amp; Node.js module syntax using export and import statement...",
     "topic": "ES Modules (import / export) in JavaScript",
-    "keywords": "js, 01 es modules import export, export, example, navigation, 01-es-modules-import-export, modules, import, definition, code, javascript"
+    "keywords": "js, 01 es modules import export, export, modules, example, code, 01-es-modules-import-export, navigation, definition, import, javascript"
   },
   {
     "title": "CommonJS & Node.js Modules in JavaScript - JavaScript Curriculum",
@@ -5702,7 +5702,7 @@ window.SEARCH_INDEX = [
     "url": "JS/23-modules/02-commonjs-and-node.html",
     "snippet": "02 CommonJS & Node.js Modules - JavaScript &#128187; Learn Coding &#9776; Menu CommonJS & Node.js Modules in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition CommonJS (CJS) is Node.js's traditional module system using module.exports and require() . \u26a1 Code Example...",
     "topic": "CommonJS & Node.js Modules in JavaScript",
-    "keywords": "js, 02 commonjs and node, code, example, navigation, module exports, commonjs, 02-commonjs-and-node, modules, require, definition, node, javascript"
+    "keywords": "js, 02 commonjs and node, 02-commonjs-and-node, module exports, node, modules, example, code, require, commonjs, navigation, definition, javascript"
   },
   {
     "title": "Script Type & Bundlers in JavaScript - JavaScript Curriculum",
@@ -5712,7 +5712,7 @@ window.SEARCH_INDEX = [
     "url": "JS/23-modules/03-script-type-and-bundlers.html",
     "snippet": "03 Script Type & Bundlers - JavaScript &#128187; Learn Coding &#9776; Menu Script Type & Bundlers in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition Browsers load ESM modules via &lt;script type=\"module\"&gt; . Modern bundlers (Vite, Webpack) package modules into...",
     "topic": "Script Type & Bundlers in JavaScript",
-    "keywords": "js, 03 script type and bundlers, example, navigation, 03-script-type-and-bundlers, lt script type module gt, definition, bundlers, code, script, type, javascript"
+    "keywords": "js, 03 script type and bundlers, script, type, 03-script-type-and-bundlers, example, lt script type module gt, code, navigation, definition, bundlers, javascript"
   },
   {
     "title": "23. JavaScript Modules (ESM & CommonJS) Module - JavaScript Curriculum",
@@ -5722,7 +5722,7 @@ window.SEARCH_INDEX = [
     "url": "JS/23-modules/index.html",
     "snippet": "23. JavaScript Modules (ESM & CommonJS) Module - JavaScript &#128187; Learn Coding &#9776; Menu 23. JavaScript Modules (ESM & CommonJS) Module Welcome to the 23. JavaScript Modules (ESM & CommonJS) Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Leve...",
     "topic": "23. JavaScript Modules (ESM & CommonJS) Module",
-    "keywords": "js, index, lessons, navigation, esm, commonjs, module, modules, javascript"
+    "keywords": "js, index, modules, esm, module, commonjs, navigation, lessons, javascript"
   },
   {
     "title": "\ud83d\ude80 Capstone JavaScript Mini Projects - JavaScript Curriculum",
@@ -5732,7 +5732,7 @@ window.SEARCH_INDEX = [
     "url": "JS/24-mini-projects.html",
     "snippet": "24 mini projects - JavaScript &#128187; Learn Coding &#9776; Menu \ud83d\ude80 Capstone JavaScript Mini Projects \ud83d\udd34 Advanced \ud83d\udcd6 Definition The best way to consolidate your JavaScript knowledge is by building real-world, interactive web applications. These capstone mini projects combine variab...",
     "topic": "JavaScript Capstone Mini Projects",
-    "keywords": "javascript, mini projects, DOM projects, web applications, js, event, async, 24-mini-projects, with, navigation, real-time, interactive, localstorage, portfolio, asynchronous, clock, related, introduction"
+    "keywords": "javascript, mini projects, DOM projects, web applications, js, clock, real-time, multilingual, projects, topics, html, project, fetch, async, event, capstone, navigation, portfolio"
   },
   {
     "title": "Console Methods & Diagnostics in JavaScript - JavaScript Curriculum",
@@ -5742,7 +5742,7 @@ window.SEARCH_INDEX = [
     "url": "JS/25-javascript-debugging/01-console-methods.html",
     "snippet": "01 Console Methods & Diagnostics - JavaScript &#128187; Learn Coding &#9776; Menu Console Methods & Diagnostics in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition The console API provides diagnostic methods: console.log() , console.table() , console.group() , co...",
     "topic": "Console Methods & Diagnostics in JavaScript",
-    "keywords": "js, 01 console methods, console assert, console log, methods, console table, example, navigation, console, diagnostics, console time, definition, code, console group, 01-console-methods, javascript"
+    "keywords": "js, 01 console methods, console, console group, console assert, methods, 01-console-methods, example, code, console table, navigation, console time, definition, diagnostics, javascript, console log"
   },
   {
     "title": "Breakpoints & DevTools Inspection in JavaScript - JavaScript Curriculum",
@@ -5752,7 +5752,7 @@ window.SEARCH_INDEX = [
     "url": "JS/25-javascript-debugging/02-breakpoints-and-devtools.html",
     "snippet": "02 Breakpoints & DevTools Inspection - JavaScript &#128187; Learn Coding &#9776; Menu Breakpoints & DevTools Inspection in JavaScript \ud83d\udfe2 Beginner Level | JavaScript Core Syntax \ud83d\udcd6 Definition DevTools Sources panel allows setting line breakpoints, conditional breakpoints, DOM mutati...",
     "topic": "Breakpoints & DevTools Inspection in JavaScript",
-    "keywords": "js, 02 breakpoints and devtools, inspection, example, navigation, 02-breakpoints-and-devtools, breakpoints, devtools, definition, code, javascript"
+    "keywords": "js, 02 breakpoints and devtools, breakpoints, 02-breakpoints-and-devtools, example, code, inspection, navigation, definition, devtools, javascript"
   },
   {
     "title": "25. JavaScript Debugging in DevTools Module - JavaScript Curriculum",
@@ -5762,7 +5762,7 @@ window.SEARCH_INDEX = [
     "url": "JS/25-javascript-debugging/index.html",
     "snippet": "25. JavaScript Debugging in DevTools Module - JavaScript &#128187; Learn Coding &#9776; Menu 25. JavaScript Debugging in DevTools Module Welcome to the 25. JavaScript Debugging in DevTools Module ! Explore each sub-topic lesson below. \ud83d\udcda Module Lessons # Lesson Title Level Link 01...",
     "topic": "25. JavaScript Debugging in DevTools Module",
-    "keywords": "js, index, lessons, navigation, devtools, debugging, module, javascript"
+    "keywords": "js, index, debugging, module, lessons, navigation, devtools, javascript"
   },
   {
     "title": "\u26a1 Learn JavaScript - JavaScript Curriculum",
@@ -5772,7 +5772,7 @@ window.SEARCH_INDEX = [
     "url": "JS/index.html",
     "snippet": "JS Master Syllabus - JavaScript &#128187; Learn Coding &#9776; Menu \u26a1 Learn JavaScript JavaScript is the programming language of the Web. It brings web pages to life by making them interactive, handling user events, updating content dynamically, managing asynchronous operations, ...",
     "topic": "\u26a1 Learn JavaScript",
-    "keywords": "js, index, checklist, async, export, learning, navigation, will, import, lessons, progress, learn, you, javascript, if, await, filter, map"
+    "keywords": "js, index, if, checklist, const, what, practice, filter, javascript, learn, you, let, learning, suggested, async, will, navigation, import"
   },
   {
     "title": "01. Set Up Python 3 Development Environment - Python 3 Curriculum",
@@ -5782,7 +5782,7 @@ window.SEARCH_INDEX = [
     "url": "Python/01-setup-python.html",
     "snippet": "01. Set Up Python Development Environment - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Set Up Python 3 Development Environment \ud83d\udfe2 Difficulty: Beginner | Installation, REPL Shell, Interpreter Execution &amp; Virtual Environments \ud83d\udcd6 Definition The Python Development ...",
     "topic": "Python Environment Setup",
-    "keywords": "python, setup, python3, pip, venv, vscode, interpreter, hindi, verification, navigation, pyc, output, challenge, python script py, common, works, environment, set"
+    "keywords": "python, setup, python3, pip, venv, vscode, interpreter, python --version, source venv bin activate, production, development, practical, pitfalls, intermediate, works, breadcrumbs, challenge, practice"
   },
   {
     "title": "02. Introduction to Python 3 &amp; Execution Model - Python 3 Curriculum",
@@ -5792,7 +5792,7 @@ window.SEARCH_INDEX = [
     "url": "Python/02-introduction-to-python.html",
     "snippet": "02. Introduction to Python 3 & Execution Model - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Introduction to Python 3 &amp; Execution Model \ud83d\udfe2 Difficulty: Beginner | High-Level Syntax, Bytecode Compilation, GIL &amp; Dynamic Typing \ud83d\udcd6 Definition Python is an interpr...",
     "topic": "Introduction to Python",
-    "keywords": "python, introduction, guido van rossum, interpreted language, dynamic typing, multiprocessing, 02-introduction-to-python, inspecting, hindi, with, navigation, output, pyc, challenge, common, key, dynamic, comparison"
+    "keywords": "python, introduction, guido van rossum, interpreted language, dynamic typing, production, load_fast, works:, bytecode, practical, pitfalls, intermediate, breadcrumbs, architecture, module, dis, challenge, practice"
   },
   {
     "title": "01. Variables &amp; Dynamic Typing in Python - Python 3 Curriculum",
@@ -5802,7 +5802,7 @@ window.SEARCH_INDEX = [
     "url": "Python/03-variables-and-data-types/01-variables-and-dynamic-typing.html",
     "snippet": "01. Variables &amp; Dynamic Typing - Python 3 &#128187; Learn Coding &#9776; Menu 01. Variables &amp; Dynamic Typing in Python \ud83d\udfe2 Difficulty: Beginner | Variable Names, Reference Tags &amp; Dynamic Binding Mechanics \ud83d\udcd6 Definition In Python, a Variable is a named reference (or ident...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, hindi, swapping, navigation, output, challenge, total price, common, pep, 10, dynamic, how, why, limitations"
+    "keywords": "variable, dynamic typing, data types, type casting, python, production, works:, practical, pitfalls, intermediate, breadcrumbs, total-price, 1st_user_score, challenge, practice, naming, explanation, important"
   },
   {
     "title": "02. Primitive Data Types &amp; Type Conversion in Python - Python 3 Curriculum",
@@ -5812,7 +5812,7 @@ window.SEARCH_INDEX = [
     "url": "Python/03-variables-and-data-types/02-data-types-and-casting.html",
     "snippet": "02. Data Types &amp; Type Casting - Python 3 &#128187; Learn Coding &#9776; Menu 02. Primitive Data Types &amp; Type Conversion in Python \ud83d\udfe2 Difficulty: Beginner | Built-in Primitives, Implicit Promotion &amp; Explicit Casting Functions \ud83d\udcd6 Definition Python provides standard built-...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, casting, conversion, explicit, hindi, navigation, output, parsing, challenge, common, user, how, why, type"
+    "keywords": "variable, dynamic typing, data types, type casting, python, coercion, production, type, int, str, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, primitive"
   },
   {
     "title": "03. Object Mutability, Memory Identity (`id()`) &amp; `is` vs `==` - Python 3 Curriculum",
@@ -5822,7 +5822,7 @@ window.SEARCH_INDEX = [
     "url": "Python/03-variables-and-data-types/03-mutability-and-immutability.html",
     "snippet": "03. Mutability &amp; Immutability - Python 3 &#128187; Learn Coding &#9776; Menu 03. Object Mutability, Memory Identity (`id()`) &amp; `is` vs `==` \ud83d\udfe1 Difficulty: Intermediate | Immutable Objects, Mutable Structures, Memory Caching &amp; Identity Comparisons \ud83d\udcd6 Definition In Python...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, dict, hindi, navigation, output, challenge, common, effects, set, tuple, how, why, limitations, practical"
+    "keywords": "variable, dynamic typing, data types, type casting, python, production, int, str, identity, works:, practical, pitfalls, intermediate, breadcrumbs, integer, challenge, practice, explanation"
   },
   {
     "title": "04. Object References, Aliasing, Shallow &amp; Deep Copying - Python 3 Curriculum",
@@ -5832,7 +5832,7 @@ window.SEARCH_INDEX = [
     "url": "Python/03-variables-and-data-types/04-references-and-copying.html",
     "snippet": "04. Object References &amp; Copying - Python 3 &#128187; Learn Coding &#9776; Menu 04. Object References, Aliasing, Shallow &amp; Deep Copying \ud83d\udd34 Difficulty: Advanced | Pass-by-Object-Reference, Reference Counting, Shallow vs Deep Copying \ud83d\udcd6 Definition In Python, variables store ob...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, inspecting, hindi, dict copy, copy deepcopy obj, navigation, output, challenge, common, copy deepcopy, lst :, how, why, limitations"
+    "keywords": "variable, dynamic typing, data types, type casting, python, copy, production, works:, bug, practical, pitfalls, intermediate, breadcrumbs, copy deepcopy obj, challenge, practice, aliasing, dict copy"
   },
   {
     "title": "Module 03: Variables, Data Types &amp; Memory References - Python 3 Curriculum",
@@ -5842,7 +5842,7 @@ window.SEARCH_INDEX = [
     "url": "Python/03-variables-and-data-types/index.html",
     "snippet": "03. Variables, Data Types &amp; Memory References - Python Module &#128187; Learn Coding &#9776; Menu Module 03: Variables, Data Types &amp; Memory References \ud83d\udfe2 Difficulty: Beginner to Intermediate | 4 Detailed Lessons Master Python's dynamic typing model, primitive data types, e...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, variables, lessons, references, this, index, navigation, data, module, 03:, amp, id, memory, types"
+    "keywords": "variable, dynamic typing, data types, type casting, python, variables, id, types, references, module, amp, memory, this, index, navigation, data, lessons, 03:"
   },
   {
     "title": "04. Input &amp; Output Operations in Python (`print`, `input`, f-strings) - Python 3 Curriculum",
@@ -5852,7 +5852,7 @@ window.SEARCH_INDEX = [
     "url": "Python/04-input-output.html",
     "snippet": "04. Input &amp; Output Operations - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 04. Input &amp; Output Operations in Python (`print`, `input`, f-strings) \ud83d\udfe2 Difficulty: Beginner | Terminal I/O, Stream Buffers, f-strings &amp; Format Specifiers \ud83d\udcd6 Definition Input and Ou...",
     "topic": "Input & Output in Python",
-    "keywords": "python, print, input, f-strings, format, console io, sys stdin, hindi, parameters, sys stdout, script, cli, navigation, output, challenge, formatted, common, str format"
+    "keywords": "python, print, input, f-strings, format, console io, production, bar, works:, sys, greeting, practical, pitfalls, stdout, intermediate, breadcrumbs, cli, str format"
   },
   {
     "title": "01. Arithmetic Operators &amp; Floor Division in Python - Python 3 Curriculum",
@@ -5862,7 +5862,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/01-arithmetic-operators.html",
     "snippet": "01. Arithmetic &amp; Floor Division Operators - Python 3 &#128187; Learn Coding &#9776; Menu 01. Arithmetic Operators &amp; Floor Division in Python \ud83d\udfe2 Difficulty: Beginner | Addition, Subtraction, Multiplication, Division, Floor Division, Modulo &amp; Exponentiation \ud83d\udcd6 Definition ...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, odd, hindi, script, navigation, negative, decomposition, output, challenge, modulo, common, how"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, production, int, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, floor, explanation"
   },
   {
     "title": "02. Comparison &amp; Relational Operators in Python - Python 3 Curriculum",
@@ -5872,7 +5872,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/02-comparison-operators.html",
     "snippet": "02. Comparison &amp; Relational Operators - Python 3 &#128187; Learn Coding &#9776; Menu 02. Comparison &amp; Relational Operators in Python \ud83d\udfe2 Difficulty: Beginner | Value Equality, Inequality, Chained Comparisons &amp; Lexicographical Ordering \ud83d\udcd6 Definition Comparison (Relational...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, custom, hindi, with, navigation, output, 1 lt x lt 10, ordering, challenge, common, chained, relational"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, production, if, works:, 02-comparison-operators, practical, pitfalls, checks, intermediate, breadcrumbs, 1 lt x lt 10, gt"
   },
   {
     "title": "03. Logical Operators &amp; Short-Circuit Evaluation in Python - Python 3 Curriculum",
@@ -5882,7 +5882,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/03-logical-operators.html",
     "snippet": "03. Logical Operators &amp; Short-Circuiting - Python 3 &#128187; Learn Coding &#9776; Menu 03. Logical Operators &amp; Short-Circuit Evaluation in Python \ud83d\udfe2 Difficulty: Beginner | `and`, `or`, `not` Operators &amp; Truthiness Value Returning \ud83d\udcd6 Definition Logical operators in Pyth...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, hindi, navigation, 03-logical-operators, output, challenge, truth, common, user, authentication, condition, name user_input or guest"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, production, if, works:, practical, returned, intermediate, pitfalls, breadcrumbs, values, challenge, practice"
   },
   {
     "title": "04. Bitwise Operators &amp; Binary Operations in Python - Python 3 Curriculum",
@@ -5892,7 +5892,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/04-bitwise-operators.html",
     "snippet": "04. Bitwise Operators &amp; Binary Operations - Python 3 &#128187; Learn Coding &#9776; Menu 04. Bitwise Operators &amp; Binary Operations in Python \ud83d\udfe2 Difficulty: Beginner to Intermediate | Binary Bit Manipulation, Shift Operators &amp; Permission Bitmasks \ud83d\udcd6 Definition Bitwise op...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, file, hindi, script, navigation, output, challenge, common, why, how, linux, limitations"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, complement, production, two, works:, practical, pitfalls, intermediate, breadcrumbs, -6, 5 amp 3, challenge"
   },
   {
     "title": "05. Assignment &amp; Augmented Assignment Operators in Python - Python 3 Curriculum",
@@ -5902,7 +5902,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/05-assignment-operators.html",
     "snippet": "05. Assignment &amp; Augmented Operators - Python 3 &#128187; Learn Coding &#9776; Menu 05. Assignment &amp; Augmented Assignment Operators in Python \ud83d\udfe2 Difficulty: Beginner | `=` Assignment, Augmented Shortcuts (`+=`, `-=`, `*=`) &amp; Walrus Operator (`:=`) \ud83d\udcd6 Definition Assignme...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, hindi, walrus, navigation, output, challenge, common, augmented, how, why, increments, limitations"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, production, if, works:, __iadd__, increments, practical, pitfalls, intermediate, breadcrumbs, challenge, practice"
   },
   {
     "title": "06. Special Python Operators: Membership (`in`, `not in`) &amp; Identity (`is`, `is not`) - Python 3 Curriculum",
@@ -5912,7 +5912,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/06-membership-identity.html",
     "snippet": "06. Membership &amp; Identity Operators - Python 3 &#128187; Learn Coding &#9776; Menu 06. Special Python Operators: Membership (`in`, `not in`) &amp; Identity (`is`, `is not`) \ud83d\udfe2 Difficulty: Beginner | Sequence Searching, Hash Lookup, Memory Address Comparison &amp; Singleton Ins...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, hindi, performance, navigation, output, challenge, common, key, why, how, operators:, limitations"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, production, identity, collection __contains__ x, works:, special, practical, pitfalls, intermediate, breadcrumbs, membership, singleton"
   },
   {
     "title": "Module 05: Operators &amp; Expressions in Python - Python 3 Curriculum",
@@ -5922,7 +5922,7 @@ window.SEARCH_INDEX = [
     "url": "Python/05-operators/index.html",
     "snippet": "05. Operators &amp; Expressions - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 05: Operators &amp; Expressions in Python \ud83d\udfe2 Difficulty: Beginner | 6 Detailed Lessons Master Python's comprehensive set of operators including arithmetic, comparison, logical short-ci...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, lessons, index, expressions, this, navigation, 05:, module, amp"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, expressions, 05:, amp, module, index, this, lessons, navigation"
   },
   {
     "title": "01. The `if` Statement &amp; Truthiness Evaluation in Python - Python 3 Curriculum",
@@ -5932,7 +5932,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/01-if-statement.html",
     "snippet": "01. `if` Statement &amp; Truthiness Rules - Python 3 &#128187; Learn Coding &#9776; Menu 01. The `if` Statement &amp; Truthiness Evaluation in Python \ud83d\udfe2 Difficulty: Beginner | Conditional Branching, Block Scope Indentation &amp; Truthiness Rules \ud83d\udcd6 Definition The if statement is Py...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, hindi, script, navigation, output, matrix, challenge, guard, common, bool obj, condition, set, true, why, how"
+    "keywords": "conditionals, if elif else, ternary operator, python, production, if, works:, practical, pitfalls, intermediate, breadcrumbs, bool obj, 0j, challenge, practice, explanation, important, multilingual"
   },
   {
     "title": "02. The `if-else` Dual Branch Statement in Python - Python 3 Curriculum",
@@ -5942,7 +5942,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/02-if-else-statement.html",
     "snippet": "02. `if-else` Statement - Python 3 &#128187; Learn Coding &#9776; Menu 02. The `if-else` Dual Branch Statement in Python \ud83d\udfe2 Difficulty: Beginner | Two-Way Branching &amp; Fallback Decision Logic \ud83d\udcd6 Definition The if-else statement provides two-way conditional execution. If the test...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, file, hindi, script, navigation, output, challenge, guard, common, works, 02-if-else-statement, user, authentication, true, why"
+    "keywords": "conditionals, if elif else, ternary operator, python, production, if, branch, practical, pitfalls, intermediate, works, breadcrumbs, pass, challenge, 02-if-else-statement, practice, else, processing"
   },
   {
     "title": "03. Multi-Way Decision Making with `if-elif-else` Ladders - Python 3 Curriculum",
@@ -5952,7 +5952,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/03-elif-else-ladder.html",
     "snippet": "03. `elif` Else-If Ladder - Python 3 &#128187; Learn Coding &#9776; Menu 03. Multi-Way Decision Making with `if-elif-else` Ladders \ud83d\udfe2 Difficulty: Beginner | Multi-Branch Evaluation, Sequential Testing &amp; Fallback Handlers \ud83d\udcd6 Definition The if-elif-else ladder (short for \"else if...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, hindi, elif condition_3, with, decision, student, response, tiered, output, challenge, navigation, common, works, 03-elif-else-ladder, true"
+    "keywords": "conditionals, if elif else, ternary operator, python, production, elif score 80:, http, response, practical, pitfalls, intermediate, works, breadcrumbs, challenge, practice, else, if condition_1, grade"
   },
   {
     "title": "04. Structural Pattern Matching with `match-case` in Python 3.10+ - Python 3 Curriculum",
@@ -5962,7 +5962,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/04-match-case-statement.html",
     "snippet": "04. Pattern Matching `match-case` - Python 3 &#128187; Learn Coding &#9776; Menu 04. Structural Pattern Matching with `match-case` in Python 3.10+ \ud83d\udfe2 Difficulty: Beginner to Intermediate | Python's Modern Switch-Case, Pattern Guards &amp; Sequence Destructuring \ud83d\udcd6 Definition Introd...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, requirement, hindi, switch-case, case type : user_signup :, 04-match-case-statement, with, cli, output, navigation, parsing, challenge, common, break, tuple"
+    "keywords": "conditionals, if elif else, ternary operator, python, requirement, json, case 0 y :, production, match-case, works:, dispatcher, practical, pitfalls, intermediate, breadcrumbs, cli, challenge, switch-case"
   },
   {
     "title": "05. Nested Conditional Statements in Python - Python 3 Curriculum",
@@ -5972,7 +5972,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/05-nested-conditionals.html",
     "snippet": "05. Nested Conditionals - Python 3 &#128187; Learn Coding &#9776; Menu 05. Nested Conditional Statements in Python \ud83d\udfe2 Difficulty: Beginner to Intermediate | Multi-Tier Decision Trees &amp; Code Refactoring \ud83d\udcd6 Definition A nested conditional occurs when an if , if-else , or if-elif-...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, nested, early, hindi, verification, withdrawal, with, account, output, navigation, is_logged_in, challenge, if not order: return, conditional, common"
+    "keywords": "conditionals, if elif else, ternary operator, python, production, role, if, 05-nested-conditionals, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, else, explanation, important"
   },
   {
     "title": "06. Conditional Expressions (Ternary Operator) in Python - Python 3 Curriculum",
@@ -5982,7 +5982,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/06-ternary-expression.html",
     "snippet": "06. Ternary Expression &amp; Conditional Assignments - Python 3 &#128187; Learn Coding &#9776; Menu 06. Conditional Expressions (Ternary Operator) in Python \ud83d\udfe2 Difficulty: Beginner | Inline Conditional Assignments &amp; Expression Syntax \ud83d\udcd6 Definition A Conditional Expression (freq...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, nested, hindi, minimum, script, navigation, output, challenge, 06-ternary-expression, conditional, common, tuple, how, why, ternary"
+    "keywords": "conditionals, if elif else, ternary operator, python, production, expressions, formatting, ternary, works:, false_value, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, else, explanation"
   },
   {
     "title": "Module 06: Conditional Decision Making in Python - Python 3 Curriculum",
@@ -5992,7 +5992,7 @@ window.SEARCH_INDEX = [
     "url": "Python/06-conditionals/index.html",
     "snippet": "06. Conditional Decision Making - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 06: Conditional Decision Making in Python \ud83d\udfe2 Difficulty: Beginner | 6 Detailed Lessons Master Python's control flow structures including single-branch if statements, dual-branch if-els...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, lessons, if, index, this, navigation, making, decision, match-case, conditional, module, if-else, if-elif-else, 06:"
+    "keywords": "conditionals, if elif else, ternary operator, python, match-case, if, conditional, if-elif-else, module, index, decision, making, lessons, this, navigation, if-else, 06:"
   },
   {
     "title": "01. The `for` Loop, Iterables &amp; `range()` Function in Python - Python 3 Curriculum",
@@ -6002,7 +6002,7 @@ window.SEARCH_INDEX = [
     "url": "Python/07-loops/01-for-loop-and-range.html",
     "snippet": "01. `for` Loop &amp; `range()` Function - Python 3 &#128187; Learn Coding &#9776; Menu 01. The `for` Loop, Iterables &amp; `range()` Function in Python \ud83d\udfe2 Difficulty: Beginner | Definite Iteration, Sequence Traversal, Enumerate &amp; Zip Utilities \ud83d\udcd6 Definition A for loop in Python...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, hindi, parameters, script, navigation, output, start, challenge, traversing, common, range stop"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, production, works:, practical, pitfalls, intermediate, ranges, breadcrumbs, range stop, challenge, practice"
   },
   {
     "title": "02. The `while` Loop &amp; Unique Loop `else` Clause in Python - Python 3 Curriculum",
@@ -6012,7 +6012,7 @@ window.SEARCH_INDEX = [
     "url": "Python/07-loops/02-while-loop-and-else.html",
     "snippet": "02. `while` Loop &amp; `for-else` Clause - Python 3 &#128187; Learn Coding &#9776; Menu 02. The `while` Loop &amp; Unique Loop `else` Clause in Python \ud83d\udfe2 Difficulty: Beginner | Indefinite Iteration, Sentinel Conditions &amp; Loop Completion Handlers \ud83d\udcd6 Definition A while loop perfo...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, quit, hindi, script, with, navigation, output, challenge, interactive, common, search"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, production, countdown, exit, sentinel, works:, unique, practical, menu, intermediate, pitfalls"
   },
   {
     "title": "03. Nested Loops &amp; Multi-Dimensional Matrix Iteration - Python 3 Curriculum",
@@ -6022,7 +6022,7 @@ window.SEARCH_INDEX = [
     "url": "Python/07-loops/03-nested-loops.html",
     "snippet": "03. Nested Loops &amp; 2D Matrix Traversal - Python 3 &#128187; Learn Coding &#9776; Menu 03. Nested Loops &amp; Multi-Dimensional Matrix Iteration \ud83d\udfe2 Difficulty: Beginner to Intermediate | Outer/Inner Loop Coordination, Pattern Printing &amp; Matrix Processing \ud83d\udcd6 Definition A nest...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, triangle, nested, hindi, for j in range i :, for j in range i 1 n :, navigation, complexity, output, 03-nested-loops, matrix"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, production, for j in range i :, triangle, duplicate, works:, practical, pitfalls, intermediate, breadcrumbs, challenge"
   },
   {
     "title": "04. Loop Control Statements: `break`, `continue` &amp; `pass` - Python 3 Curriculum",
@@ -6032,7 +6032,7 @@ window.SEARCH_INDEX = [
     "url": "Python/07-loops/04-break-continue-pass.html",
     "snippet": "04. Loop Control: `break`, `continue` &amp; `pass` - Python 3 &#128187; Learn Coding &#9776; Menu 04. Loop Control Statements: `break`, `continue` &amp; `pass` \ud83d\udfe2 Difficulty: Beginner | Early Termination, Iteration Skipping &amp; Syntactic Placeholders \ud83d\udcd6 Definition Python provides...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, ellipsis, hindi, with, navigation, output, challenge, common, comparison, how, why"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, production, works:, practical, pitfalls, intermediate, breadcrumbs, pass, challenge, 04-break-continue-pass, practice"
   },
   {
     "title": "Module 07: Loops &amp; Iteration Control Structures - Python 3 Curriculum",
@@ -6042,7 +6042,7 @@ window.SEARCH_INDEX = [
     "url": "Python/07-loops/index.html",
     "snippet": "07. Loops &amp; Iteration Controls - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 07: Loops &amp; Iteration Control Structures \ud83d\udfe2 Difficulty: Beginner | 4 Detailed Lessons Master Python's iteration control structures including definite sequence iteration with for...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, navigation, lessons, index, 07:, amp, structures, module, iteration, control, else"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, module, index, pass, else, iteration, control, navigation, 07:, structures, zip"
   },
   {
     "title": "01. Defining Functions, Parameters &amp; Argument Mechanics (`def`, `*args`, `**kwargs`) - Python 3 Curriculum",
@@ -6052,7 +6052,7 @@ window.SEARCH_INDEX = [
     "url": "Python/08-functions/01-defining-functions-and-arguments.html",
     "snippet": "01. Defining Functions &amp; Arguments - Python 3 &#128187; Learn Coding &#9776; Menu 01. Defining Functions, Parameters &amp; Argument Mechanics (`def`, `*args`, `**kwargs`) \ud83d\udfe2 Difficulty: Beginner to Intermediate | Reusable Logic, Default Parameters, Variadic Arguments &amp; Ret...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, hindi, parameters, with, navigation, output, challenge, common, how, why, defaults"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, production, works:, practical, f 10 20, pitfalls, intermediate, breadcrumbs, values, challenge, practice"
   },
   {
     "title": "02. Namespaces, Variable Scope &amp; the LEGB Resolution Rule - Python 3 Curriculum",
@@ -6062,7 +6062,7 @@ window.SEARCH_INDEX = [
     "url": "Python/08-functions/02-scope-namespaces-and-legb.html",
     "snippet": "02. Variable Scope &amp; LEGB Rule - Python 3 &#128187; Learn Coding &#9776; Menu 02. Namespaces, Variable Scope &amp; the LEGB Resolution Rule \ud83d\udfe2 Difficulty: Beginner to Intermediate | Local, Enclosing, Global &amp; Built-in Scopes (`global`, `nonlocal` keywords) \ud83d\udcd6 Definition A N...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, hindi, re-binding, script, with, navigation, output, namespaces, challenge, common, local"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, legb, production, rule, len, works:, practical, pitfalls, intermediate, breadcrumbs, challenge"
   },
   {
     "title": "03. First-Class Functions, Higher-Order Functions &amp; Closures - Python 3 Curriculum",
@@ -6072,7 +6072,7 @@ window.SEARCH_INDEX = [
     "url": "Python/08-functions/03-closures-and-first-class-functions.html",
     "snippet": "03. Closures &amp; First-Class Functions - Python 3 &#128187; Learn Coding &#9776; Menu 03. First-Class Functions, Higher-Order Functions &amp; Closures \ud83d\udfe1 Difficulty: Intermediate to Advanced | Functional Abstraction, Function Objects, Encapsulation &amp; Stateful Closures \ud83d\udcd6 Defi...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, decorator, higher-order, hindi, script, navigation, output, challenge, common, comparison, how"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, rate, production, return multiply, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice"
   },
   {
     "title": "04. Decorators (`@decorator`), Parameterized Decorators &amp; `@functools.wraps` - Python 3 Curriculum",
@@ -6082,7 +6082,7 @@ window.SEARCH_INDEX = [
     "url": "Python/08-functions/04-function-annotations-and-decorators.html",
     "snippet": "04. Decorators &amp; Function Annotations - Python 3 &#128187; Learn Coding &#9776; Menu 04. Decorators (`@decorator`), Parameterized Decorators &amp; `@functools.wraps` \ud83d\udd34 Difficulty: Advanced | Metaprogramming, Wrapper Functions, Parameterized Decorators &amp; Function Annotatio...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, decorator, my_func my_decorator my_func, 04-function-annotations-and-decorators, hindi, with, navigation, output, syntactic, wraps, challenge"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, production, arguments, works:, my_decorator, practical, def repeat num_times 2, breakdown, intermediate, pitfalls, breadcrumbs"
   },
   {
     "title": "Module 08: Functions, Scope &amp; Metaprogramming in Python - Python 3 Curriculum",
@@ -6092,7 +6092,7 @@ window.SEARCH_INDEX = [
     "url": "Python/08-functions/index.html",
     "snippet": "08. Functions &amp; Metaprogramming - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 08: Functions, Scope &amp; Metaprogramming in Python \ud83d\udfe2 Difficulty: Beginner to Advanced | 4 Detailed Lessons Master Python functions, parameter binding rules (positional, keyword,...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, decorator, lessons, index, this, functools wraps, navigation, global, nonlocal, metaprogramming, module"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, global, decorator, 08:, nonlocal, metaprogramming, module, amp, index, this, lessons"
   },
   {
     "title": "01. List Basics, Zero-Based &amp; Negative Indexing, and Slicing - Python 3 Curriculum",
@@ -6102,7 +6102,7 @@ window.SEARCH_INDEX = [
     "url": "Python/09-lists/01-list-basics-and-indexing.html",
     "snippet": "01. List Basics, Indexing &amp; Slicing - Python 3 &#128187; Learn Coding &#9776; Menu 01. List Basics, Zero-Based &amp; Negative Indexing, and Slicing \ud83d\udfe2 Difficulty: Beginner | Ordered Mutable Collections, Index Access &amp; Sublist Extraction \ud83d\udcd6 Definition A List in Python is an ...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, hindi, lst start:stop:step, basics, script, with, navigation, negative, slices, output, challenge, start"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, production, basics, works:, practical, 01-list-basics-and-indexing, pitfalls, intermediate, breadcrumbs, colors 0, challenge, practice"
   },
   {
     "title": "02. Essential List Methods, In-Place Mutation &amp; Built-in Functions - Python 3 Curriculum",
@@ -6112,7 +6112,7 @@ window.SEARCH_INDEX = [
     "url": "Python/09-lists/02-list-methods-and-operations.html",
     "snippet": "02. Essential List Methods &amp; Operations - Python 3 &#128187; Learn Coding &#9776; Menu 02. Essential List Methods, In-Place Mutation &amp; Built-in Functions \ud83d\udfe2 Difficulty: Beginner | Adding, Removing, Sorting, Reversing &amp; Statistical Aggregations \ud83d\udcd6 Definition Python lists...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, custom, sorting, hindi, built-in, sum, with, navigation, output, challenge, common, key"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, aggregations, len, production, 02-list-methods-and-operations, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, append"
   },
   {
     "title": "03. Iterable Unpacking (`*`), Aliasing, Shallow &amp; Deep Copying - Python 3 Curriculum",
@@ -6122,7 +6122,7 @@ window.SEARCH_INDEX = [
     "url": "Python/09-lists/03-unpacking-and-copying.html",
     "snippet": "03. Unpacking &amp; Memory Copying - Python 3 &#128187; Learn Coding &#9776; Menu 03. Iterable Unpacking (`*`), Aliasing, Shallow &amp; Deep Copying \ud83d\udfe1 Difficulty: Intermediate | Asterisk Unpacking, Reference Aliasing, Shallow vs Deep Copying \ud83d\udcd6 Definition Iterable Unpacking (using...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, scores -1, nested, hindi, navigation, output, challenge, common, how, why, limitations, unpacking"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, copy, production, works:, iterable, practical, pitfalls, intermediate, breadcrumbs, first middle last numbers, challenge, scores -1"
   },
   {
     "title": "Module 09: Lists &amp; Sequence Operations in Python - Python 3 Curriculum",
@@ -6132,7 +6132,7 @@ window.SEARCH_INDEX = [
     "url": "Python/09-lists/index.html",
     "snippet": "09. Lists &amp; Sequence Operations - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 09: Lists &amp; Sequence Operations in Python \ud83d\udfe2 Difficulty: Beginner to Intermediate | 3 Detailed Lessons Master Python's primary mutable sequence data structure including square ...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, lessons, index, lists, this, start:stop:step, navigation, 09:, module, amp, operations"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, 09:, operations, module, amp, index, this, lessons, navigation, lists, start:stop:step"
   },
   {
     "title": "01. Tuple Basics & Immutability in Python - Python 3 Curriculum",
@@ -6142,7 +6142,7 @@ window.SEARCH_INDEX = [
     "url": "Python/10-tuples/01-tuple-basics-and-immutability.html",
     "snippet": "01. Tuple Basics & Immutability in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Tuple Basics & Immutability in Python \ud83d\udfe2 Beginner 1. Definition A Python tuple is an immutable, ordered sequence of elements enclosed in parentheses `(...)`. 2. Why It Is Used T...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, hindi, basics, output, index val start stop, challenge, common, works, how, why, limitations, practical, related, beginner"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, production, basics, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, multilingual, topics, expected"
   },
   {
     "title": "02. Tuple Packing & Unpacking in Python - Python 3 Curriculum",
@@ -6152,7 +6152,7 @@ window.SEARCH_INDEX = [
     "url": "Python/10-tuples/02-tuple-packing-unpacking.html",
     "snippet": "02. Tuple Packing & Unpacking in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Tuple Packing & Unpacking in Python \ud83d\udfe2 Beginner 1. Definition Tuple packing binds multiple values into a tuple. Tuple unpacking extracts values into individual variables. 2. Why I...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, hindi, output, challenge, head tail seq, common, works, how, why, limitations, first middle last seq, practical, beginner, related"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, production, practical, pitfalls, intermediate, works, challenge, practice, 02-tuple-packing-unpacking, explanation, important, multilingual, topics, expected"
   },
   {
     "title": "03. Namedtuples in Python (collections.namedtuple) - Python 3 Curriculum",
@@ -6162,7 +6162,7 @@ window.SEARCH_INDEX = [
     "url": "Python/10-tuples/03-namedtuples.html",
     "snippet": "03. Namedtuples in Python (collections.namedtuple) - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Namedtuples in Python (collections.namedtuple) \ud83d\udfe1 Intermediate 1. Definition `namedtuple` creates tuple subclasses with named fields accessible by attribute lookup as w...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, hindi, output, challenge, namedtuple, common, works, how, why, limitations, practical, namedtuples, beginner, related"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, 03-namedtuples, production, practical, pitfalls, intermediate, works, namedtuple, challenge, practice, explanation, important, topics, multilingual"
   },
   {
     "title": "Module 10: Tuples & Immutability - Python 3 Curriculum",
@@ -6172,7 +6172,7 @@ window.SEARCH_INDEX = [
     "url": "Python/10-tuples/index.html",
     "snippet": "Module Overview: Module 10: Tuples & Immutability - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 10: Tuples & Immutability \ud83d\udfe2 Beginner Master immutable sequences, tuple packing/unpacking, namedtuples, and memory efficiency. \ud83d\udcd6 Lessons in this Module # Lesson Title...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, immutability, lessons, index, this, 10:, module, tuples"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, 10:, module, index, this, lessons, immutability, tuples"
   },
   {
     "title": "01. Set Basics & Hashability in Python - Python 3 Curriculum",
@@ -6182,7 +6182,7 @@ window.SEARCH_INDEX = [
     "url": "Python/11-sets/01-set-basics-and-hashability.html",
     "snippet": "01. Set Basics & Hashability in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Set Basics & Hashability in Python \ud83d\udfe2 Beginner 1. Definition A Python set is an unordered collection of unique, hashable elements enclosed in curly braces `{...}`. 2. Why It Is Use...",
     "topic": "Sets",
-    "keywords": "set, set operations, union, intersection, difference, python, hindi, basics, output, challenge, common, hashability, works, how, why, limitations, practical, related"
+    "keywords": "set, set operations, union, intersection, difference, python, production, basics, hashability, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics"
   },
   {
     "title": "02. Set Mathematical Operations in Python - Python 3 Curriculum",
@@ -6192,7 +6192,7 @@ window.SEARCH_INDEX = [
     "url": "Python/11-sets/02-set-mathematical-operations.html",
     "snippet": "02. Set Mathematical Operations in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Set Mathematical Operations in Python \ud83d\udfe2 Beginner 1. Definition Set mathematical operations compute overlaps between collections: `union()` (`|`), `intersection()` (`&`), `diffe...",
     "topic": "Sets",
-    "keywords": "set, set operations, union, intersection, difference, python, hindi, 02-set-mathematical-operations, script, output, challenge, common, works, why, how, limitations, practical, related"
+    "keywords": "set, set operations, union, intersection, difference, python, production, mathematical, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual"
   },
   {
     "title": "Module 11: Sets & Set Theory Math - Python 3 Curriculum",
@@ -6202,7 +6202,7 @@ window.SEARCH_INDEX = [
     "url": "Python/11-sets/index.html",
     "snippet": "Module Overview: Module 11: Sets & Set Theory Math - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 11: Sets & Set Theory Math \ud83d\udfe2 Beginner Master unique element collections, hashability rules, and set theory mathematical operations. \ud83d\udcd6 Lessons in this Module # Lesso...",
     "topic": "Sets",
-    "keywords": "set, set operations, union, intersection, difference, python, math, lessons, index, this, sets, module, theory, 11:"
+    "keywords": "set, set operations, union, intersection, difference, python, math, sets, module, index, this, lessons, 11:, theory"
   },
   {
     "title": "01. Dict Basics & Key Access in Python - Python 3 Curriculum",
@@ -6212,7 +6212,7 @@ window.SEARCH_INDEX = [
     "url": "Python/12-dictionaries/01-dict-basics-and-key-access.html",
     "snippet": "01. Dict Basics & Key Access in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Dict Basics & Key Access in Python \ud83d\udfe2 Beginner 1. Definition A Python dictionary is a mutable, ordered key-value hash map enclosed in curly braces `{key: value}`. 2. Why It Is Used...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, hindi, basics, output, challenge, common, works, key, how, why, limitations, practical, related"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, production, basics, key: default, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics"
   },
   {
     "title": "02. Dict Methods & Views in Python - Python 3 Curriculum",
@@ -6222,7 +6222,7 @@ window.SEARCH_INDEX = [
     "url": "Python/12-dictionaries/02-dict-methods-and-views.html",
     "snippet": "02. Dict Methods & Views in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Dict Methods & Views in Python \ud83d\udfe2 Beginner 1. Definition Dict view objects (`keys()`, `values()`, `items()`) reflect dynamic, real-time views of dictionary keys and values. 2. Why It I...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, hindi, output, dict popitem, challenge, common, works, 02-dict-methods-and-views, dict keys, how, why, limitations, practical"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, production, practical, pitfalls, intermediate, works, dict_items, dict pop key default, challenge, practice, explanation, important, topics"
   },
   {
     "title": "03. defaultdict & Counter in Python (collections) - Python 3 Curriculum",
@@ -6232,7 +6232,7 @@ window.SEARCH_INDEX = [
     "url": "Python/12-dictionaries/03-defaultdict-and-counter.html",
     "snippet": "03. defaultdict & Counter in Python (collections) - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 03. defaultdict & Counter in Python (collections) \ud83d\udfe1 Intermediate 1. Definition `defaultdict` automatically initializes missing keys with default factory types. `Counter` co...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, hindi, output, challenge, common, works, how, why, limitations, defaultdict, practical, beginner, related"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, production, practical, pitfalls, intermediate, works, 03-defaultdict-and-counter, challenge, practice, explanation, important, topics, multilingual"
   },
   {
     "title": "Module 12: Dictionaries & Hash Maps - Python 3 Curriculum",
@@ -6242,7 +6242,7 @@ window.SEARCH_INDEX = [
     "url": "Python/12-dictionaries/index.html",
     "snippet": "Module Overview: Module 12: Dictionaries & Hash Maps - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 12: Dictionaries & Hash Maps \ud83d\udfe2 Beginner Master key-value hash maps, dict methods, views, and specialized collections (`defaultdict`, `Counter`). \ud83d\udcd6 Lessons in this...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, lessons, index, dictionaries, this, maps, module, hash, 12:"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, 12:, dictionaries, module, maps, index, this, lessons, hash"
   },
   {
     "title": "01. String Basics & Slicing in Python - Python 3 Curriculum",
@@ -6252,7 +6252,7 @@ window.SEARCH_INDEX = [
     "url": "Python/13-strings/01-string-basics-and-slicing.html",
     "snippet": "01. String Basics & Slicing in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. String Basics & Slicing in Python \ud83d\udfe2 Beginner 1. Definition A Python string is an immutable sequence of Unicode code points enclosed in single, double, or triple quotes. 2. Why It I...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, hindi, basics, output, challenge, common, works, how, why, limitations, practical, related, beginner, used"
+    "keywords": "string, f-strings, slicing, string methods, python, production, basics, 01-string-basics-and-slicing, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual"
   },
   {
     "title": "02. String Methods & Formatting in Python - Python 3 Curriculum",
@@ -6262,7 +6262,7 @@ window.SEARCH_INDEX = [
     "url": "Python/13-strings/02-string-methods-and-formatting.html",
     "snippet": "02. String Methods & Formatting in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. String Methods & Formatting in Python \ud83d\udfe2 Beginner 1. Definition String methods (`split()`, `join()`, `strip()`, `replace()`) transform text and f-strings format variables inline...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, hindi, endswith suffix, output, hi strip - gt hi, challenge, hello rfind l - gt 3, common, works, split sep maxsplit, rsplit, true, how, why"
+    "keywords": "string, f-strings, slicing, string methods, python, production, hi strip - gt hi, practical, pitfalls, intermediate, works, startswith prefix, challenge, practice, lstrip, rfind sub, explanation, important"
   },
   {
     "title": "03. Unicode & Character Encoding in Python - Python 3 Curriculum",
@@ -6272,7 +6272,7 @@ window.SEARCH_INDEX = [
     "url": "Python/13-strings/03-unicode-and-character-encoding.html",
     "snippet": "03. Unicode & Character Encoding in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Unicode & Character Encoding in Python \ud83d\udfe1 Intermediate 1. Definition Python 3 strings are Unicode code points. `encode()` converts text to bytes (`b'...'`), and `decode()` conv...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, hindi, output, challenge, common, works, unicode, how, why, limitations, practical, related, encoding, beginner"
+    "keywords": "string, f-strings, slicing, string methods, python, encoding, production, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected"
   },
   {
     "title": "Module 13: Strings & Unicode Text Processing - Python 3 Curriculum",
@@ -6282,7 +6282,7 @@ window.SEARCH_INDEX = [
     "url": "Python/13-strings/index.html",
     "snippet": "Module Overview: Module 13: Strings & Unicode Text Processing - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 13: Strings & Unicode Text Processing \ud83d\udfe2 Beginner Master immutable character sequences, string methods, slicing, f-strings, and Unicode encoding. \ud83d\udcd6 Lesson...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, 13:, lessons, index, this, strings, module, unicode, text, processing"
+    "keywords": "string, f-strings, slicing, string methods, python, 13:, text, module, index, this, strings, lessons, processing, unicode"
   },
   {
     "title": "14. List Comprehensions & Generator Expressions in Python - Python 3 Curriculum",
@@ -6292,7 +6292,7 @@ window.SEARCH_INDEX = [
     "url": "Python/14-list-comprehensions.html",
     "snippet": "14. List Comprehensions & Generator Expressions in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 14. List Comprehensions & Generator Expressions in Python \ud83d\udfe1 Intermediate 1. Definition List comprehensions provide a concise syntax `[expression for item in iterabl...",
     "topic": "List Comprehensions",
-    "keywords": "array, list, list comprehension, iteration, filtering, python, generator, hindi, 14-list-comprehensions, output, comprehensions, challenge, common, works, how, why, limitations, practical"
+    "keywords": "array, list, list comprehension, iteration, filtering, python, production, expressions, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual"
   },
   {
     "title": "15. Functional Programming: Lambda, Map, Filter, and Reduce in Python - Python 3 Curriculum",
@@ -6302,7 +6302,7 @@ window.SEARCH_INDEX = [
     "url": "Python/15-lambda-map-filter-reduce.html",
     "snippet": "15. Lambda, Map, Filter, and Reduce in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 15. Functional Programming: Lambda, Map, Filter, and Reduce in Python \ud83d\udd34 Advanced 1. Definition In Python, lambda expressions create anonymous inline functions. Built-in higher-...",
     "topic": "Lambda & Functional Programming",
-    "keywords": "lambda, map, filter, reduce, functional programming, anonymous functions, python, map fn iter, hindi, built-in, script, with, output, challenge, common, works, helpers, sequence"
+    "keywords": "lambda, map, filter, reduce, functional programming, anonymous functions, python, helpers, production, practical, pitfalls, intermediate, works, functools reduce, challenge, practice, explanation, important"
   },
   {
     "title": "01. Python Modules & Imports - Python 3 Curriculum",
@@ -6312,7 +6312,7 @@ window.SEARCH_INDEX = [
     "url": "Python/16-modules-and-packages/01-python-modules.html",
     "snippet": "01. Python Modules & Imports - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Python Modules & Imports \ud83d\udfe1 Intermediate 1. Definition A Python module is a `.py` file containing functions, classes, and variables. `import` loads module objects into current namespace. 2. ...",
     "topic": "01. Python Modules & Imports",
-    "keywords": "python, 01 python modules, hindi, 01-python-modules, output, challenge, common, works, why, how, limitations, practical, related, beginner, used, rules, production, mistakes"
+    "keywords": "python, 01 python modules, production, modules, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected, questions, example, roman"
   },
   {
     "title": "02. Python Packages & __init__.py - Python 3 Curriculum",
@@ -6322,7 +6322,7 @@ window.SEARCH_INDEX = [
     "url": "Python/16-modules-and-packages/02-python-packages.html",
     "snippet": "02. Python Packages & __init__.py - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Python Packages & __init__.py \ud83d\udfe1 Intermediate 1. Definition A Python package is a directory containing multiple modules and an optional `__init__.py` file. 2. Why It Is Used Packages st...",
     "topic": "02. Python Packages & __init__.py",
-    "keywords": "python, 02 python packages, hindi, output, challenge, common, works, how, why, limitations, practical, related, packages, beginner, used, rules, production, mistakes"
+    "keywords": "python, 02 python packages, production, packages, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected, questions, example, roman"
   },
   {
     "title": "Module 16: Modules & Packages - Python 3 Curriculum",
@@ -6332,7 +6332,7 @@ window.SEARCH_INDEX = [
     "url": "Python/16-modules-and-packages/index.html",
     "snippet": "Module Overview: Module 16: Modules & Packages - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 16: Modules & Packages \ud83d\udfe1 Intermediate Master imports, sys.path module resolution, `if __name__ == '__main__'`, package structures, and `__init__.py`. \ud83d\udcd6 Lessons in this ...",
     "topic": "Module 16: Modules & Packages",
-    "keywords": "python, index, lessons, packages, this, module, modules, 16:"
+    "keywords": "python, index, modules, packages, module, this, lessons, 16:"
   },
   {
     "title": "01. Text File I/O &amp; `with open()` Context Managers in Python - Python 3 Curriculum",
@@ -6342,7 +6342,7 @@ window.SEARCH_INDEX = [
     "url": "Python/17-file-handling/01-text-file-io-and-context-managers.html",
     "snippet": "01. Text File I/O &amp; Context Managers - Python 3 &#128187; Learn Coding &#9776; Menu 01. Text File I/O &amp; `with open()` Context Managers in Python \ud83d\udfe1 Difficulty: Intermediate | File Modes, Stream Reading/Writing, Buffer Auto-Closing &amp; Context Management \ud83d\udcd6 Definition File...",
     "topic": "01. Text File I/O &amp; `with open()` Context Managers in Python",
-    "keywords": "python, 01 text file io and context managers, f close, writing, text, breadcrumbs, english, explanation:, why, files, definition, file, intermediate, processing, open, atomic, hindi, roman"
+    "keywords": "python, 01 text file io and context managers, managers, production, encoding utf-8, works:, opening, practical, pitfalls, intermediate, breadcrumbs, open, challenge, practice, filenotfounderror, reading, processing, explanation"
   },
   {
     "title": "02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization - Python 3 Curriculum",
@@ -6352,7 +6352,7 @@ window.SEARCH_INDEX = [
     "url": "Python/17-file-handling/02-binary-files-and-serialization.html",
     "snippet": "02. Binary File I/O &amp; Pickle Serialization - Python 3 &#128187; Learn Coding &#9776; Menu 02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization \ud83d\udfe1 Difficulty: Intermediate | Binary Streams, Bytes Objects, Bytearray &amp; Object Pickling \ud83d\udcd6 Definition Binary...",
     "topic": "02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization",
-    "keywords": "python, 02 binary files and serialization, inspection, writing, bytearray, bytes, breadcrumbs, pickle load, english, explanation:, why, table, definition, header, file, intermediate, hindi, practical"
+    "keywords": "python, 02 binary files and serialization, rb, production, header, works:, practical, image, pitfalls, intermediate, breadcrumbs, pickle dump, challenge, practice, reading, explanation, important, writing"
   },
   {
     "title": "03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules - Python 3 Curriculum",
@@ -6362,7 +6362,7 @@ window.SEARCH_INDEX = [
     "url": "Python/17-file-handling/03-pathlib-os-and-sys.html",
     "snippet": "03. Pathlib, OS &amp; SYS System Interoperability - Python 3 &#128187; Learn Coding &#9776; Menu 03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules \ud83d\udfe1 Difficulty: Intermediate | Object-Oriented File Paths, Directory Iteration &amp; System Interoperability \ud83d\udcd6 Defini...",
     "topic": "03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules",
-    "keywords": "python, 03 pathlib os and sys, inspection, path glob json, breadcrumbs, auto-creation, os path, english, explanation:, why, base_dir data file txt, definition, intermediate, read, write, file, hindi, roman"
+    "keywords": "python, 03 pathlib os and sys, production, construction, read, sys, modules, works:, practical, pitfalls, intermediate, breadcrumbs, challenge, practice, explanation, important, multilingual, expected"
   },
   {
     "title": "Module 17: File Handling, Binary Streams &amp; Pathlib in Python - Python 3 Curriculum",
@@ -6372,7 +6372,7 @@ window.SEARCH_INDEX = [
     "url": "Python/17-file-handling/index.html",
     "snippet": "17. File Handling &amp; Pathlib - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 17: File Handling, Binary Streams &amp; Pathlib in Python \ud83d\udfe1 Difficulty: Intermediate | 3 Detailed Lessons Master file I/O operations in Python including text file read/write modes, re...",
     "topic": "Module 17: File Handling, Binary Streams &amp; Pathlib in Python",
-    "keywords": "python, index, os, module, with open, file, streams, lessons, pathlib path, rb, navigation, pathlib, wb, this, amp, pickle, binary, handling"
+    "keywords": "python, index, rb, sys, os, module, with open, pickle, handling, navigation, wb, pathlib path, streams, file, 17:, pathlib, binary, amp"
   },
   {
     "title": "01. Exception Handling with `try`, `except`, `else` &amp; `finally` - Python 3 Curriculum",
@@ -6382,7 +6382,7 @@ window.SEARCH_INDEX = [
     "url": "Python/18-exception-handling/01-try-except-else-finally.html",
     "snippet": "01. `try`, `except`, `else` &amp; `finally` Blocks - Python 3 &#128187; Learn Coding &#9776; Menu 01. Exception Handling with `try`, `except`, `else` &amp; `finally` \ud83d\udfe1 Difficulty: Intermediate | Defensive Programming, Specific Exception Catching &amp; Guaranteed Resource Cleanup ...",
     "topic": "01. Exception Handling with `try`, `except`, `else` &amp; `finally`",
-    "keywords": "python, 01 try except else finally, breadcrumbs, exception, english, explanation:, why, retrying, definition, intermediate, file, else:, finally, hindi, fallback, roman, practical, with"
+    "keywords": "python, 01 try except else finally, production, finally, works:, practical, pitfalls, intermediate, breadcrumbs, 01-try-except-else-finally, catching, except, challenge, practice, else, explanation, important, multilingual"
   },
   {
     "title": "02. Raising Exceptions (`raise`), Custom Error Classes &amp; Chaining (`raise ... from`) - Python 3 Curriculum",
@@ -6392,7 +6392,7 @@ window.SEARCH_INDEX = [
     "url": "Python/18-exception-handling/02-custom-exceptions-and-raising.html",
     "snippet": "02. Custom Exceptions &amp; Raising - Python 3 &#128187; Learn Coding &#9776; Menu 02. Raising Exceptions (`raise`), Custom Error Classes &amp; Chaining (`raise ... from`) \ud83d\udfe1 Difficulty: Intermediate | Exception Subclassing, Explicit Error Raising &amp; Traceback Chaining \ud83d\udcd6 Defini...",
     "topic": "02. Raising Exceptions (`raise`), Custom Error Classes &amp; Chaining (`raise ... from`)",
-    "keywords": "python, 02 custom exceptions and raising, explicitly, breadcrumbs, exception, raise customerror from none, from, english, explanation:, why, definition, intermediate, hindi, practical, hierarchy, roman, with, banking"
+    "keywords": "python, 02 custom exceptions and raising, production, works:, practical, invalidtokenerror, pitfalls, intermediate, breadcrumbs, challenge, practice, raise, explanation, important, 02-custom-exceptions-and-raising, multilingual, expected, questions"
   },
   {
     "title": "Module 18: Exception Handling &amp; Defensive Programming in Python - Python 3 Curriculum",
@@ -6402,7 +6402,7 @@ window.SEARCH_INDEX = [
     "url": "Python/18-exception-handling/index.html",
     "snippet": "18. Exception Handling - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 18: Exception Handling &amp; Defensive Programming in Python \ud83d\udfe1 Difficulty: Intermediate | 2 Detailed Lessons Master defensive error management in Python including runtime exception catching wi...",
     "topic": "Module 18: Exception Handling &amp; Defensive Programming in Python",
-    "keywords": "python, index, raise, try-except, navigation, exception, else, lessons, programming, defensive, module, this, 18:, handling, finally, amp, raise from"
+    "keywords": "python, index, 18:, finally, else, raise, module, amp, this, lessons, handling, exception, navigation, programming, try-except, defensive, raise from"
   },
   {
     "title": "01. Classes, Objects & __init__ in Python - Python 3 Curriculum",
@@ -6412,7 +6412,7 @@ window.SEARCH_INDEX = [
     "url": "Python/19-object-oriented-programming/01-classes-objects-init.html",
     "snippet": "01. Classes, Objects & __init__ in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Classes, Objects & __init__ in Python \ud83d\udd34 Advanced 1. Definition A class is a blueprint for creating objects. The `__init__` constructor initializes instance attributes when an o...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, hindi, cls, output, challenge, common, works, objects, bank_name central bank, how, why, limitations"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, production, classmethod, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics"
   },
   {
     "title": "02. Inheritance, MRO & super() in Python - Python 3 Curriculum",
@@ -6422,7 +6422,7 @@ window.SEARCH_INDEX = [
     "url": "Python/19-object-oriented-programming/02-inheritance-mro-super.html",
     "snippet": "02. Inheritance, MRO & super() in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Inheritance, MRO & super() in Python \ud83d\udd34 Advanced 1. Definition Inheritance allows child classes to inherit attributes and methods from parent classes. `super()` invokes parent cl...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, hindi, output, challenge, common, works, why, how, limitations, practical, related, beginner"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, production, super, mro, practical, pitfalls, intermediate, works, challenge, practice, explanation, important"
   },
   {
     "title": "03. Encapsulation & @property in Python - Python 3 Curriculum",
@@ -6432,7 +6432,7 @@ window.SEARCH_INDEX = [
     "url": "Python/19-object-oriented-programming/03-encapsulation-property.html",
     "snippet": "03. Encapsulation & @property in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Encapsulation & @property in Python \ud83d\udd34 Advanced 1. Definition Encapsulation restricts direct attribute access using private naming conventions (`_protected`, `__private`). `@prope...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, hindi, property, output, challenge, common, works, how, why, limitations, practical, related"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, encapsulation, production, practical, property, pitfalls, intermediate, works, challenge, practice, explanation, important"
   },
   {
     "title": "04. Polymorphism, Dunder Magic Methods &amp; Abstract Base Classes (`abc.ABC`) - Python 3 Curriculum",
@@ -6442,7 +6442,7 @@ window.SEARCH_INDEX = [
     "url": "Python/19-object-oriented-programming/04-polymorphism-magic-methods.html",
     "snippet": "04. Polymorphism, Magic Methods &amp; Abstract Base Classes - Python 3 &#128187; Learn Coding &#9776; Menu 04. Polymorphism, Dunder Magic Methods &amp; Abstract Base Classes (`abc.ABC`) \ud83d\udd34 Difficulty: Advanced | Operator Overloading, Duck Typing, Dunder Methods &amp; Abstract Inte...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, obj i, __str__, base, breadcrumbs, abstract, __eq__, abstractmethod, english, explanation:, why, table"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, len, production, a b, __add__, works:, polymorphism, practical, pitfalls, intermediate, breadcrumbs, overloading"
   },
   {
     "title": "Module 19: Object-Oriented Programming (OOP) - Python 3 Curriculum",
@@ -6452,7 +6452,7 @@ window.SEARCH_INDEX = [
     "url": "Python/19-object-oriented-programming/index.html",
     "snippet": "Module Overview: Module 19: Object-Oriented Programming (OOP) - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 19: Object-Oriented Programming (OOP) \ud83d\udd34 Advanced Master Classes, `__init__`, Inheritance, MRO, `super()`, `@property` Encapsulation, and Dunder Magic Met...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, object-oriented, lessons, 19:, this, index, programming, module"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, 19:, module, index, object-oriented, this, lessons, programming"
   },
   {
     "title": "01. Iterators & Iterable Protocol in Python - Python 3 Curriculum",
@@ -6462,7 +6462,7 @@ window.SEARCH_INDEX = [
     "url": "Python/20-iterators-and-generators/01-iterators-iterable-protocol.html",
     "snippet": "01. Iterators & Iterable Protocol in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Iterators & Iterable Protocol in Python \ud83d\udd34 Advanced 1. Definition An iterable is an object implementing `__iter__()`. An iterator is a stateful stream producing items via `__n...",
     "topic": "01. Iterators & Iterable Protocol in Python",
-    "keywords": "python, 01 iterators iterable protocol, hindi, iterators, output, challenge, common, works, how, why, limitations, practical, related, beginner, used, rules, iterable, production"
+    "keywords": "python, 01 iterators iterable protocol, production, 01-iterators-iterable-protocol, iterable, practical, pitfalls, intermediate, works, iterators, challenge, practice, explanation, important, topics, multilingual, expected, questions"
   },
   {
     "title": "02. Generators & yield Expressions in Python - Python 3 Curriculum",
@@ -6472,7 +6472,7 @@ window.SEARCH_INDEX = [
     "url": "Python/20-iterators-and-generators/02-generators-yield-expressions.html",
     "snippet": "02. Generators & yield Expressions in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Generators & yield Expressions in Python \ud83d\udd34 Advanced 1. Definition A generator is a function containing `yield` statements that pauses execution and yields values lazily, pre...",
     "topic": "02. Generators & yield Expressions in Python",
-    "keywords": "python, 02 generators yield expressions, x x for x in range n, hindi, output, challenge, common, works, 02-generators-yield-expressions, how, why, limitations, from, practical, related, beginner, used, rules"
+    "keywords": "python, 02 generators yield expressions, production, expressions, practical, pitfalls, intermediate, works, challenge, yield, practice, explanation, important, topics, multilingual, expected, questions, def gen : yield x"
   },
   {
     "title": "Module 20: Iterators & Generators - Python 3 Curriculum",
@@ -6482,7 +6482,7 @@ window.SEARCH_INDEX = [
     "url": "Python/20-iterators-and-generators/index.html",
     "snippet": "Module Overview: Module 20: Iterators & Generators - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 20: Iterators & Generators \ud83d\udd34 Advanced Master Iterable and Iterator protocols, lazy evaluation, `yield` expressions, and memory-efficient generator streams. \ud83d\udcd6 Lesson...",
     "topic": "Module 20: Iterators & Generators",
-    "keywords": "python, index, lessons, this, iterators, 20:, module, generators"
+    "keywords": "python, index, 20:, module, iterators, this, lessons, generators"
   },
   {
     "title": "21. Enumerations in Python (`enum.Enum`, `IntEnum`, `auto()`) - Python 3 Curriculum",
@@ -6492,7 +6492,7 @@ window.SEARCH_INDEX = [
     "url": "Python/21-enums.html",
     "snippet": "21. Enumerations (enum Module) - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 21. Enumerations in Python (`enum.Enum`, `IntEnum`, `auto()`) \ud83d\udfe1 Difficulty: Intermediate | Type-Safe Symbolic Constants, Unique Enums &amp; Flag Enumerations \ud83d\udcd6 Definition An Enumeration (Enum...",
     "topic": "Enumerations (Enum)",
-    "keywords": "enum, enumerations, constants, IntEnum, python, value, hindi, intflag, navigation, output, status_pending, challenge, common, attributeerror, strenum, enum enum, comparison, how"
+    "keywords": "enum, enumerations, constants, IntEnum, python, production, int, str, works:, strenum, practical, pitfalls, intermediate, breadcrumbs, attributeerror, intenum, challenge, practice"
   },
   {
     "title": "22. Context Managers, the `with` Statement &amp; `@contextmanager` - Python 3 Curriculum",
@@ -6502,7 +6502,7 @@ window.SEARCH_INDEX = [
     "url": "Python/22-context-managers.html",
     "snippet": "22. Context Managers &amp; `with` Protocol - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 22. Context Managers, the `with` Statement &amp; `@contextmanager` \ud83d\udfe1 Difficulty: Intermediate to Advanced | Resource Management, Dunder `__enter__`/`__exit__` &amp; Contextlib Gen...",
     "topic": "Context Managers & with Statement",
-    "keywords": "context manager, with statement, __enter__, __exit__, resource management, python, contextlib contextmanager, generator, hindi, script, with, navigation, output, challenge, __enter__ self, common, database, contextmanager"
+    "keywords": "context manager, with statement, __enter__, __exit__, resource management, python, transaction, class-based, managers, production, works:, 22-context-managers, practical, contextmanager, pitfalls, intermediate, breadcrumbs, contextlib contextmanager"
   },
   {
     "title": "Regular Expressions in Python (re Module) - Python 3 Curriculum",
@@ -6512,7 +6512,7 @@ window.SEARCH_INDEX = [
     "url": "Python/23-regular-expressions.html",
     "snippet": "Regular Expressions - Python 3 &#128187; Learn Coding &#9776; Menu Regular Expressions in Python ( re Module) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Regular Expressions (Regex) are special character search patterns used to match, extract, validate, and replace complex text sequences inside ...",
     "topic": "Regular Expressions (regex)",
-    "keywords": "regex, regular expressions, re module, pattern matching, search, findall, python, hindi, engine, safety, navigation, output, challenge, common, 23-regular-expressions, phone, r w, key"
+    "keywords": "regex, regular expressions, re module, pattern matching, search, findall, python, expressions, re, engine, 0-9, yourself, r d 3, module, complete, phone, challenge, important"
   },
   {
     "title": "Working with Dates and Time in Python (datetime Module) - Python 3 Curriculum",
@@ -6522,7 +6522,7 @@ window.SEARCH_INDEX = [
     "url": "Python/24-datetime.html",
     "snippet": "Datetime - Python 3 &#128187; Learn Coding &#9776; Menu Working with Dates and Time in Python ( datetime Module) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition The datetime standard library module provides classes ( date , time , datetime , timedelta , timezone ) for parsing, formatting, calculatin...",
     "topic": "Date & Time Handling",
-    "keywords": "datetime, date, time, timedelta, timezone, strftime, python, hindi, safety, with, navigation, output, parsing, challenge, due, tracker, common, datetime now"
+    "keywords": "datetime, date, time, timedelta, timezone, strftime, python, yourself, due, module, complete, tracker, challenge, important, topics, mistakes, duration, dates"
   },
   {
     "title": "Working with JSON in Python (json Module) - Python 3 Curriculum",
@@ -6532,7 +6532,7 @@ window.SEARCH_INDEX = [
     "url": "Python/25-json-and-data-serialization.html",
     "snippet": "JSON and Data Serialization - Python 3 &#128187; Learn Coding &#9776; Menu Working with JSON in Python ( json Module) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition JSON (JavaScript Object Notation) is a lightweight, human-readable, text-based data format used to exchange structured data between cl...",
     "topic": "JSON & Data Serialization",
-    "keywords": "json, serialization, dumps, loads, pickle, python, dict, file, hindi, safety, with, navigation, output, challenge, common, equivalent, tuple, json dumps"
+    "keywords": "json, serialization, dumps, loads, pickle, python, int, str, yourself, module, complete, challenge, rest, important, dict, topics, mapping, tuple"
   },
   {
     "title": "Working with CSV Files in Python (csv Module) - Python 3 Curriculum",
@@ -6542,7 +6542,7 @@ window.SEARCH_INDEX = [
     "url": "Python/26-working-with-csv.html",
     "snippet": "Working with CSV - Python 3 &#128187; Learn Coding &#9776; Menu Working with CSV Files in Python ( csv Module) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition CSV (Comma-Separated Values) is a universal, tabular text format used to store table data where each row represents a record and columns are ...",
     "topic": "CSV File Operations",
-    "keywords": "csv, csv reader, csv writer, DictReader, data parsing, python, generator, hindi, safety, with, navigation, student, output, challenge, newline, common, related, usage"
+    "keywords": "csv, csv reader, csv writer, DictReader, data parsing, python, dictreader, yourself, dictwriter, module, complete, challenge, csv dictwriter, important, writing, topics, 26-working-with-csv, mistakes"
   },
   {
     "title": "Type Hints and Dataclasses in Python - Python 3 Curriculum",
@@ -6552,7 +6552,7 @@ window.SEARCH_INDEX = [
     "url": "Python/27-type-hints-and-dataclasses.html",
     "snippet": "Type Hints and Dataclasses - Python 3 &#128187; Learn Coding &#9776; Menu Type Hints and Dataclasses in Python \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Type Hints (PEP 484): Optional annotations param: type -> return_type that document expected variable and function types to improve IDE auto-...",
     "topic": "Type Hints & Dataclasses",
-    "keywords": "type hints, typing, dataclass, static type checking, mypy, python, hindi, inventory, safety, navigation, param: type - return_type, output, challenge, name: str - int, common, __repr__, dataclasses, type"
+    "keywords": "type hints, typing, dataclass, static type checking, mypy, python, type, yourself, module, complete, name: str - int, challenge, 27-type-hints-and-dataclasses, important, definition, topics, employee, inventory"
   },
   {
     "title": "01. Automated Testing with unittest in Python - Python 3 Curriculum",
@@ -6562,7 +6562,7 @@ window.SEARCH_INDEX = [
     "url": "Python/28-testing-and-debugging/01-unittest-framework.html",
     "snippet": "01. Automated Testing with unittest in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Automated Testing with unittest in Python \ud83d\udfe1 Intermediate 1. Definition `unittest` is Python's built-in unit testing framework featuring `TestCase` suites, assertion methods...",
     "topic": "01. Automated Testing with unittest in Python",
-    "keywords": "python, 01 unittest framework, hindi, with, output, challenge, common, works, automated, how, why, limitations, practical, related, beginner, used, rules, production"
+    "keywords": "python, 01 unittest framework, production, practical, pitfalls, intermediate, works, 01-unittest-framework, challenge, practice, unittest, explanation, important, topics, multilingual, expected, questions, example"
   },
   {
     "title": "02. Debugging with pdb & breakpoint() in Python - Python 3 Curriculum",
@@ -6572,7 +6572,7 @@ window.SEARCH_INDEX = [
     "url": "Python/28-testing-and-debugging/02-debugging-with-pdb.html",
     "snippet": "02. Debugging with pdb & breakpoint() in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Debugging with pdb & breakpoint() in Python \ud83d\udfe1 Intermediate 1. Definition `breakpoint()` launches Python's interactive `pdb` debugger, allowing developers to pause executi...",
     "topic": "02. Debugging with pdb & breakpoint() in Python",
-    "keywords": "python, 02 debugging with pdb, hindi, debugger, 02-debugging-with-pdb, with, output, challenge, call, interactive, common, works, pp var, assert, pdb, how, why, limitations"
+    "keywords": "python, 02 debugging with pdb, breakpoint, pdb, production, assert, p var, practical, pitfalls, intermediate, works, pythonbreakpoint 0, debugger, challenge, practice, explanation, important, pytest test_file py"
   },
   {
     "title": "Module 28: Testing & Debugging (unittest & pdb) - Python 3 Curriculum",
@@ -6582,7 +6582,7 @@ window.SEARCH_INDEX = [
     "url": "Python/28-testing-and-debugging/index.html",
     "snippet": "Module Overview: Module 28: Testing & Debugging (unittest & pdb) - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 28: Testing & Debugging (unittest & pdb) \ud83d\udfe1 Intermediate Master automated unit testing with `unittest`, test fixtures, assertion methods, and interacti...",
     "topic": "Module 28: Testing & Debugging (unittest & pdb)",
-    "keywords": "python, index, 28:, lessons, this, testing, module, debugging, pdb, unittest"
+    "keywords": "python, index, pdb, debugging, module, testing, this, unittest, lessons, 28:"
   },
   {
     "title": "Virtual Environments and Package Management (venv & pip) - Python 3 Curriculum",
@@ -6592,7 +6592,7 @@ window.SEARCH_INDEX = [
     "url": "Python/29-virtual-environments-and-pip.html",
     "snippet": "Virtual Environments and Pip - Python 3 &#128187; Learn Coding &#9776; Menu Virtual Environments and Package Management ( venv & pip ) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition Virtual Environment ( venv ): An isolated self-contained Python directory environment that allows a project to instal...",
     "topic": "Virtual Environments & Package Management",
-    "keywords": "virtualenv, venv, pip, requirements.txt, packages, python, hindi, safety, setup, with, navigation, challenge, common, sample, related, and, requirements, usage"
+    "keywords": "virtualenv, venv, pip, requirements.txt, packages, python, management, yourself, complete, challenge, creating, important, topics, requirements, requests, mistakes, navigation, related"
   },
   {
     "title": "Project Structure and PEP 8 Best Practices in Python - Python 3 Curriculum",
@@ -6602,7 +6602,7 @@ window.SEARCH_INDEX = [
     "url": "Python/30-project-structure-and-best-practices.html",
     "snippet": "Project Structure - Python 3 &#128187; Learn Coding &#9776; Menu Project Structure and PEP 8 Best Practices in Python \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition PEP 8: The official Style Guide for Python Code that defines formatting conventions (indentation, naming styles, line length, docstrin...",
     "topic": "Project Structure and PEP 8 Best Practices in Python",
-    "keywords": "python, 30 project structure and best practices, userprofile, hindi, docstring, safety, navigation, output, challenge, bankaccount, common, pep, camelcase, standard, clean, pascalcase, related, and"
+    "keywords": "python, 30 project structure and best practices, camelcase, docstring, standard, practices, yourself, complete, module, challenge, naming, important, definition, writing, topics, bankaccount, layout, mistakes"
   },
   {
     "title": "01. Capstone Project: CLI Task Manager in Python - Python 3 Curriculum",
@@ -6612,7 +6612,7 @@ window.SEARCH_INDEX = [
     "url": "Python/31-mini-projects/01-cli-task-manager.html",
     "snippet": "01. Capstone Project: CLI Task Manager in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 01. Capstone Project: CLI Task Manager in Python \ud83d\udd34 Advanced 1. Definition This capstone project builds a persistent **CLI Task Manager** utilizing JSON storage, command-line...",
     "topic": "01. Capstone Project: CLI Task Manager in Python",
-    "keywords": "python, 01 cli task manager, hindi, cli, output, challenge, common, works, how, why, limitations, practical, related, beginner, project:, used, rules, production"
+    "keywords": "python, 01 cli task manager, project:, production, practical, pitfalls, intermediate, works, cli, challenge, practice, explanation, important, topics, multilingual, expected, questions, example"
   },
   {
     "title": "02. Capstone Project: Weather API Fetcher in Python - Python 3 Curriculum",
@@ -6622,7 +6622,7 @@ window.SEARCH_INDEX = [
     "url": "Python/31-mini-projects/02-weather-api-fetcher.html",
     "snippet": "02. Capstone Project: Weather API Fetcher in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 02. Capstone Project: Weather API Fetcher in Python \ud83d\udd34 Advanced 1. Definition This capstone project builds a **Weather API Fetcher** utilizing HTTP requests, JSON parsing,...",
     "topic": "02. Capstone Project: Weather API Fetcher in Python",
-    "keywords": "python, 02 weather api fetcher, hindi, output, challenge, common, works, how, why, limitations, practical, related, beginner, project:, used, rules, production, mistakes"
+    "keywords": "python, 02 weather api fetcher, project:, production, 02-weather-api-fetcher, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual, expected, questions, example"
   },
   {
     "title": "03. Capstone Project: Expense Tracker in Python - Python 3 Curriculum",
@@ -6632,7 +6632,7 @@ window.SEARCH_INDEX = [
     "url": "Python/31-mini-projects/03-expense-tracker.html",
     "snippet": "03. Capstone Project: Expense Tracker in Python - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 03. Capstone Project: Expense Tracker in Python \ud83d\udd34 Advanced 1. Definition This capstone project builds a **Personal Expense Tracker** utilizing OOP, CSV file export, dataclass...",
     "topic": "03. Capstone Project: Expense Tracker in Python",
-    "keywords": "python, 03 expense tracker, hindi, 03-expense-tracker, output, challenge, tracker, common, works, expense, how, why, limitations, practical, related, beginner, project:, used"
+    "keywords": "python, 03 expense tracker, project:, production, practical, pitfalls, intermediate, works, tracker, challenge, practice, explanation, important, topics, multilingual, expected, questions, example"
   },
   {
     "title": "Module 31: Capstone Python Mini Projects - Python 3 Curriculum",
@@ -6642,7 +6642,7 @@ window.SEARCH_INDEX = [
     "url": "Python/31-mini-projects/index.html",
     "snippet": "Module Overview: Module 31: Capstone Python Mini Projects - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu Module 31: Capstone Python Mini Projects \ud83d\udd34 Advanced Build production CLI applications: Task Manager, Weather API Fetcher, and Expense Tracker. \ud83d\udcd6 Lessons in this Mod...",
     "topic": "Module 31: Capstone Python Mini Projects",
-    "keywords": "python, index, lessons, 31:, capstone, this, mini, module, projects"
+    "keywords": "python, index, module, mini, this, lessons, capstone, 31:, projects"
   },
   {
     "title": "32. Asynchronous Programming in Python (asyncio, async & await) - Python 3 Curriculum",
@@ -6652,7 +6652,7 @@ window.SEARCH_INDEX = [
     "url": "Python/32-asynchronous-programming-asyncio.html",
     "snippet": "32. Asynchronous Programming in Python (asyncio, async & await) - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 32. Asynchronous Programming in Python (asyncio, async & await) \ud83d\udd34 Advanced 1. Definition `asyncio` enables cooperative multitasking using event loops, corouti...",
     "topic": "Asynchronous Programming (asyncio)",
-    "keywords": "asyncio, async, await, event loop, coroutines, concurrency, python, 32-asynchronous-programming-asyncio, hindi, output, challenge, common, works, how, why, limitations, asynchronous, practical"
+    "keywords": "asyncio, async, await, event loop, coroutines, concurrency, python, production, practical, pitfalls, intermediate, works, challenge, practice, explanation, important, topics, multilingual"
   },
   {
     "title": "33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module) - Python 3 Curriculum",
@@ -6662,7 +6662,7 @@ window.SEARCH_INDEX = [
     "url": "Python/33-command-line-arguments-argparse.html",
     "snippet": "33. Command-Line Arguments &amp; Argparse - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module) \ud83d\udfe1 Difficulty: Intermediate | CLI Parsing, Positional &amp; Optional Flags, Type Validation &amp; Help Menus \ud83d\udcd6...",
     "topic": "33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module)",
-    "keywords": "python, 33 command line arguments argparse, file, hindi, option, --help, script, navigation, output, parsing, challenge, common, true, how, why, limitations, practical, beginner"
+    "keywords": "python, 33 command line arguments argparse, argv, production, int, sys, works:, tool, practical, pitfalls, intermediate, option, module, breadcrumbs, parser add_argument, challenge, argparse, practice"
   },
   {
     "title": "34. Advanced Standard Library: `collections`, `itertools` &amp; `functools` - Python 3 Curriculum",
@@ -6672,7 +6672,7 @@ window.SEARCH_INDEX = [
     "url": "Python/34-collections-itertools-functools.html",
     "snippet": "34. Collections, Itertools &amp; Functools - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 34. Advanced Standard Library: `collections`, `itertools` &amp; `functools` \ud83d\udd34 Difficulty: Advanced | Specialized Data Structures, Infinite Iterators &amp; Functional Higher-Order ...",
     "topic": "34. Advanced Standard Library: `collections`, `itertools` &amp; `functools`",
-    "keywords": "python, 34 collections itertools functools, hindi, performance, with, navigation, output, challenge, namedtuple, wraps, common, functools, standard, combinatorics, key, how, why, limitations"
+    "keywords": "python, 34 collections itertools functools, production, cycle, permutations, standard, utilities, works:, practical, pitfalls, intermediate, breadcrumbs, lru_cache, partial, namedtuple, challenge, practice, explanation"
   },
   {
     "title": "35. Application Logging Framework (`logging` Module) - Python 3 Curriculum",
@@ -6682,7 +6682,7 @@ window.SEARCH_INDEX = [
     "url": "Python/35-logging-framework.html",
     "snippet": "35. Application Logging Framework - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 35. Application Logging Framework (`logging` Module) \ud83d\udfe1 Difficulty: Intermediate | Log Levels, Handlers, Custom Formatting &amp; Rotating File Logging \ud83d\udcd6 Definition The standard logging modu...",
     "topic": "35. Application Logging Framework (`logging` Module)",
-    "keywords": "python, 35 logging framework, file, hindi, logging basicconfig, navigation, output, challenge, common, standard, application, logger, logger addhandler, how, why, limitations, practical, framework"
+    "keywords": "python, 35 logging framework, production, standard, logger exception, works:, practical, pitfalls, intermediate, breadcrumbs, application, module, architecture, traces, logger, practice, challenge, warning"
   },
   {
     "title": "36. Concurrent Execution: `threading`, `multiprocessing` &amp; the GIL - Python 3 Curriculum",
@@ -6692,7 +6692,7 @@ window.SEARCH_INDEX = [
     "url": "Python/36-threading-and-multiprocessing.html",
     "snippet": "36. Threading &amp; Multiprocessing - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 36. Concurrent Execution: `threading`, `multiprocessing` &amp; the GIL \ud83d\udd34 Difficulty: Advanced | I/O-Bound Threading, CPU-Bound Parallel Processes &amp; Global Interpreter Lock (GIL) \ud83d\udcd6 De...",
     "topic": "36. Concurrent Execution: `threading`, `multiprocessing` &amp; the GIL",
-    "keywords": "python, 36 threading and multiprocessing, multiprocessing, threadpoolexecutor, hindi, event, computing, value, script, with, navigation, downloads, output, start, execution:, challenge, high-level, common"
+    "keywords": "python, 36 threading and multiprocessing, production, threadpoolexecutor, works:, practical, t start, pitfalls, intermediate, breadcrumbs, challenge, practice, explanation, concurrent, important, 36-threading-and-multiprocessing, multilingual, expected"
   },
   {
     "title": "37. System Subprocess Management (`subprocess` Module) - Python 3 Curriculum",
@@ -6702,7 +6702,7 @@ window.SEARCH_INDEX = [
     "url": "Python/37-subprocess-management.html",
     "snippet": "37. Subprocess Management - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 37. System Subprocess Management (`subprocess` Module) \ud83d\udfe1 Difficulty: Intermediate | Executing OS Commands, Capturing Standard Output &amp; Pipe Communication \ud83d\udcd6 Definition The standard subprocess m...",
     "topic": "37. System Subprocess Management (`subprocess` Module)",
-    "keywords": "python, 37 subprocess management, hindi, parameters, os system, subprocess popen, with, navigation, output, challenge, returncode, common, subprocess run, capturing, how, why, ffmpeg, system"
+    "keywords": "python, 37 subprocess management, production, executing, ffmpeg, subprocess popen, works:, management, practical, 37-subprocess-management, pitfalls, intermediate, breadcrumbs, module, stdout, challenge, returncode, practice"
   },
   {
     "title": "38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module) - Python 3 Curriculum",
@@ -6712,7 +6712,7 @@ window.SEARCH_INDEX = [
     "url": "Python/38-networking-sockets.html",
     "snippet": "38. Networking Fundamentals &amp; Sockets - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module) \ud83d\udd34 Difficulty: Advanced | TCP/IP Communication, Socket Lifecycle, Server Bindings &amp; Client Conne...",
     "topic": "38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module)",
-    "keywords": "python, 38 networking sockets, hindi, multi-threaded, navigation, server, client, output, challenge, socket gethostbyname, high-level, request, common, connect, ips, how, why, limitations"
+    "keywords": "python, 38 networking sockets, json, tcp, production, uvicorn, http, works:, practical, pitfalls, intermediate, breadcrumbs, module, sendall, resolving, challenge, practice, hostnames"
   },
   {
     "title": "39. Embedded Relational Database Connectivity (`sqlite3` Module) - Python 3 Curriculum",
@@ -6722,7 +6722,7 @@ window.SEARCH_INDEX = [
     "url": "Python/39-sqlite-database-connectivity.html",
     "snippet": "39. SQLite Database Connectivity - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 39. Embedded Relational Database Connectivity (`sqlite3` Module) \ud83d\udfe1 Difficulty: Intermediate | Embedded Relational Databases, SQL CRUD Queries, Parameterized Security &amp; Transactions \ud83d\udcd6 De...",
     "topic": "39. Embedded Relational Database Connectivity (`sqlite3` Module)",
-    "keywords": "python, 39 sqlite database connectivity, custom, db-api, hindi, 39-sqlite-database-connectivity, script, navigation, conn commit, output, challenge, common, sql, database, relational, how, why, context"
+    "keywords": "python, 39 sqlite database connectivity, connectivity, production, conn commit, works:, practical, pitfalls, intermediate, breadcrumbs, module, database, challenge, practice, parameterized, creating, explanation, important"
   },
   {
     "title": "40. Python Packaging, Distribution &amp; PyPI Publishing (`pyproject.toml`, `build`, `twine`) - Python 3 Curriculum",
@@ -6732,7 +6732,7 @@ window.SEARCH_INDEX = [
     "url": "Python/40-python-packaging-and-distribution.html",
     "snippet": "40. Python Packaging &amp; Distribution - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu 40. Python Packaging, Distribution &amp; PyPI Publishing (`pyproject.toml`, `build`, `twine`) \ud83d\udd34 Difficulty: Advanced | Modern Packaging Standards, `pyproject.toml`, Wheel Distributio...",
     "topic": "40. Python Packaging, Distribution &amp; PyPI Publishing (`pyproject.toml`, `build`, `twine`)",
-    "keywords": "python, 40 python packaging and distribution, hindi, metadata, script, navigation, pyproject, output, challenge, packaging, common, pyproject toml, standard, -layout, how, why, limitations, practical"
+    "keywords": "python, 40 python packaging and distribution, src mypackage, production, packaging, -layout, standard, hatchling, works:, flit, practical, python -m build, pitfalls, intermediate, breadcrumbs, challenge, pyproject, metadata"
   },
   {
     "title": "\ud83d\udc0d Learn Python 3 Programming: Master Syllabus - Python 3 Curriculum",
@@ -6742,7 +6742,7 @@ window.SEARCH_INDEX = [
     "url": "Python/index.html",
     "snippet": "Python Master Syllabus - Python 3 Curriculum &#128187; Learn Coding &#9776; Menu \ud83d\udc0d Learn Python 3 Programming: Master Syllabus \ud83d\udfe2 Beginner to Advanced: Complete 40-Module ISO Python 3.11+ Curriculum &amp; System Architecture Python is a high-level, dynamically-typed, general-purpo...",
     "topic": "\ud83d\udc0d Learn Python 3 Programming: Master Syllabus",
-    "keywords": "python, index, sys stdin, sys stdout, learning, navigation, syllabus, will, course, recommended, venv, master, input, 40-module, learn, range, while, you"
+    "keywords": "python, index, match-case, roadmap, complete, what, practice, else, sys stdin, learn, you, learning, input, print, course, will, navigation, syllabus"
   },
   {
     "title": "Set Up SQL Environment - SQL Database Curriculum",
@@ -6752,7 +6752,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/01-setup-sql.html",
     "snippet": "01 setup sql - SQL Database &#128187; Learn Coding &#9776; Menu Set Up SQL Environment \ud83d\udfe2 Beginner \ud83d\udcd6 Definition Setting up an SQL Environment involves installing or connecting to a Database Engine (the server software that stores data and executes queries) and configuring a Databa...",
     "topic": "Set Up SQL Environment",
-    "keywords": "sql, 01 setup sql, exercises, related, insert, phpmyadmin, simple, database, hinglish, test, why, select from menu, definition, mysql, options, hindi, practical, roman"
+    "keywords": "sql, 01 setup sql, insert, psql, 01-setup-sql, mariadb, practical, database, challenge, what, select from menu, setting, explanation, topics, create database, analogy, troubleshooting, exercises"
   },
   {
     "title": "Introduction to SQL & Relational Databases - SQL Database Curriculum",
@@ -6762,7 +6762,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/02-introduction-to-sql.html",
     "snippet": "02 introduction to sql - SQL Database &#128187; Learn Coding &#9776; Menu Introduction to SQL & Relational Databases \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL (Structured Query Language) is the standardized computer language used to define, query, manipulate, and control data stored in a Relat...",
     "topic": "Introduction to SQL & Relational Databases",
-    "keywords": "sql, 02 introduction to sql, exercises, related, position, database, simple, self-checks, why, definition, 1 rahul developer 75000, syntax, 75000, hindi, id, roman, walkthrough, example"
+    "keywords": "sql, 02 introduction to sql, self-checks, 75000, database, challenge, topics, 1 rahul developer 75000, exercises, databases, example, walkthrough, roman, learning, mistakes, employees, simple, salary"
   },
   {
     "title": "Database & Table Basics (CREATE, ALTER, DROP) - SQL Database Curriculum",
@@ -6772,7 +6772,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/03-databases-and-tables.html",
     "snippet": "03 databases and tables - SQL Database &#128187; Learn Coding &#9776; Menu Database & Table Basics ( CREATE , ALTER , DROP ) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition In relational database systems, a Database is a named top-level container (or namespace) that holds database objects, while a Table...",
     "topic": "Database & Table Basics (CREATE, ALTER, DROP)",
-    "keywords": "sql, 03 databases and tables, inspection, structure, exercises, related, database, simple, alter, removing, self-checks, why, table, definition, mysql, hindi, practical, roman"
+    "keywords": "sql, 03 databases and tables, varchar, basics, int, mariadb, self-checks, management, practical, drop, complete, database, alter, challenge, truncate, explanation, workflow, topics"
   },
   {
     "title": "01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`) - SQL Database Curriculum",
@@ -6782,7 +6782,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/04-data-types-and-null/01-numeric-data-types.html",
     "snippet": "01. Numeric SQL Data Types - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`) \ud83d\udfe2 Difficulty: Beginner | Exact Fixed-Point vs Approximate Floating-Point Storage \ud83d\udcd6 Definition Numeric Data Types in SQL store integer and f...",
     "topic": "01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`)",
-    "keywords": "sql, 01 numeric data types, code, real, english, explanation:, table, decimal, definition, hindi, practical, roman, double precision, expected, example, int, float, coding"
+    "keywords": "sql, 01 numeric data types, int, practical, integer, challenge, practice, multilingual, bigint, double precision, expected, questions, float, example, roman, decimal, code, explanation:"
   },
   {
     "title": "02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`) - SQL Database Curriculum",
@@ -6792,7 +6792,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/04-data-types-and-null/02-string-and-character-data-types.html",
     "snippet": "02. String &amp; Character SQL Data Types - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`) \ud83d\udfe2 Difficulty: Beginner | Fixed-Length vs Variable-Length Text Storage &amp; Character Collations \ud83d\udcd6 Definition S...",
     "topic": "02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`)",
-    "keywords": "sql, 02 string and character data types, code, text, english, explanation:, definition, clob, hindi, practical, roman, expected, example, coding, navigation, output, questions, varchar"
+    "keywords": "sql, 02 string and character data types, varchar, clob, 02-string-and-character-data-types, practical, char n, challenge, practice, string, multilingual, expected, questions, example, roman, code, explanation:, navigation"
   },
   {
     "title": "03. Date &amp; Time Data Types (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`) - SQL Database Curriculum",
@@ -6802,7 +6802,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/04-data-types-and-null/03-date-and-time-data-types.html",
     "snippet": "03. Date &amp; Time SQL Data Types - SQL Curriculum &#128187; Learn Coding &#9776; Menu 03. Date &amp; Time Data Types (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`) \ud83d\udfe2 Difficulty: Beginner | Temporal Storage, Time Zone Conversions &amp; ISO 8601 Formats \ud83d\udcd6 Definition Date &amp; Time Da...",
     "topic": "03. Date &amp; Time Data Types (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`)",
-    "keywords": "sql, 03 date and time data types, x days hours, code, datetime, timestamp, english, explanation:, table, definition, hindi, practical, roman, expected, example, coding, navigation, output"
+    "keywords": "sql, 03 date and time data types, yyyy-mm-dd, practical, yyyy-mm-dd hh:mm:ss, interval, challenge, practice, multilingual, expected, questions, example, roman, 03-date-and-time-data-types, code, datetime, explanation:, navigation"
   },
   {
     "title": "04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`) - SQL Database Curriculum",
@@ -6812,7 +6812,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/04-data-types-and-null/04-boolean-and-bit-data-types.html",
     "snippet": "04. Boolean &amp; Bit SQL Data Types - SQL Curriculum &#128187; Learn Coding &#9776; Menu 04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`) \ud83d\udfe2 Difficulty: Beginner | True/False Boolean Flags &amp; Bitwise Mask Storage \ud83d\udcd6 Definition Boolean &amp; Bit Data Types store...",
     "topic": "04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`)",
-    "keywords": "sql, 04 boolean and bit data types, code, english, explanation:, true, definition, 04-boolean-and-bit-data-types, hindi, practical, roman, expected, example, coding, navigation, output, questions, bit"
+    "keywords": "sql, 04 boolean and bit data types, bit, practical, challenge, practice, multilingual, false, expected, questions, example, bit n, roman, code, explanation:, navigation, data, null"
   },
   {
     "title": "05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()` - SQL Database Curriculum",
@@ -6822,7 +6822,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/04-data-types-and-null/05-null-value-mechanics-and-coalesce.html",
     "snippet": "05. NULL Mechanics &amp; COALESCE - SQL Curriculum &#128187; Learn Coding &#9776; Menu 05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()` \ud83d\udfe2 Difficulty: Beginner to Intermediate | Missing Data Representation, `IS NULL` Predicates &amp; Fallback Expression Functions ...",
     "topic": "05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()`",
-    "keywords": "sql, 05 null value mechanics and coalesce, code, mechanics, explanation:, english, true, definition, three-valued, hindi, practical, roman, expected, example, is not null, coding, navigation, output"
+    "keywords": "sql, 05 null value mechanics and coalesce, logic, unknown, practical, challenge, practice, multilingual, false, expected, questions, example, roman, value, code, explanation:, navigation, three-valued"
   },
   {
     "title": "04. SQL Data Types &amp; NULL Value Mechanics Module - SQL Database Curriculum",
@@ -6832,7 +6832,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/04-data-types-and-null/index.html",
     "snippet": "04. SQL Data Types &amp; NULL Value Mechanics - SQL Curriculum &#128187; Learn Coding &#9776; Menu 04. SQL Data Types &amp; NULL Value Mechanics Module Master numeric types (INT, DECIMAL), character types (CHAR, VARCHAR, TEXT), temporal types (DATE, TIMESTAMP), boolean/bit types,...",
     "topic": "04. SQL Data Types &amp; NULL Value Mechanics Module",
-    "keywords": "sql, index, navigation, data, lessons, mechanics, value, module, amp, null, types"
+    "keywords": "sql, index, value, types, amp, module, lessons, navigation, data, mechanics, null"
   },
   {
     "title": "\ud83d\udd11 Primary Key (`PRIMARY KEY`) - SQL Database Curriculum",
@@ -6842,7 +6842,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/01-primary-key.html",
     "snippet": "01 Primary Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83d\udd11 Primary Key (`PRIMARY KEY`) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Primary Key is a column (or combination of columns) that uniquely identifies each individual record/row in a relational database table. A primary key automati...",
     "topic": "\ud83d\udd11 Primary Key (`PRIMARY KEY`)",
-    "keywords": "sql, 01 primary key, exercises, tiered, definition, syntax, alter table, primary, 01-primary-key, example, common, explanations, navigation, student_id, mistakes, amp, rules, production"
+    "keywords": "sql, 01 primary key, production, unique, pitfalls, student_id, practice, definition, multilingual, exercises, 01-primary-key, example, mistakes, not null, syntax, navigation, orders, null"
   },
   {
     "title": "\ud83d\udd17 Foreign Key (`FOREIGN KEY`) - SQL Database Curriculum",
@@ -6852,7 +6852,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/02-foreign-key.html",
     "snippet": "02 Foreign Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83d\udd17 Foreign Key (`FOREIGN KEY`) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Foreign Key is a column (or set of columns) in a child table that points to the Primary Key (or Unique Key) of a parent table. Foreign keys establish relation...",
     "topic": "\ud83d\udd17 Foreign Key (`FOREIGN KEY`)",
-    "keywords": "sql, 02 foreign key, exercises, tiered, definition, syntax, cascade, example, common, explanations, navigation, on delete restrict, mistakes, on delete set null, amp, foreign, 02-foreign-key, no action"
+    "keywords": "sql, 02 foreign key, production, inner join, 02-foreign-key, customer_id, pitfalls, practice, actions, definition, multilingual, exercises, example, no action, cascading, mistakes, syntax, navigation"
   },
   {
     "title": "\ud83d\udd0d Candidate Key - SQL Database Curriculum",
@@ -6862,7 +6862,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/03-candidate-key.html",
     "snippet": "03 Candidate Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83d\udd0d Candidate Key \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Candidate Key is a column or a set of minimal columns that uniquely identifies a row in a database table without any redundant attributes. A table can have multiple Candi...",
     "topic": "\ud83d\udd0d Candidate Key",
-    "keywords": "sql, 03 candidate key, exercises, aadhaar_no, tiered, definition, syntax, primary, example, common, explanations, navigation, class_name, comparison, student_id, mistakes, amp, candidate"
+    "keywords": "sql, 03 candidate key, production, unique, pitfalls, student_id, practice, definition, multilingual, aadhaar_no, exercises, create table, example, mistakes, not null, syntax, navigation, null"
   },
   {
     "title": "\ud83e\uddb8 Super Key - SQL Database Curriculum",
@@ -6872,7 +6872,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/04-super-key.html",
     "snippet": "04 Super Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83e\uddb8 Super Key \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Super Key is any set of one or more columns that uniquely identifies a row in a database table. A Super Key may contain extra/redundant columns that are not strictly necessary fo...",
     "topic": "\ud83e\uddb8 Super Key",
-    "keywords": "sql, 04 super key, exercises, ssn, tiered, definition, tabular, example, matrix:, common, explanations, navigation, student_id full_name, emp_id, student_id age, phone, student_id, mistakes"
+    "keywords": "sql, 04 super key, name, super, student_id full_name, pitfalls, student_id, age, phone, 04-super-key, tabular, practice, relationship, definition, full_name, multilingual, exercises, example"
   },
   {
     "title": "\ud83d\udd00 Alternate Key (Secondary Key) - SQL Database Curriculum",
@@ -6882,7 +6882,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/05-alternate-key.html",
     "snippet": "05 Alternate Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83d\udd00 Alternate Key (Secondary Key) \ud83d\udfe2 Beginner \ud83d\udcd6 Definition An Alternate Key (also known as a Secondary Key ) is any Candidate Key that was NOT chosen to be the table's Primary Key. Even though an alternate key is no...",
     "topic": "\ud83d\udd00 Alternate Key (Secondary Key)",
-    "keywords": "sql, 05 alternate key, exercises, tiered, vehicles, definition, pan_card_no unique, 05-alternate-key, syntax, example, common, explanations, navigation, salary, emp_id pk, mistakes, amp, alternate"
+    "keywords": "sql, 05 alternate key, production, unique, pitfalls, secondary, practice, definition, multilingual, exercises, create table, example, vehicle_id, pan_card_no unique, mistakes, salary, chassis_no, syntax"
   },
   {
     "title": "\ud83e\udde9 Composite Key (Multi-Column Key) - SQL Database Curriculum",
@@ -6892,7 +6892,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/06-composite-key.html",
     "snippet": "06 Composite Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83e\udde9 Composite Key (Multi-Column Key) \ud83d\udfe1 Intermediate \ud83d\udcd6 Definition A Composite Key is a key consisting of two or more columns combined together to uniquely identify a record in a table. Composite keys are essential w...",
     "topic": "\ud83e\udde9 Composite Key (Multi-Column Key)",
-    "keywords": "sql, 06 composite key, exercises, tiered, definition, syntax, junction, example, common, explanations, navigation, order_items, 06-composite-key, use, order_id, mistakes, amp, surrogate key"
+    "keywords": "sql, 06 composite key, production, surrogate key, unique, junction, pitfalls, practice, definition, multilingual, exercises, example, mistakes, syntax, navigation, orders, multi-column, order_items"
   },
   {
     "title": "\ud83c\udd94 Surrogate Key - SQL Database Curriculum",
@@ -6902,7 +6902,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/07-surrogate-key.html",
     "snippet": "07 Surrogate Key - SQL Database &#128187; Learn Coding &#9776; Menu \ud83c\udd94 Surrogate Key \ud83d\udfe2 Beginner \ud83d\udcd6 Definition A Surrogate Key is a system-generated, artificial unique identifier assigned to a row in a table. Unlike a Natural Key (which is derived from real-world application data li...",
     "topic": "\ud83c\udd94 Surrogate Key",
-    "keywords": "sql, 07 surrogate key, exercises, identity, database, tiered, definition, syntax, engines, id, example, surrogate, common, explanations, navigation, serial, comparison, mistakes"
+    "keywords": "sql, 07 surrogate key, uuid, production, identity, surrogate, serial, across, database, practice, engines, natural, definition, multilingual, exercises, example, mistakes, syntax"
   },
   {
     "title": "05. Relational Database Keys in SQL - SQL Database Curriculum",
@@ -6912,7 +6912,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/05-keys/index.html",
     "snippet": "05. Database Keys - SQL &#128187; Learn Coding &#9776; Menu 05. Relational Database Keys in SQL Database keys enforce entity integrity, prevent duplicate records, and establish relational links between SQL tables. Explore each key type in detail below: \ud83d\udd11 Sub-Topics in Database Ke...",
     "topic": "05. Relational Database Keys in SQL",
-    "keywords": "sql, index, relational, sub-topics, foreign key, unique not null, navigation, database, primary key, keys, unique"
+    "keywords": "sql, index, foreign key, unique not null, unique, relational, database, primary key, sub-topics, navigation, keys"
   },
   {
     "title": "INSERT \u2013 Adding Data to Tables - SQL Database Curriculum",
@@ -6922,7 +6922,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/06-insert.html",
     "snippet": "06 insert - SQL Database &#128187; Learn Coding &#9776; Menu INSERT \u2013 Adding Data to Tables \ud83d\udfe2 Beginner \ud83d\udcd6 Definition The INSERT INTO statement is a Data Manipulation Language (DML) command used to add new data rows (records) into an existing database table. When you execute an INS...",
     "topic": "INSERT \u2013 Adding Data to Tables",
-    "keywords": "sql, 06 insert, exercises, related, insert, text, simple, self-checks, challenge, why, definition, handles, file, syntax, cards, hindi, adding, roman"
+    "keywords": "sql, 06 insert, insert, self-checks, foreign key, unique, practical, complete, index, values, challenge, workflow, definition, topics, employee, troubleshooting, exercises, create table"
   },
   {
     "title": "01. The `SELECT` Clause &amp; Column Projection in SQL - SQL Database Curriculum",
@@ -6932,7 +6932,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/07-select/01-select-clause-and-columns.html",
     "snippet": "01. SELECT Clause &amp; Column Projection - SQL &#128187; Learn Coding &#9776; Menu 01. The `SELECT` Clause &amp; Column Projection in SQL \ud83d\udfe2 Difficulty: Beginner | Querying Tables, Column Selection &amp; Calculated Fields \ud83d\udcd6 Definition The SELECT statement retrieves data rows from...",
     "topic": "01. The `SELECT` Clause &amp; Column Projection in SQL",
-    "keywords": "sql, 01 select clause and columns, breadcrumbs, salary 12, english, explanation:, definition, column, hindi, practical, roman, select first_name last_name, selecting, employee_id, salary, coding, navigation, questions"
+    "keywords": "sql, 01 select clause and columns, practical, breadcrumbs, challenge, practice, explanation, price 1 18 as price_with_tax, multilingual, questions, column, select first_name last_name, roman, salary 12, salary, employees, clause, beginner"
   },
   {
     "title": "02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`) - SQL Database Curriculum",
@@ -6942,7 +6942,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/07-select/02-distinct-and-aliases.html",
     "snippet": "02. DISTINCT Keyword &amp; Aliases - SQL &#128187; Learn Coding &#9776; Menu 02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`) \ud83d\udfe2 Difficulty: Beginner | Removing Duplicate Rows &amp; Readable Column Headers \ud83d\udcd6 Definition The DISTINCT keyword suppresses duplicate values ...",
     "topic": "02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`)",
-    "keywords": "sql, 02 distinct and aliases, select distinct city, breadcrumbs, english, explanation:, annual income, definition, column, aliased, hindi, roman, practical, 02-distinct-and-aliases, with, coding, navigation, questions"
+    "keywords": "sql, 02 distinct and aliases, totals, unique, practical, breadcrumbs, challenge, as alias, practice, as alias name, explanation, multilingual, questions, column, roman, employees, as annual income, beginner"
   },
   {
     "title": "Module 07: The `SELECT` Statement &amp; Column Projection - SQL Database Curriculum",
@@ -6952,7 +6952,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/07-select/index.html",
     "snippet": "07. SELECT Clause - SQL Module &#128187; Learn Coding &#9776; Menu Module 07: The `SELECT` Statement &amp; Column Projection \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master querying table data in SQL using the SELECT clause, column projection, DISTINCT duplicate suppression, c...",
     "topic": "Module 07: The `SELECT` Statement &amp; Column Projection",
-    "keywords": "sql, index, select, the, navigation, as, projection, lessons, distinct, module, statement, 07:, column, this, amp"
+    "keywords": "sql, index, 07:, column, statement, projection, select, module, amp, this, navigation, lessons, the, distinct, as"
   },
   {
     "title": "01. The `WHERE` Clause &amp; Comparison Filtering - SQL Database Curriculum",
@@ -6962,7 +6962,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/08-where/01-where-filtering-basics.html",
     "snippet": "01. WHERE Filtering Basics - SQL &#128187; Learn Coding &#9776; Menu 01. The `WHERE` Clause &amp; Comparison Filtering \ud83d\udfe2 Difficulty: Beginner | Row Predicate Filtering &amp; Basic Comparisons \ud83d\udcd6 Definition The WHERE clause filters database table rows based on specified condition p...",
     "topic": "01. The `WHERE` Clause &amp; Comparison Filtering",
-    "keywords": "sql, 01 where filtering basics, filtering, text, breadcrumbs, english, explanation:, true, stock_quantity lt 10, definition, where condition, hindi, practical, roman, where salary 60000, comparisons, 01-where-filtering-basics, coding"
+    "keywords": "sql, 01 where filtering basics, where condition, practical, breadcrumbs, challenge, practice, explanation, multilingual, questions, basic, inventory, 01-where-filtering-basics, roman, clause, beginner, explanation:, navigation"
   },
   {
     "title": "02. Logical Predicates: `AND`, `OR` &amp; `NOT` - SQL Database Curriculum",
@@ -6972,7 +6972,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/08-where/02-and-or-not-predicates.html",
     "snippet": "02. AND, OR &amp; NOT Predicates - SQL &#128187; Learn Coding &#9776; Menu 02. Logical Predicates: `AND`, `OR` &amp; `NOT` \ud83d\udfe2 Difficulty: Beginner | Compound Filtering, Precedence &amp; Boolean Logic \ud83d\udcd6 Definition Logical operators combine multiple search criteria inside a WHERE cl...",
     "topic": "02. Logical Predicates: `AND`, `OR` &amp; `NOT`",
-    "keywords": "sql, 02 and or not predicates, or, breadcrumbs, english, explanation:, definition, hindi, not, roman, practical, with, parentheses, logical, coding, navigation, questions, beginner"
+    "keywords": "sql, 02 and or not predicates, practical, breadcrumbs, challenge, practice, predicates:, explanation, multilingual, questions, roman, beginner, explanation:, navigation, with, script, parentheses, hindi"
   },
   {
     "title": "03. Special Operators: `IN`, `BETWEEN` &amp; Pattern Matching (`LIKE`) - SQL Database Curriculum",
@@ -6982,7 +6982,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/08-where/03-in-between-like-operators.html",
     "snippet": "03. IN, BETWEEN &amp; LIKE Wildcards - SQL &#128187; Learn Coding &#9776; Menu 03. Special Operators: `IN`, `BETWEEN` &amp; Pattern Matching (`LIKE`) \ud83d\udfe2 Difficulty: Beginner | List Membership, Inclusive Ranges &amp; String Wildcards (`%`, `_`) \ud83d\udcd6 Definition Special SQL comparison o...",
     "topic": "03. Special Operators: `IN`, `BETWEEN` &amp; Pattern Matching (`LIKE`)",
-    "keywords": "sql, 03 in between like operators, or, breadcrumbs, english, explanation:, definition, between 10 and 50, hindi, practical, roman, operators:, between a and b, 03-in-between-like-operators, coding, navigation, questions, between"
+    "keywords": "sql, 03 in between like operators, special, practical, between, breadcrumbs, challenge, practice, explanation, multilingual, questions, between a and b, roman, beginner, explanation:, navigation, like a, script"
   },
   {
     "title": "Module 08: Row Filtering with the `WHERE` Clause - SQL Database Curriculum",
@@ -6992,7 +6992,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/08-where/index.html",
     "snippet": "08. WHERE Clause - SQL Module &#128187; Learn Coding &#9776; Menu Module 08: Row Filtering with the `WHERE` Clause \ud83d\udfe2 Difficulty: Beginner | 3 Detailed Lessons Master filtering table rows in SQL using WHERE predicates, logical operators ( AND , OR , NOT ), range checks ( BETWEEN )...",
     "topic": "Module 08: Row Filtering with the `WHERE` Clause",
-    "keywords": "sql, index, and, the, filtering, navigation, or, between, module, 08:, row, this, where, clause, in, not, lessons, like"
+    "keywords": "sql, index, filtering, not, 08:, between, in, module, clause, this, and, where, row, navigation, lessons, or, the, with"
   },
   {
     "title": "Arithmetic Operators in SQL Database - SQL Database Curriculum",
@@ -7002,7 +7002,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/01-arithmetic-operators.html",
     "snippet": "01 Arithmetic Operators - SQL Database &#128187; Learn Coding &#9776; Menu Arithmetic Operators in SQL Database \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL Arithmetic Operators perform math calculations on table columns ( + , - , * , / , % ). \u26a1 Code Example SELECT product_name, price * 1.18 AS p...",
     "topic": "Arithmetic Operators in SQL Database",
-    "keywords": "sql, 01 arithmetic operators, code, hindi, navigation, arithmetic, database, operators, 01-arithmetic-operators, english, explanation:, multilingual, definition, marathi, roman, script, example"
+    "keywords": "sql, 01 arithmetic operators, script, example, 01-arithmetic-operators, operators, roman, code, english, database, hindi, explanation:, marathi, navigation, arithmetic, definition, multilingual"
   },
   {
     "title": "Comparison & NULL Operators in SQL Database - SQL Database Curriculum",
@@ -7012,7 +7012,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/02-comparison-operators.html",
     "snippet": "02 Comparison & NULL Operators - SQL Database &#128187; Learn Coding &#9776; Menu Comparison & NULL Operators in SQL Database \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL Comparison Operators compare column values ( = , != , &lt;&gt; , &lt; , &gt; , IS NULL , IS NOT NULL ). \u26a1 Code Example SELECT ...",
     "topic": "Comparison & NULL Operators in SQL Database",
-    "keywords": "sql, 02 comparison operators, code, database, operators, english, explanation:, definition, lt gt, hindi, roman, example, gt, is not null, navigation, comparison, is null, marathi"
+    "keywords": "sql, 02 comparison operators, 02-comparison-operators, database, gt, multilingual, example, operators, roman, lt gt, code, lt, explanation:, navigation, null, script, english, hindi"
   },
   {
     "title": "Logical Operators in SQL Database - SQL Database Curriculum",
@@ -7022,7 +7022,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/03-logical-operators.html",
     "snippet": "03 Logical Operators - SQL Database &#128187; Learn Coding &#9776; Menu Logical Operators in SQL Database \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL Logical Operators combine query filter conditions using AND , OR , and NOT . \u26a1 Code Example SELECT * FROM orders WHERE status = 'COMPLETED' AND NO...",
     "topic": "Logical Operators in SQL Database",
-    "keywords": "sql, 03 logical operators, code, or, database, operators, english, explanation:, definition, hindi, not, roman, example, logical, navigation, marathi, and, script"
+    "keywords": "sql, 03 logical operators, database, multilingual, example, operators, roman, code, explanation:, navigation, script, english, hindi, and, not, logical, 03-logical-operators, marathi"
   },
   {
     "title": "Pattern Matching Operators in SQL Database - SQL Database Curriculum",
@@ -7032,7 +7032,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/04-special-pattern-operators.html",
     "snippet": "04 Pattern Matching Operators - SQL Database &#128187; Learn Coding &#9776; Menu Pattern Matching Operators in SQL Database \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL Pattern Matching Operators search text strings using wildcards ( LIKE , ILIKE , REGEXP / ~ ). \u26a1 Code Example SELECT * FROM custo...",
     "topic": "Pattern Matching Operators in SQL Database",
-    "keywords": "sql, 04 special pattern operators, code, database, operators, english, explanation:, definition, hindi, roman, example, regexp, 04-special-pattern-operators, navigation, like, matching, ilike, pattern"
+    "keywords": "sql, 04 special pattern operators, regexp, database, multilingual, ilike, example, operators, roman, code, explanation:, navigation, script, 04-special-pattern-operators, english, hindi, like, matching"
   },
   {
     "title": "Set & Range Operators in SQL Database - SQL Database Curriculum",
@@ -7042,7 +7042,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/05-set-range-operators.html",
     "snippet": "05 Set & Range Operators - SQL Database &#128187; Learn Coding &#9776; Menu Set & Range Operators in SQL Database \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL Set &amp; Range Operators filter values within lists or ranges ( IN , NOT IN , BETWEEN ... AND , EXISTS ). \u26a1 Code Example SELECT * FROM pr...",
     "topic": "Set & Range Operators in SQL Database",
-    "keywords": "sql, 05 set range operators, code, database, operators, english, explanation:, definition, not in, hindi, roman, example, navigation, set, between and, marathi, script, 05-set-range-operators"
+    "keywords": "sql, 05 set range operators, database, not in, multilingual, example, operators, roman, code, explanation:, navigation, between and, script, english, hindi, range, exists, in"
   },
   {
     "title": "Quantified Operators in SQL Database - SQL Database Curriculum",
@@ -7052,7 +7052,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/06-quantified-operators.html",
     "snippet": "06 Quantified Operators - SQL Database &#128187; Learn Coding &#9776; Menu Quantified Operators in SQL Database \ud83d\udfe2 Beginner \ud83d\udcd6 Definition SQL Quantified Operators compare a single scalar value against every result in a subquery ( ALL , ANY / SOME ). \u26a1 Code Example SELECT * FROM pro...",
     "topic": "Quantified Operators in SQL Database",
-    "keywords": "sql, 06 quantified operators, code, database, operators, all, english, explanation:, any, definition, hindi, roman, example, navigation, some, quantified, 06-quantified-operators, marathi"
+    "keywords": "sql, 06 quantified operators, database, multilingual, example, operators, roman, code, explanation:, navigation, script, english, hindi, 06-quantified-operators, quantified, any, all, some"
   },
   {
     "title": "09. Operators in SQL Database - SQL Database Curriculum",
@@ -7062,7 +7062,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/09-operators/index.html",
     "snippet": "09. Operators in SQL Database - SQL Database &#128187; Learn Coding &#9776; Menu 09. Operators in SQL Database Welcome to the 09. Operators in SQL Database ! Explore each individual operator type lesson below. \ud83d\udcda Operators Lessons # Operator Type Level Link 01 Arithmetic Operators...",
     "topic": "09. Operators in SQL Database",
-    "keywords": "sql, index, navigation, database, operators, lessons"
+    "keywords": "sql, index, operators, database, navigation, lessons"
   },
   {
     "title": "01. ORDER BY Multi-column Sorting in SQL - SQL Database Curriculum",
@@ -7072,7 +7072,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/10-sorting-and-pagination/01-order-by-sorting.html",
     "snippet": "01. ORDER BY Sorting - SQL Database &#128187; Learn Coding &#9776; Menu 01. ORDER BY Multi-column Sorting in SQL \ud83d\udfe2 Beginner Level | Result Ordering &amp; ASC/DESC Direction \ud83d\udcd6 What is ORDER BY? The ORDER BY clause sorts query results by one or more columns in ascending ( ASC , def...",
     "topic": "01. ORDER BY Multi-column Sorting in SQL",
-    "keywords": "sql, 01 order by sorting, code, order by, 01-order-by-sorting, sorting, order, desc, multi-column, what, asc, example"
+    "keywords": "sql, 01 order by sorting, 01-order-by-sorting, sorting, example, desc, code, order, what, order by, multi-column, asc"
   },
   {
     "title": "02. LIMIT &amp; OFFSET Pagination in SQL - SQL Database Curriculum",
@@ -7082,7 +7082,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/10-sorting-and-pagination/02-limit-offset-pagination.html",
     "snippet": "02. LIMIT & OFFSET Pagination - SQL Database &#128187; Learn Coding &#9776; Menu 02. LIMIT &amp; OFFSET Pagination in SQL \ud83d\udfe2 Beginner Level | Query Result Capping &amp; UI Pagination \ud83d\udcd6 What are LIMIT &amp; OFFSET? The LIMIT clause bounds the maximum number of rows returned by a qu...",
     "topic": "02. LIMIT &amp; OFFSET Pagination in SQL",
-    "keywords": "sql, 02 limit offset pagination, code, page, per, are, fetching, 02-limit-offset-pagination, pagination, what, example:, offset, limit, items, amp"
+    "keywords": "sql, 02 limit offset pagination, page, per, example:, pagination, are, fetching, items, code, amp, limit, what, offset, 02-limit-offset-pagination"
   },
   {
     "title": "10. SQL Sorting &amp; Pagination Module - SQL Database Curriculum",
@@ -7092,7 +7092,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/10-sorting-and-pagination/index.html",
     "snippet": "10 Sorting & Pagination Module - SQL Database &#128187; Learn Coding &#9776; Menu 10. SQL Sorting &amp; Pagination Module Master result set ordering using ORDER BY and query result capping and pagination using LIMIT / OFFSET . \ud83d\udcda Module Lessons 01. ORDER BY Multi-column Sorting So...",
     "topic": "10. SQL Sorting &amp; Pagination Module",
-    "keywords": "sql, index, order by, lessons, pagination, sorting, module, offset, desc, limit, asc, amp"
+    "keywords": "sql, index, order by, pagination, sorting, desc, module, amp, limit, lessons, asc, offset"
   },
   {
     "title": "UPDATE & DELETE \u2013 Modifying Data - SQL Database Curriculum",
@@ -7102,7 +7102,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/11-update-and-delete.html",
     "snippet": "11 update and delete - SQL Database &#128187; Learn Coding &#9776; Menu UPDATE & DELETE \u2013 Modifying Data \ud83d\udfe2 Beginner \ud83d\udcd6 Definition UPDATE : A Data Manipulation Language (DML) command that modifies existing column values in specific database table rows. DELETE : A DML command that p...",
     "topic": "UPDATE & DELETE \u2013 Modifying Data",
-    "keywords": "sql, 11 update and delete, exercises, related, update, simple, removing, self-checks, why, definition, mysql, cards, hindi, roman, practical, example, analogy:, common"
+    "keywords": "sql, 11 update and delete, transaction, self-checks, practical, complete, challenge, truncate, workflow, definition, topics, employee, troubleshooting, start, exercises, modifying, example, learning"
   },
   {
     "title": "01. Row Counting &amp; Summary Aggregation (`COUNT`, `SUM`, `AVG`) - SQL Database Curriculum",
@@ -7112,7 +7112,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/12-aggregate-functions/01-count-sum-avg.html",
     "snippet": "01. COUNT, SUM &amp; AVG Functions - SQL &#128187; Learn Coding &#9776; Menu 01. Row Counting &amp; Summary Aggregation (`COUNT`, `SUM`, `AVG`) \ud83d\udfe2 Difficulty: Beginner | Statistical Aggregation, Total Sums &amp; Mean Averages \ud83d\udcd6 Definition Aggregate functions collapse multiple row ...",
     "topic": "01. Row Counting &amp; Summary Aggregation (`COUNT`, `SUM`, `AVG`)",
-    "keywords": "sql, 01 count sum avg, breadcrumbs, query, counting, english, explanation:, definition, hindi, practical, summary, roman, statistics, avg col, coding, navigation, aggregation, questions"
+    "keywords": "sql, 01 count sum avg, practical, breadcrumbs, count, challenge, practice, explanation, multilingual, questions, statistics, roman, beginner, explanation:, sum, navigation, row, 01-count-sum-avg"
   },
   {
     "title": "02. Extremes Extraction (`MIN`, `MAX`) &amp; `NULL` Value Handling in Aggregations - SQL Database Curriculum",
@@ -7122,7 +7122,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/12-aggregate-functions/02-min-max-and-null-handling.html",
     "snippet": "02. MIN, MAX &amp; NULL Handling - SQL &#128187; Learn Coding &#9776; Menu 02. Extremes Extraction (`MIN`, `MAX`) &amp; `NULL` Value Handling in Aggregations \ud83d\udfe2 Difficulty: Beginner | Extremes, Null Ignoring Rules &amp; Coalescing \ud83d\udcd6 Definition MIN(col) and MAX(col) extract the low...",
     "topic": "02. Extremes Extraction (`MIN`, `MAX`) &amp; `NULL` Value Handling in Aggregations",
-    "keywords": "sql, 02 min max and null handling, min salary, finding, extraction, aggregations, breadcrumbs, max, english, explanation:, definition, extremes, hindi, min, roman, practical, max col, salary"
+    "keywords": "sql, 02 min max and null handling, aggregations, finding, practical, breadcrumbs, avg commission, challenge, count, practice, explanation, multilingual, min salary, questions, min, value, roman, salary"
   },
   {
     "title": "Module 12: SQL Aggregate Functions - SQL Database Curriculum",
@@ -7132,7 +7132,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/12-aggregate-functions/index.html",
     "snippet": "12. Aggregate Functions - SQL Module &#128187; Learn Coding &#9776; Menu Module 12: SQL Aggregate Functions \ud83d\udfe2 Difficulty: Beginner | 2 Detailed Lessons Master summary statistical calculations across table sets using aggregate functions: COUNT() , SUM() , AVG() , MIN() , MAX() , a...",
     "topic": "Module 12: SQL Aggregate Functions",
-    "keywords": "sql, index, 12:, avg, navigation, aggregate, sum, max, functions, module, this, min, lessons, count"
+    "keywords": "sql, index, max, aggregate, functions, 12:, min, module, this, count, navigation, sum, avg, lessons"
   },
   {
     "title": "01. Data Grouping (`GROUP BY`) &amp; Per-Category Summaries - SQL Database Curriculum",
@@ -7142,7 +7142,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/13-group-by-and-having/01-group-by-grouping.html",
     "snippet": "01. GROUP BY Clause - SQL &#128187; Learn Coding &#9776; Menu 01. Data Grouping (`GROUP BY`) &amp; Per-Category Summaries \ud83d\udfe2 Difficulty: Beginner | Categorical Grouping &amp; Group Aggregations \ud83d\udcd6 Definition The GROUP BY clause groups rows sharing identical values in specified colu...",
     "topic": "01. Data Grouping (`GROUP BY`) &amp; Per-Category Summaries",
-    "keywords": "sql, 01 group by grouping, group by column, breadcrumbs, english, explanation:, summaries, group by column_name, definition, payroll, hindi, practical, roman, sum amount, department, grouping, coding, navigation"
+    "keywords": "sql, 01 group by grouping, department_id, group by column_name, group by column, summaries, practical, customer_id, breadcrumbs, challenge, count, practice, sum amount, explanation, multilingual, questions, roman, per-category"
   },
   {
     "title": "02. Aggregate Group Filtering (`HAVING`) vs Row Filtering (`WHERE`) - SQL Database Curriculum",
@@ -7152,7 +7152,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/13-group-by-and-having/02-having-clause-filtering.html",
     "snippet": "02. HAVING Clause - SQL &#128187; Learn Coding &#9776; Menu 02. Aggregate Group Filtering (`HAVING`) vs Row Filtering (`WHERE`) \ud83d\udfe1 Difficulty: Intermediate | Group Filtering, Execution Order &amp; HAVING Predicates \ud83d\udcd6 Definition The HAVING clause filters aggregated groups produced ...",
     "topic": "02. Aggregate Group Filtering (`HAVING`) vs Row Filtering (`WHERE`)",
-    "keywords": "sql, 02 having clause filtering, filtering, breadcrumbs, aggregate, english, explanation:, definition, hindi, practical, roman, having count 5, coding, navigation, where status active, questions, beginner, line-by-line"
+    "keywords": "sql, 02 having clause filtering, practical, breadcrumbs, having count 5, challenge, practice, where status active, groups, explanation, multilingual, questions, roman, headcount, beginner, explanation:, navigation, row"
   },
   {
     "title": "Module 13: Data Grouping (`GROUP BY`) &amp; Aggregate Filtering (`HAVING`) - SQL Database Curriculum",
@@ -7162,7 +7162,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/13-group-by-and-having/index.html",
     "snippet": "13. GROUP BY &amp; HAVING - SQL Module &#128187; Learn Coding &#9776; Menu Module 13: Data Grouping (`GROUP BY`) &amp; Aggregate Filtering (`HAVING`) \ud83d\udfe2 Difficulty: Beginner to Intermediate | 2 Detailed Lessons Master grouping table rows by categorical values using GROUP BY , comp...",
     "topic": "Module 13: Data Grouping (`GROUP BY`) &amp; Aggregate Filtering (`HAVING`)",
-    "keywords": "sql, index, group by, having, grouping, filtering, navigation, 13:, data, aggregate, lessons, module, this, where, amp, group"
+    "keywords": "sql, index, 13:, filtering, aggregate, module, amp, group by, this, lessons, navigation, where, data, group, having, grouping"
   },
   {
     "title": "01. The INNER JOIN Clause in SQL - SQL Database Curriculum",
@@ -7172,7 +7172,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/01-inner-join.html",
     "snippet": "01. INNER JOIN Clause - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. The INNER JOIN Clause in SQL \ud83d\udfe2 Difficulty: Beginner to Intermediate | Matching Rows Across Relational Tables &amp; Foreign Keys \ud83d\udcd6 Definition An INNER JOIN selects records that have matching values in b...",
     "topic": "01. The INNER JOIN Clause in SQL",
-    "keywords": "sql, 01 inner join, code, english, explanation:, definition, 01-inner-join, hindi, practical, roman, expected, example, coding, navigation, output, questions, clause, the"
+    "keywords": "sql, 01 inner join, inner join, 01-inner-join, practical, customer_id, challenge, practice, invoices, multilingual, expected, questions, example, roman, code, clause, explanation:, navigation"
   },
   {
     "title": "02. The LEFT JOIN (Outer Join) Clause in SQL - SQL Database Curriculum",
@@ -7182,7 +7182,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/02-left-join.html",
     "snippet": "02. LEFT JOIN Clause - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. The LEFT JOIN (Outer Join) Clause in SQL \ud83d\udfe2 Difficulty: Beginner to Intermediate | Retaining All Left Table Rows &amp; NULL Preservation \ud83d\udcd6 Definition A LEFT JOIN (or LEFT OUTER JOIN ) returns ALL records...",
     "topic": "02. The LEFT JOIN (Outer Join) Clause in SQL",
-    "keywords": "sql, 02 left join, outer, code, english, explanation:, definition, left, hindi, practical, roman, expected, example, left join, coding, navigation, output, left outer join"
+    "keywords": "sql, 02 left join, 02-left-join, inner join, outer, practical, challenge, practice, multilingual, left join, expected, questions, left, example, roman, code, clause, where right_table id is null"
   },
   {
     "title": "03. The RIGHT JOIN (Outer Join) Clause in SQL - SQL Database Curriculum",
@@ -7192,7 +7192,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/03-right-join.html",
     "snippet": "03. RIGHT JOIN Clause - SQL Curriculum &#128187; Learn Coding &#9776; Menu 03. The RIGHT JOIN (Outer Join) Clause in SQL \ud83d\udfe2 Difficulty: Beginner to Intermediate | Retaining All Right Table Rows &amp; Symmetric Outer Joins \ud83d\udcd6 Definition A RIGHT JOIN (or RIGHT OUTER JOIN ) returns AL...",
     "topic": "03. The RIGHT JOIN (Outer Join) Clause in SQL",
-    "keywords": "sql, 03 right join, outer, code, english, explanation:, definition, hindi, practical, roman, expected, example, left join, coding, navigation, output, questions, clause"
+    "keywords": "sql, 03 right join, outer, practical, challenge, practice, multilingual, right join, left join, expected, questions, right, example, roman, code, clause, explanation:, navigation"
   },
   {
     "title": "04. The FULL OUTER JOIN Clause in SQL - SQL Database Curriculum",
@@ -7202,7 +7202,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/04-full-outer-join.html",
     "snippet": "04. FULL OUTER JOIN Clause - SQL Curriculum &#128187; Learn Coding &#9776; Menu 04. The FULL OUTER JOIN Clause in SQL \ud83d\udfe2 Difficulty: Beginner to Intermediate | Combining All Rows &amp; Full Relational Inclusion \ud83d\udcd6 Definition A FULL OUTER JOIN (or FULL JOIN ) returns ALL records whe...",
     "topic": "04. The FULL OUTER JOIN Clause in SQL",
-    "keywords": "sql, 04 full outer join, 04-full-outer-join, outer, code, english, explanation:, definition, hindi, practical, roman, full outer join, expected, example, full, left join, coding, navigation"
+    "keywords": "sql, 04 full outer join, full outer join, union, outer, practical, challenge, practice, multilingual, right join, left join, 04-full-outer-join, expected, questions, example, roman, code, clause"
   },
   {
     "title": "05. The CROSS JOIN Clause &amp; Cartesian Product - SQL Database Curriculum",
@@ -7212,7 +7212,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/05-cross-join.html",
     "snippet": "05. CROSS JOIN Clause - SQL Curriculum &#128187; Learn Coding &#9776; Menu 05. The CROSS JOIN Clause &amp; Cartesian Product \ud83d\udfe2 Difficulty: Beginner to Intermediate | Cartesian Product, All Permutation Pairings \ud83d\udcd6 Definition A CROSS JOIN produces the Cartesian Product of two tables...",
     "topic": "05. The CROSS JOIN Clause &amp; Cartesian Product",
-    "keywords": "sql, 05 cross join, code, cross join, english, explanation:, definition, cross, hindi, practical, roman, suits, expected, example, coding, navigation, output, cartesian"
+    "keywords": "sql, 05 cross join, suits, practical, challenge, practice, multilingual, expected, questions, product, example, cartesian, roman, code, clause, explanation:, navigation, on"
   },
   {
     "title": "06. The SELF JOIN Pattern in SQL - SQL Database Curriculum",
@@ -7222,7 +7222,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/06-self-join.html",
     "snippet": "06. SELF JOIN Clause - SQL Curriculum &#128187; Learn Coding &#9776; Menu 06. The SELF JOIN Pattern in SQL \ud83d\udfe2 Difficulty: Beginner to Intermediate | Hierarchical Self-Referential Table Queries \ud83d\udcd6 Definition A SELF JOIN is a regular join in which a table is joined with itself. It is...",
     "topic": "06. The SELF JOIN Pattern in SQL",
-    "keywords": "sql, 06 self join, code, mgr, english, explanation:, definition, hindi, practical, roman, expected, example, left join, coding, navigation, output, self join, questions"
+    "keywords": "sql, 06 self join, 06-self-join, practical, self join, challenge, practice, multilingual, left join, expected, questions, example, mgr, roman, code, explanation:, navigation, the"
   },
   {
     "title": "14. Relational Table Joins Module - SQL Database Curriculum",
@@ -7232,7 +7232,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/14-joins/index.html",
     "snippet": "14. SQL Table Joins Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 14. Relational Table Joins Module Master INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN (Cartesian product), and SELF JOIN relational queries in SQL. \ud83d\udcda Module Lessons # Lesson Title Di...",
     "topic": "14. Relational Table Joins Module",
-    "keywords": "sql, index, relational, navigation, table, module, joins, lessons"
+    "keywords": "sql, index, joins, table, relational, module, navigation, lessons"
   },
   {
     "title": "SQL Built-in Functions: String, Numeric, Date & NULL Handling - SQL Database Curriculum",
@@ -7242,7 +7242,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/15-sql-functions.html",
     "snippet": "15 sql functions - SQL Database &#128187; Learn Coding &#9776; Menu SQL Built-in Functions: String, Numeric, Date & NULL Handling \ud83d\udfe1 Intermediate --- \ud83d\udcd6 Definition An SQL Function is a built-in operation that accepts input values (column data or literals), performs a calculation or...",
     "topic": "SQL Built-in Functions: String, Numeric, Date & NULL Handling",
-    "keywords": "sql, 15 sql functions, exercises, performance, related, current_date, text, built-in, concat, floor, structured, table, definition, mathematical, processing, hindi, roman, round"
+    "keywords": "sql, 15 sql functions, warning:, mathematical, runnable, round, ceil, functions:, complete, index, challenge, count, practice, 15-sql-functions, product_catalog, floor, processing, string"
   },
   {
     "title": "\ud83d\udd00 Conditional Logic with CASE Expressions in SQL - SQL Database Curriculum",
@@ -7252,7 +7252,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/16-case-expressions.html",
     "snippet": "16 case expressions - SQL Database &#128187; Learn Coding &#9776; Menu \ud83d\udd00 Conditional Logic with CASE Expressions in SQL \ud83d\udfe1 Intermediate --- \ud83d\udcd6 Definition The SQL CASE expression is a conditional expression that evaluates a sequence of boolean conditions and returns a scalar value w...",
     "topic": "\ud83d\udd00 Conditional Logic with CASE Expressions in SQL",
-    "keywords": "sql, 16 case expressions, exercises, related, update, simple, categorizing, structured, challenge, why, true, definition, syntax, hindi, practical, roman, with, example"
+    "keywords": "sql, 16 case expressions, logic, expressions, practical, challenge, practice, else, order by, topics, troubleshooting, exercises, metrics, example, sorting, roman, mistakes, simple"
   },
   {
     "title": "Subqueries & Nested Queries in SQL - SQL Database Curriculum",
@@ -7262,7 +7262,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/17-complex-queries/01-subqueries.html",
     "snippet": "17 subqueries - SQL Database &#128187; Learn Coding &#9776; Menu Subqueries & Nested Queries in SQL \ud83d\udfe1 Intermediate --- \ud83d\udcd6 Definition A Subquery (also called an Inner Query or Nested Query ) is an SQL query embedded inside an Outer Query ( SELECT , INSERT , UPDATE , DELETE , or FRO...",
     "topic": "Subqueries & Nested Queries in SQL",
-    "keywords": "sql, 01 subqueries, exercises, related, correlated, subqueries, classification, insert, update, all, operators, from, structured, challenge, any, definition, non-correlated, column"
+    "keywords": "sql, 01 subqueries, insert, unified, runnable, complete, challenge, practice, topics, troubleshooting, exercises, column, non-correlated, example, roman, operators, from, mistakes"
   },
   {
     "title": "Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT - SQL Database Curriculum",
@@ -7272,7 +7272,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/17-complex-queries/02-set-operations.html",
     "snippet": "18 set operations - SQL Database &#128187; Learn Coding &#9776; Menu Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT \ud83d\udfe1 Intermediate --- \ud83d\udcd6 Definition & Fundamental Concepts An SQL Set Operation combines the result sets of two or more independent SELECT queries in...",
     "topic": "Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT",
-    "keywords": "sql, 02 set operations, exercises, related, compatibility, database, all, operators, them, challenge, table, definition, outputs, mysql, hindi, with, statements, common"
+    "keywords": "sql, 02 set operations, union, union all, combining, operations:, breakdown, four, database, except, concepts, challenge, practice, explanation, topics, exercises, essential, operators"
   },
   {
     "title": "17. Complex Queries & Set Operations Module - SQL Database Curriculum",
@@ -7282,7 +7282,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/17-complex-queries/index.html",
     "snippet": "17. Complex Queries & Set Operations Module - SQL Database &#128187; Learn Coding &#9776; Menu 17. Complex Queries & Set Operations Module Welcome to the 17. Complex Queries & Set Operations Module ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lessons # Lesson Title L...",
     "topic": "17. Complex Queries & Set Operations Module",
-    "keywords": "sql, index, navigation, queries, set, module, complex, lessons, operations"
+    "keywords": "sql, index, operations, module, complex, navigation, lessons, set, queries"
   },
   {
     "title": "01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`) - SQL Database Curriculum",
@@ -7292,7 +7292,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/18-constraints-and-data-integrity/01-not-null-unique-check-default.html",
     "snippet": "01. SQL Column Constraints (NOT NULL, UNIQUE, CHECK, DEFAULT) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`) \ud83d\udfe2 Difficulty: Beginner to Intermediate | Enforcing Domain Integrity, Validation Rules &amp; Default...",
     "topic": "01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`)",
-    "keywords": "sql, 01 not null unique check default, constraints, code, insert, english, explanation:, why, table, definition, column, hindi, not, roman, practical, expected, example, coding"
+    "keywords": "sql, 01 not null unique check default, insert, unique, practical, challenge, practice, multilingual, 01-not-null-unique-check-default, expected, column, constraints, questions, constraint, example, roman, email varchar 100 unique, not null"
   },
   {
     "title": "02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`) - SQL Database Curriculum",
@@ -7302,7 +7302,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/18-constraints-and-data-integrity/02-referential-integrity-cascading.html",
     "snippet": "02. Referential Integrity &amp; Cascading Foreign Keys - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`) \ud83d\udfe1 Difficulty: Intermediate | Foreign Key Relationships, Orphan Rows &amp; Cascade Rules \ud83d\udcd6 Definition...",
     "topic": "02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`)",
-    "keywords": "sql, 02 referential integrity cascading, code, english, explanation:, why, definition, hindi, practical, roman, cascade, expected, example, coding, navigation, output, on delete restrict, authors"
+    "keywords": "sql, 02 referential integrity cascading, integrity, on update cascade, practical, challenge, practice, actions, multilingual, 02-referential-integrity-cascading, expected, questions, example, roman, no action, cascading, author_id, code"
   },
   {
     "title": "18. Constraints &amp; Data Integrity Module - SQL Database Curriculum",
@@ -7312,7 +7312,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/18-constraints-and-data-integrity/index.html",
     "snippet": "18. Constraints &amp; Data Integrity Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 18. Constraints &amp; Data Integrity Module Master domain integrity constraints (NOT NULL, UNIQUE, CHECK, DEFAULT), foreign keys, referential integrity, orphan row prevention, and cas...",
     "topic": "18. Constraints &amp; Data Integrity Module",
-    "keywords": "sql, index, constraints, navigation, data, lessons, module, integrity, amp"
+    "keywords": "sql, index, integrity, constraints, amp, module, navigation, data, lessons"
   },
   {
     "title": "01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal - SQL Database Curriculum",
@@ -7322,7 +7322,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/19-normalization/01-first-normal-form-1nf.html",
     "snippet": "01. First Normal Form (1NF) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal \ud83d\udfe1 Difficulty: Intermediate | Relational Normalization, Atomic Cell Values &amp; Primary Key Integrity \ud83d\udcd6 Definition A relation...",
     "topic": "01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal",
-    "keywords": "sql, 01 first normal form 1nf, code, english, explanation:, why, definition, 1nf, atomic, hindi, roman, practical, schema, expected, values, first, coding, navigation"
+    "keywords": "sql, 01 first normal form 1nf, practical, cricket football, values, challenge, schema, practice, groups, removal, multilingual, expected, questions, form, repeating, roman, non-1nf, code"
   },
   {
     "title": "02. Second Normal Form (2NF): Eliminating Partial Dependencies - SQL Database Curriculum",
@@ -7332,7 +7332,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/19-normalization/02-second-normal-form-2nf.html",
     "snippet": "02. Second Normal Form (2NF) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. Second Normal Form (2NF): Eliminating Partial Dependencies \ud83d\udfe1 Difficulty: Intermediate | Composite Primary Keys &amp; Full Functional Dependency \ud83d\udcd6 Definition A table is in Second Normal Form (2NF...",
     "topic": "02. Second Normal Form (2NF): Eliminating Partial Dependencies",
-    "keywords": "sql, 02 second normal form 2nf, code, second, resolving, english, explanation:, definition, eliminating, hindi, practical, roman, expected, coding, navigation, output, 02-second-normal-form-2nf, partial"
+    "keywords": "sql, 02 second normal form 2nf, dependencies, practical, partial, resolving, challenge, practice, multilingual, expected, questions, form, roman, 2nf, code, explanation:, navigation, normal"
   },
   {
     "title": "03. Third Normal Form (3NF): Eliminating Transitive Dependencies - SQL Database Curriculum",
@@ -7342,7 +7342,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/19-normalization/03-third-normal-form-3nf.html",
     "snippet": "03. Third Normal Form (3NF) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 03. Third Normal Form (3NF): Eliminating Transitive Dependencies \ud83d\udfe1 Difficulty: Intermediate | Transitive Functional Dependencies &amp; Non-Key Attribute Decoupling \ud83d\udcd6 Definition A table is in Third No...",
     "topic": "03. Third Normal Form (3NF): Eliminating Transitive Dependencies",
-    "keywords": "sql, 03 third normal form 3nf, code, resolving, english, explanation:, definition, eliminating, hindi, third, roman, practical, expected, 03-third-normal-form-3nf, coding, navigation, output, questions"
+    "keywords": "sql, 03 third normal form 3nf, dependencies, practical, resolving, challenge, practice, multilingual, third, expected, questions, form, roman, code, 03-third-normal-form-3nf, explanation:, navigation, normal"
   },
   {
     "title": "04. Boyce-Codd Normal Form (BCNF / 3.5NF) - SQL Database Curriculum",
@@ -7352,7 +7352,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/19-normalization/04-boyce-codd-normal-form-bcnf.html",
     "snippet": "04. Boyce-Codd Normal Form (BCNF) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 04. Boyce-Codd Normal Form (BCNF / 3.5NF) \ud83d\udd34 Difficulty: Advanced | Superkey Constraints &amp; Overlapping Candidate Keys \ud83d\udcd6 Definition Boyce-Codd Normal Form (BCNF) , also called 3.5NF, is a str...",
     "topic": "04. Boyce-Codd Normal Form (BCNF / 3.5NF)",
-    "keywords": "sql, 04 boyce codd normal form bcnf, code, english, bcnf, explanation:, definition, hindi, practical, roman, expected, example, 04-boyce-codd-normal-form-bcnf, coding, navigation, boyce-codd, output, questions"
+    "keywords": "sql, 04 boyce codd normal form bcnf, 5nf, practical, challenge, practice, multilingual, expected, questions, form, example, roman, code, explanation:, navigation, normal, 04-boyce-codd-normal-form-bcnf, output"
   },
   {
     "title": "05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs - SQL Database Curriculum",
@@ -7362,7 +7362,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/19-normalization/05-fourth-normal-form-4nf-and-denormalization.html",
     "snippet": "05. 4NF &amp; Controlled Denormalization - SQL Curriculum &#128187; Learn Coding &#9776; Menu 05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs \ud83d\udd34 Difficulty: Advanced | Multi-Valued Dependencies (MVDs) &amp; OLAP Denormalization \ud83d\udcd6 Definition A table is in F...",
     "topic": "05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs",
-    "keywords": "sql, 05 fourth normal form 4nf and denormalization, code, english, explanation:, definition, hindi, practical, roman, expected, example, denormalization, coding, navigation, output, questions, 05-fourth-normal-form-4nf-and-denormalization, normal"
+    "keywords": "sql, 05 fourth normal form 4nf and denormalization, practical, challenge, practice, multilingual, expected, questions, form, example, roman, code, 05-fourth-normal-form-4nf-and-denormalization, explanation:, trade-offs, navigation, normal, output"
   },
   {
     "title": "19. Database Normalization &amp; Normal Forms Module - SQL Database Curriculum",
@@ -7372,7 +7372,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/19-normalization/index.html",
     "snippet": "19. Database Normalization &amp; Normal Forms Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 19. Database Normalization &amp; Normal Forms Module Master First Normal Form (1NF), Second Normal Form (2NF), Third Normal Form (3NF), Boyce-Codd Normal Form (BCNF), Fourth ...",
     "topic": "19. Database Normalization &amp; Normal Forms Module",
-    "keywords": "sql, index, navigation, database, lessons, normalization, normal, module, forms, amp"
+    "keywords": "sql, index, normalization, amp, database, module, forms, navigation, normal, lessons"
   },
   {
     "title": "01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction - SQL Database Curriculum",
@@ -7382,7 +7382,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/20-views/01-standard-views.html",
     "snippet": "01. Standard Database Views - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction \ud83d\udfe1 Difficulty: Intermediate | Virtual Table Views, Query Abstraction &amp; Column Access Control \ud83d\udcd6 Definition A **Standard View** ...",
     "topic": "01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction",
-    "keywords": "sql, 01 standard views, code, security, english, explanation:, why, definition, virtual, hindi, practical, roman, expected, example, coding, navigation, output, view"
+    "keywords": "sql, 01 standard views, standard, practical, 01-standard-views, challenge, practice, multilingual, expected, questions, abstraction, example, roman, views, code, explanation:, navigation, virtual"
   },
   {
     "title": "02. Updatable Views &amp; `WITH CHECK OPTION` Clause - SQL Database Curriculum",
@@ -7392,7 +7392,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/20-views/02-updatable-views.html",
     "snippet": "02. Updatable Views &amp; WITH CHECK OPTION - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. Updatable Views &amp; `WITH CHECK OPTION` Clause \ud83d\udd34 Difficulty: Advanced | Modifying Data Through Views &amp; Integrity Check Constraints \ud83d\udcd6 Definition An Updatable View allows INSE...",
     "topic": "02. Updatable Views &amp; `WITH CHECK OPTION` Clause",
-    "keywords": "sql, 02 updatable views, code, option, insert, update, english, explanation:, 02-updatable-views, definition, hindi, practical, roman, expected, with, example, coding, navigation"
+    "keywords": "sql, 02 updatable views, insert, union, practical, option, challenge, practice, multilingual, expected, questions, 02-updatable-views, example, roman, views, clause, code, explanation:"
   },
   {
     "title": "03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies - SQL Database Curriculum",
@@ -7402,7 +7402,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/20-views/03-materialized-views.html",
     "snippet": "03. Materialized Views - SQL Curriculum &#128187; Learn Coding &#9776; Menu 03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies \ud83d\udd34 Difficulty: Advanced | Physical Query Result Persistence, Refresh Mechanics &amp; Indexing Views \ud83d\udcd6 Definition A Materialized ...",
     "topic": "03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies",
-    "keywords": "sql, 03 materialized views, code, english, explanation:, why, 03-materialized-views, definition, hindi, practical, roman, expected, example, strategies, refresh materialized view, coding, navigation, output"
+    "keywords": "sql, 03 materialized views, practical, challenge, practice, multilingual, expected, questions, refresh materialized view, example, strategies, roman, mv_monthly_revenue, views, code, refresh, explanation:, navigation"
   },
   {
     "title": "20. Database Views &amp; Materialized Views Module - SQL Database Curriculum",
@@ -7412,7 +7412,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/20-views/index.html",
     "snippet": "20. Database Views &amp; Materialized Views Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 20. Database Views &amp; Materialized Views Module Master standard virtual views, security abstractions, updatable views with WITH CHECK OPTION, materialized views, refresh str...",
     "topic": "20. Database Views &amp; Materialized Views Module",
-    "keywords": "sql, index, navigation, views, database, lessons, materialized, module, amp"
+    "keywords": "sql, index, materialized, views, amp, database, module, navigation, lessons"
   },
   {
     "title": "\u26a1 SQL Indexes & Query Performance Tuning - SQL Database Curriculum",
@@ -7422,7 +7422,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/21-db-administration/01-indexes-and-performance.html",
     "snippet": "21 indexes and performance - SQL Database &#128187; Learn Coding &#9776; Menu \u26a1 SQL Indexes & Query Performance Tuning \ud83d\udd34 Advanced --- \ud83d\udcd6 Definition An index in a Relational Database Management System (RDBMS) is a persistent data structure (typically a B-Tree ) maintained by the da...",
     "topic": "\u26a1 SQL Indexes & Query Performance Tuning",
-    "keywords": "sql, 01 indexes and performance, inspection, exercises, performance, full-text, related, insert, indexes, query, database, scans, update, self-checks, fixing, table, invalidation, definition"
+    "keywords": "sql, 01 indexes and performance, terms, insert, rule, selection, self-checks, engine, specialized, drop, show, index, database, tuning, removal, topics, troubleshooting, scans"
   },
   {
     "title": "Chapter 22 \u2014 Transactions & ACID in SQL - SQL Database Curriculum",
@@ -7432,7 +7432,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/21-db-administration/02-transactions.html",
     "snippet": "22 transactions - SQL Database &#128187; Learn Coding &#9776; Menu Chapter 22 \u2014 Transactions & ACID in SQL \ud83d\udd34 Advanced --- \ud83d\udcd6 Definition An SQL Transaction is a single logical unit of database work consisting of one or more SQL execution steps. A transaction ensures that either all...",
     "topic": "Chapter 22 \u2014 Transactions & ACID in SQL",
-    "keywords": "sql, 02 transactions, exercises, related, money, concurrency, them, challenge, definition, mysql, engines, hindi, rollback, common, topics, navigation, 02-transactions, anomalies"
+    "keywords": "sql, 02 transactions, commit, partial, properties, savepoint, challenge, practice, engines, explanation, safe, money, anomalies, topics, exercises, concurrency, mistakes, transfer"
   },
   {
     "title": "21. Database Administration Module (Indexes & Transactions) - SQL Database Curriculum",
@@ -7442,7 +7442,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/21-db-administration/index.html",
     "snippet": "21. Database Administration Module (Indexes & Transactions) - SQL Database &#128187; Learn Coding &#9776; Menu 21. Database Administration Module (Indexes & Transactions) Welcome to the 21. Database Administration Module (Indexes & Transactions) ! Follow the structured sub-topic ...",
     "topic": "21. Database Administration Module (Indexes & Transactions)",
-    "keywords": "sql, index, administration, transactions, navigation, indexes, database, module, lessons"
+    "keywords": "sql, index, administration, indexes, transactions, module, database, navigation, lessons"
   },
   {
     "title": "01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`) - SQL Database Curriculum",
@@ -7452,7 +7452,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/22-transactions-and-concurrency/01-acid-properties-and-commit-rollback.html",
     "snippet": "01. ACID Properties &amp; Transaction Control - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`) \ud83d\udd34 Difficulty: Advanced | Transaction Boundaries, Atomic Execution &amp; Rollback Persistence \ud83d\udcd6 Defi...",
     "topic": "01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`)",
-    "keywords": "sql, 01 acid properties and commit rollback, code, english, explanation:, why, table, 01-acid-properties-and-commit-rollback, definition, rollback, hindi, summary, roman, practical, expected, example, coding, navigation"
+    "keywords": "sql, 01 acid properties and commit rollback, transaction, commit, practical, properties, savepoint, challenge, practice, multilingual, expected, questions, example, roman, code, explanation:, begin transaction, navigation"
   },
   {
     "title": "02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking - SQL Database Curriculum",
@@ -7462,7 +7462,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/22-transactions-and-concurrency/02-isolation-levels-and-locking.html",
     "snippet": "02. Isolation Levels &amp; Database Locking - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking \ud83d\udd34 Difficulty: Advanced | Dirty Reads, Non-Repeatable Reads, Phantom Reads &amp; Locking Strategies \ud83d\udcd6 Definition T...",
     "topic": "02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking",
-    "keywords": "sql, 02 isolation levels and locking, code, update, locking, level, english, concurrency, explanation:, select for update, definition, read committed, hindi, practical, roman, setting, expected, read uncommitted"
+    "keywords": "sql, 02 isolation levels and locking, transaction, for update, practical, challenge, practice, setting, explicit, anomalies, multilingual, repeatable read, expected, questions, concurrency, locking, roman, code"
   },
   {
     "title": "22. Transactions &amp; Concurrency Module - SQL Database Curriculum",
@@ -7472,7 +7472,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/22-transactions-and-concurrency/index.html",
     "snippet": "22. Transactions &amp; Concurrency Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 22. Transactions &amp; Concurrency Module Master database transaction boundaries, ACID properties (Atomicity, Consistency, Isolation, Durability), COMMIT, ROLLBACK, SAVEPOINT, Isolation...",
     "topic": "22. Transactions &amp; Concurrency Module",
-    "keywords": "sql, index, transactions, navigation, lessons, concurrency, module, amp"
+    "keywords": "sql, index, concurrency, transactions, amp, module, navigation, lessons"
   },
   {
     "title": "Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause - SQL Database Curriculum",
@@ -7482,7 +7482,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/23-advanced-sql/01-common-table-expressions.html",
     "snippet": "23 ctes - SQL Database &#128187; Learn Coding &#9776; Menu Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause \ud83d\udd34 Advanced --- \ud83d\udcd6 Definition & Fundamental Concepts A Common Table Expression (CTE) is a temporary, named result set defined using the WITH clause that exists excl...",
     "topic": "Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause",
-    "keywords": "sql, 01 common table expressions, exercises, performance, related, subqueries, insert, update, select version, comparing, practices, challenge, table, definition, syntax, hindi, practical, with"
+    "keywords": "sql, 01 common table expressions, insert, expressions, practices, practical, breakdown, pitfalls, concepts, challenge, practice, explanation, create temporary table, topics, exercises, basic, employees, mistakes"
   },
   {
     "title": "\ud83d\udd04 Recursive CTEs in SQL - SQL Database Curriculum",
@@ -7492,7 +7492,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/23-advanced-sql/02-recursive-ctes.html",
     "snippet": "24 recursive ctes - SQL Database &#128187; Learn Coding &#9776; Menu \ud83d\udd04 Recursive CTEs in SQL \ud83d\udd34 Advanced \ud83d\udcd6 Definition A Recursive CTE (Common Table Expression) is a self-referencing temporary result set defined using the WITH RECURSIVE clause. It is used to traverse hierarchical o...",
     "topic": "\ud83d\udd04 Recursive CTEs in SQL",
-    "keywords": "sql, 02 recursive ctes, exercises, related, query, simple, tree, all, structured, why, traversal, ancestry, definition, hindi, hierarchy, roman, walkthrough, path"
+    "keywords": "sql, 02 recursive ctes, managers, dataset, cycle, union, challenge:, union all, practice, definition, safe, topics, employee, troubleshooting, generating, depth, exercises, e-commerce"
   },
   {
     "title": "Chapter 25 \u2014 SQL Window Functions - SQL Database Curriculum",
@@ -7502,7 +7502,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/23-advanced-sql/03-window-functions.html",
     "snippet": "25 window functions - SQL Database &#128187; Learn Coding &#9776; Menu Chapter 25 \u2014 SQL Window Functions \ud83d\udd34 Advanced --- \ud83d\udcd6 Definition & Fundamental Concepts An SQL Window Function performs a calculation across a set of table rows that are related to the current row (called a Windo...",
     "topic": "Chapter 25 \u2014 SQL Window Functions",
-    "keywords": "sql, 03 window functions, exercises, performance, related, filtering, select version, 03-window-functions, challenge, indexing, definition, lag, syntax, hindi, window, first, values, common"
+    "keywords": "sql, 03 window functions, frames:, totals, over partition by order by, dense_rank, rows, functions:, pitfalls, values, concepts, challenge, practice, order by, explanation, ranking, topics, lag"
   },
   {
     "title": "23. Advanced SQL Module (CTEs & Window Functions) - SQL Database Curriculum",
@@ -7512,7 +7512,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/23-advanced-sql/index.html",
     "snippet": "23. Advanced SQL Module (CTEs & Window Functions) - SQL Database &#128187; Learn Coding &#9776; Menu 23. Advanced SQL Module (CTEs & Window Functions) Welcome to the 23. Advanced SQL Module (CTEs & Window Functions) ! Follow the structured sub-topic lessons below. \ud83d\udcda Module Lesson...",
     "topic": "23. Advanced SQL Module (CTEs & Window Functions)",
-    "keywords": "sql, index, navigation, ctes, functions, module, advanced, lessons, window"
+    "keywords": "sql, index, advanced, window, functions, module, navigation, lessons, ctes"
   },
   {
     "title": "01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary) - SQL Database Curriculum",
@@ -7522,7 +7522,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/24-indexing-and-optimization/01-index-types-b-tree-hash.html",
     "snippet": "01. Database Index Types (B-Tree, Hash, Clustered) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary) \ud83d\udd34 Difficulty: Advanced | B-Tree Data Structures, Index Lookups, Clustered Indexes &amp; Write Trade-offs ...",
     "topic": "01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary)",
-    "keywords": "sql, 01 index types b tree hash, idx_orders_customer_date, code, insert, indexes, update, database, english, explanation:, why, 01-index-types-b-tree-hash, definition, hindi, practical, roman, expected, example"
+    "keywords": "sql, 01 index types b tree hash, insert, 01-index-types-b-tree-hash, unique, practical, architecture, database, index, challenge, secondary, practice, multilingual, expected, questions, indexes, example, roman"
   },
   {
     "title": "02. `EXPLAIN` Execution Plans, Index Scans &amp; Query Tuning - SQL Database Curriculum",
@@ -7532,7 +7532,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/24-indexing-and-optimization/02-explain-execution-plans-query-tuning.html",
     "snippet": "02. EXPLAIN Execution Plans &amp; Query Tuning - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. `EXPLAIN` Execution Plans, Index Scans &amp; Query Tuning \ud83d\udd34 Difficulty: Advanced | Query Optimizer Analysis, Execution Cost Metrics &amp; Table Scans \ud83d\udcd6 Definition The EXPLAIN s...",
     "topic": "02. `EXPLAIN` Execution Plans, Index Scans &amp; Query Tuning",
-    "keywords": "sql, 02 explain execution plans query tuning, code, query, english, explanation:, why, definition, tuning, hindi, practical, roman, expected, example, coding, navigation, output, questions"
+    "keywords": "sql, 02 explain execution plans query tuning, where year created_at 2026, practical, 02-explain-execution-plans-query-tuning, index, plans, challenge, tuning, practice, multilingual, scans, expected, questions, example, explain analyze, roman, code"
   },
   {
     "title": "24. Indexing &amp; Query Optimization Module - SQL Database Curriculum",
@@ -7542,7 +7542,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/24-indexing-and-optimization/index.html",
     "snippet": "24. Indexing &amp; Query Optimization Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 24. Indexing &amp; Query Optimization Module Master database index structures (B-Tree, Hash, Clustered vs Secondary), EXPLAIN execution plans, index scans vs full table scans, and qu...",
     "topic": "24. Indexing &amp; Query Optimization Module",
-    "keywords": "sql, index, navigation, query, lessons, indexing, module, amp, optimization"
+    "keywords": "sql, index, optimization, amp, module, query, navigation, lessons, indexing"
   },
   {
     "title": "01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules - SQL Database Curriculum",
@@ -7552,7 +7552,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/25-database-design-and-er-diagrams/01-er-modeling-entities-relationships.html",
     "snippet": "01. Entity-Relationship (E-R) Modeling - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules \ud83d\udd34 Difficulty: Advanced | Conceptual Schemas, Entities, Attributes &amp; Cardinalities (1:1, 1:N, M:N) \ud83d\udcd6 Definition Entity-Rel...",
     "topic": "01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules",
-    "keywords": "sql, 01 er modeling entities relationships, entity-relationship, code, 01-er-modeling-entities-relationships, cardinality, english, explanation:, why, table, definition, hindi, junction, roman, practical, quantity, expected, order_items"
+    "keywords": "sql, 01 er modeling entities relationships, unit_price, unique, practical, junction, challenge, practice, relationship, multilingual, create table, expected, questions, 01-er-modeling-entities-relationships, entity-relationship, roman, code, explanation:"
   },
   {
     "title": "02. Relational Schema Design Best Practices &amp; Controlled Denormalization - SQL Database Curriculum",
@@ -7562,7 +7562,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/25-database-design-and-er-diagrams/02-schema-design-best-practices.html",
     "snippet": "02. Relational Schema Design &amp; Denormalization - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. Relational Schema Design Best Practices &amp; Controlled Denormalization \ud83d\udd34 Difficulty: Advanced | Schema Design Patterns, Data Type Optimization &amp; Read/Write Trade-offs...",
     "topic": "02. Relational Schema Design Best Practices &amp; Controlled Denormalization",
-    "keywords": "sql, 02 schema design best practices, code, text, practices, english, explanation:, definition, hindi, practical, roman, expected, schema, int, relational, denormalization, coding, navigation"
+    "keywords": "sql, 02 schema design best practices, int, practices, practical, challenge, schema, practice, definition, multilingual, bigint, design, expected, questions, transactional, roman, code, explanation:"
   },
   {
     "title": "25. Database Design &amp; E-R Modeling Module - SQL Database Curriculum",
@@ -7572,7 +7572,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/25-database-design-and-er-diagrams/index.html",
     "snippet": "25. Database Design &amp; E-R Modeling Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 25. Database Design &amp; E-R Modeling Module Master conceptual Entity-Relationship (E-R) modeling, entities, attributes, cardinalities (1:1, 1:N, M:N), junction tables, relational ...",
     "topic": "25. Database Design &amp; E-R Modeling Module",
-    "keywords": "sql, index, modeling, e-r, navigation, database, lessons, module, amp, design"
+    "keywords": "sql, index, modeling, design, e-r, amp, database, module, navigation, lessons"
   },
   {
     "title": "\u2699\ufe0f MySQL Stored Procedures & Functions - SQL Database Curriculum",
@@ -7582,7 +7582,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/26-programmable-sql/01-stored-procedures.html",
     "snippet": "26 stored procedures - SQL Database &#128187; Learn Coding &#9776; Menu \u2699\ufe0f MySQL Stored Procedures & Functions \ud83d\udd34 Advanced \ud83d\udcd6 Definition In MySQL, Stored Procedures and Stored Functions are named SQL routines created and compiled directly inside the database server. They encapsulat...",
     "topic": "\u2699\ufe0f MySQL Stored Procedures & Functions",
-    "keywords": "sql, 01 stored procedures, exercises, automated, related, insert, security, update, simple, structured, why, business, definition, mysql, processing, hindi, processor, roman"
+    "keywords": "sql, 01 stored procedures, modes:, business, insert, dataset, procedure, declare, parameter, practice, inout, processing, definition, topics, troubleshooting, exercises, basic, error"
   },
   {
     "title": "Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing - SQL Database Curriculum",
@@ -7592,7 +7592,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/26-programmable-sql/02-triggers.html",
     "snippet": "27 triggers - SQL Database &#128187; Learn Coding &#9776; Menu Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing \ud83d\udd34 Advanced --- \ud83d\udcd6 Definition & Fundamental Concepts A Database Trigger is a named, automated database object associated with a specific table that fires (executes)...",
     "topic": "Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing",
-    "keywords": "sql, 02 triggers, exercises, automated, related, insert, update, for each row, challenge, definition, restrictions, mysql, hindi, practical, before, common, topics, trigger"
+    "keywords": "sql, 02 triggers, transaction, insert, trigger, practical, for each row, concepts, challenge, practice, explanation, topics, behavior, troubleshooting, exercises, 02-triggers, mistakes, event"
   },
   {
     "title": "26. Programmable SQL Module (Procedures & Triggers) - SQL Database Curriculum",
@@ -7602,7 +7602,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/26-programmable-sql/index.html",
     "snippet": "26. Programmable SQL Module (Procedures & Triggers) - SQL Database &#128187; Learn Coding &#9776; Menu 26. Programmable SQL Module (Procedures & Triggers) Welcome to the 26. Programmable SQL Module (Procedures & Triggers) ! Follow the structured sub-topic lessons below. \ud83d\udcda Module ...",
     "topic": "26. Programmable SQL Module (Procedures & Triggers)",
-    "keywords": "sql, index, programmable, navigation, triggers, module, procedures, lessons"
+    "keywords": "sql, index, programmable, module, procedures, navigation, lessons, triggers"
   },
   {
     "title": "01. User-Defined Functions (Scalar &amp; Table-Valued UDFs) - SQL Database Curriculum",
@@ -7612,7 +7612,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/27-user-defined-functions/01-scalar-and-table-valued-functions.html",
     "snippet": "01. User-Defined Functions (UDFs) - SQL Curriculum &#128187; Learn Coding &#9776; Menu 01. User-Defined Functions (Scalar &amp; Table-Valued UDFs) \ud83d\udd34 Difficulty: Advanced | Custom Function Declarations, Deterministic Returns &amp; Table Expressions \ud83d\udcd6 Definition A User-Defined Func...",
     "topic": "01. User-Defined Functions (Scalar &amp; Table-Valued UDFs)",
-    "keywords": "sql, 01 scalar and table valued functions, code, english, explanation:, why, definition, table-valued, hindi, practical, roman, expected, coding, navigation, output, questions, functions, amp"
+    "keywords": "sql, 01 scalar and table valued functions, practical, challenge, practice, multilingual, expected, questions, create function, functions, roman, code, deterministic, explanation:, navigation, join, output, script"
   },
   {
     "title": "02. Stored Procedures vs User-Defined Functions - SQL Database Curriculum",
@@ -7622,7 +7622,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/27-user-defined-functions/02-stored-procedures-vs-functions.html",
     "snippet": "02. Stored Procedures vs Functions in SQL - SQL Curriculum &#128187; Learn Coding &#9776; Menu 02. Stored Procedures vs User-Defined Functions \ud83d\udd34 Difficulty: Advanced | Side Effects, Transaction Control, Invocation Rules &amp; Best Practices \ud83d\udcd6 Definition Both Stored Procedures and...",
     "topic": "02. Stored Procedures vs User-Defined Functions",
-    "keywords": "sql, 02 stored procedures vs functions, code, insert, update, english, explanation:, definition, call proc_name, 02-stored-procedures-vs-functions, hindi, practical, roman, rollback, expected, example, coding, navigation"
+    "keywords": "sql, 02 stored procedures vs functions, insert, commit, practical, challenge, practice, 02-stored-procedures-vs-functions, multilingual, exec, expected, questions, functions, stored, example, roman, code, explanation:"
   },
   {
     "title": "27. User-Defined Functions Module - SQL Database Curriculum",
@@ -7632,7 +7632,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/27-user-defined-functions/index.html",
     "snippet": "27. User-Defined Functions Module - SQL Curriculum &#128187; Learn Coding &#9776; Menu 27. User-Defined Functions Module Master custom scalar functions, table-valued functions, deterministic routines, and functional comparison against stored procedures in SQL. \ud83d\udcda Module Lessons # ...",
     "topic": "27. User-Defined Functions Module",
-    "keywords": "sql, index, navigation, user-defined, functions, module, lessons"
+    "keywords": "sql, index, functions, module, navigation, lessons, user-defined"
   },
   {
     "title": "01. Preventing SQL Injection (SQLi) with Parameterized Queries - SQL Database Curriculum",
@@ -7642,7 +7642,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/28-sql-security/01-sql-injection-prevention.html",
     "snippet": "01. SQL Injection Prevention - SQL &#128187; Learn Coding &#9776; Menu 01. Preventing SQL Injection (SQLi) with Parameterized Queries \ud83d\udd34 Difficulty: Advanced | Vulnerability Mechanisms, Unsanitized Concatenation &amp; Prepared Statements \ud83d\udcd6 Definition SQL Injection (SQLi) is a crit...",
     "topic": "01. Preventing SQL Injection (SQLi) with Parameterized Queries",
-    "keywords": "sql, 01 sql injection prevention, breadcrumbs, query, english, explanation:, definition, hindi, practical, roman, with, coding, navigation, questions, beginner, line-by-line, username, preventing"
+    "keywords": "sql, 01 sql injection prevention, practical, breadcrumbs, preventing, challenge, practice, parameterized, explanation, multilingual, questions, sqli, roman, beginner, explanation:, navigation, with, script"
   },
   {
     "title": "02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements - SQL Database Curriculum",
@@ -7652,7 +7652,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/28-sql-security/02-user-privileges-grant-revoke.html",
     "snippet": "02. GRANT &amp; REVOKE Privileges - SQL &#128187; Learn Coding &#9776; Menu 02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements \ud83d\udd34 Difficulty: Advanced | Data Control Language (DCL), User Roles &amp; Principle of Least Privilege \ud83d\udcd6 Definition Data Control Language (D...",
     "topic": "02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements",
-    "keywords": "sql, 02 user privileges grant revoke, insert, breadcrumbs, update, database, english, explanation:, dcl, definition, hindi, control:, roman, practical, analyst_user, statements, coding, navigation"
+    "keywords": "sql, 02 user privileges grant revoke, insert, practical, breadcrumbs, revoke, database, dcl, challenge, practice, explanation, grant, multilingual, questions, roman, beginner, explanation:, navigation"
   },
   {
     "title": "Module 28: Database Security, SQL Injection &amp; User Privileges - SQL Database Curriculum",
@@ -7662,7 +7662,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/28-sql-security/index.html",
     "snippet": "28. SQL Security - SQL Module &#128187; Learn Coding &#9776; Menu Module 28: Database Security, SQL Injection &amp; User Privileges \ud83d\udd34 Difficulty: Advanced | 2 Detailed Lessons Master database security principles, including SQL Injection (SQLi) vulnerabilities and prevention via p...",
     "topic": "Module 28: Database Security, SQL Injection &amp; User Privileges",
-    "keywords": "sql, index, user, privileges, navigation, security, database, lessons, grant, revoke, module, this, 28:, amp, injection"
+    "keywords": "sql, index, user, injection, revoke, module, database, amp, this, navigation, lessons, security, 28:, grant, privileges"
   },
   {
     "title": "Chapter 29 \u2014 Working with JSON Data in MySQL - SQL Database Curriculum",
@@ -7672,7 +7672,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/29-json-data-in-sql.html",
     "snippet": "29 json data in sql - SQL Database &#128187; Learn Coding &#9776; Menu Chapter 29 \u2014 Working with JSON Data in MySQL \ud83d\udd34 Advanced --- \ud83d\udcd6 Definition & Fundamental Concepts JSON (JavaScript Object Notation) is a lightweight, human-readable data-interchange format structured as key-valu...",
     "topic": "Chapter 29 \u2014 Working with JSON Data in MySQL",
-    "keywords": "sql, 29 json data in sql, exercises, related, extraction, payments, val1 val2, operators, challenge, indexing, definition, mysql, practical, hindi, alter table, with, missing, int"
+    "keywords": "sql, 29 json data in sql, json, varchar, int, practical, users, concepts, challenge, practice, explanation, topics, troubleshooting, exercises, operators, mistakes, navigation, data"
   },
   {
     "title": "01. Capstone Project: E-Commerce Analytics Database - SQL Database Curriculum",
@@ -7682,7 +7682,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/30-sql-projects/01-ecommerce-analytics.html",
     "snippet": "01. E-Commerce Analytics Project - SQL &#128187; Learn Coding &#9776; Menu 01. Capstone Project: E-Commerce Analytics Database \ud83d\udd34 Difficulty: Advanced | Multi-Table Analytics, Sales KPIs &amp; Revenue Aggregations \ud83d\udcd6 Project Overview This project builds an e-commerce sales analytic...",
     "topic": "01. Capstone Project: E-Commerce Analytics Database",
-    "keywords": "sql, 01 ecommerce analytics, 01-ecommerce-analytics, project, code, navigation, breadcrumbs, project:, database, query, overview, analytics, e-commerce, capstone, amp"
+    "keywords": "sql, 01 ecommerce analytics, project:, e-commerce, overview, breadcrumbs, project, code, database, amp, analytics, query, navigation, capstone, 01-ecommerce-analytics"
   },
   {
     "title": "02. Capstone Project: Banking Transaction &amp; Audit Logging - SQL Database Curriculum",
@@ -7692,7 +7692,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/30-sql-projects/02-banking-transaction-audit.html",
     "snippet": "02. Banking Transaction Audit Project - SQL &#128187; Learn Coding &#9776; Menu 02. Capstone Project: Banking Transaction &amp; Audit Logging \ud83d\udd34 Difficulty: Advanced | ACID Transactions, Balance Triggers &amp; Audit Trail \ud83d\udcd6 Project Overview This project implements atomic ACID fund...",
     "topic": "02. Capstone Project: Banking Transaction &amp; Audit Logging",
-    "keywords": "sql, 02 banking transaction audit, project, code, navigation, breadcrumbs, project:, query, transaction, overview, capstone, logging, 02-banking-transaction-audit, audit, amp, banking"
+    "keywords": "sql, 02 banking transaction audit, transaction, project:, audit, logging, 02-banking-transaction-audit, banking, overview, breadcrumbs, project, amp, code, query, navigation, capstone"
   },
   {
     "title": "03. Capstone Project: Library Book Loan Management System - SQL Database Curriculum",
@@ -7702,7 +7702,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/30-sql-projects/03-library-management.html",
     "snippet": "03. Library Management System Project - SQL &#128187; Learn Coding &#9776; Menu 03. Capstone Project: Library Book Loan Management System \ud83d\udd34 Difficulty: Advanced | Relational Foreign Keys, Overdue Tracking CTEs &amp; Views \ud83d\udcd6 Project Overview This project designs a relational libra...",
     "topic": "03. Capstone Project: Library Book Loan Management System",
-    "keywords": "sql, 03 library management, project, code, library, 03-library-management, navigation, breadcrumbs, project:, book, query, overview, capstone, management, system, amp, loan"
+    "keywords": "sql, 03 library management, library, project:, 03-library-management, book, management, system, overview, breadcrumbs, project, code, amp, loan, query, navigation, capstone"
   },
   {
     "title": "Module 30: Production SQL Capstone Mini Projects - SQL Database Curriculum",
@@ -7712,7 +7712,7 @@ window.SEARCH_INDEX = [
     "url": "SQL/30-sql-projects/index.html",
     "snippet": "30. SQL Projects - SQL Module &#128187; Learn Coding &#9776; Menu Module 30: Production SQL Capstone Mini Projects \ud83d\udd34 Difficulty: Advanced | 3 Complete End-to-End Projects Apply full-stack SQL knowledge\u2014DDL schema creation, relationships, complex joins, subqueries, CTEs, window fu...",
     "topic": "Module 30: Production SQL Capstone Mini Projects",
-    "keywords": "sql, index, navigation, production, module, capstone, projects, this, lessons, mini, 30:"
+    "keywords": "sql, index, production, module, 30:, mini, this, navigation, capstone, lessons, projects"
   },
   {
     "title": "\u26a1 Learn SQL Database & Querying - SQL Database Curriculum",
@@ -7722,6 +7722,6 @@ window.SEARCH_INDEX = [
     "url": "SQL/index.html",
     "snippet": "SQL Master Syllabus - SQL Database &#128187; Learn Coding &#9776; Menu \u26a1 Learn SQL Database & Querying SQL (Structured Query Language) is the global standard language for relational database management systems. It enables software engineers, data analysts, and backend developers ...",
     "topic": "\u26a1 Learn SQL Database & Querying",
-    "keywords": "sql, index, you, suggested, database, timestamp, will, decimal, int, foreign key, navigation, insert into, varchar, learn, lesson, default, create database, primary key"
+    "keywords": "sql, index, varchar, int, foreign key, unique, complete, database, what, create database, learn, create table, you, learning, querying, suggested, not null, decimal"
   }
 ];
