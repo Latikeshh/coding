@@ -121,4 +121,8 @@
   } else {
     initCourseNavigation();
   }
+
+  document.addEventListener('componentLoaded:breadcrumbs', function () {
+    initCourseNavigation();
+  });
 })();

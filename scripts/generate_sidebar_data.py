@@ -33,13 +33,14 @@ def format_title(filename):
     return ' '.join(words)
 
 def validate_components():
-    comp_dir = os.path.join(ROOT_DIR, "components")
+    comp_dir = os.path.join(ROOT_DIR, "_components")
+    navbar_comp = os.path.join(comp_dir, "navbar.html")
     sidebar_comp = os.path.join(comp_dir, "sidebar.html")
     breadcrumb_comp = os.path.join(comp_dir, "breadcrumbs.html")
-    if not (os.path.exists(sidebar_comp) and os.path.exists(breadcrumb_comp)):
-        print("Warning: HTML Component files missing in components/ directory.")
+    if not (os.path.exists(navbar_comp) and os.path.exists(sidebar_comp) and os.path.exists(breadcrumb_comp)):
+        print("Warning: HTML Component files missing in _components/ directory.")
     else:
-        print("Verified HTML Component Templates: components/sidebar.html & components/breadcrumbs.html [OK]")
+        print("Verified HTML Component Templates: navbar.html, sidebar.html & breadcrumbs.html in _components/ [OK]")
 
 def scan_course_directory(course_dir):
     course_path = os.path.join(ROOT_DIR, course_dir)

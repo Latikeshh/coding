@@ -1,7 +1,7 @@
 import os
 
 ROOT_DIR = r"C:\Users\Latikesh\Desktop\coding"
-comp_dir = os.path.join(ROOT_DIR, "components")
+comp_dir = os.path.join(ROOT_DIR, "_components")
 os.makedirs(comp_dir, exist_ok=True)
 
 sidebar_html = """<div class="sidebar-header">
@@ -46,10 +46,36 @@ breadcrumb_html = """<nav id="breadcrumb-container" class="breadcrumb-nav" aria-
   <!-- Dynamic Breadcrumb Links Rendered by course-navigation.js -->
 </nav>"""
 
+navbar_html = """<header class="site-navbar">
+  <div class="navbar-brand">
+    <a href="{{ROOT_PREFIX}}index.html" class="brand-link">
+      <span class="brand-logo">&#128187;</span>
+      <span class="brand-title">Coding <span class="brand-sub">Hub</span></span>
+    </a>
+  </div>
+  <div class="navbar-actions">
+    <div class="search-container navbar-search">
+      <div class="search-input-wrapper">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" id="navbar-search-input" class="search-input" placeholder="Search lessons..." autocomplete="off">
+        <span class="search-shortcut">Ctrl K</span>
+      </div>
+      <div id="navbar-search-results" class="search-results"></div>
+    </div>
+    <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle Navigation Menu">
+      <span class="hamburger-icon">&#9776;</span>
+      <span class="toggle-text">Menu</span>
+    </button>
+  </div>
+</header>"""
+
+with open(os.path.join(comp_dir, "navbar.html"), "w", encoding="utf-8") as f:
+    f.write(navbar_html)
+
 with open(os.path.join(comp_dir, "sidebar.html"), "w", encoding="utf-8") as f:
     f.write(sidebar_html)
 
 with open(os.path.join(comp_dir, "breadcrumbs.html"), "w", encoding="utf-8") as f:
     f.write(breadcrumb_html)
 
-print("Created components/sidebar.html and components/breadcrumbs.html successfully!")
+print("Created _components/navbar.html, _components/sidebar.html, and _components/breadcrumbs.html successfully!")

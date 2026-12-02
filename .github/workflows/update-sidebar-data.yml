@@ -14,7 +14,7 @@ on:
       - 'Java/**'
       - 'SQL/**'
       - 'Git-and-GitHub/**'
-      - 'components/**'
+      - '_components/**'
       - 'scripts/add_meta_tags.py'
       - 'scripts/generate_sidebar_data.py'
 
@@ -58,14 +58,14 @@ jobs:
             fi
           done
 
-          if git status --porcelain | grep -q "components/"; then
-            git add components/ 2>/dev/null || true
+          if git status --porcelain | grep -q "_components/"; then
+            git add _components/ 2>/dev/null || true
             git commit -m "Auto-update HTML component templates" || true
           fi
 
           if git status --porcelain | grep -q "assets/js/"; then
             echo "Committing search index and router updates..."
-            git add assets/js/search-data.js assets/js/sidebar-data.js assets/js/components.js 2>/dev/null || true
+            git add assets/js/search-data.js assets/js/sidebar-data.js assets/js/component-loader.js assets/js/sidebar.js assets/js/course-navigation.js 2>/dev/null || true
             git commit -m "Auto-update search index and sidebar router data" || true
           fi
 

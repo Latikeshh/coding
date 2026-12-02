@@ -1,6 +1,7 @@
 /**
- * Component Loader Engine - Learn Coding Developer Hub
- * Dynamically loads and injects modular HTML components (components/sidebar.html, components/breadcrumbs.html).
+ * Enterprise Component Loader Engine - Learn Coding Developer Hub
+ * Dynamically loads and injects modular HTML components from _components/
+ * Handles automatic rootPrefix resolution and token replacement.
  */
 (function () {
   'use strict';
@@ -23,13 +24,19 @@
     if (!container) return;
 
     var rootPrefix = getRootPrefix();
-    var componentUrl = rootPrefix + 'components/' + componentFile;
+    var componentUrl = rootPrefix + '_components/' + componentFile;
 
     var xhr = new XMLHttpRequest();
     xhr.open('GET', componentUrl, true);
     xhr.onreadystatechange = function () {
       if (xhr.readyState === 4 && xhr.status === 200) {
-        container.innerHTML = xhr.responseText;
+        var rawHtml = xhr.responseText;
+        var processedHtml = rawHtml.replace(/\{\{ROOT_PREFIX\}\}/g, rootPrefix);
+        container.innerHTML = processedHtml;
+
+        var eventName = 'componentLoaded:' + componentFile.replace('.html', '');
+        document.dispatchEvent(new CustomEvent(eventName, { detail: { container: container, file: componentFile } }));
+
         if (typeof callback === 'function') {
           callback(container);
         }
@@ -38,14 +45,21 @@
     xhr.send();
   }
 
-  function initComponents() {
-    loadComponent('sidebar-container', 'sidebar.html');
+  function initAllComponents() {
+    loadComponent('navbar-container', 'navbar.html');
+    loadComponent('sidebar', 'sidebar.html');
     loadComponent('breadcrumb-container', 'breadcrumbs.html');
   }
 
+  window.ComponentLoader = {
+    getRootPrefix: getRootPrefix,
+    loadComponent: loadComponent,
+    init: initAllComponents
+  };
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initComponents);
+    document.addEventListener('DOMContentLoaded', initAllComponents);
   } else {
-    initComponents();
+    initAllComponents();
   }
 })();

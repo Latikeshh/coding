@@ -341,4 +341,8 @@
   } else {
     initSidebar();
   }
+
+  document.addEventListener('componentLoaded:sidebar', function () {
+    initSidebar();
+  });
 })();

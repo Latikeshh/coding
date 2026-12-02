@@ -80,7 +80,7 @@ def main():
         if not os.path.exists(c_path): continue
 
         for root, dirs, files in os.walk(c_path):
-            dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['assets', 'node_modules', 'components']]
+            dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['assets', 'node_modules', '_components', 'components']]
             for file in files:
                 if file.endswith('.html') and not file.startswith('.'):
                     total_files += 1
