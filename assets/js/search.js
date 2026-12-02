@@ -149,9 +149,9 @@
       return byCourse[b][0].score - byCourse[a][0].score;
     });
 
-    // Only force course diversification for courses with a strong match (Score >= 50)
-    // This ensures title & filename matches take strict priority over snippet-only mentions
-    const strongCourses = courseOrder.filter(cid => byCourse[cid][0].score >= 50);
+    // Only force course diversification for courses with a strong match (Score >= 100)
+    // This ensures explicit meta tag keywords/topic matches strictly outrank snippet mentions
+    const strongCourses = courseOrder.filter(cid => byCourse[cid][0].score >= 100);
 
     // Move active course to the front if present
     if (activeCourse && strongCourses.includes(activeCourse)) {
@@ -216,7 +216,27 @@
         let tokenMatched = false;
         let highestTokenScore = 0;
 
-        // Match in Title
+        // 1. Meta Keywords Match (TOP PRIORITY: x10 multiplier)
+        if (item.keywords) {
+          const kwMatch = matchToken(token, item.keywords);
+          if (kwMatch.matched) {
+            tokenMatched = true;
+            metaMatched = true;
+            highestTokenScore = Math.max(highestTokenScore, kwMatch.score * 10);
+          }
+        }
+
+        // 2. Meta Topic Match (HIGH PRIORITY: x8 multiplier)
+        if (item.topic) {
+          const topicMatch = matchToken(token, item.topic);
+          if (topicMatch.matched) {
+            tokenMatched = true;
+            metaMatched = true;
+            highestTokenScore = Math.max(highestTokenScore, topicMatch.score * 8);
+          }
+        }
+
+        // 3. Match in Title (x4 multiplier)
         const titleMatch = matchToken(token, item.title);
         if (titleMatch.matched) {
           tokenMatched = true;
@@ -224,7 +244,7 @@
           highestTokenScore = Math.max(highestTokenScore, titleMatch.score * 4);
         }
 
-        // Match in File name
+        // 4. Match in File name (x3 multiplier)
         const fileMatch = matchToken(token, item.file);
         if (fileMatch.matched) {
           tokenMatched = true;
@@ -232,39 +252,19 @@
           highestTokenScore = Math.max(highestTokenScore, fileMatch.score * 3);
         }
 
-        // Match in Meta Topic
-        if (item.topic) {
-          const topicMatch = matchToken(token, item.topic);
-          if (topicMatch.matched) {
-            tokenMatched = true;
-            titleOrFileMatched = true;
-            highestTokenScore = Math.max(highestTokenScore, topicMatch.score * 3.5);
-          }
-        }
-
-        // Match in Meta Keywords
-        if (item.keywords) {
-          const kwMatch = matchToken(token, item.keywords);
-          if (kwMatch.matched) {
-            tokenMatched = true;
-            titleOrFileMatched = true;
-            highestTokenScore = Math.max(highestTokenScore, kwMatch.score * 3.5);
-          }
-        }
-
-        // Match in Course name
+        // 5. Match in Course name (x1.5 multiplier)
         const courseMatch = matchToken(token, item.course);
         if (courseMatch.matched) {
           tokenMatched = true;
           highestTokenScore = Math.max(highestTokenScore, courseMatch.score * 1.5);
         }
 
-        // Match in Lesson Snippet Content
+        // 6. Match in Lesson Snippet Content (LOWEST FALLBACK: x0.5 multiplier)
         if (item.snippet) {
           const snippetMatch = matchToken(token, item.snippet);
           if (snippetMatch.matched) {
             tokenMatched = true;
-            highestTokenScore = Math.max(highestTokenScore, snippetMatch.score);
+            highestTokenScore = Math.max(highestTokenScore, snippetMatch.score * 0.5);
           }
         }
 
@@ -274,8 +274,10 @@
         }
       });
 
-      // Major score bonus (+50 points) if query matches Title or Filename directly
-      if (titleOrFileMatched) {
+      // Major score bonuses
+      if (metaMatched) {
+        totalScore += 100;
+      } else if (titleOrFileMatched) {
         totalScore += 50;
       }
 
