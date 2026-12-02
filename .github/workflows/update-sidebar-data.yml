@@ -29,6 +29,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
 
       - name: Set up Python 3.x
         uses: actions/setup-python@v5
@@ -40,8 +41,31 @@ jobs:
           python scripts/add_meta_tags.py
           python scripts/generate_sidebar_data.py
 
-      - name: Commit and Push Changes
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Auto-update sidebar and search navigation data via GitHub Actions"
-          file_pattern: "assets/js/sidebar-data.js assets/js/sidebar-data/*.js assets/js/search-data.js"
+      - name: Commit and Push Course-Wise Changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+          COURSES=("C" "CPP" "HTML" "CSS" "JS" "Java" "Python" "SQL" "Git-and-GitHub")
+
+          for COURSE in "${COURSES[@]}"; do
+            COURSE_LOWER=$(echo "$COURSE" | tr '[:upper:]' '[:lower:]')
+            if git status --porcelain | grep -qE "(${COURSE}/|assets/js/sidebar-data/${COURSE_LOWER}\.js)"; then
+              echo "Committing course-wise changes for $COURSE..."
+              git add "${COURSE}/" "assets/js/sidebar-data/${COURSE_LOWER}.js" 2>/dev/null || true
+              git commit -m "Auto-update metadata & navigation for $COURSE curriculum track" || true
+            fi
+          done
+
+          if git status --porcelain | grep -q "assets/js/"; then
+            echo "Committing search index and router updates..."
+            git add assets/js/search-data.js assets/js/sidebar-data.js 2>/dev/null || true
+            git commit -m "Auto-update search index and sidebar router data" || true
+          fi
+
+          if git status --porcelain | grep -q "scripts/"; then
+            git add scripts/ 2>/dev/null || true
+            git commit -m "Auto-update automation scripts" || true
+          fi
+
+          git push origin main || true
