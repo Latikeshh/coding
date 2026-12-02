@@ -168,42 +168,48 @@
 .card-git::before { background: linear-gradient(90deg, #f472b6, #ec4899); }
 
 /* 🥖 Dynamic Breadcrumbs Navigation Styling */
+.breadcrumb,
 .breadcrumb-nav {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #94a3b8;
-  margin-bottom: 1.5rem;
-  padding: 0.65rem 1rem;
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0.4rem !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  color: #94a3b8 !important;
+  margin-bottom: 1.5rem !important;
+  padding: 0.65rem 1rem !important;
   background-color: #0f172a !important;
   border: 1px solid #1e293b !important;
-  border-radius: 0.6rem;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  border-radius: 0.6rem !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
 }
 
+.breadcrumb a,
 .breadcrumb-nav a {
   color: #38bdf8 !important;
   text-decoration: none !important;
-  transition: color 0.2s ease, text-decoration 0.2s ease;
+  transition: color 0.2s ease, text-decoration 0.2s ease !important;
 }
 
+.breadcrumb a:hover,
 .breadcrumb-nav a:hover {
   color: #60a5fa !important;
   text-decoration: underline !important;
 }
 
+.breadcrumb .breadcrumb-separator,
 .breadcrumb-nav .breadcrumb-separator {
   color: #64748b !important;
-  font-size: 0.75rem;
-  user-select: none;
-  margin: 0 0.15rem;
+  font-size: 0.75rem !important;
+  user-select: none !important;
+  margin: 0 0.15rem !important;
 }
 
+.breadcrumb span,
+.breadcrumb .breadcrumb-current,
 .breadcrumb-nav .breadcrumb-current {
   color: #f8fafc !important;
   font-weight: 700 !important;

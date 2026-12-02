@@ -85,6 +85,10 @@
         breadcrumbEl.setAttribute('aria-label', 'Breadcrumb Navigation');
         targetParent.insertBefore(breadcrumbEl, targetParent.firstChild);
       }
+    } else {
+      if (breadcrumbEl.classList) {
+        breadcrumbEl.classList.add('breadcrumb-nav');
+      }
     }
 
     if (!breadcrumbEl) return;
