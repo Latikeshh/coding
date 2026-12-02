@@ -9,16 +9,56 @@
 
   let selectedIndex = -1;
 
-  function getSearchInput() {
-    return document.getElementById('search-input');
+  function isSearchInput(target) {
+    return !!(target && (
+      target.classList.contains('search-input') ||
+      target.id === 'search-input' ||
+      target.id === 'navbar-search-input'
+    ));
   }
 
-  function getSearchResults() {
-    return document.getElementById('search-results');
+  function getSearchInput(context) {
+    if (isSearchInput(context)) {
+      return context;
+    }
+    if (document.activeElement && isSearchInput(document.activeElement)) {
+      return document.activeElement;
+    }
+    return document.getElementById('navbar-search-input') ||
+           document.getElementById('search-input') ||
+           document.querySelector('.search-input');
   }
 
-  function getSearchContainer() {
-    return document.getElementById('search-container');
+  function getSearchResults(context) {
+    const input = getSearchInput(context);
+    if (input) {
+      const container = input.closest ? input.closest('.search-container') : null;
+      if (container) {
+        const res = container.querySelector('.search-results');
+        if (res) return res;
+      }
+      if (input.id === 'navbar-search-input') {
+        const res = document.getElementById('navbar-search-results');
+        if (res) return res;
+      }
+      if (input.id === 'search-input') {
+        const res = document.getElementById('search-results');
+        if (res) return res;
+      }
+    }
+    return document.getElementById('navbar-search-results') ||
+           document.getElementById('search-results') ||
+           document.querySelector('.search-results');
+  }
+
+  function getSearchContainer(context) {
+    const input = getSearchInput(context);
+    if (input && input.closest) {
+      const container = input.closest('.search-container');
+      if (container) return container;
+    }
+    return document.querySelector('.search-container') ||
+           document.getElementById('search-container');
   }
 
   function getSearchIndex() {
@@ -26,22 +66,27 @@
   }
 
   function getRootPrefix() {
-    const scripts = document.getElementsByTagName('script');
-    for (let i = 0; i < scripts.length; i++) {
-      const src = scripts[i].getAttribute('src');
-      if (src && src.includes('search.js')) {
-        return src.replace(/assets\/js\/search\.js.*$/, '');
+    if (window.ComponentLoader && typeof window.ComponentLoader.getRootPrefix === 'function') {
+      return window.ComponentLoader.getRootPrefix();
+    }
+    const path = window.location.pathname.replace(/\\/g, '/');
+    const parts = path.split('/').filter(Boolean);
+    const courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    for (let i = 0; i < parts.length; i++) {
+      if (courses.indexOf(parts[i]) !== -1) {
+        const depth = parts.length - i - 1;
+        return '../'.repeat(depth + 1);
       }
     }
-    return '';
+    return './';
   }
 
   function updateShortcutLabel() {
-    const shortcutEl = document.getElementById('search-shortcut');
-    if (shortcutEl) {
-      const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
-      shortcutEl.textContent = isMac ? '⌘K' : 'Ctrl+K';
-    }
+    const shortcutEls = document.querySelectorAll('.search-shortcut');
+    const isMac = navigator.platform.toUpperCase().indexOf('MAC') >= 0;
+    shortcutEls.forEach(el => {
+      el.textContent = isMac ? '⌘K' : 'Ctrl+K';
+    });
   }
 
   function escapeHtml(str) {
@@ -150,7 +195,6 @@
     });
 
     // Only force course diversification for courses with a strong match (Score >= 100)
-    // This ensures explicit meta tag keywords/topic matches strictly outrank snippet mentions
     const strongCourses = courseOrder.filter(cid => byCourse[cid][0].score >= 100);
 
     // Move active course to the front if present
@@ -184,8 +228,8 @@
   }
 
   // Smart relevance-based search query processor
-  function performSearch(query) {
-    const searchResults = getSearchResults();
+  function performSearch(query, contextInput) {
+    const searchResults = getSearchResults(contextInput);
     if (!searchResults) return;
 
     query = query.trim().toLowerCase();
@@ -206,6 +250,7 @@
       let totalScore = 0;
       let matchedTokensCount = 0;
       let titleOrFileMatched = false;
+      let metaMatched = false;
 
       // Active course bonus (+15 points)
       if (activeCourse && item.course_id && item.course_id.toLowerCase() === activeCourse.toLowerCase()) {
@@ -295,12 +340,12 @@
     scoredResults.sort((a, b) => b.score - a.score);
 
     const diverseMatches = diversifyResults(scoredResults, activeCourse, 12);
-    renderResults(diverseMatches, query);
+    renderResults(diverseMatches, query, contextInput);
   }
 
   // Render search results UI
-  function renderResults(matches, query) {
-    const searchResults = getSearchResults();
+  function renderResults(matches, query, contextInput) {
+    const searchResults = getSearchResults(contextInput);
     if (!searchResults) return;
 
     selectedIndex = -1;
@@ -360,7 +405,7 @@
         }
       });
       item.addEventListener('mouseenter', function () {
-        setSelectedIndex(parseInt(item.getAttribute('data-index')));
+        setSelectedIndex(parseInt(item.getAttribute('data-index')), contextInput);
       });
     });
   }
@@ -379,8 +424,8 @@
     return escapedText.replace(regex, '<mark class="search-highlight">$1</mark>');
   }
 
-  function setSelectedIndex(index) {
-    const searchResults = getSearchResults();
+  function setSelectedIndex(index, contextInput) {
+    const searchResults = getSearchResults(contextInput);
     if (!searchResults) return;
 
     const items = searchResults.querySelectorAll('.search-result-item');
@@ -394,36 +439,36 @@
 
   // Global Document-Level Event Delegation for Dynamic Search Elements
   document.addEventListener('focusin', function (e) {
-    if (e.target && e.target.id === 'search-input') {
+    if (isSearchInput(e.target)) {
       updateShortcutLabel();
       if (e.target.value.trim().length > 0) {
-        performSearch(e.target.value);
+        performSearch(e.target.value, e.target);
       }
     }
   });
 
   document.addEventListener('input', function (e) {
-    if (e.target && e.target.id === 'search-input') {
-      performSearch(e.target.value);
+    if (isSearchInput(e.target)) {
+      performSearch(e.target.value, e.target);
     }
   });
 
   document.addEventListener('keydown', function (e) {
     // 1. Navigation within active search results when focusing search input
-    if (e.target && e.target.id === 'search-input') {
-      const searchResults = getSearchResults();
+    if (isSearchInput(e.target)) {
+      const searchResults = getSearchResults(e.target);
       if (searchResults) {
         const items = searchResults.querySelectorAll('.search-result-item');
         if (items.length > 0) {
           if (e.key === 'ArrowDown') {
             e.preventDefault();
             const nextIndex = selectedIndex < items.length - 1 ? selectedIndex + 1 : 0;
-            setSelectedIndex(nextIndex);
+            setSelectedIndex(nextIndex, e.target);
             return;
           } else if (e.key === 'ArrowUp') {
             e.preventDefault();
             const prevIndex = selectedIndex > 0 ? selectedIndex - 1 : items.length - 1;
-            setSelectedIndex(prevIndex);
+            setSelectedIndex(prevIndex, e.target);
             return;
           } else if (e.key === 'Enter') {
             if (selectedIndex >= 0 && selectedIndex < items.length) {
@@ -440,7 +485,7 @@
     }
 
     // 2. Global Keyboard Shortcuts (Ctrl+K or /)
-    const searchInput = getSearchInput();
+    const searchInput = getSearchInput(e.target);
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
       if (searchInput) {
@@ -454,10 +499,9 @@
         searchInput.select();
       }
     } else if (e.key === 'Escape') {
-      const searchResults = getSearchResults();
-      if (searchResults) {
-        searchResults.style.display = 'none';
-      }
+      document.querySelectorAll('.search-results').forEach(res => {
+        res.style.display = 'none';
+      });
       if (searchInput && document.activeElement === searchInput) {
         searchInput.blur();
       }
@@ -466,12 +510,18 @@
 
   // Hide search results when clicking outside
   document.addEventListener('click', function (e) {
-    const searchContainer = getSearchContainer();
-    const searchResults = getSearchResults();
-    if (searchContainer && searchResults && !searchContainer.contains(e.target)) {
-      searchResults.style.display = 'none';
-    }
+    const containers = document.querySelectorAll('.search-container');
+    containers.forEach(container => {
+      const results = container.querySelector('.search-results');
+      if (results && !container.contains(e.target)) {
+        results.style.display = 'none';
+      }
+    });
   });
+
+  // Listen for component loading events to bind shortcut labels
+  document.addEventListener('componentLoaded:navbar', updateShortcutLabel);
+  document.addEventListener('componentLoaded:sidebar', updateShortcutLabel);
 
   // Initialize shortcut label if element is present on load
   if (document.readyState === 'loading') {
