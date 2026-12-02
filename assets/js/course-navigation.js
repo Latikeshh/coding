@@ -1,8 +1,26 @@
 /**
- * Dynamic Breadcrumbs & Previous/Next Navigation Engine
+ * Dynamic Breadcrumbs & Previous/Next Navigation Engine - Learn Coding
+ * Automatically injects clean, interactive breadcrumb navigation on all lesson pages.
  */
 (function () {
   'use strict';
+
+  function detectCourseKey() {
+    var sidebarEl = document.getElementById('sidebar');
+    if (sidebarEl) {
+      var courseAttr = sidebarEl.getAttribute('data-course');
+      if (courseAttr) return courseAttr;
+    }
+
+    var path = window.location.pathname.replace(/\\/g, '/');
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    for (var i = 0; i < courses.length; i++) {
+      if (path.indexOf('/' + courses[i] + '/') !== -1) {
+        return courses[i];
+      }
+    }
+    return null;
+  }
 
   function getPageRelPath(courseKey) {
     var path = window.location.pathname.replace(/\\/g, '/');
@@ -11,43 +29,87 @@
     if (idx !== -1) {
       return path.substring(idx + marker.length);
     }
-    var parts = path.split('/');
+    var parts = path.split('/').filter(Boolean);
     return parts[parts.length - 1] || 'index.html';
   }
 
-  function initCourseNavigation() {
-    var sidebarEl = document.getElementById('sidebar');
-    if (!sidebarEl) return;
+  function formatSegment(seg) {
+    if (!seg) return '';
+    var clean = seg.replace(/\.html$/, '').replace(/-/g, ' ').replace(/^\d+[\s_.-]*/, '');
+    return clean.split(' ').map(function (w) {
+      return w ? w.charAt(0).toUpperCase() + w.slice(1) : '';
+    }).join(' ');
+  }
 
-    var courseKey = sidebarEl.getAttribute('data-course') || 'CSS';
-    var courseRegistry = window.COURSE_REGISTRY ? window.COURSE_REGISTRY[courseKey] : null;
-    if (!courseRegistry) return;
+  function getPageTitle() {
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.strip ? h1.textContent.strip() : h1.textContent.trim()) {
+      var text = h1.textContent.trim();
+      return text.replace(/^[0-9.]+\s*/, '');
+    }
+    var title = document.title;
+    if (title) {
+      return title.split('-')[0].trim();
+    }
+    return 'Lesson';
+  }
+
+  function initCourseNavigation() {
+    var courseKey = detectCourseKey();
+    if (!courseKey) return;
+
+    var courseRegistry = (window.COURSE_REGISTRY && window.COURSE_REGISTRY[courseKey]) ? window.COURSE_REGISTRY[courseKey] : {
+      title: courseKey + ' Curriculum'
+    };
 
     var pageRelPath = getPageRelPath(courseKey);
+    if (!pageRelPath || pageRelPath === 'index.html') {
+      // Skip breadcrumbs on course root index page
+      return;
+    }
+
     var pathSegments = pageRelPath.split('/').filter(Boolean);
     var depth = pathSegments.length > 1 ? pathSegments.length - 1 : 0;
 
     var prefix = depth > 0 ? '../'.repeat(depth) : '';
     var rootPrefix = '../'.repeat(depth + 1);
 
-    // 1. Render Breadcrumbs if container exists
+    // 1. Locate or dynamically inject Breadcrumb Container
     var breadcrumbEl = document.getElementById('breadcrumb-container') || document.querySelector('.breadcrumb');
-    if (breadcrumbEl) {
-      var bHtml = '<a href="' + rootPrefix + 'index.html">Home</a> &gt; ';
-      bHtml += '<a href="' + prefix + 'index.html">' + (courseRegistry.title.split(' ')[0] || courseKey) + '</a>';
-
-      if (pathSegments.length === 1 && pathSegments[0] !== 'index.html') {
-        bHtml += ' &gt; <span>' + formatSegment(pathSegments[0]) + '</span>';
-      } else if (pathSegments.length > 1) {
-        bHtml += ' &gt; <a href="' + prefix + pathSegments[0] + '/index.html">' + formatSegment(pathSegments[0]) + '</a>';
-        bHtml += ' &gt; <span>' + formatSegment(pathSegments[pathSegments.length - 1]) + '</span>';
+    if (!breadcrumbEl) {
+      var targetParent = document.querySelector('.main-content') || document.querySelector('main') || document.querySelector('.content-container') || document.body;
+      if (targetParent) {
+        breadcrumbEl = document.createElement('nav');
+        breadcrumbEl.id = 'breadcrumb-container';
+        breadcrumbEl.className = 'breadcrumb-nav';
+        breadcrumbEl.setAttribute('aria-label', 'Breadcrumb Navigation');
+        targetParent.insertBefore(breadcrumbEl, targetParent.firstChild);
       }
-      breadcrumbEl.innerHTML = bHtml;
     }
+
+    if (!breadcrumbEl) return;
+
+    // 2. Build Breadcrumb Links HTML
+    var sep = ' <span class="breadcrumb-separator">&gt;</span> ';
+    var courseTitleShort = courseRegistry.title ? courseRegistry.title.replace(' Curriculum', '') : courseKey;
+
+    var bHtml = '<a href="' + rootPrefix + 'index.html" class="breadcrumb-home">Home</a>' + sep;
+    bHtml += '<a href="' + prefix + 'index.html">' + escapeHtml(courseTitleShort) + '</a>';
+
+    if (pathSegments.length > 1) {
+      var moduleFolderName = pathSegments[0];
+      bHtml += sep + '<a href="' + prefix + moduleFolderName + '/index.html">' + escapeHtml(formatSegment(moduleFolderName)) + '</a>';
+    }
+
+    var currentTitle = getPageTitle();
+    bHtml += sep + '<span class="breadcrumb-current">' + escapeHtml(currentTitle) + '</span>';
+
+    breadcrumbEl.innerHTML = bHtml;
   }
 
-  function formatSegment(seg) {
-    return seg.replace(/\.html$/, '').replace(/-/g, ' ').replace(/^\d+\s*/, '');
+  function escapeHtml(str) {
+    if (!str) return '';
+    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
   if (document.readyState === 'loading') {

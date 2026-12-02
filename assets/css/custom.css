@@ -167,6 +167,44 @@
 .card-git:hover { border-color: #ec4899 !important; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 18px rgba(236, 72, 153, 0.25) !important; }
 .card-git::before { background: linear-gradient(90deg, #f472b6, #ec4899); }
 
+/* 🥖 Dynamic Breadcrumbs Navigation Styling */
+.breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #94a3b8;
+  margin-bottom: 1.25rem;
+  padding: 0.5rem 0.85rem;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #1e293b;
+  border-radius: 0.5rem;
+}
+
+.breadcrumb-nav a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-nav a:hover {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+.breadcrumb-nav .breadcrumb-separator {
+  color: #475569;
+  font-size: 0.75rem;
+  user-select: none;
+}
+
+.breadcrumb-nav .breadcrumb-current {
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
 /* ⌨️ Physical Keycap Keyboard Shortcut Styling */
 .search-shortcut, kbd {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
