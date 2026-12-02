@@ -1,6 +1,6 @@
 /**
  * Dynamic Breadcrumbs & Previous/Next Navigation Engine - Learn Coding
- * Automatically injects clean, interactive breadcrumb navigation on all lesson pages.
+ * Automatically injects and formats clean, interactive breadcrumb navigation on all lesson & index pages.
  */
 (function () {
   'use strict';
@@ -43,7 +43,7 @@
 
   function getPageTitle() {
     var h1 = document.querySelector('h1');
-    if (h1 && h1.textContent.strip ? h1.textContent.strip() : h1.textContent.trim()) {
+    if (h1 && (h1.textContent.strip ? h1.textContent.strip() : h1.textContent.trim())) {
       var text = h1.textContent.trim();
       return text.replace(/^[0-9.]+\s*/, '');
     }
@@ -63,19 +63,17 @@
     };
 
     var pageRelPath = getPageRelPath(courseKey);
-    if (!pageRelPath || pageRelPath === 'index.html') {
-      // Skip breadcrumbs on course root index page
-      return;
-    }
+    if (!pageRelPath) return;
 
+    var isRootIndex = (pageRelPath === 'index.html' || pageRelPath === '');
     var pathSegments = pageRelPath.split('/').filter(Boolean);
     var depth = pathSegments.length > 1 ? pathSegments.length - 1 : 0;
 
     var prefix = depth > 0 ? '../'.repeat(depth) : '';
-    var rootPrefix = '../'.repeat(depth + 1);
+    var rootPrefix = depth > 0 ? '../'.repeat(depth + 1) : '../';
 
     // 1. Locate or dynamically inject Breadcrumb Container
-    var breadcrumbEl = document.getElementById('breadcrumb-container') || document.querySelector('.breadcrumb');
+    var breadcrumbEl = document.getElementById('breadcrumb-container') || document.querySelector('.breadcrumb') || document.querySelector('.breadcrumb-nav');
     if (!breadcrumbEl) {
       var targetParent = document.querySelector('.content-wrapper') || document.querySelector('.content-container') || document.querySelector('.main-content') || document.querySelector('main') || document.body;
       if (targetParent) {
@@ -94,18 +92,21 @@
 
     // 2. Build Breadcrumb Links HTML
     var sep = ' <span class="breadcrumb-separator">&gt;</span> ';
-    var courseTitleShort = courseRegistry.title ? courseRegistry.title.replace(' Curriculum', '') : courseKey;
+    var courseTitleShort = courseRegistry.title ? courseRegistry.title.replace(' Curriculum', '').replace(' Language', '') : courseKey;
 
     var bHtml = '<a href="' + rootPrefix + 'index.html" class="breadcrumb-home">Home</a>' + sep;
-    bHtml += '<a href="' + prefix + 'index.html">' + escapeHtml(courseTitleShort) + '</a>';
 
-    if (pathSegments.length > 1) {
-      var moduleFolderName = pathSegments[0];
-      bHtml += sep + '<a href="' + prefix + moduleFolderName + '/index.html">' + escapeHtml(formatSegment(moduleFolderName)) + '</a>';
+    if (isRootIndex) {
+      bHtml += '<a href="index.html">' + escapeHtml(courseTitleShort) + '</a>' + sep + '<span class="breadcrumb-current">Syllabus Overview</span>';
+    } else {
+      bHtml += '<a href="' + prefix + 'index.html">' + escapeHtml(courseTitleShort) + '</a>';
+      if (pathSegments.length > 1) {
+        var moduleFolderName = pathSegments[0];
+        bHtml += sep + '<a href="' + prefix + moduleFolderName + '/index.html">' + escapeHtml(formatSegment(moduleFolderName)) + '</a>';
+      }
+      var currentTitle = getPageTitle();
+      bHtml += sep + '<span class="breadcrumb-current">' + escapeHtml(currentTitle) + '</span>';
     }
-
-    var currentTitle = getPageTitle();
-    bHtml += sep + '<span class="breadcrumb-current">' + escapeHtml(currentTitle) + '</span>';
 
     breadcrumbEl.innerHTML = bHtml;
   }
