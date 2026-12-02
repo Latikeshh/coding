@@ -77,7 +77,7 @@
     // 1. Locate or dynamically inject Breadcrumb Container
     var breadcrumbEl = document.getElementById('breadcrumb-container') || document.querySelector('.breadcrumb');
     if (!breadcrumbEl) {
-      var targetParent = document.querySelector('.main-content') || document.querySelector('main') || document.querySelector('.content-container') || document.body;
+      var targetParent = document.querySelector('.content-wrapper') || document.querySelector('.content-container') || document.querySelector('.main-content') || document.querySelector('main') || document.body;
       if (targetParent) {
         breadcrumbEl = document.createElement('nav');
         breadcrumbEl.id = 'breadcrumb-container';
@@ -86,9 +86,8 @@
         targetParent.insertBefore(breadcrumbEl, targetParent.firstChild);
       }
     } else {
-      if (breadcrumbEl.classList) {
-        breadcrumbEl.classList.add('breadcrumb-nav');
-      }
+      breadcrumbEl.className = 'breadcrumb-nav';
+      breadcrumbEl.id = 'breadcrumb-container';
     }
 
     if (!breadcrumbEl) return;

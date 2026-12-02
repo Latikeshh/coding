@@ -168,50 +168,57 @@
 .card-git::before { background: linear-gradient(90deg, #f472b6, #ec4899); }
 
 /* 🥖 Dynamic Breadcrumbs Navigation Styling */
-.breadcrumb,
-.breadcrumb-nav {
-  display: flex !important;
+.breadcrumb-nav,
+div.breadcrumb,
+nav.breadcrumb-nav,
+#breadcrumb-container {
+  display: inline-flex !important;
   align-items: center !important;
   flex-wrap: wrap !important;
   gap: 0.4rem !important;
-  font-size: 0.85rem !important;
+  font-size: 0.825rem !important;
   font-weight: 600 !important;
   color: #94a3b8 !important;
-  margin-bottom: 1.5rem !important;
-  padding: 0.65rem 1rem !important;
+  margin: 0 0 1.5rem 0 !important;
+  padding: 0.45rem 0.9rem !important;
+  background: #0f172a !important;
   background-color: #0f172a !important;
   border: 1px solid #1e293b !important;
-  border-radius: 0.6rem !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
-  backdrop-filter: blur(8px) !important;
-  -webkit-backdrop-filter: blur(8px) !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
 }
 
-.breadcrumb a,
-.breadcrumb-nav a {
+.breadcrumb-nav a,
+div.breadcrumb a,
+#breadcrumb-container a {
   color: #38bdf8 !important;
   text-decoration: none !important;
-  transition: color 0.2s ease, text-decoration 0.2s ease !important;
+  transition: color 0.2s ease !important;
 }
 
-.breadcrumb a:hover,
-.breadcrumb-nav a:hover {
+.breadcrumb-nav a:hover,
+div.breadcrumb a:hover,
+#breadcrumb-container a:hover {
   color: #60a5fa !important;
   text-decoration: underline !important;
 }
 
-.breadcrumb .breadcrumb-separator,
-.breadcrumb-nav .breadcrumb-separator {
-  color: #64748b !important;
+.breadcrumb-nav .breadcrumb-separator,
+div.breadcrumb .breadcrumb-separator,
+#breadcrumb-container .breadcrumb-separator {
+  color: #475569 !important;
   font-size: 0.75rem !important;
   user-select: none !important;
   margin: 0 0.15rem !important;
 }
 
-.breadcrumb span,
-.breadcrumb .breadcrumb-current,
-.breadcrumb-nav .breadcrumb-current {
-  color: #f8fafc !important;
+.breadcrumb-nav .breadcrumb-current,
+div.breadcrumb span,
+#breadcrumb-container span,
+#breadcrumb-container .breadcrumb-current {
+  color: #f1f5f9 !important;
   font-weight: 700 !important;
 }
 
