@@ -36,10 +36,6 @@ window.SIDEBAR_DATA['CSS'] = {
       "href": "06-basic-selectors/index.html",
       "subItems": [
         {
-          "title": "01. Element And Universal Selectors",
-          "href": "06-basic-selectors/01-element-and-universal-selectors.html"
-        },
-        {
           "title": "02. Class And Id Selectors",
           "href": "06-basic-selectors/02-class-and-id-selectors.html"
         },

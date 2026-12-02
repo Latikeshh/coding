@@ -32,6 +32,15 @@ def format_title(filename):
     words = [w.capitalize() for w in name.split(' ')]
     return ' '.join(words)
 
+def validate_components():
+    comp_dir = os.path.join(ROOT_DIR, "components")
+    sidebar_comp = os.path.join(comp_dir, "sidebar.html")
+    breadcrumb_comp = os.path.join(comp_dir, "breadcrumbs.html")
+    if not (os.path.exists(sidebar_comp) and os.path.exists(breadcrumb_comp)):
+        print("Warning: HTML Component files missing in components/ directory.")
+    else:
+        print("Verified HTML Component Templates: components/sidebar.html & components/breadcrumbs.html [OK]")
+
 def scan_course_directory(course_dir):
     course_path = os.path.join(ROOT_DIR, course_dir)
     if not os.path.exists(course_path):
@@ -171,6 +180,7 @@ def scan_all_search_entries():
     return search_entries
 
 def generate_sidebar_data_js():
+    validate_components()
     data_out = {}
     sidebar_dir = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data")
     os.makedirs(sidebar_dir, exist_ok=True)
