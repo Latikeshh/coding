@@ -232,6 +232,26 @@
           highestTokenScore = Math.max(highestTokenScore, fileMatch.score * 3);
         }
 
+        // Match in Meta Topic
+        if (item.topic) {
+          const topicMatch = matchToken(token, item.topic);
+          if (topicMatch.matched) {
+            tokenMatched = true;
+            titleOrFileMatched = true;
+            highestTokenScore = Math.max(highestTokenScore, topicMatch.score * 3.5);
+          }
+        }
+
+        // Match in Meta Keywords
+        if (item.keywords) {
+          const kwMatch = matchToken(token, item.keywords);
+          if (kwMatch.matched) {
+            tokenMatched = true;
+            titleOrFileMatched = true;
+            highestTokenScore = Math.max(highestTokenScore, kwMatch.score * 3.5);
+          }
+        }
+
         // Match in Course name
         const courseMatch = matchToken(token, item.course);
         if (courseMatch.matched) {

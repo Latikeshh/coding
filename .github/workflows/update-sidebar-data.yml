@@ -14,6 +14,7 @@ on:
       - 'Java/**'
       - 'SQL/**'
       - 'Git-and-GitHub/**'
+      - 'scripts/add_meta_tags.py'
       - 'scripts/generate_sidebar_data.py'
 
 permissions:
@@ -34,8 +35,10 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Generate Navigation & Search Data
-        run: python scripts/generate_sidebar_data.py
+      - name: Inject Meta Tags & Generate Search Index
+        run: |
+          python scripts/add_meta_tags.py
+          python scripts/generate_sidebar_data.py
 
       - name: Commit and Push Changes
         uses: stefanzweifel/git-auto-commit-action@v5

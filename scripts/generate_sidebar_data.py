@@ -109,7 +109,18 @@ def extract_page_metadata(html_path, course_dir):
     # Clean multi-line title or extra whitespace
     title = re.sub(r'\s+', ' ', title)
 
-    # 2. Text Snippet
+    # 2. Extract Meta Topic & Keywords
+    topic = ""
+    topic_match = re.search(r'<meta\s+name=["\']topic["\']\s+content=["\']([^"\']+)["\']', content, re.IGNORECASE)
+    if topic_match:
+        topic = topic_match.group(1).strip()
+
+    keywords = ""
+    keywords_match = re.search(r'<meta\s+name=["\']keywords["\']\s+content=["\']([^"\']+)["\']', content, re.IGNORECASE)
+    if keywords_match:
+        keywords = keywords_match.group(1).strip()
+
+    # 3. Text Snippet
     # Strip script/style tags first
     clean_content = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', content, flags=re.IGNORECASE | re.DOTALL)
     # Strip all HTML tags
@@ -123,7 +134,7 @@ def extract_page_metadata(html_path, course_dir):
 
     rel_url = os.path.relpath(html_path, ROOT_DIR).replace('\\', '/')
 
-    return {
+    entry = {
         "title": f"{title} - {COURSES[course_dir]['title']}",
         "course": COURSES[course_dir]['title'],
         "course_id": course_dir,
@@ -131,6 +142,13 @@ def extract_page_metadata(html_path, course_dir):
         "url": rel_url,
         "snippet": snippet
     }
+
+    if topic:
+        entry["topic"] = topic
+    if keywords:
+        entry["keywords"] = keywords
+
+    return entry
 
 def scan_all_search_entries():
     search_entries = []
