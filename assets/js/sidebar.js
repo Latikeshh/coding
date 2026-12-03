@@ -97,7 +97,7 @@
     var html = '';
     html += '<div class="sidebar-header">';
     html += '  <a href="' + rootPrefix + 'index.html" class="site-brand">';
-    html += '    <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>';
+    html += '    <span class="brand-logo" data-icon="brand"></span>';
     html += '    <div class="brand-text">';
     html += '      <span class="brand-name">Coding</span>';
     html += '      <span class="brand-tagline">Developer Hub</span>';
@@ -114,7 +114,7 @@
   function renderErrorState(rootPrefix, courseRegistry, err) {
     var html = '';
     html += '<div class="sidebar-header">';
-    html += '  <a href="' + rootPrefix + 'index.html" class="site-brand"><span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span><div class="brand-text"><span class="brand-name">Coding</span></div></a>';
+    html += '  <a href="' + rootPrefix + 'index.html" class="site-brand"><span class="brand-logo" data-icon="brand"></span><div class="brand-text"><span class="brand-name">Coding</span></div></a>';
     html += '</div>';
     html += '<div class="sidebar-nav">';
     html += '  <div class="sidebar-error-box">';
@@ -128,16 +128,10 @@
   function renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix) {
     var html = '';
 
-    var brandIcon = (window.Icons && window.Icons.get('brand')) || '<svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg>';
-    var searchIcon = (window.Icons && window.Icons.get('search')) || '<svg class="svg-icon icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>';
-    var backIcon = (window.Icons && window.Icons.get('arrow-left')) || '<svg class="svg-icon icon-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>';
-    var chevronDownIcon = (window.Icons && window.Icons.get('chevron-down')) || '<svg class="svg-icon icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>';
-    var bulletIcon = (window.Icons && window.Icons.get('bullet')) || '<svg class="svg-icon icon-bullet" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle></svg>';
-
     // 1. Sidebar Header
     html += '<div class="sidebar-header">';
     html += '  <a href="' + rootPrefix + 'index.html" class="site-brand">';
-    html += '    <span class="brand-logo">' + brandIcon + '</span>';
+    html += '    <span class="brand-logo" data-icon="brand"></span>';
     html += '    <div class="brand-text">';
     html += '      <span class="brand-name">Coding</span>';
     html += '      <span class="brand-tagline">Developer Hub</span>';
@@ -145,7 +139,7 @@
     html += '  </a>';
     html += '  <div class="search-container">';
     html += '    <div class="search-input-wrapper">';
-    html += '      <span class="search-icon">' + searchIcon + '</span>';
+    html += '      <span class="search-icon" data-icon="search"></span>';
     html += '      <input type="text" id="search-input" class="search-input" placeholder="Search lessons..." autocomplete="off">';
     html += '      <span class="search-shortcut">Ctrl K</span>';
     html += '    </div>';
@@ -157,7 +151,7 @@
     html += '<div class="sidebar-nav">';
     html += '  <div class="nav-back-container">';
     html += '    <a href="' + rootPrefix + 'index.html" class="nav-back-btn">';
-    html += '      <span class="back-arrow">' + backIcon + '</span> All Courses';
+    html += '      <span class="back-arrow" data-icon="arrow-left"></span> All Courses';
     html += '    </a>';
     html += '  </div>';
     html += '  <div class="course-nav-header">';
@@ -193,14 +187,14 @@
       html += '    <li class="nav-item' + activeClass + '">';
       html += '      <div class="nav-item-header">';
       html += '        <a href="' + itemHref + '" class="nav-link' + linkActiveClass + '"' + ariaCurrent + '>';
-      html += '          <span class="nav-bullet">' + bulletIcon + '</span>';
+      html += '          <span class="nav-bullet" data-icon="bullet"></span>';
       html += '          <span class="nav-title">' + escapeHtml(item.title) + '</span>';
       html += '        </a>';
 
       if (hasSubItems) {
         var expandedAttr = (isActive || isSubActiveParent) ? ' aria-expanded="true"' : ' aria-expanded="false"';
         html += '        <button class="nav-folder-toggle" type="button"' + expandedAttr + ' aria-label="Toggle sub-menu for ' + escapeHtml(item.title) + '">';
-        html += '          <span class="toggle-icon">' + chevronDownIcon + '</span>';
+        html += '          <span class="toggle-icon" data-icon="chevron-down"></span>';
         html += '        </button>';
       }
       html += '      </div>';
@@ -230,7 +224,7 @@
     // 4. Sidebar Footer
     html += '<div class="sidebar-footer">';
     html += '  <a href="https://github.com/Latikeshh/coding" target="_blank" rel="noopener noreferrer" class="github-link">';
-    html += '    <svg class="github-icon" height="20" width="20" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>';
+    html += '    <span class="github-icon" data-icon="github"></span>';
     html += '    <span>View on GitHub</span>';
     html += '  </a>';
     html += '</div>';

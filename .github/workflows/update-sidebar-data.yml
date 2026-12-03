@@ -47,48 +47,27 @@ jobs:
           python scripts/add_meta_tags.py
           python scripts/generate_sidebar_data.py
 
-      - name: Commit and Push Course-Wise Changes
+      - name: Commit and Push Consolidated Changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
-          COURSES=("C" "CPP" "HTML" "CSS" "JS" "Java" "Python" "SQL" "Git-and-GitHub")
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "Committing consolidated metadata and search index updates..."
+            git add .
+            git commit -m "chore: auto-update navigation metadata and search index [skip ci]"
 
-          for COURSE in "${COURSES[@]}"; do
-            COURSE_LOWER=$(echo "$COURSE" | tr '[:upper:]' '[:lower:]')
-            if git status --porcelain | grep -qE "(${COURSE}/|assets/js/sidebar-data/${COURSE_LOWER}\.js|assets/js/search-data/${COURSE_LOWER}\.js)"; then
-              echo "Committing course-wise changes for $COURSE..."
-              git add "${COURSE}/" "assets/js/sidebar-data/${COURSE_LOWER}.js" "assets/js/search-data/${COURSE_LOWER}.js" 2>/dev/null || true
-              git commit -m "Auto-update metadata & navigation for $COURSE curriculum track [skip ci]" || true
-            fi
-          done
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying with the latest main..."
+            done
 
-          if git status --porcelain | grep -q "_components/"; then
-            git add _components/ 2>/dev/null || true
-            git commit -m "Auto-update HTML component templates [skip ci]" || true
+            echo "::error::Unable to push generated changes after 3 attempts. Resolve any rebase conflict and rerun the workflow."
+            exit 1
+          else
+            echo "No changes detected. Skipping commit."
           fi
-
-          if git status --porcelain | grep -q "assets/js/"; then
-            echo "Committing search index and router updates..."
-            git add assets/js/search-data.js assets/js/search-data/ assets/js/sidebar-data.js assets/js/component-loader.js assets/js/icons.js assets/js/course-registry.js assets/js/sidebar.js assets/js/course-navigation.js 2>/dev/null || true
-            git commit -m "Auto-update search index, icons, and sidebar router data [skip ci]" || true
-          fi
-
-          if git status --porcelain | grep -q "scripts/"; then
-            git add scripts/ 2>/dev/null || true
-            git commit -m "Auto-update automation scripts [skip ci]" || true
-          fi
-
-          # Rebase generated commits onto the latest main before pushing.
-          # Retry if another direct push lands between fetch and push.
-          for attempt in 1 2 3; do
-            git fetch origin main
-            git rebase origin/main
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            echo "Push attempt $attempt failed; retrying with the latest main..."
-          done
-
-          echo "::error::Unable to push generated changes after 3 attempts. Resolve any rebase conflict and rerun the workflow."
-          exit 1

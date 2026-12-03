@@ -44,14 +44,14 @@
     },
     JS: {
       title: "JavaScript Curriculum",
-      badge: "25 Modules",
+      badge: "20 Modules",
       get icon() { return getIcon('js'); },
       accent: "#eab308",
       description: "ES6+ Syntax, Closures, DOM Manipulation, Async/Await & Event Engine."
     },
     Python: {
       title: "Python 3 Curriculum",
-      badge: "32 Modules",
+      badge: "40 Modules",
       get icon() { return getIcon('python'); },
       accent: "#3b82f6",
       description: "Python 3 Syntax, Data Structures, OOP, Generators, Type Hints & Asyncio."

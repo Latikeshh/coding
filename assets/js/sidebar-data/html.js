@@ -5,7 +5,7 @@
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {};
 window.SIDEBAR_DATA['HTML'] = {
   "title": "HTML5 Curriculum",
-  "badge": "33 Modules",
+  "badge": "32 Modules",
   "lessons": [
     {
       "title": "Curriculum Overview",
@@ -160,10 +160,6 @@ window.SIDEBAR_DATA['HTML'] = {
           "href": "14-containers/02-span-inline-container.html"
         }
       ]
-    },
-    {
-      "title": "14. Div And Span",
-      "href": "14-div-and-span.html"
     },
     {
       "title": "15. Html Attributes",

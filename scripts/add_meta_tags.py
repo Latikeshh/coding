@@ -250,6 +250,38 @@ MODULE_META = {
         "topic": "Python OOP",
         "keywords": "oop, class, object, self, dunder methods, inheritance, python"
     },
+    "Python/33-command-line-arguments-argparse.html": {
+        "topic": "Command Line Arguments & Argparse",
+        "keywords": "python, argparse, sys.argv, CLI, flags, arguments"
+    },
+    "Python/34-collections-itertools-functools.html": {
+        "topic": "Collections, Itertools & Functools",
+        "keywords": "python, collections, itertools, functools, lru_cache, counter, defaultdict, chain"
+    },
+    "Python/35-logging-framework.html": {
+        "topic": "Logging Framework in Python",
+        "keywords": "python, logging, logger, handlers, formatters, debug, info, warning, error"
+    },
+    "Python/36-threading-and-multiprocessing.html": {
+        "topic": "Threading & Multiprocessing",
+        "keywords": "python, threading, multiprocessing, GIL, lock, pool, concurrency, parallel"
+    },
+    "Python/37-subprocess-management.html": {
+        "topic": "Subprocess Management",
+        "keywords": "python, subprocess, popen, run, stdout, stderr, system commands"
+    },
+    "Python/38-networking-sockets.html": {
+        "topic": "Networking & Sockets in Python",
+        "keywords": "python, socket, tcp, udp, networking, client, server, port, stream"
+    },
+    "Python/39-sqlite-database-connectivity.html": {
+        "topic": "SQLite Database Connectivity",
+        "keywords": "python, sqlite3, database, sql, cursor, connect, commit, query"
+    },
+    "Python/40-python-packaging-and-distribution.html": {
+        "topic": "Python Packaging & Distribution",
+        "keywords": "python, setup.py, pyproject.toml, build, wheel, pypi, twine, package"
+    },
 
     # Java Standalone & Modules
     "Java/01-setup-java.html": {
