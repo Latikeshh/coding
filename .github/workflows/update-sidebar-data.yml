@@ -18,6 +18,10 @@ on:
       - 'scripts/add_meta_tags.py'
       - 'scripts/generate_sidebar_data.py'
 
+concurrency:
+  group: update-sidebar-data-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -75,4 +79,16 @@ jobs:
             git commit -m "Auto-update automation scripts" || true
           fi
 
-          git push origin main || true
+          # Rebase generated commits onto the latest main before pushing.
+          # Retry if another direct push lands between fetch and push.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying with the latest main..."
+          done
+
+          echo "::error::Unable to push generated changes after 3 attempts. Resolve any rebase conflict and rerun the workflow."
+          exit 1
