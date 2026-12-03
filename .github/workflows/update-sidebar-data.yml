@@ -56,27 +56,27 @@ jobs:
 
           for COURSE in "${COURSES[@]}"; do
             COURSE_LOWER=$(echo "$COURSE" | tr '[:upper:]' '[:lower:]')
-            if git status --porcelain | grep -qE "(${COURSE}/|assets/js/sidebar-data/${COURSE_LOWER}\.js)"; then
+            if git status --porcelain | grep -qE "(${COURSE}/|assets/js/sidebar-data/${COURSE_LOWER}\.js|assets/js/search-data/${COURSE_LOWER}\.js)"; then
               echo "Committing course-wise changes for $COURSE..."
-              git add "${COURSE}/" "assets/js/sidebar-data/${COURSE_LOWER}.js" 2>/dev/null || true
-              git commit -m "Auto-update metadata & navigation for $COURSE curriculum track" || true
+              git add "${COURSE}/" "assets/js/sidebar-data/${COURSE_LOWER}.js" "assets/js/search-data/${COURSE_LOWER}.js" 2>/dev/null || true
+              git commit -m "Auto-update metadata & navigation for $COURSE curriculum track [skip ci]" || true
             fi
           done
 
           if git status --porcelain | grep -q "_components/"; then
             git add _components/ 2>/dev/null || true
-            git commit -m "Auto-update HTML component templates" || true
+            git commit -m "Auto-update HTML component templates [skip ci]" || true
           fi
 
           if git status --porcelain | grep -q "assets/js/"; then
             echo "Committing search index and router updates..."
-            git add assets/js/search-data.js assets/js/sidebar-data.js assets/js/component-loader.js assets/js/icons.js assets/js/course-registry.js assets/js/sidebar.js assets/js/course-navigation.js 2>/dev/null || true
-            git commit -m "Auto-update search index, icons, and sidebar router data" || true
+            git add assets/js/search-data.js assets/js/search-data/ assets/js/sidebar-data.js assets/js/component-loader.js assets/js/icons.js assets/js/course-registry.js assets/js/sidebar.js assets/js/course-navigation.js 2>/dev/null || true
+            git commit -m "Auto-update search index, icons, and sidebar router data [skip ci]" || true
           fi
 
           if git status --porcelain | grep -q "scripts/"; then
             git add scripts/ 2>/dev/null || true
-            git commit -m "Auto-update automation scripts" || true
+            git commit -m "Auto-update automation scripts [skip ci]" || true
           fi
 
           # Rebase generated commits onto the latest main before pushing.

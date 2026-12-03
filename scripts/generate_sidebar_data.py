@@ -17,6 +17,25 @@ COURSES = {
     "Git-and-GitHub": { "title": "Git & GitHub Curriculum", "badge": "30 Modules" }
 }
 
+def write_if_changed(file_path, new_content):
+    """
+    Writes new_content to file_path ONLY if the file does not exist or if content has changed.
+    Returns True if file was created or modified, False if skipped.
+    """
+    if os.path.exists(file_path):
+        try:
+            with open(file_path, 'r', encoding='utf-8') as f:
+                existing = f.read()
+            if existing.strip() == new_content.strip():
+                return False
+        except Exception:
+            pass
+
+    os.makedirs(os.path.dirname(file_path), exist_ok=True)
+    with open(file_path, 'w', encoding='utf-8') as f:
+        f.write(new_content)
+    return True
+
 def natural_sort_key(s):
     return [int(text) if text.isdigit() else text.lower() for text in re.split(r'(\d+)', s)]
 
@@ -49,29 +68,24 @@ def scan_course_directory(course_dir):
 
     lessons = []
 
-    # 1. Check overview page
     if os.path.exists(os.path.join(course_path, "index.html")):
         lessons.append({ "title": "Curriculum Overview", "href": "index.html" })
 
-    # List all items in course_path
     items = os.listdir(course_path)
     sorted_items = sorted(items, key=natural_sort_key)
 
     for item in sorted_items:
         item_path = os.path.join(course_path, item)
 
-        # Ignore hidden files, assets, special files
         if item.startswith('.') or item in ['index.html', '00-README.html', 'assets', 'node_modules']:
             continue
 
         if os.path.isfile(item_path) and item.endswith('.html'):
-            # Standalone lesson file
             lessons.append({
                 "title": format_title(item),
                 "href": item
             })
         elif os.path.isdir(item_path):
-            # Module folder
             sub_files = os.listdir(item_path)
             sorted_sub = sorted(sub_files, key=natural_sort_key)
             sub_items = []
@@ -102,7 +116,6 @@ def extract_page_metadata(html_path, course_dir):
     except Exception:
         content = ""
 
-    # 1. Title
     title = ""
     h1_match = re.search(r'<h1[^>]*>(.*?)</h1>', content, re.IGNORECASE | re.DOTALL)
     if h1_match:
@@ -116,10 +129,8 @@ def extract_page_metadata(html_path, course_dir):
     if not title:
         title = format_title(os.path.basename(html_path))
 
-    # Clean multi-line title or extra whitespace
     title = re.sub(r'\s+', ' ', title)
 
-    # 2. Extract Meta Topic & Keywords
     topic = ""
     topic_match = re.search(r'<meta\s+name=["\']topic["\']\s+content=["\']([^"\']+)["\']', content, re.IGNORECASE)
     if topic_match:
@@ -130,12 +141,8 @@ def extract_page_metadata(html_path, course_dir):
     if keywords_match:
         keywords = keywords_match.group(1).strip()
 
-    # 3. Text Snippet
-    # Strip script/style tags first
     clean_content = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', content, flags=re.IGNORECASE | re.DOTALL)
-    # Strip all HTML tags
     text = re.sub(r'<[^>]+>', ' ', clean_content)
-    # Unescape whitespace
     text = re.sub(r'\s+', ' ', text).strip()
     
     snippet = text[:280] if len(text) > 280 else text
@@ -160,58 +167,81 @@ def extract_page_metadata(html_path, course_dir):
 
     return entry
 
-def scan_all_search_entries():
+def scan_course_search_entries(course_dir):
+    course_path = os.path.join(ROOT_DIR, course_dir)
+    if not os.path.exists(course_path):
+        return []
+
     search_entries = []
-    for course_dir, meta in COURSES.items():
-        course_path = os.path.join(ROOT_DIR, course_dir)
-        if not os.path.exists(course_path):
-            continue
+    for root, dirs, files in os.walk(course_path):
+        dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['assets', 'node_modules']]
+        for file in files:
+            if file.endswith('.html') and not file.startswith('.') and file != '00-README.html':
+                full_path = os.path.join(root, file)
+                entry = extract_page_metadata(full_path, course_dir)
+                search_entries.append(entry)
 
-        for root, dirs, files in os.walk(course_path):
-            # Ignore hidden dirs or assets
-            dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['assets', 'node_modules']]
-            for file in files:
-                if file.endswith('.html') and not file.startswith('.') and file != '00-README.html':
-                    full_path = os.path.join(root, file)
-                    entry = extract_page_metadata(full_path, course_dir)
-                    search_entries.append(entry)
-
-    # Natural sort search entries by URL
     search_entries.sort(key=lambda x: natural_sort_key(x["url"]))
     return search_entries
 
 def generate_sidebar_data_js():
     validate_components()
-    data_out = {}
     sidebar_dir = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data")
+    search_dir = os.path.join(ROOT_DIR, "assets", "js", "search-data")
     os.makedirs(sidebar_dir, exist_ok=True)
+    os.makedirs(search_dir, exist_ok=True)
 
+    sidebar_modified = 0
+    search_modified = 0
+    total_lessons_indexed = 0
+
+    # 1. Process Modular Sidebar & Search Data for Each Course
     for course_dir, meta in COURSES.items():
         lessons = scan_course_directory(course_dir)
         badge = f"{len(lessons) - 1} Modules" if len(lessons) > 1 else meta["badge"]
-        course_data = {
+        course_sidebar_data = {
             "title": meta["title"],
             "badge": badge,
             "lessons": lessons
         }
-        data_out[course_dir] = course_data
 
-        # Generate individual modular course JS file
+        # Sidebar Modular File
         course_file_name = f"{course_dir.lower()}.js"
-        course_file_path = os.path.join(sidebar_dir, course_file_name)
-        course_json = json.dumps(course_data, indent=2)
-        course_js_content = f"""/**
+        sidebar_file_path = os.path.join(sidebar_dir, course_file_name)
+        sidebar_json = json.dumps(course_sidebar_data, indent=2)
+        sidebar_js_content = f"""/**
  * Modular Navigation Data for {meta['title']}
  * Auto-generated by scripts/generate_sidebar_data.py
  */
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {{}};
-window.SIDEBAR_DATA['{course_dir}'] = {course_json};
+window.SIDEBAR_DATA['{course_dir}'] = {sidebar_json};
 """
-        with open(course_file_path, "w", encoding="utf-8") as f:
-            f.write(course_js_content)
+        if write_if_changed(sidebar_file_path, sidebar_js_content):
+            sidebar_modified += 1
 
-    # Generate lightweight router sidebar-data.js
-    js_content = """/**
+        # Search Modular File
+        course_search_entries = scan_course_search_entries(course_dir)
+        total_lessons_indexed += len(course_search_entries)
+        search_file_name = f"{course_dir.lower()}.js"
+        search_file_path = os.path.join(search_dir, search_file_name)
+        search_json = json.dumps(course_search_entries, indent=2)
+        search_js_content = f"""/**
+ * Modular Search Index for {meta['title']}
+ * Total Indexed Lessons: {len(course_search_entries)}
+ * Auto-generated by scripts/generate_sidebar_data.py
+ */
+window.SEARCH_INDEX = window.SEARCH_INDEX || [];
+window.SEARCH_INDEX_COURSES = window.SEARCH_INDEX_COURSES || {{}};
+if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
+  window.SEARCH_INDEX_COURSES['{course_dir.lower()}'] = true;
+  window.SEARCH_INDEX = window.SEARCH_INDEX.concat({search_json});
+}}
+"""
+        if write_if_changed(search_file_path, search_js_content):
+            search_modified += 1
+
+    # 2. Generate Lightweight Router assets/js/sidebar-data.js
+    sidebar_router_js = """/**
  * Lightweight Router for Sidebar Data - Learn Coding Developer Hub
  * Auto-generated by scripts/generate_sidebar_data.py
  * Dynamically routes to specific modular course data in assets/js/sidebar-data/{course}.js
@@ -244,26 +274,93 @@ window.SIDEBAR_DATA['{course_dir}'] = {course_json};
   }
 })();
 """
+    sidebar_router_path = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data.js")
+    if write_if_changed(sidebar_router_path, sidebar_router_js):
+        sidebar_modified += 1
 
-    out_file = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data.js")
-    with open(out_file, "w", encoding="utf-8") as f:
-        f.write(js_content)
-
-    # Generate Search Index assets/js/search-data.js
-    search_entries = scan_all_search_entries()
-    search_json = json.dumps(search_entries, indent=2)
-    search_js_content = f"""/**
- * Auto-generated Static Search Index for Learn Coding
- * Total Indexed Lessons: {len(search_entries)}
+    # 3. Generate Lightweight Router & Lazy-Loader assets/js/search-data.js
+    search_router_js = """/**
+ * Lightweight Router & Lazy-Loader for Search Data - Learn Coding Developer Hub
  * Auto-generated by scripts/generate_sidebar_data.py
+ * Dynamically routes to assets/js/search-data/{course}.js & lazy-loads on search focus.
  */
-window.SEARCH_INDEX = {search_json};
-"""
-    search_out_file = os.path.join(ROOT_DIR, "assets", "js", "search-data.js")
-    with open(search_out_file, "w", encoding="utf-8") as f:
-        f.write(search_js_content)
+(function () {
+  'use strict';
+  window.SEARCH_INDEX = window.SEARCH_INDEX || [];
+  window.SEARCH_INDEX_COURSES = window.SEARCH_INDEX_COURSES || {};
 
-    print(f"Successfully generated lightweight sidebar-data.js router, modular files in assets/js/sidebar-data/ for {len(data_out)} courses, and updated assets/js/search-data.js with {len(search_entries)} indexed lessons.")
+  var ALL_COURSES = ['c', 'cpp', 'html', 'css', 'js', 'python', 'java', 'sql', 'git-and-github'];
+
+  function getRootPrefix() {
+    var path = window.location.pathname.replace(/\\\\/g, '/');
+    var parts = path.split('/').filter(Boolean);
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
+    for (var i = parts.length - 1; i >= 0; i--) {
+      if (courses.indexOf(parts[i]) !== -1) {
+        var depth = parts.length - i - 1;
+        return '../'.repeat(depth);
+      }
+    }
+    return './';
+  }
+
+  function getCourseKey() {
+    var sidebarEl = document.getElementById('sidebar');
+    if (sidebarEl) {
+      var key = sidebarEl.getAttribute('data-course');
+      if (key) return key.toLowerCase();
+    }
+    var path = window.location.pathname.replace(/\\\\/g, '/');
+    var parts = path.split('/').filter(Boolean);
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i].toLowerCase();
+      if (ALL_COURSES.indexOf(p) !== -1) return p;
+    }
+    return null;
+  }
+
+  function loadScript(url, callback) {
+    var script = document.createElement('script');
+    script.src = url;
+    script.async = true;
+    if (callback) script.onload = callback;
+    document.head.appendChild(script);
+  }
+
+  var rootPrefix = getRootPrefix();
+  var activeCourse = getCourseKey();
+
+  if (activeCourse && ALL_COURSES.indexOf(activeCourse) !== -1 && !window.SEARCH_INDEX_COURSES[activeCourse]) {
+    var activeScriptUrl = rootPrefix + 'assets/js/search-data/' + activeCourse + '.js';
+    document.write('<script src="' + activeScriptUrl + '"><\\/script>');
+  }
+
+  window.loadAllSearchIndexes = function (onComplete) {
+    var toLoad = ALL_COURSES.filter(function (c) {
+      return !window.SEARCH_INDEX_COURSES[c];
+    });
+    if (toLoad.length === 0) {
+      if (onComplete) onComplete();
+      return;
+    }
+    var loaded = 0;
+    toLoad.forEach(function (c) {
+      var scriptUrl = rootPrefix + 'assets/js/search-data/' + c + '.js';
+      loadScript(scriptUrl, function () {
+        loaded++;
+        if (loaded === toLoad.length && onComplete) {
+          onComplete();
+        }
+      });
+    });
+  };
+})();
+"""
+    search_router_path = os.path.join(ROOT_DIR, "assets", "js", "search-data.js")
+    if write_if_changed(search_router_path, search_router_js):
+        search_modified += 1
+
+    print(f"Data Scan Complete! Total Indexed Lessons: {total_lessons_indexed}. Sidebar files updated: {sidebar_modified}. Search files updated: {search_modified}.")
 
 if __name__ == "__main__":
     generate_sidebar_data_js()

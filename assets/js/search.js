@@ -442,6 +442,9 @@
   document.addEventListener('focusin', function (e) {
     if (isSearchInput(e.target)) {
       updateShortcutLabel();
+      if (typeof window.loadAllSearchIndexes === 'function') {
+        window.loadAllSearchIndexes();
+      }
       if (e.target.value.trim().length > 0) {
         performSearch(e.target.value, e.target);
       }
