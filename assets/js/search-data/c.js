@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/01-setup-c.html",
     "snippet": "01. Set Up C Environment - C Language Course Learn Coding Menu 01. Setting Up the C Development Environment \u25cf Difficulty: Beginner | Environment Setup, Compiler Toolchains & Compiler Flags Definition Setting up the C programming environment involves installing a standard C compil...",
     "topic": "C Development Environment Setup",
-    "keywords": "c, setup, gcc, clang, compiler, environment, toolchain, windows, linux, macos, challenge, roman, xcode-select --install, common, practical, operating, diagnostics, exit_success"
+    "keywords": "c, setup, gcc, clang, compiler, environment, toolchain, windows, linux, macos, the, across, intermediate, automated, multilingual, xcode-select --install, used, english"
   },
   {
     "title": "02. Introduction to C & System Memory Model - C Language",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/02-introduction-to-c.html",
     "snippet": "02. Introduction to C & Memory Model - C Language Course Learn Coding Menu 02. Introduction to C & System Memory Model \u25cf Difficulty: Beginner | History, Language Fundamentals & Virtual Memory Layout Definition C is a procedural, general-purpose, compiled programming language crea...",
     "topic": "Introduction to C & System Memory",
-    "keywords": "c, introduction, virtual memory, history, compiled language, hello world, dennis ritchie, challenge, roman, system, types, common, practical, syntax, memory, example:, nodiscard, _generic"
+    "keywords": "c, introduction, virtual memory, history, compiled language, hello world, dennis ritchie, exploration, intermediate, system, multilingual, void main, types, used, english, important, standards, explanation:"
   },
   {
     "title": "01. Variable Declarations, Scope &amp; Lifetime in C - C Language",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/03-variables-and-data-types/01-variables.html",
     "snippet": "01. Variable Declarations, Scope & Lifetime - C Language Course Learn Coding Menu 01. Variable Declarations, Scope &amp; Lifetime in C \u25cf Difficulty: Beginner | Storage Allocation, Initialization &amp; Scope Rules Definition A variable in C is a named location in RAM allocated by ...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, challenge, roman, transaction_logger, common, practical, syntax, int, frame, example:, static int static_count 0"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, shadowing, intermediate, multilingual, int auto_count 0, lifetime, used, english, important, scope, explanation:"
   },
   {
     "title": "02. Primitive Data Types &amp; Fixed-Width Integers - C Language",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/03-variables-and-data-types/02-data-types.html",
     "snippet": "02. Primitive Data Types & Fixed-Width Types - C Language Course Learn Coding Menu 02. Primitive Data Types &amp; Fixed-Width Integers \u25cf Difficulty: Beginner | ISO C Primitives, Format Specifiers &amp; stdint.h Definition A data type in C specifies the set of values a variable ca...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, challenge, roman, types, common, practical, syntax, standard, fixed-width, int, example:"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, intermediate, multilingual, types, used, double, english, important, integer, precision, explanation:"
   },
   {
     "title": "03. Constants &amp; Type Qualifiers (const, volatile, restrict) - C Language",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/03-variables-and-data-types/03-constants-and-qualifiers.html",
     "snippet": "03. Constants & Type Qualifiers (const, volatile, restrict) - C Language Course Learn Coding Menu 03. Constants &amp; Type Qualifiers (const, volatile, restrict) \u25cf Difficulty: Intermediate | Read-Only Constants, Volatile Memory &amp; Alias Optimizations Definition In C, type qual...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, challenge, roman, hardware, common, practical, syntax, summary, constants, example:, simulation"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, intermediate, multilingual, used, english, important, hindi, explanation:, qualifier, pointer, optimization"
   },
   {
     "title": "04. Type Conversion, Casting &amp; Integer Promotions - C Language",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/03-variables-and-data-types/04-type-conversion-casting.html",
     "snippet": "04. Type Conversion, Casting & Integer Promotions - C Language Course Learn Coding Menu 04. Type Conversion, Casting &amp; Integer Promotions \u25cf Difficulty: Beginner | Implicit Coercion, Explicit Casting &amp; Promotion Rules Definition Type conversion in C is the process of trans...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, challenge, roman, type value, common, arithmetic, practical, syntax, int, unsigned short, example:"
+    "keywords": "variable, data types, primitive types, qualifiers, const, volatile, type casting, c, the, intermediate, multilingual, used, truncation, english, important, integer, explanation:, hindi"
   },
   {
     "title": "01. Formatted Output with printf - C Language",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/04-input-output/01-printf-formatting.html",
     "snippet": "01. Formatted Output with printf - C Language Course Learn Coding Menu 01. Formatted Output with printf \u25cf Difficulty: Beginner | Format Specifiers, Width, Precision &amp; Return Values Definition The printf() function (declared in &lt;stdio.h&gt; ) writes formatted text to standa...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, challenge, roman, common, practical, escape, flags, int, example:, example, padding"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, intermediate, multilingual, table, used, english, important, hindi, explanation:, formatted, pointer"
   },
   {
     "title": "02. Formatted Input with scanf &amp; Return Validation - C Language",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/04-input-output/02-scanf-input.html",
     "snippet": "02. Formatted Input with scanf & Return Validation - C Language Course Learn Coding Menu 02. Formatted Input with scanf &amp; Return Validation \u25cf Difficulty: Beginner | Keyboard Input Parsing, Memory Addresses &amp; Validation Definition The scanf() function reads formatted input...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, challenge, roman, read, handling, common, practical, syntax, memory, example:, scanf 39s buffer"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, stdin, intermediate, simple, multilingual, num, amp num, buffer, used, 02-scanf-input, english"
   },
   {
     "title": "03. Character Streams &amp; Buffer Controls (getchar, putchar, puts) - C Language",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/04-input-output/03-getchar-putchar-puts.html",
     "snippet": "03. Character Streams & Buffer Controls (getchar, putchar, puts) - C Language Course Learn Coding Menu 03. Character Streams &amp; Buffer Controls (getchar, putchar, puts) \u25cf Difficulty: Beginner | Byte Streams, EOF Handling &amp; Low-Level Stream Controls Definition In C, charact...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, challenge, flush, pattern, roman, common, practical, syntax, int, summary, example:"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, puts, stdin, intermediate, simple, multilingual, buffer, used, pattern, english, important"
   },
   {
     "title": "04. Safe Line Input &amp; Buffer Overflow Prevention with fgets - C Language",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/04-input-output/04-fgets-buffer-handling.html",
     "snippet": "04. Safe Line Input & Buffer Overflow Prevention with fgets - C Language Course Learn Coding Menu 04. Safe Line Input &amp; Buffer Overflow Prevention with fgets \u25cf Difficulty: Beginner | Multi-Word Strings, Maximum Buffer Bounds &amp; Stripping Newlines Definition The fgets() fun...",
     "topic": "Input & Output in C",
-    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, challenge, roman, system, utility, common, stripping, practical, syntax, reading, line"
+    "keywords": "printf, scanf, getchar, putchar, fgets, buffer handling, input output, c, the, string, stdin, intermediate, system, multilingual, buffer, used, english, important"
   },
   {
     "title": "01. Arithmetic Operators in C - C Language",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/01-arithmetic-operators.html",
     "snippet": "01. Arithmetic Operators - C Language Course Learn Coding Menu 01. Arithmetic Operators in C \u25cf Difficulty: Beginner | Addition, Subtraction, Multiplication, Division &amp; Modulo Definition Arithmetic operators in C are binary and unary mathematical symbols used to compute arithm...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, roman, utility, common, practical, syntax, minutes, decomposition, example:"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, intermediate, multilingual, used, truncation, english, important, integer, explanation:, hindi"
   },
   {
     "title": "02. Relational Operators in C - C Language",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/02-relational-operators.html",
     "snippet": "02. Relational Operators - C Language Course Learn Coding Menu 02. Relational Operators in C \u25cf Difficulty: Beginner | Comparison Operators &amp; Boolean Integer Logic Definition Relational operators in C compare two operands to test relationship rules (such as equality, inequalit...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, roman, common, practical, 02-relational-operators, syntax, int, example:, iso"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, the, intermediate, multilingual, 02-relational-operators, boolean, used, english, important, yoda"
   },
   {
     "title": "03. Logical Operators &amp; Short-Circuit Evaluation - C Language",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/03-logical-operators.html",
     "snippet": "03. Logical Operators & Short-Circuit Evaluation - C Language Course Learn Coding Menu 03. Logical Operators &amp; Short-Circuit Evaluation \u25cf Difficulty: Beginner | Boolean Logic, Short-Circuit Guarantees &amp; Safety Checks Definition Logical operators in C combine or invert tru...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, roman, effects, operands, common, practical, syntax, example:, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, if ptr null amp amp ptr 42, amp amp, intermediate, multilingual, used, english, important, hindi, explanation:"
   },
   {
     "title": "04. Bitwise Operators &amp; Bit Manipulation in C - C Language",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/04-bitwise-operators.html",
     "snippet": "04. Bitwise Operators & Bit Manipulation - C Language Course Learn Coding Menu 04. Bitwise Operators &amp; Bit Manipulation in C \u25cf Difficulty: Intermediate | Binary Bit Logic, Bitmasks &amp; Hardware Registers Definition Bitwise operators in C operate directly on the individual b...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, roman, binary, common, practical, lt lt, syntax, int, flags"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, the, intermediate, multilingual, lt lt, uint32_t, used, english, important, hindi"
   },
   {
     "title": "05. Assignment Operators &amp; Compound Assignments - C Language",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/05-assignment-operators.html",
     "snippet": "05. Assignment Operators - C Language Course Learn Coding Menu 05. Assignment Operators &amp; Compound Assignments \u25cf Difficulty: Beginner | Simple Assignment, Compound Mutators &amp; Value Expressions Definition An assignment operator stores the evaluated result of a right-hand e...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, roman, common, practical, compute_index, lt lt, syntax, example:, loops"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, x x 5, intermediate, multilingual, lt lt, used, english, important, hindi, explanation:"
   },
   {
     "title": "06. Increment &amp; Decrement Operators (Prefix vs Postfix) - C Language",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/06-increment-decrement.html",
     "snippet": "06. Increment & Decrement Operators (Prefix vs Postfix) - C Language Course Learn Coding Menu 06. Increment &amp; Decrement Operators (Prefix vs Postfix) \u25cf Difficulty: Beginner | ++/-- Unary Operators, Evaluation Timing &amp; Sequence Points Definition The increment operator ( ++...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, roman, common, practical, for int i 0 i lt n i, syntax, example:, example, --"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, string, intermediate, multilingual, used, english, important, hindi, explanation:, prefix"
   },
   {
     "title": "07. Special C Operators (sizeof, Ternary, Comma, Member Access) - C Language",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/05-operators/07-special-c-operators.html",
     "snippet": "07. Special C Operators (sizeof, Ternary, Comma, Pointer Operators) - C Language Course Learn Coding Menu 07. Special C Operators (sizeof, Ternary, Comma, Member Access) \u25cf Difficulty: Intermediate | Memory Sizing, Inline Expressions, Pointer Dereferencing &amp; Alignment Definiti...",
     "topic": "C Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, challenge, access, roman, sizeof, common, practical, syntax, summary, compile-time"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, increment, decrement, c, compile-time, intermediate, multilingual, 07-special-c-operators, access, used, english, runtime, important"
   },
   {
     "title": "01. The If Statement in C - C Language",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/06-conditionals/01-if-statement.html",
     "snippet": "01. If Statement - C Language Course Learn Coding Menu 01. The If Statement in C \u25cf Difficulty: Beginner | Single-Branch Conditional Execution &amp; Truth Evaluation Definition The if statement is the most fundamental decision-making control structure in C. It evaluates a specifie...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, challenge, roman, common, if x gt 5 printf high, practical, syntax, memory, 01-if-statement, example:, example, multilingual, mistakes"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, the, intermediate, multilingual, if buffer null, used, checks, english, important, hindi, explanation:, operations, jne"
   },
   {
     "title": "02. The If-Else Statement in C - C Language",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/06-conditionals/02-if-else-statement.html",
     "snippet": "02. If-Else Statement - C Language Course Learn Coding Menu 02. The If-Else Statement in C \u25cf Difficulty: Beginner | Dual-Branch Execution Control &amp; Mutually Exclusive Paths Definition The if-else statement extends single-branch decision control by providing two mutually exclu...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, challenge, roman, handling, common, practical, alternate, syntax, example:, structural, multilingual, mistakes, explanation:"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, the, intermediate, multilingual, else, used, if cond else, english, important, hindi, explanation:, error, definition"
   },
   {
     "title": "03. The Else-If Ladder in C - C Language",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/06-conditionals/03-else-if-ladder.html",
     "snippet": "03. Else-If Ladder - C Language Course Learn Coding Menu 03. The Else-If Ladder in C \u25cf Difficulty: Beginner | Multi-Way Sequential Decision Chains Definition An else-if ladder (or if-else if-else chain) is a multi-way decision control structure that tests a series of conditions s...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, challenge, roman, system, parser, common, practical, syntax, else if score gt 80, example:, protocol, multilingual, mistakes"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, the, parser, intermediate, system, multilingual, else, used, calculation, english, important, hindi, explanation:"
   },
   {
     "title": "04. The Switch Statement &amp; Jump Tables in C - C Language",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/06-conditionals/04-switch-statement.html",
     "snippet": "04. Switch Statement & Jump Tables - C Language Course Learn Coding Menu 04. The Switch Statement &amp; Jump Tables in C \u25cf Difficulty: Beginner | Discrete Expression Dispatching &amp; Fall-Through Mechanics Definition The switch statement is a multi-way decision branch control st...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, challenge, roman, system, dispatching, common, practical, syntax, menu, example:, multilingual, mistakes, enum"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, the, fall-through, menu, intermediate, simple, system, multilingual, case :, used, english, important, hindi"
   },
   {
     "title": "05. Nested Conditionals &amp; The Dangling Else Problem - C Language",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/06-conditionals/05-nested-conditionals.html",
     "snippet": "05. Nested Conditionals & Dangling Else - C Language Course Learn Coding Menu 05. Nested Conditionals &amp; The Dangling Else Problem \u25cf Difficulty: Intermediate | Hierarchical Decision Trees &amp; Dangling Else Ambiguity Definition A nested conditional occurs when an if or if-els...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, challenge, roman, role, common, practical, user, 05-nested-conditionals, syntax, rule, example:, number, mistakes"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, the, intermediate, multilingual, else, used, english, important, hindi, explanation:, nested, nesting, guard"
   },
   {
     "title": "06. The Ternary Operator in C - C Language",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/06-conditionals/06-ternary-operator.html",
     "snippet": "06. The Ternary Operator - C Language Course Learn Coding Menu 06. The Ternary Operator in C \u25cf Difficulty: Beginner | Inline Expression Branching &amp; Conditional Assignment Definition The ternary operator ( ? : ) is C's only three-operand operator. It evaluates a condition expr...",
     "topic": "Conditionals & Control Flow",
-    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, challenge, roman, effect, common, inline, practical, syntax, pluralization, const, example:, printf, 06-ternary-operator"
+    "keywords": "conditionals, if statement, if else, switch statement, ternary operator, c, the, intermediate, multilingual, effect, inline, used, double, english, important, hindi, explanation:, finding"
   },
   {
     "title": "01. The For Loop &amp; C99 Block Declarations - C Language",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/07-loops/01-for-loop.html",
     "snippet": "01. For Loop & Iteration Controls - C Language Course Learn Coding Menu 01. The For Loop &amp; C99 Block Declarations \u25cf Difficulty: Beginner | Entry-Controlled Counters, Block Scope &amp; Iteration Definition A for loop in C is an entry-controlled iterative control structure used...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, challenge, roman, infinite, common, practical, syntax, example:, len - 1, example, loop"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, the, 01-for-loop, intermediate, multilingual, multi-variable, used, calculation, english, important, hindi"
   },
   {
     "title": "02. The While Loop &amp; Event-Driven Iteration - C Language",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/07-loops/02-while-loop.html",
     "snippet": "02. The While Loop & Event-Driven Iteration - C Language Course Learn Coding Menu 02. The While Loop &amp; Event-Driven Iteration \u25cf Difficulty: Beginner | Entry-Gated Iteration, Stream Polling &amp; Sentinel Loops Definition A while loop is an entry-controlled loop structure in C...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, challenge, roman, while is_ready, b a b, common, gcd, practical, user, syntax, example:"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, the, intermediate, simple, multilingual, eof, used, english, important, hindi, explanation:"
   },
   {
     "title": "03. The Do-While Loop &amp; Guaranteed Execution - C Language",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/07-loops/03-do-while-loop.html",
     "snippet": "03. The Do-While Loop & Guaranteed Execution - C Language Course Learn Coding Menu 03. The Do-While Loop &amp; Guaranteed Execution \u25cf Difficulty: Beginner | Exit-Gated Iteration, Trailing Semicolons &amp; Menu Systems Definition A do-while loop is an exit-controlled iterative con...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, challenge, roman, system, console, common, interactive, guaranteed, practical, syntax, menu"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, the, menu, intermediate, simple, valid, system, multilingual, used, english, important"
   },
   {
     "title": "04. Nested Loops &amp; 2D Matrix Traversal in C - C Language",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/07-loops/04-nested-loops.html",
     "snippet": "04. Nested Loops & 2D Grid Traversal - C Language Course Learn Coding Menu 04. Nested Loops &amp; 2D Matrix Traversal in C \u25cf Difficulty: Intermediate | Multidimensional Iteration &amp; Row-Major Memory Cache Efficiency Definition A nested loop consists of one loop placed entirely...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, challenge, triangle, pattern, roman, matrix row col, for i 0 for i 0, common, multiplication_grid c, practical, syntax"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, row-major, intermediate, multilingual, pattern, used, english, important, hindi, explanation:, order"
   },
   {
     "title": "05. Break, Continue &amp; Jump Control Flow - C Language",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/07-loops/05-break-continue.html",
     "snippet": "05. Break, Continue & Loop Control Flow - C Language Course Learn Coding Menu 05. Break, Continue &amp; Jump Control Flow \u25cf Difficulty: Beginner | Early Loop Termination &amp; Iteration Skipping Definition The break and continue statements alter normal sequential loop execution i...",
     "topic": "Loops & Iteration",
-    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, challenge, roman, common, practical, syntax, example:, example, loop, search, multilingual"
+    "keywords": "loops, for loop, while loop, do while, nested loops, break, continue, c, intermediate, multilingual, used, english, important, hindi, search, goto, explanation:, error"
   },
   {
     "title": "01. Function Prototypes &amp; Definitions in C - C Language",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/08-functions/01-prototypes-definitions.html",
     "snippet": "01. Function Prototypes & Definitions - C Language Course Learn Coding Menu 01. Function Prototypes &amp; Definitions in C \u25cf Difficulty: Intermediate | Declarations, Definitions &amp; Call Stack Frame Lifecycle Definition A function prototype (declaration) in C informs the compil...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, definitions, roman, challenge, common, practical, diagnostics, int func void, syntax, int, frame"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, float f int, intermediate, multilingual, parameter, used, english, important, hindi, explanation:, int func void"
   },
   {
     "title": "02. Parameters: Pass-by-Value vs Pointer Reference Mutation - C Language",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/08-functions/02-parameters-pass-by-value-ref.html",
     "snippet": "02. Parameters: Pass-by-Value vs Pointer Reference - C Language Course Learn Coding Menu 02. Parameters: Pass-by-Value vs Pointer Reference Mutation \u25cf Difficulty: Intermediate | Parameter Passing Mechanics, Memory Copying &amp; Pointer Indirection Definition In C, all parameters ...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, challenge, pass-by-value, swap, roman, swap amp a amp b, common, practical, syntax, const, read-only"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, the, intermediate, multilingual, amp var, used, english, important, hindi, explanation:, swap amp a amp b"
   },
   {
     "title": "03. Recursion &amp; Call Stack Unwinding in C - C Language",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/08-functions/03-recursion-in-c.html",
     "snippet": "03. Recursion & Call Stack Unwinding - C Language Course Learn Coding Menu 03. Recursion &amp; Call Stack Unwinding in C \u25cf Difficulty: Intermediate | Self-Referential Functions, Base Cases &amp; Stack Overflow Risks Definition Recursion is a programming technique where a function...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, challenge, roman, winding, tail-call, common, practical, diagnostics, framing, syntax, example:"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, the, intermediate, tail-recursive, multilingual, used, calculation, english, important, hindi, explanation:"
   },
   {
     "title": "04. Function Scope, Storage Classes &amp; Lifetime - C Language",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/08-functions/04-function-scope-and-lifetime.html",
     "snippet": "04. Function Scope, Storage & Lifetime - C Language Course Learn Coding Menu 04. Function Scope, Storage Classes &amp; Lifetime \u25cf Difficulty: Intermediate | Block Scope, File Linkage &amp; Static State Retention Definition In C, scope dictates the region of program text where an ...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, challenge, roman, common, practical, file, syntax, memory, example:, static int call_count 0, multilingual"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, intermediate, multilingual, lifetime, global, used, english, important, scope, explanation:, hindi"
   },
   {
     "title": "05. Function Pointers &amp; Event Callbacks in C - C Language",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/08-functions/05-function-pointers-callbacks.html",
     "snippet": "05. Function Pointers & Event Callbacks - C Language Course Learn Coding Menu 05. Function Pointers &amp; Event Callbacks in C \u25cf Difficulty: Advanced | Executable Memory Addresses, Callbacks &amp; qsort Integration Definition A function pointer is a pointer variable that stores t...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, challenge, roman, int func_ptr int int, system, common, practical, syntax, standard, int, comparator"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, intermediate, system, multilingual, used, english, important, register, explanation:, parsing, hindi"
   },
   {
     "title": "06. Variadic Functions &amp; C99 Inline Optimizations - C Language",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/08-functions/06-variadic-inline-functions.html",
     "snippet": "06. Variadic & Inline Functions - C Language Course Learn Coding Menu 06. Variadic Functions &amp; C99 Inline Optimizations \u25cf Difficulty: Advanced | Variable Parameter Lists (stdarg.h) &amp; Inline Expansion Definition A variadic function in C is a function that accepts a variabl...",
     "topic": "Functions & Callbacks",
-    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, challenge, roman, utility, common, inline, practical, syntax, optimizations, example:, printf"
+    "keywords": "functions, function prototypes, parameters, pass by value, recursion, function pointers, callbacks, c, optimizations, intermediate, simple, multilingual, inline, used, english, important, hindi, explanation:"
   },
   {
     "title": "01. 1D Arrays &amp; Contiguous Memory Layout in C - C Language",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/09-arrays/01-1d-arrays-memory.html",
     "snippet": "01. 1D Arrays & Contiguous Memory Layout - C Language Course Learn Coding Menu 01. 1D Arrays &amp; Contiguous Memory Layout in C \u25cf Difficulty: Beginner | Sequential RAM Layout, Zero-Based Indexing &amp; Address Offsets Definition A 1D array in C is a contiguous block of memory al...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, challenge, roman, arr i, in-place, common, practical, syntax, memory, reversing, sizeof int 4"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, intermediate, multilingual, reversing, used, arr 2, arrays, important, english, offset, explanation:"
   },
   {
     "title": "02. 2D &amp; Multidimensional Matrices in C - C Language",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/09-arrays/02-2d-multidimensional-arrays.html",
     "snippet": "02. 2D & Multidimensional Matrices - C Language Course Learn Coding Menu 02. 2D &amp; Multidimensional Matrices in C \u25cf Difficulty: Intermediate | Grid Layouts, Row-Major Order &amp; Matrix Operations Definition A 2D array (matrix) in C is an array of 1D arrays, logically structur...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, challenge, roman, matrix row col, matrix col row, common, cols, practical, syntax, standard, formula"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, result i j a i k b k j, row-major, intermediate, transposition, multilingual, r c, used, arrays, important, english"
   },
   {
     "title": "03. Passing Arrays to Functions &amp; Pointer Decay - C Language",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/09-arrays/03-passing-arrays-to-functions.html",
     "snippet": "03. Passing Arrays to Functions & Pointer Decay - C Language Course Learn Coding Menu 03. Passing Arrays to Functions &amp; Pointer Decay \u25cf Difficulty: Intermediate | Array Decay to Pointer, Size Loss &amp; Const Guarding Definition In C, when an array name is passed as an argume...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, challenge, roman, in-place, common, practical, 8 4 2, syntax, const, read-only, example:"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, the, intermediate, multilingual, parameter, used, arrays, important, english, explanation:, matrices"
   },
   {
     "title": "04. C99 Variable-Length Arrays (VLAs) &amp; Pitfalls - C Language",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/09-arrays/04-variable-length-arrays.html",
     "snippet": "04. C99 Variable-Length Arrays (VLAs) - C Language Course Learn Coding Menu 04. C99 Variable-Length Arrays (VLAs) &amp; Pitfalls \u25cf Difficulty: Advanced | Runtime Stack Allocation, C11 Optionality &amp; Heap Alternatives Definition A Variable-Length Array (VLA) is a C feature intr...",
     "topic": "Arrays",
-    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, challenge, roman, common, practical, n 1000000, syntax, malloc, int vla size, example:, multilingual"
+    "keywords": "array, 1d array, 2d array, multidimensional, matrix, vla, contiguous memory, c, dynamic, allocation, using, intermediate, simple, multilingual, 04-variable-length-arrays, parameter, buffer, used"
   },
   {
     "title": "01. Pointer Basics &amp; Memory Addresses in C - C Language",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/10-pointers/01-pointer-basics-addresses.html",
     "snippet": "01. Pointer Basics & Memory Addresses - C Language Course Learn Coding Menu 01. Pointer Basics &amp; Memory Addresses in C \u25cf Difficulty: Beginner | Direct RAM Addressing, Address-Of (&amp;) &amp; Indirection (*) Definition A pointer is a specialized variable that stores the physi...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, challenge, roman, int ptr amp secret_code, types, common, practical, syntax, memory, basics, malloc, int"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, across, intermediate, multilingual, mutating, types, used, double, english, important, hindi, and"
   },
   {
     "title": "02. Pointer Arithmetic &amp; Array Equivalence in C - C Language",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/10-pointers/02-pointer-arithmetic.html",
     "snippet": "02. Pointer Arithmetic & Array Relationships - C Language Course Learn Coding Menu 02. Pointer Arithmetic &amp; Array Equivalence in C \u25cf Difficulty: Intermediate | Type-Scaled Offset Scaling, ptr++ &amp; Array Bracket Syntax Definition Pointer arithmetic is the operation of addin...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, arr, roman, challenge, arr i, proof, arithmetic, common, practical, sizeof ptr, ptr - 2, syntax"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, the, string, i arr, intermediate, multilingual, valid, arr i i arr, used, english, important, hindi"
   },
   {
     "title": "03. Double Pointers &amp; Multi-Level Indirection - C Language",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/10-pointers/03-double-pointers.html",
     "snippet": "03. Double Pointers & Multi-Level Indirection - C Language Course Learn Coding Menu 03. Double Pointers &amp; Multi-Level Indirection \u25cf Difficulty: Advanced | Pointers to Pointers (**ptr), Dynamic 2D Arrays &amp; Pointer Mutation Definition A double pointer (pointer to a pointer)...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, challenge, roman, pattern, common, practical, syntax, int, multi-level, example:, 50, 0x2000"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, dynamic, allocation, int matrix, intermediate, multilingual, pptr, pattern, used, double, buffer, important"
   },
   {
     "title": "04. Const Pointers &amp; Generic Void Pointers in C - C Language",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/10-pointers/04-const-and-void-pointers.html",
     "snippet": "04. Const Pointers & Generic Void Pointers - C Language Course Learn Coding Menu 04. Const Pointers &amp; Generic Void Pointers in C \u25cf Difficulty: Intermediate | Read-Only Pointer Safety, Constant Addresses &amp; Generic Memory Buffers Definition A const pointer qualification spe...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, challenge, roman, swap, types, utility, common, practical, syntax, malloc, const, rule"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, the, intermediate, multilingual, types, used, english, important, hindi, explanation:, free, pointers"
   },
   {
     "title": "05. Dangling, Wild &amp; NULL Pointer Safety in C - C Language",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/10-pointers/05-dangling-wild-null-pointers.html",
     "snippet": "05. Dangling, Wild & NULL Pointer Safety - C Language Course Learn Coding Menu 05. Dangling, Wild &amp; NULL Pointer Safety in C \u25cf Difficulty: Advanced | Memory Hazards, Segmentation Faults &amp; Defensive Idioms Definition Memory safety vulnerabilities in C stem from improper po...",
     "topic": "Pointers & Memory Architecture",
-    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, challenge, roman, from, common, practical, syntax, frame, example:, int p null, multilingual, double"
+    "keywords": "pointer, memory address, pointer arithmetic, double pointer, null pointer, dangling pointer, c, intermediate, multilingual, used, checks, double, important, english, explanation:, hindi, free, 05-dangling-wild-null-pointers"
   },
   {
     "title": "01. String Basics &amp; The Null Terminator (\\0) - C Language",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/11-strings/01-string-basics-null-terminator.html",
     "snippet": "01. String Basics & The Null Terminator - C Language Course Learn Coding Menu 01. String Basics &amp; The Null Terminator (\\0) \u25cf Difficulty: Beginner | Character Array Buffers, Null Terminators &amp; Read-Only Literals Definition In C, a string is defined as a sequence of charact...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, challenge, roman, const char str hello, common, practical, syntax, basics, memory, truncating, read-only"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, the, string, intermediate, multilingual, used, arrays, important, english, explanation:, hindi"
   },
   {
     "title": "02. Standard String Handling Functions (&lt;string.h&gt;) - C Language",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/11-strings/02-string-handling-functions.html",
     "snippet": "02. String Handling Functions (string.h) - C Language Course Learn Coding Menu 02. Standard String Handling Functions (&lt;string.h&gt;) \u25cf Difficulty: Beginner | String Length, Copying, Concatenation, Comparison &amp; Tokenization Definition The standard C library header &lt;stri...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, challenge, roman, handling, common, practical, syntax, standard, summary, example:, strtok"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, string, searching, intermediate, using, strtok, multilingual, used, apple, english, important"
   },
   {
     "title": "03. Pointer-Based String Traversal &amp; In-Place Manipulation - C Language",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/11-strings/03-string-traversal-manipulation.html",
     "snippet": "03. String Traversal & In-Place Manipulation - C Language Course Learn Coding Menu 03. Pointer-Based String Traversal &amp; In-Place Manipulation \u25cf Difficulty: Intermediate | Pointer Increment Traversal, ctype.h Transformations &amp; In-Place Reversal Definition In C, strings can...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, challenge, roman, pattern, uppercase, while str 0 str, in-place, transformation, common, practical, syntax"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, string, intermediate, multilingual, pattern, used, english, important, reversal, explanation:, hindi"
   },
   {
     "title": "04. Safe Bounded String Functions &amp; Buffer Safety - C Language",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/11-strings/04-safe-string-functions-buffer-overflows.html",
     "snippet": "04. Safe Bounded String Functions & Buffer Safety - C Language Course Learn Coding Menu 04. Safe Bounded String Functions &amp; Buffer Safety \u25cf Difficulty: Advanced | Buffer Overflow Vulnerabilities, snprintf, strncpy &amp; Secure Inputs Definition A buffer overflow occurs when a...",
     "topic": "Strings in C",
-    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, bounded, roman, challenge, sizeof buf - 1, utility, console, common, practical, syntax, reading"
+    "keywords": "strings, null terminator, string handling, string.h, strcpy, strlen, strcmp, c, string, intermediate, multilingual, buffer, used, strlen src gt sizeof dest, english, important, defensive, explanation:"
   },
   {
     "title": "01. Heap Allocation with malloc(), calloc() &amp; free() - C Language",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/12-dynamic-memory/01-malloc-calloc-free.html",
     "snippet": "01. Heap Allocation with malloc(), calloc() & free() - C Language Course Learn Coding Menu 01. Heap Allocation with malloc(), calloc() &amp; free() \u25cf Difficulty: Intermediate | Dynamic Heap Storage, Zero-Initialization &amp; Deallocation Definition Dynamic memory allocation enabl...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, challenge, roman, 01-malloc-calloc-free, common, practical, syntax, example:, free numbers numbers null, int p int malloc, multilingual"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, dynamic, allocation, intermediate, multilingual, used, english, important, integer, explanation:, hindi"
   },
   {
     "title": "02. Dynamic Buffer Resizing with realloc() - C Language",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/12-dynamic-memory/02-realloc-dynamic-resizing.html",
     "snippet": "02. Dynamic Buffer Resizing with realloc() - C Language Course Learn Coding Menu 02. Dynamic Buffer Resizing with realloc() \u25cf Difficulty: Intermediate | Heap Resizing, Temporary Pointer Guards &amp; Capacity Doubling Definition The realloc() function in C adjusts the allocated by...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, challenge, roman, pattern, arr, from, space, in-place, common, excess, practical"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, dynamic, intermediate, multilingual, buffer, used, pattern, english, important, hindi, vector"
   },
   {
     "title": "03. Memory Leak Detection, Valgrind &amp; AddressSanitizer - C Language",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/12-dynamic-memory/03-memory-leaks-valgrind-asan.html",
     "snippet": "03. Memory Leaks, Valgrind & AddressSanitizer (ASan) - C Language Course Learn Coding Menu 03. Memory Leak Detection, Valgrind &amp; AddressSanitizer \u25cf Difficulty: Advanced | Heap Leak Hazards, Valgrind Memcheck &amp; GCC AddressSanitizer (-fsanitize=address) Definition A memory ...",
     "topic": "Dynamic Memory Allocation",
-    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, challenge, roman, sanitizers, common, detection, practical, int leaked_buffer malloc, memory, example:, leak-free"
+    "keywords": "dynamic memory, malloc, calloc, free, realloc, memory leak, heap allocation, c, use-after-free, intermediate, multilingual, ptr malloc 20 ptr malloc 40, used, english, important, hindi, explanation:, detection"
   },
   {
     "title": "01. Struct Declarations, Initializers &amp; typedef - C Language",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/13-structures/01-struct-declaration-typedef.html",
     "snippet": "01. Struct Declarations, Initializers & typedef - C Language Course Learn Coding Menu 01. Struct Declarations, Initializers &amp; typedef \u25cf Difficulty: Beginner | Custom Composite Records, Member Dot Operator (.) &amp; Type Aliases Definition A structure ( struct ) in C is a comp...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, challenge, roman, common, practical, syntax, memory, example:, patterns, record, multilingual"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, intermediate, simple, multilingual, used, english, important, hindi, explanation:, initialization, gpa"
   },
   {
     "title": "02. Pointers to Structs &amp; The Arrow Operator (-&gt;) - C Language",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/13-structures/02-pointers-to-structs-arrow-operator.html",
     "snippet": "02. Pointers to Structs & The Arrow Operator (->) - C Language Course Learn Coding Menu 02. Pointers to Structs &amp; The Arrow Operator (-&gt;) \u25cf Difficulty: Intermediate | Struct Address Manipulation, Arrow Shorthand &amp; Zero-Copy In-Place Function Mutation Definition A point...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, challenge, roman, in-place, common, practical, syntax, example:, - gt, multilingual, mistakes"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, the, intermediate, multilingual, used, english, important, hindi, explanation:, gpa, precedence"
   },
   {
     "title": "03. Arrays of Structs &amp; Nested Struct Composition - C Language",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/13-structures/03-arrays-of-structs-nested-structs.html",
     "snippet": "03. Arrays of Structs & Nested Struct Composition - C Language Course Learn Coding Menu 03. Arrays of Structs &amp; Nested Struct Composition \u25cf Difficulty: Beginner to Intermediate | In-Memory Database Tables &amp; Multi-Level Object Hierarchies Definition An array of structs is ...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, challenge, roman, operators, common, practical, syntax, chaining, example:, multilingual, mistakes"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, searching, intermediate, multilingual, useraccount, used, arrays, important, english, explanation:, hindi"
   },
   {
     "title": "04. Memory Padding, Struct Alignment &amp; offsetof() - C Language",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/13-structures/04-padding-alignment-offsetof.html",
     "snippet": "04. Memory Padding, Struct Alignment & offsetof() - C Language Course Learn Coding Menu 04. Memory Padding, Struct Alignment &amp; offsetof() \u25cf Difficulty: Advanced | CPU Data Alignment, Padding Bytes, Member Reordering &amp; offsetof() Definition Memory alignment is a hardware r...",
     "topic": "Structures",
-    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, reordering, diagram, roman, challenge, common, practical, syntax, memory, bad, int"
+    "keywords": "struct, typedef, arrow operator, struct pointers, array of structs, padding, alignment, c, intermediate, multilingual, lt stddef h gt, reordering, used, double, english, important, hindi, explanation:"
   },
   {
     "title": "01. Unions &amp; Shared Memory Layout in C - C Language",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/14-unions-and-bit-fields/01-unions-shared-memory.html",
     "snippet": "01. Unions & Shared Memory Layout - C Language Course Learn Coding Menu 01. Unions &amp; Shared Memory Layout in C \u25cf Difficulty: Intermediate | Overlapping Memory Locations, Variant Data Types &amp; Tagged Unions Definition A union in C is a user-defined composite type where all ...",
     "topic": "Unions & Bit Fields",
-    "keywords": "union, bit fields, shared memory, hardware registers, c, challenge, roman, pattern, punning, common, practical, shared, memory, syntax, ieee-754, int, variant, example:"
+    "keywords": "union, bit fields, shared memory, hardware registers, c, data i, allocation, intermediate, multilingual, pattern, used, double, english, important, hindi, explanation:, overlap, tagged"
   },
   {
     "title": "02. Bit-Fields &amp; Hardware Register Mapping in C - C Language",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/14-unions-and-bit-fields/02-bit-fields-hardware-registers.html",
     "snippet": "02. Bit-Fields & Hardware Register Mapping - C Language Course Learn Coding Menu 02. Bit-Fields &amp; Hardware Register Mapping in C \u25cf Difficulty: Advanced | Explicit Bit Specification (: width), Memory Compaction &amp; Address Limitations Definition A bit-field is a C structure ...",
     "topic": "Unions & Bit Fields",
-    "keywords": "union, bit fields, shared memory, hardware registers, c, challenge, access, roman, hardware, common, unsigned int baud_rate : 5, practical, 02-bit-fields-hardware-registers, _bool, syntax, standard, simulation, amp field"
+    "keywords": "union, bit fields, shared memory, hardware registers, c, bit-fields, intermediate, simple, multilingual, access, used, english, important, register, explanation:, hindi, definition, standard"
   },
   {
     "title": "01. Enumeration Constants (`enum`) &amp; Type Aliasing (`typedef`) - C Language",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/15-enums/01-enum-basics-and-typedef.html",
     "snippet": "01. enum Basics &amp; typedef - C Language Learn Coding Menu 01. Enumeration Constants (`enum`) &amp; Type Aliasing (`typedef`) \u25cf Difficulty: Beginner | Named Integer Constants, Custom Type Aliases &amp; Explicit Value Assignments Definition An enumeration ( enum ) is a user-defi...",
     "topic": "01. Enumeration Constants (`enum`) &amp; Type Aliasing (`typedef`)",
-    "keywords": "c, 01 enum basics and typedef, challenge, roman, practical, constants, example:, log_level_info 1, multilingual, enum, explanation:, success 0, practice, typedef, beginner, marathi, english, amp"
+    "keywords": "c, 01 enum basics and typedef, multilingual, english, hindi, explanation:, definition, typedef enum loglevel, navigation, coding, example:, questions, amp, enumeration, marathi, roman, explanation, success 0"
   },
   {
     "title": "02. Building Finite State Machines with Enums &amp; `switch` Dispatch - C Language",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/15-enums/02-enum-state-machines.html",
     "snippet": "02. Enum State Machines - C Language Learn Coding Menu 02. Building Finite State Machines with Enums &amp; `switch` Dispatch \u25cf Difficulty: Beginner | State Machine Dispatch, Traffic Signal Control &amp; Exhaustive Switch Cases Definition A Finite State Machine (FSM) tracks system...",
     "topic": "02. Building Finite State Machines with Enums &amp; `switch` Dispatch",
-    "keywords": "c, 02 enum state machines, challenge, roman, switch current, practical, example:, multilingual, enum, explanation:, practice, order_delivered, beginner, marathi, english, machine, order_created, dispatch"
+    "keywords": "c, 02 enum state machines, multilingual, english, hindi, explanation:, traffic, order_shipped, definition, navigation, coding, state, example:, questions, amp, 02-enum-state-machines, switch, marathi"
   },
   {
     "title": "01. File Streams, fopen(), fclose() &amp; Access Modes - C Language",
@@ -596,7 +596,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/16-file-handling/01-fopen-fclose-modes.html",
     "snippet": "01. File Streams, fopen(), fclose() & Access Modes - C Language Course Learn Coding Menu 01. File Streams, fopen(), fclose() &amp; Access Modes \u25cf Difficulty: Beginner | FILE* Pointers, Stream Handles, File Modes &amp; NULL Validation Definition In C, a file stream is represented ...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, challenge, access, roman, handling, common, practical, file, syntax"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, stdin, overview, intermediate, multilingual, access, used, english, appender"
   },
   {
     "title": "02. Formatted Text File I/O in C - C Language",
@@ -606,7 +606,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/16-file-handling/02-fprintf-fscanf-text-io.html",
     "snippet": "02. Formatted Text I/O (fprintf, fscanf, fgets, fputs) - C Language Course Learn Coding Menu 02. Formatted Text File I/O in C \u25cf Difficulty: Beginner | fprintf(), fscanf(), Line-by-Line Reading &amp; EOF Validation Definition Formatted text file I/O in C uses functions like fprint...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, challenge, roman, parser, common, 02-fprintf-fscanf-text-io, practical, file, syntax"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, fscanf fp fmt, parser, intermediate, multilingual, eof, used, english, important"
   },
   {
     "title": "03. Binary File I/O (fread &amp; fwrite) in C - C Language",
@@ -616,7 +616,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/16-file-handling/03-fread-fwrite-binary-io.html",
     "snippet": "03. Binary File I/O (fread & fwrite) - C Language Course Learn Coding Menu 03. Binary File I/O (fread &amp; fwrite) in C \u25cf Difficulty: Intermediate | Direct RAM Struct Persistence, Binary Streams &amp; Record Reading Definition Binary file I/O writes and reads raw memory byte blo...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, challenge, roman, binary, common, practical, file, flags, syntax"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, intermediate, multilingual, used, english, important, hindi, and, explanation:"
   },
   {
     "title": "04. Random Access File Seeking (fseek, ftell, rewind) - C Language",
@@ -626,7 +626,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/16-file-handling/04-fseek-ftell-random-access.html",
     "snippet": "04. Random Access File Seeking (fseek, ftell, rewind) - C Language Course Learn Coding Menu 04. Random Access File Seeking (fseek, ftell, rewind) \u25cf Difficulty: Intermediate | File Stream Cursor Positioning, File Size Measurement &amp; Direct Record Access Definition Random access...",
     "topic": "File Handling in C",
-    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, challenge, access, roman, fseek fp 20 seek_cur, binary, in-place, common, practical"
+    "keywords": "file handling, fopen, fclose, fprintf, fscanf, fread, fwrite, fseek, ftell, c, intermediate, multilingual, 04-fseek-ftell-random-access, access, used, english, important, hindi"
   },
   {
     "title": "01. #include, #define &amp; Function-Like Macros - C Language",
@@ -636,7 +636,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/17-preprocessor/01-include-define-macros.html",
     "snippet": "01. #include, #define & Function-Like Macros - C Language Course Learn Coding Menu 01. #include, #define &amp; Function-Like Macros \u25cf Difficulty: Beginner to Intermediate | Text Replacement, Macro Parenthesization &amp; Multi-Statement Idioms Definition The #include directive ins...",
     "topic": "01. #include, #define &amp; Function-Like Macros",
-    "keywords": "c, 01 include define macros, challenge, roman, common, practical, syntax, max x y, constants, example:, define min a b a lt b a : b, include lt header h gt, search, multilingual, mistakes, traps, usr include, explanation:"
+    "keywords": "c, 01 include define macros, the, include header h, intermediate, multilingual, include my_header h, used, side-effect, important, english, search, explanation:, hindi, usr include, paths, max x y, define max_buffer_size 1024"
   },
   {
     "title": "02. Conditional Compilation &amp; Include Guards - C Language",
@@ -646,7 +646,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/17-preprocessor/02-conditional-compilation.html",
     "snippet": "02. Conditional Compilation & Include Guards - C Language Course Learn Coding Menu 02. Conditional Compilation &amp; Include Guards \u25cf Difficulty: Beginner to Intermediate | #ifdef, #ifndef, Platform Independence &amp; Header Protection Definition Conditional compilation allows de...",
     "topic": "02. Conditional Compilation &amp; Include Guards",
-    "keywords": "c, 02 conditional compilation, challenge, roman, pattern, system, common, practical, operating, syntax, summary, example:, 02-conditional-compilation, macro, multilingual, mistakes, conditional, adaptation"
+    "keywords": "c, 02 conditional compilation, ifdef debug, guards, intermediate, system, multilingual, _win32, pattern, used, else, english, important, hindi, explanation:, error, 02-conditional-compilation, guard"
   },
   {
     "title": "03. #pragma, Stringification (#) &amp; Token Concatenation (##) - C Language",
@@ -656,7 +656,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/17-preprocessor/03-pragma-stringification-concatenation.html",
     "snippet": "03. #pragma, Stringification (#) & Token Concatenation (##) - C Language Course Learn Coding Menu 03. #pragma, Stringification (#) &amp; Token Concatenation (##) \u25cf Difficulty: Advanced | Advanced Preprocessor Operators, Predefined Diagnostic Macros &amp; #pragma Definition The st...",
     "topic": "03. #pragma, Stringification (#) &amp; Token Concatenation (##)",
-    "keywords": "c, 03 pragma stringification concatenation, challenge, roman, pragma, common, practical, file, token, syntax, standard, __func__, example:, 42, multilingual, once, mistakes, explanation:"
+    "keywords": "c, 03 pragma stringification concatenation, guards, intermediate, diagnostic, multilingual, pragma, used, english, important, hindi, explanation:, macros, built-in, stubs, preprocessor, standard, definition"
   },
   {
     "title": "18. Storage Classes (auto, register, static, extern) in C - C Language",
@@ -666,7 +666,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/18-storage-classes.html",
     "snippet": "18. Storage Classes & Scope Qualifiers - C Language Course Learn Coding Menu 18. Storage Classes (auto, register, static, extern) in C \u25cf Difficulty: Intermediate | Variable Lifetime, Scope Visibility &amp; Linkage Rules Definition A storage class in C defines the scope (visibilit...",
     "topic": "Storage Classes in C",
-    "keywords": "storage classes, auto, register, static, extern, scope, lifetime, linkage, c, challenge, roman, common, practical, file, syntax, example:, multilingual, mistakes"
+    "keywords": "storage classes, auto, register, static, extern, scope, lifetime, linkage, c, the, intermediate, multilingual, global, used, english, important, explanation:, hindi"
   },
   {
     "title": "19. Command Line Arguments (argc, argv) in C - C Language",
@@ -676,7 +676,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/19-command-line-arguments.html",
     "snippet": "19. Command Line Arguments (argc, argv) - C Language Course Learn Coding Menu 19. Command Line Arguments (argc, argv) in C \u25cf Difficulty: Beginner to Intermediate | Terminal Flag Parsing, Argument Conversion &amp; Validation Definition Command line arguments are parameters passed ...",
     "topic": "Command Line Arguments",
-    "keywords": "command line arguments, argc, argv, main parameters, CLI, c, challenge, roman, parser, common, practical, argv 3 42, syntax, line, example:, robust, argv argc, multilingual"
+    "keywords": "command line arguments, argc, argv, main parameters, CLI, c, the, string, parser, intermediate, multilingual, strtol, used, argv 1 input txt, numeric, important, english, vector"
   },
   {
     "title": "20. Multi-File Projects, Header Files (.h) &amp; Makefiles - C Language",
@@ -686,7 +686,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/20-multi-file-projects.html",
     "snippet": "20. Multi-File Projects & Header Files (.h) - C Language Course Learn Coding Menu 20. Multi-File Projects, Header Files (.h) &amp; Makefiles \u25cf Difficulty: Intermediate to Advanced | Translation Units, Separate Compilation &amp; Build Orchestration Definition A multi-file project ...",
     "topic": "Multi-File Projects & Headers",
-    "keywords": "multi-file, header files, include guards, makefile, linking, translation units, c, challenge, roman, common, math_utils h, practical, file, example, obj, multilingual, pipeline, mistakes"
+    "keywords": "multi-file, header files, include guards, makefile, linking, translation units, c, the, multilingual, used, english, important, hindi, explanation:, definition, output, navigation, file"
   },
   {
     "title": "01. System Error Inspection (`errno`, `perror`, `strerror`) - C Language",
@@ -696,7 +696,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/21-error-handling/01-errno-strerror-perror.html",
     "snippet": "01. System Errors errno &amp; perror - C Language Learn Coding Menu 01. System Error Inspection (`errno`, `perror`, `strerror`) \u25cf Difficulty: Intermediate | System Error Codes, Human-Readable Messages &amp; Standard Error Stream Output Definition When C standard library or system...",
     "topic": "01. System Error Inspection (`errno`, `perror`, `strerror`)",
-    "keywords": "c, 01 errno strerror perror, challenge, roman, open, system, practical, file, example:, multilingual, explanation:, practice, error, strerror, beginner, strerror errno, marathi, fopen"
+    "keywords": "c, 01 errno strerror perror, multilingual, system, strerror, english, hindi, explanation:, failure, perror, error, enoent 2, inspection, definition, fopen, errno, navigation, strerror errno"
   },
   {
     "title": "02. Defensive Function Status Return Codes &amp; Resource Cleanup - C Language",
@@ -706,7 +706,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/21-error-handling/02-defensive-error-returns.html",
     "snippet": "02. Defensive Error Returns - C Language Learn Coding Menu 02. Defensive Function Status Return Codes &amp; Resource Cleanup \u25cf Difficulty: Intermediate | Return Code Conventions, Defensive Checks &amp; Cleanup Labels Definition In C, functions indicate execution success or failur...",
     "topic": "02. Defensive Function Status Return Codes &amp; Resource Cleanup",
-    "keywords": "c, 02 defensive error returns, challenge, roman, practical, cleanup, if temp null return -2, example:, multilingual, explanation:, practice, defensive, if buffer null return -1, beginner, marathi, function, english, -1"
+    "keywords": "c, 02 defensive error returns, multilingual, english, hindi, defensive, explanation:, 02-defensive-error-returns, definition, divide int a int b int result, navigation, coding, example:, questions, amp, cleanup, marathi, roman"
   },
   {
     "title": "22. Debugging with GDB, Valgrind &amp; Compiler Sanitizers - C Language",
@@ -716,7 +716,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/22-debugging-and-sanitizers.html",
     "snippet": "22. Debugging with GDB, Valgrind & Sanitizers - C Language Course Learn Coding Menu 22. Debugging with GDB, Valgrind &amp; Compiler Sanitizers \u25cf Difficulty: Advanced | GDB Breakpoints, Backtraces, ASan (-fsanitize=address) &amp; UBSan Definition Debugging is the process of diagno...",
     "topic": "Debugging & Sanitizers",
-    "keywords": "debugging, gdb, valgrind, addresssanitizer, asan, memory leaks, segfault, c, challenge, roman, sanitizers, common, practical, gcc -g -wall main c -o myprog, flags, memory, -fsanitize undefined, next"
+    "keywords": "debugging, gdb, valgrind, addresssanitizer, asan, memory leaks, segfault, c, next, -fsanitize undefined, intermediate, multilingual, diagnosing, used, checks, english, important, hindi"
   },
   {
     "title": "23. ISO C Standard Library Overview &amp; Essential Headers - C Language",
@@ -726,7 +726,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/23-standard-library.html",
     "snippet": "23. C Standard Library Overview & Essential Headers - C Language Course Learn Coding Menu 23. ISO C Standard Library Overview &amp; Essential Headers \u25cf Difficulty: Beginner to Intermediate | ISO C Headers, Math, Pseudo-Random Numbers, Time &amp; Utilities Definition The C Standar...",
     "topic": "C Standard Library",
-    "keywords": "standard library, stdlib.h, stdio.h, string.h, math.h, time.h, c, challenge, roman, system, common, practical, syntax, standard, lt math h gt, malloc, iso, walkthroughs"
+    "keywords": "standard library, stdlib.h, stdio.h, string.h, math.h, time.h, c, overview, multilingual, lt stdlib h gt, system, strtol, used, english, important, hindi, explanation:, free"
   },
   {
     "title": "24. Production C Mini-Projects &amp; Capstone Architectures - C Language",
@@ -736,7 +736,7 @@ if (!window.SEARCH_INDEX_COURSES['c']) {
     "url": "C/24-mini-projects.html",
     "snippet": "24. Production C Mini-Projects - C Language Course Learn Coding Menu 24. Production C Mini-Projects &amp; Capstone Architectures \u25cf Difficulty: Advanced | Comprehensive End-to-End Applications &amp; Capstone Implementations Definition This capstone module synthesizes all core C pr...",
     "topic": "C Capstone Mini Projects",
-    "keywords": "mini projects, capstone, CLI applications, c, challenge, roman, mini-projects, management, system, parser, getchar, common, practical, bank, line, strtok, fwrite, scanf d"
+    "keywords": "mini projects, capstone, CLI applications, c, management, parser, multilingual, system, strtok, used, fread, english, hindi, scanf d, explanation:, bank_records dat, architectures, list"
   }
 ]);
 }

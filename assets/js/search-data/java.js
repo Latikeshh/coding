@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/01-setup-java.html",
     "snippet": "01 Set Up Java Environment - Java Learn Coding Menu Set Up Java Development Environment (JDK 25) \u25cf Beginner Level | Setup Definition &amp; Purpose Setting up the Java Development Kit (JDK 25) provides the tools needed to develop, compile, and execute Java programs. The JDK includ...",
     "topic": "Java Environment Setup",
-    "keywords": "java, jdk, jre, javac, environment variables, setup, java -version, common, explanations, interactive, example, java_home bin, path, multilingual, pipeline, production, class, practice"
+    "keywords": "java, jdk, jre, javac, environment variables, setup, multilingual, environment, jvm, java -version, set, definition, explanations, path, output, navigation, java_home, execution"
   },
   {
     "title": "Java Program Structure & Main Method - Java SE Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/02-java-program-structure.html",
     "snippet": "02 Java Program Structure - Java Learn Coding Menu Java Program Structure & Main Method \u25cf Beginner Level | Core Fundamentals Definition &amp; Purpose A Java Program consists of class declarations containing the special public static void main(String[] args) entry-point method. Ev...",
     "topic": "Java Program Structure",
-    "keywords": "java, main method, class structure, public static void main, packages, common, explanations, example, multilingual, production, public, practice, void, program, signature, expected, amp, breakdown"
+    "keywords": "java, main method, class structure, public static void main, packages, public, multilingual, definition, explanations, output, navigation, amp, pitfalls, code, program, tiered, structure, practice"
   },
   {
     "title": "Variables & The 8 Primitive Data Types - Java SE Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/03-variables-and-data-types/01-variables-and-primitives.html",
     "snippet": "01 Variables & Primitive Data Types - Java Learn Coding Menu Variables & The 8 Primitive Data Types \u25cf Beginner Level | Java Core Syntax Definition A Variable is a named location in memory used to store data values. Java is a statically typed language featuring 8 Primitive Data Ty...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, types, common, explanations, 01-variables-and-primitives, long, example, primitive, multilingual, practice, data"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, the, multilingual, types, float, definition, explanations, navigation, byte, pitfalls, tiered"
   },
   {
     "title": "Type Casting & Type Conversion in Java - Java SE Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/03-variables-and-data-types/02-type-casting-and-conversion.html",
     "snippet": "02 Type Casting & Conversion - Java Learn Coding Menu Type Casting & Type Conversion in Java \u25cf Beginner Level | Java Core Syntax Definition Type Casting is the process of converting a variable from one primitive data type to another. Java supports Widening Casting (implicit autom...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, common, explanations, long, example, multilingual, practice, integer max_value, hierarchy, conversion, 99 99"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, multilingual, definition, explanations, hierarchy, navigation, pitfalls, tiered, code, long, 02-type-casting-and-conversion"
   },
   {
     "title": "Wrapper Classes, Autoboxing & Unboxing - Java SE Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/03-variables-and-data-types/03-wrapper-classes-and-autoboxing.html",
     "snippet": "03 Wrapper Classes & Autoboxing - Java Learn Coding Menu Wrapper Classes, Autoboxing & Unboxing \u25cf Intermediate Level | Java Core Syntax Definition Wrapper Classes ( Integer , Double , Boolean , Character , etc.) wrap primitive data types inside object wrappers, allowing primitive...",
     "topic": "Variables & Primitive Types",
-    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, common, integer val null int num val, explanations, 03-wrapper-classes-and-autoboxing, character, example, multilingual, unboxing, practice, autoboxing"
+    "keywords": "variable, data types, primitives, int, double, boolean, type casting, java, multilingual, integer, 03-wrapper-classes-and-autoboxing, arraylist lt double gt, autoboxing, definition, integer val null int num val, explanations, classes, navigation"
   },
   {
     "title": "01. Reading Console Input with `java.util.Scanner` - Java SE Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/04-input-and-output/01-scanner-input.html",
     "snippet": "01. Scanner Input - Java Learn Coding Menu 01. Reading Console Input with `java.util.Scanner` \u25cf Difficulty: Beginner | `System.in` Stream, Scanner Methods &amp; `nextLine()` Buffer Flushing Definition The Scanner class in java.util parses primitive types and strings from input st...",
     "topic": "Input & Output in Java",
-    "keywords": "scanner, system.out.println, system.err, formatting, java, challenge, roman, console, practical, details, nextline, java util scanner, reading, example:, nextint, scanner nextint, multilingual, scanner nextline"
+    "keywords": "scanner, system.out.println, system.err, formatting, java, multilingual, english, hindi, explanation:, reading, definition, navigation, coding, example:, system in, nextdouble, questions, amp"
   },
   {
     "title": "02. Formatted Console Output (`System.out.printf`) - Java SE Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/04-input-and-output/02-formatted-output-printf.html",
     "snippet": "02. Formatted Output printf - Java Learn Coding Menu 02. Formatted Console Output (`System.out.printf`) \u25cf Difficulty: Beginner | Format Specifiers (`%d`, `%f`, `%s`), Precision &amp; Width Padding Definition The System.out.printf() method formats and prints text to standard outpu...",
     "topic": "Input & Output in Java",
-    "keywords": "scanner, system.out.println, system.err, formatting, java, challenge, roman, system, console, practical, example:, pi 3 14159265, printf, multilingual, explanation:, practice, beginner, system out printf"
+    "keywords": "scanner, system.out.println, system.err, formatting, java, multilingual, system, english, hindi, and, explanation:, pi 3 14159265, formatted, 2f, printf, definition, system out printf, output"
   },
   {
     "title": "Arithmetic Operators in Java - Java SE Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/01-arithmetic-operators.html",
     "snippet": "01 Arithmetic Operators - Java Learn Coding Menu Arithmetic Operators in Java \u25cf Beginner Definition Arithmetic Operators perform mathematical calculations such as addition, subtraction, multiplication, division, and modulo. \ud83c\udf0d Multilingual Summary English Use + , - , * , / , and %...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, navigation, summary, definition, 01-arithmetic-operators, javaode, example, multilingual"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, summary, multilingual, navigation, 01-arithmetic-operators, example, javaode, definition"
   },
   {
     "title": "Relational Operators in Java - Java SE Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/02-relational-operators.html",
     "snippet": "02 Relational Operators - Java Learn Coding Menu Relational Operators in Java \u25cf Beginner Definition Relational Operators compare two values and return a boolean true (1) or false (0). \ud83c\udf0d Multilingual Summary English Use == , != , &lt; , &gt; , &lt;= , and &gt;= to compare values. ...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, gt, navigation, 02-relational-operators, summary, definition, javaode, example, multilingual, lt"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, summary, multilingual, lt, navigation, gt, 02-relational-operators, example, javaode, definition"
   },
   {
     "title": "Logical Operators in Java - Java SE Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/03-logical-operators.html",
     "snippet": "03 Logical Operators - Java Learn Coding Menu Logical Operators in Java \u25cf Beginner Definition Logical Operators combine multiple conditions using AND ( &amp;&amp; ), OR ( || ), and NOT ( ! ). \ud83c\udf0d Multilingual Summary English &amp;&amp; requires both true, || requires at least one t...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, navigation, amp amp, summary, definition, javaode, example, multilingual, 03-logical-operators"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, summary, amp amp, multilingual, navigation, example, 03-logical-operators, javaode, definition"
   },
   {
     "title": "Bitwise & Shift Operators in Java - Java SE Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/04-bitwise-operators.html",
     "snippet": "04 Bitwise & Shift Operators - Java Learn Coding Menu Bitwise & Shift Operators in Java \u25cf Beginner Definition Bitwise &amp; Shift Operators in Java include bitwise AND ( &amp; ), OR ( | ), XOR ( ^ ), complement ( ~ ), signed left shift ( &lt;&lt; ), signed right shift ( &gt;&gt; ...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, roman, lt lt, example, multilingual, shift, explanation:, marathi, english, amp, hindi, script"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, multilingual, lt lt, english, hindi, explanation:, definition, navigation, amp, gt gt gt, marathi, code"
   },
   {
     "title": "Assignment Operators in Java - Java SE Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/05-assignment-operators.html",
     "snippet": "05 Assignment Operators - Java Learn Coding Menu Assignment Operators in Java \u25cf Beginner Definition Assignment Operators assign values to variables, including compound operators like += and -= . \ud83c\udf0d Multilingual Summary English Use = for assignment and += , -= for shorthand calcula...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, navigation, summary, definition, javaode, example, 05-assignment-operators, multilingual"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, summary, multilingual, navigation, 05-assignment-operators, example, javaode, definition"
   },
   {
     "title": "Increment & Decrement in Java - Java SE Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/06-increment-decrement.html",
     "snippet": "06 Increment & Decrement - Java Learn Coding Menu Increment & Decrement in Java \u25cf Beginner Definition Increment ( ++ ) and Decrement ( -- ) Operators increase or decrease an integer variable's value by 1. \ud83c\udf0d Multilingual Summary English Pre-increment ( ++x ) increases first; post-...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, decrement, navigation, 06-increment-decrement, summary, definition, increment, javaode, example, --, multilingual"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, summary, multilingual, navigation, 06-increment-decrement, decrement, --, example, increment, javaode, definition"
   },
   {
     "title": "Special Java Operators in Java - Java SE Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/05-operators/07-special-java-operators.html",
     "snippet": "07 Special Java Operators - Java Learn Coding Menu Special Java Operators in Java \u25cf Beginner Definition Special Java Operators include the instanceof type comparison operator and the ternary conditional operator ( ?: ). \u26a1 Code Example String str = \"Hello Java\"; if (str instanceof...",
     "topic": "Java Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, roman, hindi, code, navigation, instanceof, marathi, definition, english, script, 07-special-java-operators, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, java, 07-special-java-operators, multilingual, navigation, instanceof, english, hindi, explanation:, special, script, marathi, code"
   },
   {
     "title": "If Statement in Java in Java - Java SE Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/06-conditionals/01-if-statement.html",
     "snippet": "01 If Statement in Java - Java Learn Coding Menu If Statement in Java in Java \u25cf Beginner Definition An if statement in Java strictly evaluates a boolean expression. \u26a1 Code Example public class IfDemo { public static void main(String[] args) { boolean isReady = true; if (isReady) ...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, roman, hindi, code, navigation, statement, definition, marathi, boolean, english, 01-if-statement, script, example, multilingual"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, multilingual, navigation, boolean, english, hindi, explanation:, script, statement, marathi, 01-if-statement, code, example, definition"
   },
   {
     "title": "If-Else Statement in Java in Java - Java SE Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/06-conditionals/02-if-else-statement.html",
     "snippet": "02 If-Else Statement in Java - Java Learn Coding Menu If-Else Statement in Java in Java \u25cf Beginner Definition An if-else statement provides binary decision branching in Java. \u26a1 Code Example public class IfElseDemo { public static void main(String[] args) { int val = 10; if (val %...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, roman, hindi, code, navigation, statement, definition, if-else, marathi, english, 02-if-else-statement, script, example, multilingual"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, multilingual, navigation, english, hindi, explanation:, if-else, script, statement, marathi, 02-if-else-statement, code, example, definition"
   },
   {
     "title": "Else-If Ladder in Java in Java - Java SE Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/06-conditionals/03-else-if-ladder.html",
     "snippet": "03 Else-If Ladder in Java - Java Learn Coding Menu Else-If Ladder in Java in Java \u25cf Beginner Definition An else-if ladder tests sequential conditions in Java. \u26a1 Code Example public class LadderDemo { public static void main(String[] args) { int score = 85; if (score >= 90) System...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, roman, ladder, hindi, 03-else-if-ladder, code, navigation, marathi, definition, else-if, english, script, example, multilingual"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, ladder, multilingual, navigation, english, hindi, 03-else-if-ladder, explanation:, script, marathi, else-if, code, example, definition"
   },
   {
     "title": "04. Switch Statements, Switch Expressions (`->`) &amp; Pattern Matching - Java SE Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/06-conditionals/04-switch-statements-and-expressions.html",
     "snippet": "04 Switch Statements & Expressions - Java Learn Coding Menu 04. Switch Statements, Switch Expressions (`->`) &amp; Pattern Matching \u25cf Difficulty: Beginner to Intermediate | Multi-Way Branching, Yield Expressions &amp; Pattern Matching Definition A switch statement evaluates an in...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, challenge, roman, pattern, seasonfinder java, practical, example:, multilingual, explanation:, yield, practice, traditional, marathi, english"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, multilingual, pattern, english, hindi, 04-switch-statements-and-expressions, explanation:, definition, expression, output, matching, navigation, coding, example:"
   },
   {
     "title": "Nested Conditionals in Java in Java - Java SE Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/06-conditionals/05-nested-conditionals.html",
     "snippet": "05 Nested Conditionals in Java - Java Learn Coding Menu Nested Conditionals in Java in Java \u25cf Intermediate Definition Nested conditionals place if blocks inside outer if blocks. Guard clauses simplify nested logic. \u26a1 Code Example public class NestedDemo { public static void main(...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, roman, multilingual, hindi, code, nested, navigation, if, 05-nested-conditionals, marathi, definition, english, script, example"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, multilingual, navigation, english, hindi, explanation:, nested, example, 05-nested-conditionals, script, marathi, if, code, definition"
   },
   {
     "title": "Ternary Operator in Java in Java - Java SE Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/06-conditionals/06-ternary-operator.html",
     "snippet": "06 Ternary Operator in Java - Java Learn Coding Menu Ternary Operator in Java in Java \u25cf Beginner Definition The Ternary Operator ( cond ? val1 : val2 ) provides inline conditional assignment in Java. \u26a1 Code Example public class TernaryDemo { public static void main(String[] args)...",
     "topic": "Conditionals in Java",
-    "keywords": "conditionals, if else, switch statement, ternary operator, java, roman, operator, hindi, cond val1 : val2, code, ternary, navigation, marathi, definition, english, script, example, 06-ternary-operator"
+    "keywords": "conditionals, if else, switch statement, ternary operator, java, operator, multilingual, navigation, 06-ternary-operator, english, hindi, explanation:, cond val1 : val2, ternary, script, marathi, code, example"
   },
   {
     "title": "01. Standard For Loop &amp; Counter Iteration - Java SE Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/07-loops/01-for-loop.html",
     "snippet": "01. Standard For Loop in Java - Java Curriculum Learn Coding Menu 01. Standard For Loop &amp; Counter Iteration \u25cf Difficulty: Beginner | Entry-Controlled Iteration, Loop Control Variables &amp; Steps Definition A standard for loop in Java is an entry-controlled control flow state...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, challenge, roman, practical, standard, n 5, example, loop, multilingual, true, explanation:, practice, why"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, 01-for-loop, multilingual, used, english, hindi, explanation:, n 5, definition, standard, output, navigation, coding"
   },
   {
     "title": "02. While Loop &amp; Condition-Driven Iteration - Java SE Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/07-loops/02-while-loop.html",
     "snippet": "02. While Loop in Java - Java Curriculum Learn Coding Menu 02. While Loop &amp; Condition-Driven Iteration \u25cf Difficulty: Beginner | Entry-Controlled Condition Checking &amp; Sentinel Loops Definition The while loop is an entry-controlled loop that continues executing its code blo...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, challenge, roman, condition-driven, practical, example, loop, multilingual, true, explanation:, practice, 02-while-loop, why"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, multilingual, used, english, hindi, explanation:, definition, output, navigation, coding, true, questions, amp"
   },
   {
     "title": "03. Do-While Loop &amp; Exit-Controlled Iteration - Java SE Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/07-loops/03-do-while-loop.html",
     "snippet": "03. Do-While Loop in Java - Java Curriculum Learn Coding Menu 03. Do-While Loop &amp; Exit-Controlled Iteration \u25cf Difficulty: Beginner | Exit-Controlled Execution &amp; Guaranteed Single Pass Definition The do-while loop is an exit-controlled loop in Java that guarantees executio...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, challenge, roman, practical, example, loop, while condition, multilingual, explanation:, practice, interactivemenu java, why, marathi"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, multilingual, used, english, hindi, explanation:, definition, output, exit-controlled, navigation, coding, questions, amp"
   },
   {
     "title": "04. Enhanced For-Each Loop (`for (Type item : collection)`) - Java SE Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/07-loops/04-enhanced-for-loop.html",
     "snippet": "04. Enhanced For-Each Loop in Java - Java Curriculum Learn Coding Menu 04. Enhanced For-Each Loop (`for (Type item : collection)`) \u25cf Difficulty: Beginner | Clean Array &amp; Collection Traversal, Read-Only Iteration Definition The Enhanced For-Each loop (introduced in Java 5) sim...",
     "topic": "Loops in Java",
-    "keywords": "loops, for loop, while loop, do while, for-each loop, java, challenge, roman, 12 5 45 0 67 8 89 2, practical, for int i 0 i lt arr length i, collection, example, loop, 04-enhanced-for-loop, multilingual, for-each, explanation:"
+    "keywords": "loops, for loop, while loop, do while, for-each loop, java, multilingual, enhanced, used, english, hindi, 12 5 45 0 67 8 89 2, explanation:, definition, arrayaverage java, output, navigation, for-each"
   },
   {
     "title": "Method Declarations & Syntax in Java - Java SE Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/08-methods/01-method-declarations.html",
     "snippet": "01 Method Declarations & Syntax - Java Learn Coding Menu Method Declarations & Syntax in Java \u25cf Beginner Level | Java Core Syntax Definition A Java Method is a reusable block of statements that performs a specific operation when invoked. A method declaration defines access modifi...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, roman, declarations, hindi, 01-method-declarations, code, navigation, syntax, marathi, definition, method, english, script"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, multilingual, navigation, roman, english, hindi, 01-method-declarations, explanation:, syntax, example, script, marathi, code"
   },
   {
     "title": "Method Overloading in Java - Java SE Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/08-methods/02-method-overloading.html",
     "snippet": "02 Method Overloading - Java Learn Coding Menu Method Overloading in Java \u25cf Beginner Level | Java Core Syntax Definition Method Overloading allows a class to define multiple methods sharing the exact same name as long as their parameter lists differ in type, count, or order (comp...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, roman, hindi, code, navigation, 02-method-overloading, marathi, definition, method, english, script, overloading, example"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, multilingual, navigation, roman, english, hindi, 02-method-overloading, explanation:, script, marathi, overloading, code, example"
   },
   {
     "title": "Pass-by-Value & Varargs in Java - Java SE Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/08-methods/03-pass-by-value-and-varargs.html",
     "snippet": "03 Pass-by-Value & Varargs - Java Learn Coding Menu Pass-by-Value & Varargs in Java \u25cf Beginner Level | Java Core Syntax Definition Java is strictly pass-by-value . For primitives, copies of values are passed. For objects, copies of memory references are passed. Varargs ( Type... ...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, pass-by-value, roman, hindi, code, navigation, type args, marathi, definition, varargs, english, script, example"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, multilingual, navigation, type args, 03-pass-by-value-and-varargs, english, hindi, explanation:, example, script, pass-by-value, marathi, code"
   },
   {
     "title": "Recursion in Java in Java - Java SE Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/08-methods/04-recursion.html",
     "snippet": "04 Recursion in Java - Java Learn Coding Menu Recursion in Java in Java \u25cf Beginner Level | Java Core Syntax Definition Recursion occurs when a method invokes itself. Every recursive method requires a well-defined base case to terminate execution and prevent StackOverflowError . \u26a1...",
     "topic": "Methods in Java",
-    "keywords": "methods, parameters, return values, method overloading, recursion, java, roman, hindi, code, navigation, marathi, definition, 04-recursion, english, script, example, multilingual, stackoverflowerror"
+    "keywords": "methods, parameters, return values, method overloading, recursion, java, multilingual, 04-recursion, navigation, english, hindi, explanation:, script, marathi, stackoverflowerror, code, example, definition"
   },
   {
     "title": "Single-Dimensional Arrays in Java - Java SE Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/09-arrays/01-single-dimensional-arrays.html",
     "snippet": "01 Single-Dimensional Arrays - Java Learn Coding Menu Single-Dimensional Arrays in Java \u25cf Beginner Level | Java Core Syntax Definition A Java Array is a fixed-length contiguous memory container holding elements of a single data type. Array elements are zero-indexed and stored in ...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, 01-single-dimensional-arrays, roman, hindi, arrays, code, single-dimensional, navigation, marathi, definition, english, script, example"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, multilingual, navigation, 01-single-dimensional-arrays, single-dimensional, arrays, english, hindi, explanation:, script, marathi, code, example"
   },
   {
     "title": "Multidimensional & Jagged Arrays in Java - Java SE Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/09-arrays/02-multidimensional-arrays.html",
     "snippet": "02 Multidimensional & Jagged Arrays - Java Learn Coding Menu Multidimensional & Jagged Arrays in Java \u25cf Beginner Level | Java Core Syntax Definition Multidimensional Arrays are arrays of arrays (e.g. 2D grid matrix). Jagged Arrays are multidimensional arrays where sub-array rows ...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, roman, hindi, arrays, 02-multidimensional-arrays, code, multidimensional, navigation, marathi, definition, jagged, english, script"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, multilingual, navigation, arrays, multidimensional, jagged, explanation:, english, hindi, script, marathi, 02-multidimensional-arrays, code"
   },
   {
     "title": "Arrays Utility Class in Java - Java SE Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/09-arrays/03-arrays-utility-class.html",
     "snippet": "03 Arrays Utility Class - Java Learn Coding Menu Arrays Utility Class in Java \u25cf Beginner Level | Java Core Syntax Definition The java.util.Arrays class provides static utility methods for sorting ( Arrays.sort() ), binary searching ( Arrays.binarySearch() ), copying ranges ( Arra...",
     "topic": "Arrays in Java",
-    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, roman, arrays fill arr val, utility, int, example:, arrays fill, arrays sort, multilingual, class, methods, arrays copyofrange, explanation:"
+    "keywords": "array, single-dimensional array, multidimensional array, jagged array, arrays class, java, arrays binarysearch arr key, multilingual, arrays, english, hindi, explanation:, arrays sort arr, definition, int, navigation, arrays deepequals, utility"
   },
   {
     "title": "01. String Class, Immutability &amp; String Constant Pool - Java SE Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/10-strings/01-string-class-and-immutability.html",
     "snippet": "01 String Class & Immutability - Java Learn Coding Menu 01. String Class, Immutability &amp; String Constant Pool \u25cf Difficulty: Beginner to Intermediate | String Constant Pool, Reference Equality vs Content Equality, `intern()` Method Definition In Java, String objects are immuta...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, challenge, roman, practical, int, example:, multilingual, class, methods, 01-string-class-and-immutability, explanation:, practice, marathi"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, multilingual, startswith pre, boolean, english, hindi, explanation:, built-in, definition, int, output, equals object obj, navigation"
   },
   {
     "title": "StringBuilder Class in Java - Java SE Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/10-strings/02-stringbuilder.html",
     "snippet": "02 StringBuilder Class - Java Learn Coding Menu StringBuilder Class in Java \u25cf Beginner Level | Java Core Syntax Definition StringBuilder is a mutable, non-thread-safe character sequence container designed for efficient string modification inside single-threaded loops without allo...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, roman, example:, multilingual, class, methods, explanation:, append data, marathi, setcharat index ch, 02-stringbuilder, english, reverse"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, multilingual, english, hindi, explanation:, operations, insert offset data, definition, navigation, example:, setcharat index ch, marathi, delete start end"
   },
   {
     "title": "StringBuffer Class in Java - Java SE Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/10-strings/03-stringbuffer.html",
     "snippet": "03 StringBuffer Class - Java Learn Coding Menu StringBuffer Class in Java \u25cf Beginner Level | Java Core Syntax Definition StringBuffer is a thread-safe, synchronized mutable character sequence container for multi-threaded applications. \u26a1 Code Example StringBuffer sb = new StringBu...",
     "topic": "Strings in Java",
-    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, roman, multilingual, hindi, 03-stringbuffer, code, navigation, marathi, definition, english, script, example, class"
+    "keywords": "string, stringbuilder, stringbuffer, string pool, immutability, java, multilingual, navigation, class, english, hindi, explanation:, 03-stringbuffer, script, marathi, code, example, definition"
   },
   {
     "title": "List Interface & Classes in Java - Java SE Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/11-collections-framework/01-list-interface.html",
     "snippet": "01 List Interface & Classes - Java Learn Coding Menu List Interface & Classes in Java \u25cf Beginner Level | Java Core Syntax Definition The List interface represents an ordered collection allowing duplicate elements. Implementations include ArrayList (dynamic array) and LinkedList (...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, roman, utility, collections disjoint, collections shuffle, int, collections frequency c obj, example:, collections reverse list, multilingual"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, multilingual, boolean, english, hindi, explanation:, definition, int, classes, navigation"
   },
   {
     "title": "Set Interface & Classes in Java - Java SE Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/11-collections-framework/02-set-interface.html",
     "snippet": "02 Set Interface & Classes - Java Learn Coding Menu Set Interface & Classes in Java \u25cf Beginner Level | Java Core Syntax Definition The Set interface represents an unordered collection enforcing unique elements. Implementations include HashSet (hashing) and TreeSet (red-black tree...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, roman, hindi, code, navigation, treeset, interface, classes, definition, marathi"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, multilingual, treeset, classes, navigation, english, hindi, explanation:, interface, 02-set-interface"
   },
   {
     "title": "Map Interface & Classes in Java - Java SE Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/11-collections-framework/03-map-interface.html",
     "snippet": "03 Map Interface & Classes - Java Learn Coding Menu Map Interface & Classes in Java \u25cf Beginner Level | Java Core Syntax Definition The Map interface stores key-value pairs with unique keys. Implementations include HashMap , LinkedHashMap , and TreeMap . \u26a1 Code Example Map scores ...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, roman, treemap, example, multilingual, explanation:, interface, marathi, english, hindi"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, multilingual, english, hindi, treemap, explanation:, linkedhashmap, definition, classes, navigation"
   },
   {
     "title": "Generics & Bounded Wildcards in Java - Java SE Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/11-collections-framework/04-generics.html",
     "snippet": "04 Generics & Bounded Wildcards - Java Learn Coding Menu Generics & Bounded Wildcards in Java \u25cf Beginner Level | Java Core Syntax Definition Generics ( &lt;T&gt; ) enforce compile-time type safety for collections. Bounded wildcards ( ? extends T , ? super T ) control variance. \u26a1 ...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, bounded, roman, super t, lt t gt, wildcards, example, multilingual, extends t, explanation:"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, multilingual, english, hindi, explanation:, generics, extends t, definition, navigation, marathi"
   },
   {
     "title": "Comparable & Comparator Sorting in Java - Java SE Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/11-collections-framework/05-comparable-and-comparator.html",
     "snippet": "05 Comparable & Comparator Sorting - Java Learn Coding Menu Comparable & Comparator Sorting in Java \u25cf Beginner Level | Java Core Syntax Definition Comparable defines natural sorting order via compareTo() . Comparator defines custom external sorting strategies. \u26a1 Code Example List...",
     "topic": "Java Collections Framework",
-    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, roman, compareto, hindi, code, navigation, 05-comparable-and-comparator, marathi, definition, comparable"
+    "keywords": "collections, list, arraylist, linkedlist, set, hashset, map, hashmap, java, multilingual, navigation, english, sorting, hindi, explanation:, comparator, 05-comparable-and-comparator, script"
   },
   {
     "title": "Java Enums in Java - Java SE Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/12-enums-and-records/01-java-enums.html",
     "snippet": "01 Java Enums - Java Learn Coding Menu Java Enums in Java \u25cf Beginner Level | Java Core Syntax Definition A Java enum is a special class type representing a fixed group of type-safe constants, supporting custom fields, constructors, and methods. \u26a1 Code Example enum Level { LOW, ME...",
     "topic": "Java Enums in Java",
-    "keywords": "java, 01 java enums, roman, hindi, 01-java-enums, code, navigation, marathi, definition, english, script, example, enums, multilingual, enum, explanation:"
+    "keywords": "java, 01 java enums, multilingual, navigation, english, hindi, explanation:, enum, script, enums, marathi, 01-java-enums, code, example, definition, roman"
   },
   {
     "title": "Java Records in Java - Java SE Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/12-enums-and-records/02-java-records.html",
     "snippet": "02 Java Records - Java Learn Coding Menu Java Records in Java \u25cf Beginner Level | Java Core Syntax Definition Java 14+ Records ( record ) are transparent, immutable data-carrier classes that automatically generate getters, equals() , hashCode() , and toString() . \u26a1 Code Example pu...",
     "topic": "Java Records in Java",
-    "keywords": "java, 02 java records, roman, records, hindi, code, navigation, equals, 02-java-records, hashcode, marathi, definition, english, script, record, example, tostring, multilingual"
+    "keywords": "java, 02 java records, multilingual, record, navigation, equals, 02-java-records, roman, tostring, english, hindi, explanation:, hashcode, script, marathi, code, example, definition"
   },
   {
     "title": "01. Inner Classes &amp; Static Nested Classes in Java - Java SE Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/13-inner-classes-and-nested-types/01-inner-and-static-nested-classes.html",
     "snippet": "01. Inner Classes &amp; Static Nested Classes - Java Curriculum Learn Coding Menu 01. Inner Classes &amp; Static Nested Classes in Java \u25cf Difficulty: Intermediate | Member Inner Classes, Static Nested Classes, Scope &amp; Encapsulation Definition In Java, a nested class is a clas...",
     "topic": "01. Inner Classes &amp; Static Nested Classes in Java",
-    "keywords": "java, 01 inner and static nested classes, challenge, roman, practical, syntax, example, 01-inner-and-static-nested-classes, multilingual, explanation:, practice, instantiation, nested, why, marathi, computer, english, computer java"
+    "keywords": "java, 01 inner and static nested classes, multilingual, used, english, hindi, explanation:, nested, definition, output, classes, navigation, coding, questions, amp, usbport, marathi, outer new inner"
   },
   {
     "title": "02. Anonymous Inner Classes &amp; Transition to Functional Lambdas - Java SE Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/13-inner-classes-and-nested-types/02-anonymous-classes-and-lambdas.html",
     "snippet": "02. Anonymous Inner Classes &amp; Lambdas in Java - Java Curriculum Learn Coding Menu 02. Anonymous Inner Classes &amp; Transition to Functional Lambdas \u25cf Difficulty: Intermediate | Local Classes, Anonymous Class Instantiation &amp; Single Abstract Method Interfaces Definition An...",
     "topic": "02. Anonymous Inner Classes &amp; Transition to Functional Lambdas",
-    "keywords": "java, 02 anonymous classes and lambdas, challenge, roman, effectively final, practical, example, anonymous, multilingual, lambdas, runnable, explanation:, practice, comparator lt string gt, why, marathi, english, actionlistener"
+    "keywords": "java, 02 anonymous classes and lambdas, effectively final, multilingual, comparator lt string gt, used, english, hindi, explanation:, 02-anonymous-classes-and-lambdas, definition, actionlistener, transition, output, classes, navigation, coding, functional"
   },
   {
     "title": "Classes & Objects in Java - Java SE Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/01-classes-and-objects.html",
     "snippet": "01 Classes & Objects - Java Learn Coding Menu Classes & Objects in Java \u25cf Beginner Level | Java Core Syntax Definition A Class is a blueprint defining fields and methods. An Object is a concrete instance of a class instantiated in Heap memory using new . \u26a1 Code Example public cla...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, roman, objects, hindi, code, navigation, new, 01-classes-and-objects, classes, definition"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, multilingual, classes, navigation, 01-classes-and-objects, objects, english, hindi, explanation:, new"
   },
   {
     "title": "Encapsulation in Java - Java SE Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/02-encapsulation.html",
     "snippet": "02 Encapsulation - Java Learn Coding Menu Encapsulation in Java \u25cf Beginner Level | Java Core Syntax Definition Encapsulation hides internal object data by declaring fields private and providing public getter and setter validation methods. \u26a1 Code Example public class Person { priv...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, roman, hindi, 02-encapsulation, code, navigation, marathi, definition, private, english"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, multilingual, navigation, english, hindi, explanation:, script, marathi, 02-encapsulation, private"
   },
   {
     "title": "Composition in Java - Java SE Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/03-composition.html",
     "snippet": "03 Composition - Java Learn Coding Menu Composition in Java \u25cf Beginner Level | Java Core Syntax Definition Composition represents a HAS-A relationship where a class contains instances of other classes as fields rather than extending them. \u26a1 Code Example public class Computer { pr...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, roman, hindi, code, navigation, composition, marathi, definition, english, script"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, multilingual, navigation, english, hindi, 03-composition, explanation:, script, definition, marathi"
   },
   {
     "title": "Inheritance in Java - Java SE Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/04-inheritance.html",
     "snippet": "04 Inheritance - Java Learn Coding Menu Inheritance in Java \u25cf Beginner Level | Java Core Syntax Definition Inheritance enables a child class to inherit fields and methods from a parent class using extends and override methods using @Override . \u26a1 Code Example public class Dog exte...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, roman, hindi, code, navigation, override, marathi, definition, 04-inheritance, english"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, extends, multilingual, navigation, english, hindi, explanation:, override, 04-inheritance, script"
   },
   {
     "title": "Polymorphism in Java - Java SE Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/05-polymorphism.html",
     "snippet": "05 Polymorphism - Java Learn Coding Menu Polymorphism in Java \u25cf Beginner Level | Java Core Syntax Definition Polymorphism allows objects to take multiple forms\u2014either compile-time method overloading or runtime dynamic method dispatch via overriding. \u26a1 Code Example Animal myPet = ...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, roman, 05-polymorphism, hindi, code, navigation, marathi, definition, english, script"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, 05-polymorphism, multilingual, navigation, english, hindi, explanation:, script, marathi, code"
   },
   {
     "title": "Interfaces in Java - Java SE Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/06-interfaces.html",
     "snippet": "06 Interfaces - Java Learn Coding Menu Interfaces in Java \u25cf Beginner Level | Java Core Syntax Definition An interface defines a contract that implementing classes must fulfill using implements , supporting default and static methods. \u26a1 Code Example public interface Drawable { voi...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, roman, hindi, code, interfaces, navigation, marathi, definition, english, script"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, multilingual, navigation, 06-interfaces, english, hindi, explanation:, script, marathi, implements"
   },
   {
     "title": "Abstract Classes in Java - Java SE Curriculum",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/14-oop-concepts/07-abstract-classes.html",
     "snippet": "07 Abstract Classes - Java Learn Coding Menu Abstract Classes in Java \u25cf Beginner Level | Java Core Syntax Definition An abstract class cannot be instantiated directly and serves as a partial template containing abstract and concrete methods. \u26a1 Code Example public abstract class S...",
     "topic": "Java OOP Concepts",
-    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, abstract, roman, hindi, code, navigation, 07-abstract-classes, classes, definition, marathi"
+    "keywords": "oop, class, object, inheritance, interface, polymorphism, abstraction, encapsulation, java, multilingual, classes, navigation, english, hindi, explanation:, abstract, script, marathi"
   },
   {
     "title": "01. Threads, Runnable Interface &amp; Thread Lifecycle - Java SE Curriculum",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/15-concurrency-and-multithreading/01-threads-and-runnable.html",
     "snippet": "01. Threads &amp; Runnable Interface in Java - Java Curriculum Learn Coding Menu 01. Threads, Runnable Interface &amp; Thread Lifecycle \u25cf Difficulty: Advanced | Multithreading, Concurrent Execution, Thread States &amp; Joining Definition A thread in Java is an independent path of...",
     "topic": "01. Threads, Runnable Interface &amp; Thread Lifecycle",
-    "keywords": "java, 01 threads and runnable, challenge, roman, waiting, practical, threads, example, multilingual, runnable, explanation:, practice, new thread task start, interface, why, marathi, 01-threads-and-runnable, english"
+    "keywords": "java, 01 threads and runnable, multilingual, thread, used, english, hindi, timed_waiting, explanation:, blocked, definition, output, navigation, lifecycle, coding, questions, amp, terminated"
   },
   {
     "title": "02. Thread Synchronization, Race Conditions &amp; `ReentrantLock` - Java SE Curriculum",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/15-concurrency-and-multithreading/02-synchronization-and-locks.html",
     "snippet": "02. Synchronization &amp; Locks in Java - Java Curriculum Learn Coding Menu 02. Thread Synchronization, Race Conditions &amp; `ReentrantLock` \u25cf Difficulty: Advanced | Mutual Exclusion, Synchronized Blocks, Race Conditions &amp; Atomic Safety Definition Thread synchronization in J...",
     "topic": "02. Thread Synchronization, Race Conditions &amp; `ReentrantLock`",
-    "keywords": "java, 02 synchronization and locks, challenge, roman, practical, synchronized, conditions, safecounter java, example, multilingual, explanation:, practice, 02-synchronization-and-locks, why, marathi, english, expected, amp"
+    "keywords": "java, 02 synchronization and locks, multilingual, thread, used, english, hindi, explanation:, race, definition, output, navigation, reentrantlock, coding, questions, amp, marathi, code"
   },
   {
     "title": "03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`) - Java SE Curriculum",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/15-concurrency-and-multithreading/03-executors-and-futures.html",
     "snippet": "03. ExecutorService &amp; Futures in Java - Java Curriculum Learn Coding Menu 03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`) \u25cf Difficulty: Advanced | Thread Pools, Asynchronous Result Futures &amp; Task Delegation Definition The Java Executor Framework ...",
     "topic": "03. High-Level Concurrency (`ExecutorService`, `Callable` &amp; `Future`)",
-    "keywords": "java, 03 executors and futures, challenge, roman, executorservice, practical, callable lt v gt, example, multilingual, explanation:, future, practice, concurrency, void, callable, why, marathi, english"
+    "keywords": "java, 03 executors and futures, multilingual, used, english, hindi, explanation:, java util concurrent, new thread, definition, future, output, navigation, callable lt v gt, coding, questions, amp, marathi"
   },
   {
     "title": "01. Java Database Connectivity (JDBC) &amp; Relational Connections - Java SE Curriculum",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/16-jdbc-database-connectivity/01-jdbc-basics-and-connections.html",
     "snippet": "01. JDBC Architecture &amp; Database Connections - Java Curriculum Learn Coding Menu 01. Java Database Connectivity (JDBC) &amp; Relational Connections \u25cf Difficulty: Intermediate | Relational DB Drivers, Connection Lifecycle, SQL Statements &amp; ResultSet Definition Java Databas...",
     "topic": "01. Java Database Connectivity (JDBC) &amp; Relational Connections",
-    "keywords": "java, 01 jdbc basics and connections, challenge, roman, practical, example:, resultset next, drivermanager getconnection, multilingual, explanation:, practice, resultset, why, marathi, english, expected, database, amp"
+    "keywords": "java, 01 jdbc basics and connections, drivermanager getconnection, multilingual, resultset next, used, english, in-memory, hindi, explanation:, relational, definition, output, connections, navigation, coding, example:, questions"
   },
   {
     "title": "02. PreparedStatement, SQL Injection Prevention &amp; Transactions - Java SE Curriculum",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/16-jdbc-database-connectivity/02-preparedstatement-and-transactions.html",
     "snippet": "02. PreparedStatement &amp; Transactions in JDBC - Java Curriculum Learn Coding Menu 02. PreparedStatement, SQL Injection Prevention &amp; Transactions \u25cf Difficulty: Advanced | Parameterized Placeholders, SQL Injection Security &amp; ACID Transactions Definition A PreparedStateme...",
     "topic": "02. PreparedStatement, SQL Injection Prevention &amp; Transactions",
-    "keywords": "java, 02 preparedstatement and transactions, challenge, roman, practical, injection, rollback, setautocommit false, example, multilingual, commit, explanation:, prevention, practice, conn commit, conn rollback, preparedstatement, why"
+    "keywords": "java, 02 preparedstatement and transactions, multilingual, setautocommit false, used, transactions, english, hindi, explanation:, conn rollback, conn setautocommit false, definition, sql, output, navigation, coding, questions, amp"
   },
   {
     "title": "01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler - Java SE Curriculum",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/17-jvm-architecture-and-memory/01-jvm-components-and-execution-engine.html",
     "snippet": "01. JVM Architecture &amp; Execution Engine - Java Curriculum Learn Coding Menu 01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler \u25cf Difficulty: Advanced | Java Virtual Machine Internals, Class Loading Subsystem, JIT Compilation &amp; Execution Engine Definition The Java...",
     "topic": "01. JVM Internal Subsystems, ClassLoader &amp; JIT Compiler",
-    "keywords": "java, 01 jvm components and execution engine, challenge, roman, jit, practical, string class getclassloader, example, multilingual, compiler, class, explanation:, practice, why, marathi, english, 01-jvm-components-and-execution-engine, expected"
+    "keywords": "java, 01 jvm components and execution engine, multilingual, jvm, used, english, hindi, classloader, explanation:, definition, output, navigation, jit, subsystems, coding, jvmruntimeinfo java, questions, amp"
   },
   {
     "title": "02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics - Java SE Curriculum",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/17-jvm-architecture-and-memory/02-heap-stack-and-garbage-collection.html",
     "snippet": "02. JVM Heap vs Stack &amp; Garbage Collection - Java Curriculum Learn Coding Menu 02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics \u25cf Difficulty: Advanced | Heap Space, Stack Frames, Generational GC &amp; Memory Leak Prevention Definition The JVM manages me...",
     "topic": "02. JVM Memory Model (Heap vs Stack) &amp; Garbage Collection Mechanics",
-    "keywords": "java, 02 heap stack and garbage collection, challenge, garbage, roman, practical, java lang stackoverflowerror, memory, 02-heap-stack-and-garbage-collection, collection, example, multilingual, explanation:, memoryleakprevention java, practice, mechanics, java lang outofmemoryerror, why"
+    "keywords": "java, 02 heap stack and garbage collection, multilingual, jvm, used, english, hindi, explanation:, mechanics, definition, memory, output, navigation, model, coding, questions, amp, collection"
   },
   {
     "title": "Throwable Hierarchy in Java - Java SE Curriculum",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/18-exceptions/01-throwable-hierarchy.html",
     "snippet": "01 Throwable Hierarchy - Java Learn Coding Menu Throwable Hierarchy in Java \u25cf Beginner Level | Java Core Syntax Definition The Throwable class is the superclass of all JVM errors and exceptions. Error indicates fatal system issues; Exception indicates recoverable application cond...",
     "topic": "Throwable Hierarchy in Java",
-    "keywords": "java, 01 throwable hierarchy, roman, hindi, error, 01-throwable-hierarchy, code, navigation, hierarchy, marathi, definition, exception, throwable, english, script, example, multilingual, explanation:"
+    "keywords": "java, 01 throwable hierarchy, multilingual, hierarchy, navigation, throwable, english, hindi, explanation:, error, script, marathi, exception, code, example, definition, roman, 01-throwable-hierarchy"
   },
   {
     "title": "Checked vs Unchecked Exceptions in Java - Java SE Curriculum",
@@ -596,7 +596,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/18-exceptions/02-checked-vs-unchecked-exceptions.html",
     "snippet": "02 Checked vs Unchecked Exceptions - Java Learn Coding Menu Checked vs Unchecked Exceptions in Java \u25cf Beginner Level | Java Core Syntax Definition Checked Exceptions (e.g. IOException ) are verified at compile-time. Unchecked Exceptions (e.g. NullPointerException ) occur at runti...",
     "topic": "Checked vs Unchecked Exceptions in Java",
-    "keywords": "java, 02 checked vs unchecked exceptions, roman, ioexception, hindi, code, navigation, 02-checked-vs-unchecked-exceptions, marathi, definition, english, script, checked, unchecked, example, exceptions, multilingual, nullpointerexception"
+    "keywords": "java, 02 checked vs unchecked exceptions, multilingual, unchecked, navigation, ioexception, english, hindi, explanation:, nullpointerexception, 02-checked-vs-unchecked-exceptions, example, script, marathi, code, exceptions, definition, roman"
   },
   {
     "title": "Try-Catch-Finally Blocks in Java - Java SE Curriculum",
@@ -606,7 +606,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/18-exceptions/03-try-catch-finally.html",
     "snippet": "03 Try-Catch-Finally Blocks - Java Learn Coding Menu Try-Catch-Finally Blocks in Java \u25cf Beginner Level | Java Core Syntax Definition try blocks wrap risky code, catch blocks handle specific exception types, and finally blocks execute guaranteed cleanup actions. \u26a1 Code Example try...",
     "topic": "Try-Catch-Finally Blocks in Java",
-    "keywords": "java, 03 try catch finally, roman, multilingual, hindi, finally, code, navigation, try, catch, marathi, definition, 03-try-catch-finally, english, blocks, script, example, try-catch-finally"
+    "keywords": "java, 03 try catch finally, try, multilingual, navigation, catch, 03-try-catch-finally, english, hindi, blocks, explanation:, finally, try-catch-finally, script, marathi, code, example, definition"
   },
   {
     "title": "Try-With-Resources in Java - Java SE Curriculum",
@@ -616,7 +616,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/18-exceptions/04-try-with-resources.html",
     "snippet": "04 Try-With-Resources - Java Learn Coding Menu Try-With-Resources in Java \u25cf Beginner Level | Java Core Syntax Definition try-with-resources automatically closes declared AutoCloseable stream resources upon block completion. \u26a1 Code Example try (Scanner scanner = new Scanner(new Fi...",
     "topic": "Try-With-Resources in Java",
-    "keywords": "java, 04 try with resources, roman, multilingual, hindi, code, navigation, marathi, definition, 04-try-with-resources, english, script, autocloseable, example, try-with-resources, explanation:"
+    "keywords": "java, 04 try with resources, multilingual, navigation, english, hindi, explanation:, autocloseable, try-with-resources, 04-try-with-resources, script, marathi, code, example, definition, roman"
   },
   {
     "title": "Custom Exceptions in Java - Java SE Curriculum",
@@ -626,7 +626,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/18-exceptions/05-custom-exceptions.html",
     "snippet": "05 Custom Exceptions - Java Learn Coding Menu Custom Exceptions in Java \u25cf Beginner Level | Java Core Syntax Definition Custom exceptions extend Exception or RuntimeException to represent domain-specific application errors. \u26a1 Code Example public class InsufficientBalanceException ...",
     "topic": "Custom Exceptions in Java",
-    "keywords": "java, 05 custom exceptions, roman, hindi, code, navigation, marathi, definition, exception, runtimeexception, english, 05-custom-exceptions, script, example, custom, exceptions, multilingual, explanation:"
+    "keywords": "java, 05 custom exceptions, exception, 05-custom-exceptions, multilingual, navigation, english, hindi, explanation:, example, custom, script, marathi, runtimeexception, code, exceptions, definition, roman"
   },
   {
     "title": "Java Packages & Imports in Java - Java SE Curriculum",
@@ -636,7 +636,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/19-packages/01-java-packages.html",
     "snippet": "01 Java Packages & Imports - Java Learn Coding Menu Java Packages & Imports in Java \u25cf Beginner Level | Java Core Syntax Definition Packages group related classes and interfaces into distinct namespaces using reverse domain naming (e.g. com.company.project ). \u26a1 Code Example packag...",
     "topic": "Java Packages & Imports in Java",
-    "keywords": "java, 01 java packages, com company project, roman, hindi, code, navigation, 01-java-packages, marathi, definition, english, packages, script, example, multilingual, explanation:, imports"
+    "keywords": "java, 01 java packages, 01-java-packages, multilingual, navigation, packages, english, hindi, explanation:, imports, script, marathi, com company project, code, example, definition, roman"
   },
   {
     "title": "Access Modifiers & Visibility Matrix in Java - Java SE Curriculum",
@@ -646,7 +646,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/19-packages/02-access-modifiers-and-visibility.html",
     "snippet": "02 Access Modifiers & Visibility Matrix - Java Learn Coding Menu Access Modifiers & Visibility Matrix in Java \u25cf Beginner Level | Java Core Syntax Definition Java access modifiers ( public , protected , default, private ) control cross-package visibility. \u26a1 Code Example public cla...",
     "topic": "Access Modifiers & Visibility Matrix in Java",
-    "keywords": "java, 02 access modifiers and visibility, access, roman, example, protected, multilingual, public, explanation:, matrix, marathi, english, hindi, visibility, script, code, navigation, 02-access-modifiers-and-visibility"
+    "keywords": "java, 02 access modifiers and visibility, public, multilingual, access, visibility, english, hindi, explanation:, modifiers, definition, navigation, marathi, code, roman, protected, matrix, example"
   },
   {
     "title": "File I/O & NIO.2 in Java - Java SE Curriculum",
@@ -656,7 +656,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/20-streams-and-io/01-file-io-and-nio.html",
     "snippet": "01 File I/O & NIO.2 - Java Learn Coding Menu File I/O & NIO.2 in Java \u25cf Beginner Level | Java Core Syntax Definition Java NIO.2 ( java.nio.file.Files , Path ) provides modern asynchronous file reading, writing, and directory operations. \u26a1 Code Example Path path = Paths.get(\"data....",
     "topic": "File I/O & NIO.2 in Java",
-    "keywords": "java, 01 file io and nio, roman, hindi, 01-file-io-and-nio, code, navigation, file, marathi, definition, path, english, script, example, nio, multilingual, java nio file files, explanation:"
+    "keywords": "java, 01 file io and nio, java nio file files, multilingual, path, nio, navigation, file, english, hindi, explanation:, 01-file-io-and-nio, script, marathi, code, example, definition, roman"
   },
   {
     "title": "Lambda Expressions in Java - Java SE Curriculum",
@@ -666,7 +666,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/20-streams-and-io/02-lambda-expressions.html",
     "snippet": "02 Lambda Expressions - Java Learn Coding Menu Lambda Expressions in Java \u25cf Beginner Level | Java Core Syntax Definition Lambda Expressions ( () -&gt; {} ) provide concise functional implementations for single-abstract-method @FunctionalInterface targets. \u26a1 Code Example Runnable ...",
     "topic": "Lambda Expressions in Java",
-    "keywords": "java, 02 lambda expressions, roman, functionalinterface, hindi, expressions, code, navigation, lambda, marathi, definition, english, script, example, - gt, multilingual, explanation:, 02-lambda-expressions"
+    "keywords": "java, 02 lambda expressions, multilingual, navigation, roman, english, hindi, explanation:, functionalinterface, - gt, script, marathi, 02-lambda-expressions, lambda, code, example, definition, expressions"
   },
   {
     "title": "Stream API in Java - Java SE Curriculum",
@@ -676,7 +676,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/20-streams-and-io/03-stream-api.html",
     "snippet": "03 Stream API - Java Learn Coding Menu Stream API in Java \u25cf Beginner Level | Java Core Syntax Definition The Stream API ( java.util.stream ) enables declarative, functional transformations on collection sequences using filter() , map() , and collect() . \u26a1 Code Example List names ...",
     "topic": "Stream API in Java",
-    "keywords": "java, 03 stream api, roman, map, example, multilingual, explanation:, api, marathi, english, 03-stream-api, hindi, filter, stream, script, java util stream, collect, code"
+    "keywords": "java, 03 stream api, multilingual, english, hindi, 03-stream-api, explanation:, collect, definition, navigation, marathi, code, roman, map, api, stream, filter, example"
   },
   {
     "title": "01. Java Reflection API &amp; Dynamic Runtime Inspection - Java SE Curriculum",
@@ -686,7 +686,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/21-reflection-and-annotations/01-reflection-api.html",
     "snippet": "01. Java Reflection API - Java Curriculum Learn Coding Menu 01. Java Reflection API &amp; Dynamic Runtime Inspection \u25cf Difficulty: Advanced | Class&lt;T&gt; , Runtime Method Invocation, Private Field Access &amp; Introspection Definition The Java Reflection API (under java.lang.r...",
     "topic": "01. Java Reflection API &amp; Dynamic Runtime Inspection",
-    "keywords": "java, 01 reflection api, challenge, roman, java lang reflect, practical, example, multilingual, explanation:, practice, reflectioninspector java, api, runtime, why, marathi, english, expected, amp"
+    "keywords": "java, 01 reflection api, dynamic, multilingual, used, english, runtime, hindi, explanation:, inspection, definition, reflection, output, navigation, 01-reflection-api, coding, questions, amp"
   },
   {
     "title": "02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention` - Java SE Curriculum",
@@ -696,7 +696,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/21-reflection-and-annotations/02-custom-annotations.html",
     "snippet": "02. Custom Annotations in Java - Java Curriculum Learn Coding Menu 02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention` \u25cf Difficulty: Advanced | Declarative Metadata, Meta-Annotations &amp; Runtime Processing Definition Java Annotations are a form of metadata ...",
     "topic": "02. Custom Java Annotations (`@interface`), `@Target` &amp; `@Retention`",
-    "keywords": "java, 02 custom annotations, challenge, roman, 02-custom-annotations, target, practical, retentionpolicy runtime, example, multilingual, entity, test, class, explanation:, source, practice, field, interface"
+    "keywords": "java, 02 custom annotations, multilingual, autowired, used, english, hindi, entity, explanation:, annotations, definition, output, navigation, retention, coding, field, questions, amp"
   },
   {
     "title": "LocalDate, LocalTime & LocalDateTime in Java - Java SE Curriculum",
@@ -706,7 +706,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/22-dates-and-time/01-localdate-localtime-localdatetime.html",
     "snippet": "01 LocalDate, LocalTime & LocalDateTime - Java Learn Coding Menu LocalDate, LocalTime & LocalDateTime in Java \u25cf Beginner Level | Java Core Syntax Definition The modern java.time API provides thread-safe, immutable classes: LocalDate , LocalTime , and LocalDateTime . \u26a1 Code Exampl...",
     "topic": "LocalDate, LocalTime & LocalDateTime in Java",
-    "keywords": "java, 01 localdate localtime localdatetime, roman, hindi, 01-localdate-localtime-localdatetime, code, navigation, marathi, definition, localtime, english, java time, script, localdatetime, example, multilingual, localdate, explanation:"
+    "keywords": "java, 01 localdate localtime localdatetime, localdate, multilingual, navigation, localdatetime, english, hindi, explanation:, java time, localtime, 01-localdate-localtime-localdatetime, script, marathi, code, example, definition, roman"
   },
   {
     "title": "Instant, Duration & Period in Java - Java SE Curriculum",
@@ -716,7 +716,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/22-dates-and-time/02-instant-duration-period.html",
     "snippet": "02 Instant, Duration & Period - Java Learn Coding Menu Instant, Duration & Period in Java \u25cf Beginner Level | Java Core Syntax Definition Instant represents machine timestamps, Duration measures time in seconds/nanos, and Period measures date units (years/months/days). \u26a1 Code Exam...",
     "topic": "Instant, Duration & Period in Java",
-    "keywords": "java, 02 instant duration period, roman, hindi, duration, code, navigation, 02-instant-duration-period, marathi, definition, english, instant, script, example, multilingual, period, explanation:"
+    "keywords": "java, 02 instant duration period, multilingual, navigation, instant, english, hindi, explanation:, duration, 02-instant-duration-period, period, script, marathi, code, example, definition, roman"
   },
   {
     "title": "DateTimeFormatter & Timezones in Java - Java SE Curriculum",
@@ -726,7 +726,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/22-dates-and-time/03-datetimeformatter-and-timezones.html",
     "snippet": "03 DateTimeFormatter & Timezones - Java Learn Coding Menu DateTimeFormatter & Timezones in Java \u25cf Beginner Level | Java Core Syntax Definition DateTimeFormatter formats date strings, while ZonedDateTime and ZoneId handle timezone conversions. \u26a1 Code Example DateTimeFormatter fmt ...",
     "topic": "DateTimeFormatter & Timezones in Java",
-    "keywords": "java, 03 datetimeformatter and timezones, roman, hindi, code, timezones, navigation, zoneid, 03-datetimeformatter-and-timezones, marathi, definition, english, script, datetimeformatter, example, multilingual, zoneddatetime, explanation:"
+    "keywords": "java, 03 datetimeformatter and timezones, multilingual, navigation, 03-datetimeformatter-and-timezones, english, datetimeformatter, hindi, explanation:, zoneid, zoneddatetime, script, timezones, marathi, code, example, definition, roman"
   },
   {
     "title": "JUnit 5 Unit Testing in Java - Java SE Curriculum",
@@ -736,7 +736,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/23-testing-and-debugging/01-junit5-unit-testing.html",
     "snippet": "01 JUnit 5 Unit Testing - Java Learn Coding Menu JUnit 5 Unit Testing in Java \u25cf Beginner Level | Java Core Syntax Definition JUnit 5 is the standard testing framework for writing automated unit tests using annotations ( @Test , @BeforeEach , assertEquals ). \u26a1 Code Example @Test v...",
     "topic": "JUnit 5 Unit Testing in Java",
-    "keywords": "java, 01 junit5 unit testing, roman, beforeeach, example, multilingual, test, explanation:, testing, marathi, english, hindi, assertequals, junit, script, unit, 01-junit5-unit-testing, code"
+    "keywords": "java, 01 junit5 unit testing, multilingual, english, hindi, explanation:, definition, unit, navigation, 01-junit5-unit-testing, test, marathi, code, roman, beforeeach, assertequals, testing, example"
   },
   {
     "title": "Debugging & Logging in Java - Java SE Curriculum",
@@ -746,7 +746,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/23-testing-and-debugging/02-debugging-and-logging.html",
     "snippet": "02 Debugging & Logging - Java Learn Coding Menu Debugging & Logging in Java \u25cf Beginner Level | Java Core Syntax Definition IDE debugging tools (breakpoints, variable inspection) and java.util.logging enable runtime troubleshooting. \u26a1 Code Example Logger logger = Logger.getLogger(...",
     "topic": "Debugging & Logging in Java",
-    "keywords": "java, 02 debugging and logging, roman, hindi, code, navigation, logging, java util logging, marathi, definition, english, script, 02-debugging-and-logging, debugging, example, multilingual, explanation:"
+    "keywords": "java, 02 debugging and logging, logging, multilingual, navigation, java util logging, debugging, english, hindi, explanation:, 02-debugging-and-logging, script, marathi, code, example, definition, roman"
   },
   {
     "title": "Apache Maven & pom.xml in Java - Java SE Curriculum",
@@ -756,7 +756,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/24-build-tools/01-maven-and-pom-xml.html",
     "snippet": "01 Apache Maven & pom.xml - Java Learn Coding Menu Apache Maven & pom.xml in Java \u25cf Beginner Level | Java Core Syntax Definition Apache Maven uses pom.xml to manage dependencies, compilation lifecycles, and automated artifact builds. \u26a1 Code Example &lt;dependency&gt; &lt;groupId&...",
     "topic": "Apache Maven & pom.xml in Java",
-    "keywords": "java, 01 maven and pom xml, roman, hindi, code, navigation, 01-maven-and-pom-xml, pom, maven, marathi, definition, english, apache, script, example, multilingual, xml, pom xml"
+    "keywords": "java, 01 maven and pom xml, pom, xml, multilingual, navigation, 01-maven-and-pom-xml, english, hindi, apache, explanation:, pom xml, script, definition, marathi, code, example, maven"
   },
   {
     "title": "Gradle Build Automation in Java - Java SE Curriculum",
@@ -766,7 +766,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/24-build-tools/02-gradle-builds.html",
     "snippet": "02 Gradle Build Automation - Java Learn Coding Menu Gradle Build Automation in Java \u25cf Beginner Level | Java Core Syntax Definition Gradle uses Groovy/Kotlin DSL scripts ( build.gradle ) for fast incremental builds and dependency management. \u26a1 Code Example dependencies { testImple...",
     "topic": "Gradle Build Automation in Java",
-    "keywords": "java, 02 gradle builds, roman, hindi, 02-gradle-builds, build gradle, code, navigation, build, automation, marathi, definition, english, script, example, multilingual, gradle, explanation:"
+    "keywords": "java, 02 gradle builds, automation, gradle, multilingual, navigation, english, hindi, explanation:, build, 02-gradle-builds, build gradle, script, marathi, code, example, definition, roman"
   },
   {
     "title": "Java Mini Projects in Java - Java SE Curriculum",
@@ -776,7 +776,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "url": "Java/24-build-tools/03-java-mini-projects.html",
     "snippet": "03 Java Mini Projects - Java Learn Coding Menu Java Mini Projects in Java \u25cf Beginner Level | Java Core Syntax Definition Capstone Java projects combining OOP, Collections, File I/O, Exceptions, and Maven into production CLI tools. \u26a1 Code Example // Student Management System & Ban...",
     "topic": "Java Mini Projects in Java",
-    "keywords": "java, 03 java mini projects, roman, hindi, code, navigation, 03-java-mini-projects, marathi, definition, english, script, projects, mini, example, multilingual, explanation:"
+    "keywords": "java, 03 java mini projects, multilingual, navigation, projects, mini, english, hindi, 03-java-mini-projects, explanation:, script, marathi, code, example, definition, roman"
   }
 ]);
 }
