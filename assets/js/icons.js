@@ -1,11 +1,15 @@
 /**
  * Universal SVG Icon Registry & Helper Engine - Learn Coding Developer Hub
  * Provides clean, theme-aware, scalable SVG vectors for all UI controls, course badges, and section headings.
+ * Refactored for performance, TreeWalker DOM text-traversal, security, and immutability.
  */
 (function () {
   'use strict';
 
-  var SVG_MAP = {
+  var isInitialized = false;
+
+  // Internal Immutable SVG Registry
+  var SVG_REGISTRY = Object.freeze({
     // 1. UI & Navigation Icons
     'brand': '<svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg>',
     'search': '<svg class="svg-icon icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>',
@@ -47,103 +51,298 @@
     'rocket': '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg>',
     'compass': '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg>',
     'library': '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>'
+  });
+
+  // Course URL Path Detection Mapping System
+  var COURSE_PATH_MAP = [
+    { key: 'c', regex: /(\/c\/|^c\/|c\/index\.html)/i },
+    { key: 'cpp', regex: /(\/cpp\/|^cpp\/|cpp\/index\.html)/i },
+    { key: 'html', regex: /(\/html\/|^html\/|html\/index\.html)/i },
+    { key: 'css', regex: /(\/css\/|^css\/|css\/index\.html)/i },
+    { key: 'js', regex: /(\/js\/|^js\/|js\/index\.html)/i },
+    { key: 'python', regex: /(\/python\/|^python\/|python\/index\.html)/i },
+    { key: 'java', regex: /(\/java\/|^java\/|java\/index\.html)/i },
+    { key: 'sql', regex: /(\/sql\/|^sql\/|sql\/index\.html)/i },
+    { key: 'git-and-github', regex: /(\/git-and-github\/|^git-and-github\/|git-and-github\/index\.html|\/git\/)/i }
+  ];
+
+  // Emoji to Section Icon Name Map
+  var EMOJI_ICON_MAP = {
+    '📖': 'book',
+    '🎯': 'target',
+    '⚙️': 'gear',
+    '⚙': 'gear',
+    '📝': 'syntax',
+    '🔀': 'branch',
+    '🌱': 'beginner',
+    '🌼': 'intermediate',
+    '🌲': 'advanced',
+    '🔍': 'explanation',
+    '💻': 'terminal',
+    '⚠️': 'warning',
+    '📌': 'pin',
+    '🌐': 'globe',
+    '❓': 'question',
+    '🚀': 'rocket',
+    '🧭': 'compass',
+    '📚': 'library'
   };
 
+  var EMOJI_REGEX = /[📖🎯⚙️⚙📝🔀🌱🌼🌲🔍💻⚠️📌🌐❓🚀🧭📚]/;
+
+  /**
+   * Safely returns SVG string by icon name.
+   */
   function getIcon(name, fallback) {
     if (!name) return fallback || '';
     var key = String(name).toLowerCase().replace(/[^a-z0-9_-]/g, '');
-    return SVG_MAP[key] || fallback || '';
+    return SVG_REGISTRY[key] || fallback || '';
   }
 
+  /**
+   * Safely creates an SVG DOM Element without string injection.
+   */
+  function createIcon(name, options) {
+    var svgString = getIcon(name);
+    if (!svgString) return null;
+
+    var container = document.createElement('div');
+    container.innerHTML = svgString.trim();
+    var svgEl = container.querySelector('svg');
+    if (!svgEl) return null;
+
+    if (options && typeof options === 'object') {
+      if (options.className) {
+        svgEl.setAttribute('class', options.className);
+      }
+      if (options.width) {
+        svgEl.setAttribute('width', options.width);
+      }
+      if (options.height) {
+        svgEl.setAttribute('height', options.height);
+      }
+      if (options.ariaHidden !== undefined) {
+        svgEl.setAttribute('aria-hidden', String(options.ariaHidden));
+      }
+    }
+    return svgEl;
+  }
+
+  /**
+   * Detects course tech key from normalized URL string.
+   */
+  function detectTechKeyFromUrl(url) {
+    if (!url) return null;
+    var normUrl = String(url).toLowerCase().replace(/\\/g, '/');
+    for (var i = 0; i < COURSE_PATH_MAP.length; i++) {
+      if (COURSE_PATH_MAP[i].regex.test(normUrl)) {
+        return COURSE_PATH_MAP[i].key;
+      }
+    }
+    return null;
+  }
+
+  /**
+   * Replaces emoji text in a text node cleanly without re-parsing innerHTML.
+   */
+  function replaceEmojiTextNode(textNode) {
+    var val = textNode.nodeValue;
+    if (!val || !EMOJI_REGEX.test(val)) return;
+
+    var parent = textNode.parentNode;
+    if (!parent) return;
+
+    // Check if parent is inside pre, code, script, style, textarea, noscript, or contenteditable
+    var parentTag = parent.tagName ? parent.tagName.toLowerCase() : '';
+    if (['script', 'style', 'code', 'pre', 'textarea', 'noscript'].indexOf(parentTag) !== -1 || parent.isContentEditable) {
+      return;
+    }
+    if (parent.closest && parent.closest('code, pre, script, style, textarea, noscript')) {
+      return;
+    }
+
+    var match = val.match(EMOJI_REGEX);
+    if (!match) return;
+
+    var emojiChar = match[0];
+    var iconName = EMOJI_ICON_MAP[emojiChar];
+    if (!iconName) return;
+
+    var index = val.indexOf(emojiChar);
+    var beforeText = val.substring(0, index);
+    var afterText = val.substring(index + emojiChar.length);
+
+    var fragment = document.createDocumentFragment();
+    if (beforeText) {
+      fragment.appendChild(document.createTextNode(beforeText));
+    }
+
+    var svgNode = createIcon(iconName);
+    if (svgNode) {
+      fragment.appendChild(svgNode);
+      fragment.appendChild(document.createTextNode(' '));
+    }
+
+    if (afterText) {
+      var remainingTextNode = document.createTextNode(afterText);
+      fragment.appendChild(remainingTextNode);
+    }
+
+    parent.replaceChild(fragment, textNode);
+
+    // Recursively process remaining text node if it contains additional emojis
+    if (afterText && EMOJI_REGEX.test(afterText)) {
+      var nextNode = fragment.lastChild;
+      if (nextNode && nextNode.nodeType === 3) {
+        replaceEmojiTextNode(nextNode);
+      }
+    }
+  }
+
+  /**
+   * Safe TreeWalker-based DOM Replacement Engine.
+   */
   function replaceOnDOM(context) {
+    if (typeof document === 'undefined') return;
     var root = context || document;
 
-    // 1. Replace .brand-logo containing emojis or entities with 'brand' SVG
+    // 1. Process Container Icon Wrappers (.brand-logo, .hamburger-icon, .search-icon, .nav-icon)
     var brandLogos = root.querySelectorAll('.brand-logo');
     for (var b = 0; b < brandLogos.length; b++) {
       if (!brandLogos[b].querySelector('svg')) {
-        brandLogos[b].innerHTML = SVG_MAP['brand'];
+        var brandSvg = createIcon('brand');
+        if (brandSvg) {
+          brandLogos[b].innerHTML = '';
+          brandLogos[b].appendChild(brandSvg);
+        }
       }
     }
 
-    // 2. Replace .hamburger-icon containing emojis or entities with 'menu' SVG
     var hamburgerIcons = root.querySelectorAll('.hamburger-icon');
     for (var h = 0; h < hamburgerIcons.length; h++) {
       if (!hamburgerIcons[h].querySelector('svg')) {
-        hamburgerIcons[h].innerHTML = SVG_MAP['menu'];
+        var menuSvg = createIcon('menu');
+        if (menuSvg) {
+          hamburgerIcons[h].innerHTML = '';
+          hamburgerIcons[h].appendChild(menuSvg);
+        }
       }
     }
 
-    // 3. Replace .search-icon containing emojis or entities with 'search' SVG
     var searchIcons = root.querySelectorAll('.search-icon');
     for (var s = 0; s < searchIcons.length; s++) {
       if (!searchIcons[s].querySelector('svg')) {
-        searchIcons[s].innerHTML = SVG_MAP['search'];
+        var searchSvg = createIcon('search');
+        if (searchSvg) {
+          searchIcons[s].innerHTML = '';
+          searchIcons[s].appendChild(searchSvg);
+        }
       }
     }
 
-    // 4. Replace .nav-icon containing emojis/entities with corresponding tech SVG
     var navIcons = root.querySelectorAll('.nav-icon');
     for (var n = 0; n < navIcons.length; n++) {
       var iconNode = navIcons[n];
       if (!iconNode.querySelector('svg')) {
         var link = iconNode.closest('a');
         var href = link ? (link.getAttribute('href') || '').toLowerCase() : '';
-
-        var techKey = null;
-        if (href.indexOf('/c/') !== -1 || href.indexOf('c/index.html') !== -1) techKey = 'c';
-        else if (href.indexOf('/cpp/') !== -1 || href.indexOf('cpp/index.html') !== -1) techKey = 'cpp';
-        else if (href.indexOf('/html/') !== -1 || href.indexOf('html/index.html') !== -1) techKey = 'html';
-        else if (href.indexOf('/css/') !== -1 || href.indexOf('css/index.html') !== -1) techKey = 'css';
-        else if (href.indexOf('/js/') !== -1 || href.indexOf('js/index.html') !== -1) techKey = 'js';
-        else if (href.indexOf('/python/') !== -1 || href.indexOf('python/index.html') !== -1) techKey = 'python';
-        else if (href.indexOf('/java/') !== -1 || href.indexOf('java/index.html') !== -1) techKey = 'java';
-        else if (href.indexOf('/sql/') !== -1 || href.indexOf('sql/index.html') !== -1) techKey = 'sql';
-        else if (href.indexOf('/git') !== -1 || href.indexOf('git-and-github') !== -1) techKey = 'git-and-github';
-
-        if (techKey && SVG_MAP[techKey]) {
-          iconNode.innerHTML = SVG_MAP[techKey];
+        var techKey = detectTechKeyFromUrl(href);
+        if (techKey) {
+          var techSvg = createIcon(techKey);
+          if (techSvg) {
+            iconNode.innerHTML = '';
+            iconNode.appendChild(techSvg);
+          }
         }
       }
     }
 
-    // 5. Replace section heading emojis inside h2
-    var h2s = root.querySelectorAll('h2');
-    for (var i = 0; i < h2s.length; i++) {
-      var h2 = h2s[i];
-      if (!h2.querySelector('svg')) {
-        var text = h2.innerHTML;
-        text = text.replace(/📖/g, SVG_MAP['book']);
-        text = text.replace(/🎯/g, SVG_MAP['target']);
-        text = text.replace(/⚙️|⚙/g, SVG_MAP['gear']);
-        text = text.replace(/📝/g, SVG_MAP['syntax']);
-        text = text.replace(/🔀/g, SVG_MAP['branch']);
-        text = text.replace(/🌱/g, SVG_MAP['beginner']);
-        text = text.replace(/🌼/g, SVG_MAP['intermediate']);
-        text = text.replace(/🌲/g, SVG_MAP['advanced']);
-        text = text.replace(/🔍/g, SVG_MAP['explanation']);
-        text = text.replace(/💻/g, SVG_MAP['terminal']);
-        text = text.replace(/⚠️/g, SVG_MAP['warning']);
-        text = text.replace(/📌/g, SVG_MAP['pin']);
-        text = text.replace(/🌐/g, SVG_MAP['globe']);
-        text = text.replace(/❓/g, SVG_MAP['question']);
-        text = text.replace(/🚀/g, SVG_MAP['rocket']);
-        text = text.replace(/🧭/g, SVG_MAP['compass']);
-        text = text.replace(/📚/g, SVG_MAP['library']);
-        h2.innerHTML = text;
+    // 2. Safe TreeWalker Text Traversal for Emojis
+    if (document.createTreeWalker) {
+      var walker = document.createTreeWalker(
+        root,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode: function (node) {
+            if (!node || !node.nodeValue) return NodeFilter.FILTER_SKIP;
+            var p = node.parentElement;
+            if (!p) return NodeFilter.FILTER_SKIP;
+            var tag = p.tagName ? p.tagName.toLowerCase() : '';
+            if (['script', 'style', 'code', 'pre', 'textarea', 'noscript'].indexOf(tag) !== -1 || p.isContentEditable) {
+              return NodeFilter.FILTER_REJECT;
+            }
+            if (p.closest && p.closest('code, pre, script, style, textarea, noscript')) {
+              return NodeFilter.FILTER_REJECT;
+            }
+            if (EMOJI_REGEX.test(node.nodeValue)) {
+              return NodeFilter.FILTER_ACCEPT;
+            }
+            return NodeFilter.FILTER_SKIP;
+          }
+        },
+        false
+      );
+
+      var nodesToProcess = [];
+      while (walker.nextNode()) {
+        nodesToProcess.push(walker.currentNode);
+      }
+
+      for (var i = 0; i < nodesToProcess.length; i++) {
+        replaceEmojiTextNode(nodesToProcess[i]);
       }
     }
   }
 
-  window.Icons = {
+  /**
+   * Idempotent Initialization
+   */
+  function initializeIcons() {
+    if (isInitialized) return;
+    isInitialized = true;
+    replaceOnDOM();
+  }
+
+  // Create Read-Only Compatibility Proxy/Getter for Icons.map
+  var mapProxy = {};
+  if (typeof Object.defineProperty === 'function') {
+    Object.defineProperty(mapProxy, 'map', {
+      get: function () {
+        return Object.freeze(Object.assign({}, SVG_REGISTRY));
+      },
+      enumerable: true,
+      configurable: false
+    });
+  }
+
+  // Export Public Immutably Sealed API
+  var IconsAPI = {
     get: getIcon,
-    map: SVG_MAP,
-    replaceOnDOM: replaceOnDOM
+    create: createIcon,
+    replaceOnDOM: replaceOnDOM,
+    init: initializeIcons
   };
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { replaceOnDOM(); });
+  if (typeof Object.defineProperty === 'function') {
+    Object.defineProperty(IconsAPI, 'map', {
+      get: function () {
+        return Object.freeze(Object.assign({}, SVG_REGISTRY));
+      },
+      enumerable: true,
+      configurable: false
+    });
   } else {
-    replaceOnDOM();
+    IconsAPI.map = SVG_REGISTRY;
+  }
+
+  window.Icons = Object.freeze(IconsAPI);
+
+  // Auto Initialize when DOM is ready
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initializeIcons);
+    } else {
+      initializeIcons();
+    }
   }
 })();

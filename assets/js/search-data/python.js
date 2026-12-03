@@ -975,7 +975,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "file": "index.html",
     "url": "Python/index.html",
     "snippet": "Python Master Syllabus - Python 3 Curriculum Learn Coding Menu \ud83d\udc0d Learn Python 3 Programming: Master Syllabus \u25cf Beginner to Advanced: Complete 40-Module ISO Python 3.11+ Curriculum &amp; System Architecture Python is a high-level, dynamically-typed, general-purpose programming lan...",
-    "topic": "\ud83d\udc0d Learn Python 3 Programming: Master Syllabus",
+    "topic": "Learn Python 3 Programming: Master Syllabus",
     "keywords": "python, index, complete, id, venv, you, zip, range, will, sys stdout, print, routine, roadmap, 40-module, while, if-elif-else, learning, programming:"
   }
 ]);

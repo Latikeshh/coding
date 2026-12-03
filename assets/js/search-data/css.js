@@ -775,7 +775,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "file": "index.html",
     "url": "CSS/index.html",
     "snippet": "Modern CSS3 & Responsive Web Design Curriculum - Learn CSS Learn Coding Menu \ud83c\udfa8 Modern CSS3 &amp; Responsive Web Design Master Curriculum CSS (Cascading Style Sheets) is the standard language used to control visual presentation, styling, layout, typography, colors, animations, res...",
-    "topic": "\ud83c\udfa8 Modern CSS3 &amp; Responsive Web Design Master Curriculum",
+    "topic": "Modern CSS3 &amp; Responsive Web Design Master Curriculum",
     "keywords": "css, index, complete, 01 08 core syntax amp sizing, checklist, lt link rel stylesheet gt, curriculum, web, learning, 32 capstone projects, clamp, css3, structured, design, master, minmax, 32-module, :has"
   }
 ]);
