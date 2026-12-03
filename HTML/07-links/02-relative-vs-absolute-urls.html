@@ -30,18 +30,18 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>02. Relative vs Absolute URLs &amp; Directory Traversal</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Relative Paths, Absolute URLs &amp; Directory Operators (`/`, `./`, `../`)</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Relative Paths, Absolute URLs &amp; Directory Operators (`/`, `./`, `../`)</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>An <strong>Absolute URL</strong> provides the full web address including protocol (e.g., <code>https://example.com/page.html</code>). A <strong>Relative URL</strong> specifies a path relative to the current file's directory location (e.g. <code>about.html</code>, <code>./images/pic.png</code>, or <code>../index.html</code>).</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Portable Local Development:</strong> Relative URLs allow web projects to move between local folders, development servers, and production domains without breaking internal links.</li>
           <li><strong>External Linking:</strong> Absolute URLs are mandatory when pointing to resources hosted on third-party domains.</li>
         </ul>
 
-        <h2>📝 Directory Path Operators Reference</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Directory Path Operators Reference</h2>
         <table>
           <thead>
             <tr>
@@ -58,7 +58,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Relative vs Absolute Link Usage</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Relative vs Absolute Link Usage</h2>
         <pre><code class="language-html">&lt;!-- Absolute External Links --&gt;
 &lt;p&gt;Visit &lt;a href="https://developer.mozilla.org"&gt;MDN Web Docs&lt;/a&gt;&lt;/p&gt;
 
@@ -69,31 +69,31 @@
   &lt;a href="../privacy.html"&gt;Parent Directory Link&lt;/a&gt;
 &lt;/nav&gt;</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>https://developer.mozilla.org</code>: Absolute URL starting with <code>https://</code> scheme.</li>
           <li><code>../privacy.html</code>: Uses <code>../</code> to step out of current subfolder into parent directory.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Use relative URLs (<code>./file.html</code>, <code>../file.html</code>) for internal site pages and absolute URLs (<code>https://...</code>) for external sites.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Internal project files ke liye relative paths (<code>../about.html</code>) use karein. External websites ke liye full absolute URL (<code>https://...</code>) zaroori hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Project chya aatil files sathi relative paths ani external sites sathi absolute URLs dya.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between <code>./image.png</code> and <code>../image.png</code>?</li>
           <li>Why are relative URLs preferred for internal navigation inside project repositories?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Construct a multi-page navigation bar containing relative links to a subfolder page (<code>pages/about.html</code>) and a parent directory link (<code>../index.html</code>).</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-anchor-basics.html">&larr; Previous: 01. Anchor Basics</a> | <a href="index.html">Module 07 Index</a> | <a href="03-link-targets-and-download.html">Next: 03. Link Targets &rarr;</a></p>
       </div>
     </main>

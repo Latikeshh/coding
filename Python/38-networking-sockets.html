@@ -30,19 +30,19 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module)</h1>
-        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | TCP/IP Communication, Socket Lifecycle, Server Bindings &amp; Client Connection Handshakes</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | TCP/IP Communication, Socket Lifecycle, Server Bindings &amp; Client Connection Handshakes</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>Networking in Python is enabled by the standard <strong><code>socket</code> module</strong>, providing a direct interface to BSD socket APIs. Sockets are endpoints for bidirectional communication over a network using transport layer protocols like <strong>TCP (Transmission Control Protocol)</strong> for reliable stream connections or <strong>UDP (User Datagram Protocol)</strong> for fast connectionless datagrams.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Custom Network Protocols:</strong> Build custom client-server architectures, chat systems, microservices, and game servers.</li>
           <li><strong>Network Diagnostics:</strong> Perform port scanning, HTTP banner grabbing, and DNS host resolution (<code>socket.gethostbyname()</code>).</li>
           <li><strong>Foundation of High-Level Frameworks:</strong> Low-level sockets power HTTP libraries (<code>requests</code>, <code>urllib</code>) and web servers (<code>gunicorn</code>, <code>uvicorn</code>).</li>
         </ul>
 
-        <h2>⚙️ How It Works: TCP Server &amp; Client Lifecycle</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: TCP Server &amp; Client Lifecycle</h2>
         <table>
           <thead>
             <tr>
@@ -57,7 +57,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Resolving Hostnames &amp; IPs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Resolving Hostnames &amp; IPs</h2>
         <pre><code class="language-python">import socket
 
 # Hostname Resolution
@@ -69,7 +69,7 @@ try:
 except socket.gaierror as err:
     print(f"❌ Host resolution error: {err}")</code></pre>
 
-        <h2>🌼 Intermediate Example: Simple TCP Client</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Simple TCP Client</h2>
         <pre><code class="language-python">import socket
 
 # Simple TCP Client sending HTTP HEAD Request
@@ -95,7 +95,7 @@ try:
 finally:
     client_socket.close()</code></pre>
 
-        <h2>🌼 Intermediate Example: High-Level HTTP Requests (`urllib.request` &amp; `json`)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: High-Level HTTP Requests (`urllib.request` &amp; `json`)</h2>
         <pre><code class="language-python">import urllib.request
 import json
 
@@ -120,7 +120,7 @@ def fetch_api_data(url):
 
 fetch_api_data("https://httpbin.org/get")</code></pre>
 
-        <h2>🌲 Advanced Production Example: Low-Level Multi-Threaded TCP Echo Server</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Low-Level Multi-Threaded TCP Echo Server</h2>
         <pre><code class="language-python">import socket
 import threading
 
@@ -140,7 +140,7 @@ def start_server(host="127.0.0.1", port=8888):
     server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     server.bind((host, port))
     server.listen(5)
-    print(f"🚀 TCP Echo Server listening on {host}:{port}")
+    print(f"<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> TCP Echo Server listening on {host}:{port}")
 
     try:
         while True:
@@ -158,55 +158,55 @@ if __name__ == "__main__":
     # start_server()
     pass</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>socket.socket(socket.AF_INET, socket.SOCK_STREAM)</code>: Creates an IPv4 (<code>AF_INET</code>), TCP stream socket (<code>SOCK_STREAM</code>).</li>
           <li><code>server.bind((host, port))</code>: Binds the socket endpoint to a specific network interface IP and port number.</li>
           <li><code>conn.recv(1024)</code>: Receives up to 1024 bytes of data from the connected socket stream.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Domain   : python.org
 IP Address: 151.101.128.223
 ✅ Connected to example.com:80
 === HTTP HEAD RESPONSE ===
 HTTP/1.1 200 OK
-🚀 TCP Echo Server listening on 127.0.0.1:8888
+<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> TCP Echo Server listening on 127.0.0.1:8888
 📱 New connection from: ('127.0.0.1', 54321)
   Received from ('127.0.0.1', 54321): Hello Server
 🔒 Connection closed for: ('127.0.0.1', 54321)</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Sending Strings Instead of Bytes:</strong> Socket <code>send()</code> methods require <code>bytes</code> (e.g. <code>b"message"</code> or <code>msg.encode('utf-8')</code>). Passing strings raises <code>TypeError</code>.</li>
           <li><strong>Address Already in Use Error:</strong> Restarting servers quickly without setting <code>SO_REUSEADDR</code> socket option raises <code>OSError: [Errno 98] Address already in use</code>.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Always set explicit timeouts (<code>client_socket.settimeout(seconds)</code>) to prevent sockets from hanging indefinitely on network loss.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Use Python's <code>socket</code> module to construct low-level TCP/UDP clients and multi-threaded servers using byte streams.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python <code>socket</code> module se TCP/IP client-server applications banai jati hain. Network par hamesha byte streams (<code>b"data"</code>) send/receive hote hain.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Network communication sathi <code>socket</code> module vaparatat.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between TCP (<code>SOCK_STREAM</code>) and UDP (<code>SOCK_DGRAM</code>) sockets?</li>
           <li>Why must socket data be encoded into <code>bytes</code> before transmission across a network?</li>
           <li>What is the purpose of setting <code>socket.SO_REUSEADDR</code> before calling <code>server.bind()</code>?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>port_scanner.py</code> that accepts a target hostname and attempts socket connections across ports 21, 22, 80, 443, and 8080 to check open ports.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="37-subprocess-management.html">&larr; Previous: 37. Subprocess Management</a> | <a href="index.html">Python Home</a> | <a href="39-sqlite-database-connectivity.html">Next: 39. SQLite Database &rarr;</a></p>
       </div>
     </main>

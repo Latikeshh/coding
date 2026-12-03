@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="🔍 Candidate Key">
+  <meta name="topic" content="Candidate Key">
   <meta name="keywords" content="sql, 03 candidate key, definition, production, practice, primary, mistakes, common, null, email, unique, explanations, syntax, create table, unique not null, primary key, amp, navigation">
 </head>
 <body>
@@ -32,11 +32,11 @@
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>🔍 Candidate Key</h1>
+        <h1><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Candidate Key</h1>
 
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
 
         <p>A <strong>Candidate Key</strong> is a column or a set of minimal columns that uniquely identifies a row in a database table without any redundant attributes. A table can have multiple Candidate Keys. From these candidate keys, database designers select <strong>ONE</strong> to serve as the <strong>Primary Key</strong>, while all remaining candidate keys become <strong>Alternate Keys</strong>.</p>
 
@@ -105,14 +105,14 @@ CREATE TABLE company_employees (
 SELECT * FROM company_employees WHERE emp_id = 501;
 SELECT * FROM company_employees WHERE ssn = '123456789';</code></pre>
 
-        <h2>⚠️ Common Pitfalls &amp; Mistakes</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls &amp; Mistakes</h2>
 
         <ul>
           <li><strong>Confusing Super Key with Candidate Key:</strong> A Super Key can contain extra non-essential columns, whereas a Candidate Key must be <strong>minimal</strong> (removing any column breaks uniqueness).</li>
           <li><strong>Allowing NULL in Candidate Keys:</strong> Always add <code>NOT NULL</code> to <code>UNIQUE</code> candidate key columns to prevent unidentifiable records.</li>
         </ul>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
 
         <ol>
           <li><strong>Beginner:</strong> Identify all candidate keys in a table containing <code>student_id</code>, <code>aadhaar_no</code>, <code>email</code>, and <code>class_name</code>.</li>
@@ -123,7 +123,7 @@ SELECT * FROM company_employees WHERE ssn = '123456789';</code></pre>
         <hr>
 
         
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module Hub</a>
           <a href="index.html" class="nav-btn">Module Hub &rarr;</a>

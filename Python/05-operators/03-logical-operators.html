@@ -30,23 +30,23 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>03. Logical Operators &amp; Short-Circuit Evaluation in Python</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | `and`, `or`, `not` Operators &amp; Truthiness Value Returning</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | `and`, `or`, `not` Operators &amp; Truthiness Value Returning</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>Logical operators</strong> in Python combine or invert boolean truth values. Python provides 3 English-word logical operators: <code>and</code> (conjunction), <code>or</code> (disjunction), and <code>not</code> (boolean negation). Unlike C/C++ which return integer 1 or 0, Python's <code>and</code> and <code>or</code> operators perform <strong>short-circuit evaluation</strong> and return the actual operand object that determined the truth value.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Compound Conditions:</strong> Validate multiple requirements simultaneously in <code>if</code> statements.</li>
           <li><strong>Short-Circuit Guarding:</strong> Prevent runtime exceptions (e.g., dividing by zero or accessing None attributes) by placing safety checks on the left of <code>and</code>.</li>
           <li><strong>Default Value Assignment:</strong> Use <code>or</code> expressions to assign fallback default values for falsy variables (e.g. <code>name = user_input or "Guest"</code>).</li>
         </ul>
 
-        <h2>⚙️ How It Works: Short-Circuiting &amp; Returned Values</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Short-Circuiting &amp; Returned Values</h2>
         <p><strong>`x and y`:</strong> Evaluates <code>x</code>. If <code>x</code> is falsy, returns <code>x</code> immediately without evaluating <code>y</code>. If <code>x</code> is truthy, evaluates and returns <code>y</code>.</p>
         <p><strong>`x or y`:</strong> Evaluates <code>x</code>. If <code>x</code> is truthy, returns <code>x</code> immediately without evaluating <code>y</code>. If <code>x</code> is falsy, evaluates and returns <code>y</code>.</p>
 
-        <h2>📝 Truth Table Reference</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Truth Table Reference</h2>
         <table>
           <thead>
             <tr>
@@ -65,7 +65,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: User Authentication Check</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: User Authentication Check</h2>
         <pre><code class="language-python"># Logical Conditions for Access Control
 is_logged_in = True
 has_permission = False
@@ -80,7 +80,7 @@ print("Can Edit Article     :", can_edit)             # False
 print("Can Access Dashboard :", can_access_dashboard) # True
 print("Is Blocked User      :", is_blocked)           # False</code></pre>
 
-        <h2>🌼 Intermediate Example: Short-Circuit Evaluation Guarding</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Short-Circuit Evaluation Guarding</h2>
         <pre><code class="language-python"># Short-Circuit Guard preventing ZeroDivisionError
 denom = 0
 num = 100
@@ -94,7 +94,7 @@ user_input_name = ""
 display_name = user_input_name or "Anonymous Guest"
 print("Display Name:", display_name)  # "Anonymous Guest"</code></pre>
 
-        <h2>🌲 Advanced Production Example: Complex Condition Evaluation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Complex Condition Evaluation</h2>
         <pre><code class="language-python"># Evaluating Feature Flags & Config Requirements
 def check_feature_access(user):
     # Short-circuiting user validation check
@@ -112,14 +112,14 @@ user_b = None
 print("User A Access:", check_feature_access(user_a)) # True
 print("User B Access:", check_feature_access(user_b)) # False (Safely handles None!)</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>(denom != 0) and (num / denom > 2)</code>: Because <code>denom != 0</code> is <code>False</code>, the <code>and</code> operator short-circuits and skips <code>(num / denom > 2)</code>.</li>
           <li><code>user_input_name or "Anonymous Guest"</code>: Because empty string <code>""</code> is falsy, <code>or</code> returns the right operand string.</li>
           <li><code>user is not None and ...</code>: Safely guards dictionary key lookups when <code>user</code> is <code>None</code>.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Can Edit Article     : False
 Can Access Dashboard : True
 Is Blocked User      : False
@@ -128,37 +128,37 @@ Display Name: Anonymous Guest
 User A Access: True
 User B Access: False</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Using Bitwise `&` / `|` for Logical Boolean Conditions:</strong> Writing <code>if a & b:</code> evaluates bitwise AND instead of short-circuiting logical <code>and</code>.</li>
           <li><strong>Misunderstanding Returned Values of `or`:</strong> Expecting <code>"hello" or "world"</code> to return boolean <code>True</code> instead of string <code>"hello"</code>.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Precedence order: <code>not</code> has highest precedence, followed by <code>and</code>, and finally <code>or</code>. Always use parentheses for clarity.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Python logical operators (<code>and</code>, <code>or</code>, <code>not</code>) use short-circuit evaluation and return the operand object determining truthiness.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python mein logical operators <code>and</code>, <code>or</code>, <code>not</code> hote hain. Short-circuiting ki wajah se left side falsy hone par <code>and</code> right side execute nahi karta.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Logical operators (<code>and</code>, <code>or</code>, <code>not</code>) short-circuiting dware kaam kartat. Falsy/Truthy validation sathi hyancha vapar hoto.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the exact return value of the expression <code>[] or "Default"</code> in Python?</li>
           <li>How does short-circuit evaluation prevent a <code>ZeroDivisionError</code> in <code>x != 0 and (10 / x) > 1</code>?</li>
           <li>What is the difference between <code>and</code> (logical conjunction) and <code>&</code> (bitwise AND)?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>loan_eligibility.py</code> that evaluates whether an applicant qualifies for a bank loan based on age (>= 21), monthly income (>= ₹30,000), credit score (>= 750), or existing premium account status using logical operators.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="02-comparison-operators.html">&larr; Previous: 02. Comparison Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="04-bitwise-operators.html">Next: 04. Bitwise Operators &rarr;</a></p>
       </div>
     </main>

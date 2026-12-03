@@ -33,9 +33,9 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>First-Class & Higher-Order Functions in JavaScript</h1>
-        <blockquote><p>🟢 Beginner Level | JavaScript Core Syntax</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | JavaScript Core Syntax</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In JavaScript, functions are <strong>First-Class Citizens</strong>, meaning they can be stored in variables, passed as arguments to other functions, and returned from functions. A <strong>Higher-Order Function (HOF)</strong> is any function that accepts another function as an argument or returns a function.</p>
 
         <h2>🌍 Multilingual Explanations</h2>
@@ -64,12 +64,12 @@ function createMultiplier(multiplier) {
 const triple = createMultiplier(3);
 console.log(triple(10)); // 30</code></pre>
 
-        <h2>⚠️ Common Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls</h2>
         <div class="warning-box">
           <p><strong>Passing Executed Functions instead of References:</strong> Writing <code>setTimeout(myFunc(), 1000)</code> executes <code>myFunc()</code> immediately! Write <code>setTimeout(myFunc, 1000)</code> to pass the reference.</p>
         </div>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Write a Higher-Order Function <code>repeatAction(n, action)</code> that runs the <code>action</code> callback <code>n</code> times.</li>
           <li><strong>Intermediate:</strong> Build a custom logger factory function <code>createLogger(prefix)</code> returning a prefixed log function.</li>
@@ -77,7 +77,7 @@ console.log(triple(10)); // 30</code></pre>
         </ol>
 
         <hr>
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <p><a href="03-parameters-and-arguments.html">&larr; 03. Parameters, Default Values & Rest Syntax</a> | <a href="index.html">Functions Hub</a> | <a href="05-function-scope-closures-and-iife.html">05. Function Scope, Closures & IIFE &rarr;</a></p>
       </div>
     </main>

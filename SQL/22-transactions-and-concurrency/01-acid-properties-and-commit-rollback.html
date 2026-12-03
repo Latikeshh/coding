@@ -25,18 +25,18 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`)</h1>
-        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Transaction Boundaries, Atomic Execution &amp; Rollback Persistence</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Transaction Boundaries, Atomic Execution &amp; Rollback Persistence</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>A <strong>database transaction</strong> is a logical unit of work consisting of one or more SQL statements executed as a single atomic operation. SQL transaction control commands (TCL: <code>BEGIN TRANSACTION</code>, <code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code>) enforce the core <strong>ACID properties</strong> (Atomicity, Consistency, Isolation, Durability).</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>All-or-Nothing Safety (Atomicity):</strong> Ensure financial transactions (e.g. debiting Account A and crediting Account B) either succeed completely or revert entirely if an error occurs.</li>
           <li><strong>Partial Rollbacks:</strong> Create <code>SAVEPOINT</code> milestones within complex transactions to undo partial changes without canceling the entire batch.</li>
         </ul>
 
-        <h2>⚙️ ACID Properties Summary Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> ACID Properties Summary Table</h2>
         <table>
           <thead>
             <tr>
@@ -53,7 +53,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Code Example</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Code Example</h2>
         <pre><code class="language-sql">-- Start explicit transaction block
 BEGIN TRANSACTION;
 
@@ -71,7 +71,7 @@ COMMIT;
 
 SELECT * FROM accounts WHERE account_id IN (101, 102);</code></pre>
 
-        <h2>💻 Expected Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Output</h2>
         <pre><code class="language-text">+------------+---------+
 | account_id | balance |
 +------------+---------+
@@ -79,25 +79,25 @@ SELECT * FROM accounts WHERE account_id IN (101, 102);</code></pre>
 |        102 | 7000.00 |
 +------------+---------+</code></pre>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Transactions guarantee ACID properties. <code>COMMIT</code> permanently writes pending modifications, while <code>ROLLBACK</code> undoes all uncommitted operations.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Bank transfer jaise multi-step tasks ke liye SQL transactions use hote hain. Agar beech mein koi error aaye, toh <code>ROLLBACK</code> se saara data purani sahi state mein vaapas chala jata hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Multiple queries ektrit safe execute karnyasathi <code>BEGIN TRANSACTION</code>, <code>COMMIT</code>, ani <code>ROLLBACK</code> vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between <code>ROLLBACK</code> and <code>ROLLBACK TO SAVEPOINT savepoint_name</code>?</li>
           <li>Which ACID property guarantees that committed financial transactions persist even after a power outage?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a transaction script simulating an inventory purchase: 1. Deduct stock from <code>inventory</code>, 2. Create <code>order_item</code> record, 3. Execute <code>ROLLBACK</code> if stock drops below zero.</p>
 
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module 22 Index</a>
           <a href="02-isolation-levels-and-locking.html" class="nav-btn">Next: 02. Isolation Levels &rarr;</a>

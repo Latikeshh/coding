@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>04. Type Conversion, Casting &amp; Integer Promotions</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Implicit Coercion, Explicit Casting &amp; Promotion Rules</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Implicit Coercion, Explicit Casting &amp; Promotion Rules</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>Type conversion</strong> in C is the process of transforming a value from one data type into another. C supports <strong>implicit type conversion</strong> (automatically performed by the compiler during operations) and <strong>explicit type casting</strong> (manually specified by the programmer using the cast operator <code>(type)value</code>).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Accurate Arithmetic Division:</strong> Converting integers to floating-point numbers before division prevents integer truncation bugs (e.g. <code>5 / 2 == 2</code> vs <code>(double)5 / 2 == 2.5</code>).</li>
           <li><strong>Hardware API Interoperability:</strong> Converting raw byte streams (<code>void*</code> or <code>uint8_t*</code>) into typed data structures.</li>
@@ -49,7 +49,7 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: The ISO C Conversion Hierarchy</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: The ISO C Conversion Hierarchy</h2>
         <p>When an expression involves operands of different types, C applies two distinct conversion phases:</p>
         <ol>
           <li><strong>Integer Promotions:</strong> Any integer type smaller than <code>int</code> (such as <code>char</code>, <code>signed char</code>, <code>unsigned char</code>, <code>short</code>, <code>unsigned short</code>, or bit-fields) is automatically promoted to <code>int</code> (or <code>unsigned int</code>) before evaluating arithmetic operations.</li>
@@ -59,7 +59,7 @@
         </ol>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">// Implicit Conversion (Coercion)
 double val = 42; // Integer 42 promoted automatically to double 42.0
 
@@ -68,7 +68,7 @@ int a = 5, b = 2;
 double ratio = (double)a / b; // Explicitly casts 'a' to double prior to division</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Conversion Comparison Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Conversion Comparison Table</h2>
         <table>
           <thead>
             <tr>
@@ -97,7 +97,7 @@ double ratio = (double)a / b; // Explicitly casts 'a' to double prior to divisio
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Integer Truncation vs Explicit Casting</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Integer Truncation vs Explicit Casting</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -114,7 +114,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Integer Promotions &amp; Unsigned Underflow</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Integer Promotions &amp; Unsigned Underflow</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdint.h&gt;
 
@@ -134,7 +134,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Signed vs Unsigned Arithmetic Comparison Trap</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Signed vs Unsigned Arithmetic Comparison Trap</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -160,7 +160,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>int signed_val = -5; unsigned int unsigned_val = 10;</code>: Defines operands of different signedness.</li>
           <li><code>if (signed_val &lt; unsigned_val)</code>: Triggers Usual Arithmetic Conversions. <code>signed_val</code> is converted to <code>unsigned int</code>, turning -5 into <code>0xFFFFFFFB</code> (4,294,967,291), causing the <code>&lt;</code> test to fail!</li>
@@ -168,14 +168,14 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">=== The Usual Arithmetic Conversion Comparison Trap ===
 signed_val = -5, unsigned_val = 10
 C Conversion Trap: signed_val was promoted to unsigned (4294967291 &gt; 10)!
 Safe Cast Comparison: -5 &lt; 10 holds true!</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Signed/Unsigned Comparison Bugs:</strong> Comparing signed integers with <code>unsigned int</code> or <code>size_t</code> variables without explicit casting.</li>
           <li><strong>Integer Division Truncation:</strong> Forgetting to cast at least one operand to <code>float</code> or <code>double</code> when dividing integers.</li>
@@ -183,26 +183,26 @@ Safe Cast Comparison: -5 &lt; 10 holds true!</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Integer promotions automatically promote types smaller than <code>int</code> to <code>int</code> or <code>unsigned int</code>.</li>
           <li>Casting a floating-point number to an integer truncates the decimal portion (e.g. <code>(int)3.99 == 3</code>).</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Type conversion changes data types implicitly or explicitly. In expressions, small integers undergo integer promotion to <code>int</code>. Mixing signed and unsigned integers promotes the signed operand to unsigned, which can create subtle comparison bugs.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Type conversion do tarah se hoti hai: Implicit (compiler dwara) aur Explicit (type casting). Chote integer types (jaise <code>char</code>, <code>short</code>) calculation ke waqt automatically <code>int</code> mein promote ho jaate hain. Signed aur unsigned ko compare karte waqt hamesha dhyan rakhein.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Type conversion data type badalnyasathi vaparlim jaate. Calculation kartaana chote integers (<code>char</code>, <code>short</code>) <code>int</code> madhye promote hotat. Integer division kartaana <code>(double)</code> casting vapara naitar uttar truncate hoto.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is integer promotion in ISO C?</li>
           <li>Why does comparing <code>-1 &lt; 1U</code> evaluate to false in C?</li>
@@ -210,11 +210,11 @@ Safe Cast Comparison: -5 &lt; 10 holds true!</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a program named <code>conversion_test.c</code> that calculates the percentage score of a student who scored <code>389</code> marks out of <code>450</code>. Demonstrate both the incorrect integer division output and the correct explicit <code>(double)</code> cast output.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="03-constants-and-qualifiers.html">&larr; Previous: 03. Constants & Qualifiers</a> | <a href="index.html">Module 03 Guide</a> | <a href="../04-input-output/index.html">Next Module: 04. Input & Output &rarr;</a></p>
       </div>
     </main>

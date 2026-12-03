@@ -30,12 +30,12 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face`</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | System Font Stacks, Web Font Integration &amp; `@font-face` Custom Fonts</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | System Font Stacks, Web Font Integration &amp; `@font-face` Custom Fonts</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The <strong><code>font-family</code> property</strong> specifies a fallback list of font family names for the browser to render text. Custom web fonts can be loaded externally (e.g., Google Fonts) or declared locally using the <strong><code>@font-face</code> rule</strong>.</p>
 
-        <h2>🌱 Beginner Example: Font Stack &amp; `@font-face` Declaration</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Font Stack &amp; `@font-face` Declaration</h2>
         <pre><code class="language-css">/* Custom Web Font Declaration */
 @font-face {
   font-family: 'CustomSans';
@@ -49,30 +49,30 @@ body {
   font-family: 'CustomSans', system-ui, -apple-system, sans-serif;
 }</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>@font-face { ... }</code>: Registers a custom font file for use in CSS rules.</li>
           <li><code>font-family: 'CustomSans', sans-serif</code>: Provides fallbacks if custom font fails to load.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Define font fallbacks with <code>font-family</code> and load custom typography using <code>@font-face</code> or Google Fonts.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Text styling ke liye <code>font-family</code> mein fallback fonts specify karein aur custom fonts ke liye <code>@font-face</code> use karein.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Font fallbacks sathi <code>font-family</code> ani custom font sathi <code>@font-face</code> vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why should a generic font family (e.g. <code>sans-serif</code>) always be placed at the end of a font stack?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a CSS font-family stack targeting <code>'Inter', system-ui, sans-serif</code> for the <code>body</code> element.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 20 Index</a> | <a href="02-font-size-weight-style.html">Next: 02. Font Size &amp; Weight &rarr;</a></p>
       </div>
     </main>

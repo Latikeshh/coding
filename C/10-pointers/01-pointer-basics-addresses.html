@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>01. Pointer Basics &amp; Memory Addresses in C</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Direct RAM Addressing, Address-Of (&amp;) &amp; Indirection (*)</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Direct RAM Addressing, Address-Of (&amp;) &amp; Indirection (*)</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>A <strong>pointer</strong> is a specialized variable that stores the physical memory address (a numerical byte offset in RAM) of another target variable or data object. Pointers are declared using an asterisk (<code>*</code>) before the variable name.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Direct Hardware Interfacing:</strong> Reading/writing physical memory-mapped hardware registers in embedded operating systems.</li>
           <li><strong>Dynamic Memory Allocation:</strong> Managing heap memory returned by <code>malloc()</code> and <code>calloc()</code>.</li>
@@ -49,14 +49,14 @@
         </ul>
 
         <!-- 4. How It Works: The Two Fundamental Pointer Operators -->
-        <h2>⚙️ How It Works: Address-Of (&amp;) vs Dereference (*)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Address-Of (&amp;) vs Dereference (*)</h2>
         <ul>
           <li><strong>Address-Of Operator (<code>&amp;</code>):</strong> Retrieves the RAM memory address where a target variable resides (e.g. <code>ptr = &amp;x;</code>).</li>
           <li><strong>Dereference / Indirection Operator (<code>*</code>):</strong> Accesses or modifies the actual data value stored at the memory address pointed to by a pointer (e.g. <code>*ptr = 50;</code>).</li>
         </ul>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">data_type *pointer_name; // Declaration: Stores address of a data_type variable
 
 int num = 42;
@@ -65,7 +65,7 @@ int *ptr = &amp;num; // 'ptr' stores memory address of 'num'
 *ptr = 100; // Dereferencing: Writes 100 directly into 'num's RAM location!</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Pointer Byte Sizes Across CPU Architectures</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Pointer Byte Sizes Across CPU Architectures</h2>
         <p>In ISO C, <strong>all pointer variables have identical byte size regardless of the underlying target data type</strong> (e.g., <code>char*</code>, <code>int*</code>, and <code>double*</code> are all the same size). Pointer size depends entirely on CPU memory architecture width:</p>
 
         <table>
@@ -83,7 +83,7 @@ int *ptr = &amp;num; // 'ptr' stores memory address of 'num'
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Address and Value Inspection</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Address and Value Inspection</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -98,7 +98,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Mutating Memory via Dereferencing</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Mutating Memory via Dereferencing</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -115,7 +115,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Uniformity of Pointer Sizes across Types</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Uniformity of Pointer Sizes across Types</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -136,7 +136,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>int *ptr = &amp;secret_code;</code>: Declares pointer <code>ptr</code> and initializes it with the memory address of <code>secret_code</code>.</li>
           <li><code>printf("%p\n", (void*)ptr);</code>: Prints memory addresses in hexadecimal format. ISO C mandates explicitly casting pointers to <code>(void*)</code> when passing to <code>printf("%p")</code>.</li>
@@ -144,7 +144,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Value of secret_code        : 7789
 RAM Address (&secret_code)  : 0x7ffd9b24f114
 Value stored in ptr (Address): 0x7ffd9b24f114
@@ -158,33 +158,33 @@ sizeof(double*) = 8 bytes
 sizeof(void*)   = 8 bytes</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Confusing Declaration Asterisk vs Dereference Asterisk:</strong> In <code>int *ptr;</code>, <code>*</code> is part of the type declaration. In <code>*ptr = 5;</code>, <code>*</code> is the dereference operator accessing RAM value.</li>
           <li><strong>Forgetting <code>(void*)</code> Cast in <code>printf("%p")</code>:</strong> Passing un-cast typed pointers to <code>printf("%p")</code> triggers compiler format-specifier warnings.</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>A pointer must be assigned a valid memory address before being dereferenced.</li>
           <li>All pointers on a given CPU architecture have the exact same byte size (8 bytes on 64-bit systems).</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>A pointer holds a memory address. Use <code>&amp;</code> to get an address and <code>*</code> to access or modify the value at that address. All pointers on 64-bit platforms take 8 bytes of storage.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Pointer RAM ke memory address ko store karta hai. Variable ka address lene ke liye <code>&amp;</code> use karein aur uss address ki value padhne ya badalne ke liye <code>*</code> (dereference) use karein.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Pointer variable cha RAM memory address store karto. Address milvanyasathi <code>&amp;</code> aani address madhil value vachnyasathi <code>*</code> vapartat.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between the <code>&amp;</code> and <code>*</code> operators in pointer operations?</li>
           <li>Why is <code>sizeof(char*)</code> equal to <code>sizeof(double*)</code> on the same 64-bit machine?</li>
@@ -192,11 +192,11 @@ sizeof(void*)   = 8 bytes</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a C program named <code>pointer_swap_demo.c</code> that declares two float variables <code>val1 = 3.14f</code> and <code>val2 = 9.81f</code>. Create two float pointers and swap their values by dereferencing the pointers.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 10 Guide</a> | <a href="02-pointer-arithmetic.html">Next: 02. Pointer Arithmetic &rarr;</a></p>
       </div>
     </main>

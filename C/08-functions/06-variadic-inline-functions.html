@@ -34,21 +34,21 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>06. Variadic Functions &amp; C99 Inline Optimizations</h1>
-        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Variable Parameter Lists (stdarg.h) &amp; Inline Expansion</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Variable Parameter Lists (stdarg.h) &amp; Inline Expansion</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>A <strong>variadic function</strong> in C is a function that accepts a variable number of arguments (indicated by <code>...</code> in its prototype) processed dynamically using the <code>&lt;stdarg.h&gt;</code> library macros. An <strong>inline function</strong> (C99 <code>inline</code> keyword) suggests to the compiler that function call overhead should be eliminated by expanding the function code directly into the caller's call site.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Variable Input Processing:</strong> Standard library functions like <code>printf()</code>, <code>scanf()</code>, and custom logging frameworks accept an arbitrary count of arguments.</li>
           <li><strong>Eliminating Call Overhead (<code>inline</code>):</strong> Small, frequently called functions (like math utilities or vector operations) run faster when inlined without pushing/popping stack frames.</li>
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: stdarg.h Macros</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: stdarg.h Macros</h2>
         <p>Variadic functions require at least <strong>one named fixed parameter</strong> before the <code>...</code> ellipses. Processing arguments uses four macros from <code>&lt;stdarg.h&gt;</code>:</p>
         <ol>
           <li><code>va_list args;</code>: Declares an iterator state object for tracking arguments.</li>
@@ -58,7 +58,7 @@
         </ol>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">#include &lt;stdarg.h&gt;
 
 // Variadic Function Prototype (requires at least 1 named fixed param)
@@ -70,11 +70,11 @@ static inline int fast_square(int x) {
 }</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Default Argument Promotions in Variadic Functions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Default Argument Promotions in Variadic Functions</h2>
         <p>In variadic calls, default argument promotions convert <code>float</code> arguments automatically to <code>double</code>, and small integer types (like <code>char</code> or <code>short</code>) automatically to <code>int</code>. Therefore, when calling <code>va_arg(args, type)</code>, you must specify <code>double</code> instead of <code>float</code>, and <code>int</code> instead of <code>char</code> or <code>short</code>!</p>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Simple Variadic Sum</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Variadic Sum</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdarg.h&gt;
 
@@ -98,7 +98,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Custom Logger with vprintf</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Custom Logger with vprintf</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdarg.h&gt;
 
@@ -120,7 +120,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: C99 Inline Utility Performance</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: C99 Inline Utility Performance</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdbool.h&gt;
 
@@ -136,7 +136,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>va_start(args, count);</code>: Binds <code>va_list</code> iterator <code>args</code> right after the fixed parameter <code>count</code> on the call stack.</li>
           <li><code>total += va_arg(args, int);</code>: Reads the next parameter as an <code>int</code> and advances internal stack offset.</li>
@@ -145,7 +145,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Sum of 3 numbers (10+20+30)    = 60
 Sum of 5 numbers (1+2+3+4+5)   = 15
 [INFO] Server started on port 8080
@@ -153,7 +153,7 @@ Sum of 5 numbers (1+2+3+4+5)   = 15
 Minimum of 12.5 and 8.3 is 8.3</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Forgetting <code>va_end(args)</code>:</strong> Failing to call <code>va_end()</code> before returning causes resource leaks or stack corruption on architectures like ARM64.</li>
           <li><strong>Passing Promoted Types to <code>va_arg</code>:</strong> Writing <code>va_arg(args, float)</code> or <code>va_arg(args, char)</code> causes undefined behavior because variadic parameters are promoted to <code>double</code> and <code>int</code>!</li>
@@ -161,26 +161,26 @@ Minimum of 12.5 and 8.3 is 8.3</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>A variadic function must have at least one named fixed parameter before <code>...</code>.</li>
           <li>Always call <code>va_end()</code> before returning from a variadic function.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Variadic functions accept variable arguments using <code>&lt;stdarg.h&gt;</code> macros (<code>va_start</code>, <code>va_arg</code>, <code>va_end</code>). C99 <code>inline</code> functions eliminate function call stack overhead for small, performance-critical utility helpers.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Variadic functions multiple variable arguments accept karte hain, jaise <code>printf()</code>. <code>&lt;stdarg.h&gt;</code> ke macros (<code>va_start</code>, <code>va_arg</code>, <code>va_end</code>) se arguments ko process kiya jata hai. <code>inline</code> functions fast performance ke liye code ko caller ke paas expand karte hain.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Variadic functions madhye pahije tevdhe arguments pass karta yetat. <code>&lt;stdarg.h&gt;</code> mhadhil <code>va_list</code> aani <code>va_arg</code> cha vapar karun arguments vachle jatat.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why must a variadic function have at least one named parameter before <code>...</code>?</li>
           <li>Why does calling <code>va_arg(args, float)</code> cause undefined behavior in C?</li>
@@ -188,11 +188,11 @@ Minimum of 12.5 and 8.3 is 8.3</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a C program named <code>variadic_max.c</code> that defines a variadic function <code>double find_max_double(size_t count, ...)</code> that takes a count and floating-point values, and returns the maximum value among them.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="05-function-pointers-callbacks.html">&larr; Previous: 05. Function Pointers & Callbacks</a> | <a href="index.html">Module 08 Guide</a> | <a href="../09-arrays/index.html">Next Module: 09. Arrays & VLAs &rarr;</a></p>
       </div>
     </main>

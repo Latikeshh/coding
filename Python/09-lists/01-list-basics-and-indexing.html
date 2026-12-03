@@ -30,22 +30,22 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. List Basics, Zero-Based &amp; Negative Indexing, and Slicing</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Ordered Mutable Collections, Index Access &amp; Sublist Extraction</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Ordered Mutable Collections, Index Access &amp; Sublist Extraction</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>A <strong>List</strong> in Python is an ordered, <strong>mutable</strong> (modifiable) sequence of heterogeneous elements enclosed in square brackets <code>[]</code>. Lists allow duplicate values and support element access via 0-based positive indexing, negative indexing (counting from the end), and sublist slicing using the <code>[start:stop:step]</code> extended syntax.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Versatile Collection:</strong> Store heterogeneous objects (numbers, strings, sublists, objects) in a single linear array structure.</li>
           <li><strong>Negative Indexing:</strong> Access the last element (<code>lst[-1]</code>) or second to last (<code>lst[-2]</code>) without computing <code>len(lst) - 1</code>.</li>
           <li><strong>Powerful Slicing:</strong> Extract sublists or reverse lists in a single operation using <code>lst[::-1]</code>.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Memory Array of References</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Memory Array of References</h2>
         <p>In CPython, a list is implemented as a dynamic array of 8-byte pointer references pointing to heap objects. Slicing <code>lst[start:stop:step]</code> creates a new shallow-copied list containing references to elements from index <code>start</code> up to (but excluding) <code>stop</code> in increments of <code>step</code>.</p>
 
-        <h2>📝 Slicing Syntax Reference Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Slicing Syntax Reference Table</h2>
         <table>
           <thead>
             <tr>
@@ -66,7 +66,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Creating &amp; Indexing Lists</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Creating &amp; Indexing Lists</h2>
         <pre><code class="language-python"># Creating List & Accessing Elements
 languages = ["Python", "Java", "C++", "JavaScript", "Rust"]
 
@@ -78,7 +78,7 @@ print("Second Last    :", languages[-2])  # "JavaScript"
 languages[1] = "Go"
 print("Updated List   :", languages)</code></pre>
 
-        <h2>🌼 Intermediate Example: Advanced Slicing Operations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Advanced Slicing Operations</h2>
         <pre><code class="language-python"># List Slicing Examples
 numbers = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90]
 
@@ -88,7 +88,7 @@ print("First 4 items :", numbers[:4])     # [0, 10, 20, 30]
 print("Every 2nd item:", numbers[::2])    # [0, 20, 40, 60, 80]
 print("Reversed List :", numbers[::-1])   # [90, 80, 70, 60, 50, 40, 30, 20, 10, 0]</code></pre>
 
-        <h2>🌲 Advanced Production Example: Batch Processing with Slices</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Batch Processing with Slices</h2>
         <pre><code class="language-python"># Batch Chunking Utility using Slicing
 def process_batches(data, batch_size=3):
     print(f"=== BATCH PROCESSING ({len(data)} ITEMS) ===")
@@ -99,14 +99,14 @@ def process_batches(data, batch_size=3):
 tasks = ["task1", "task2", "task3", "task4", "task5", "task7", "task8"]
 process_batches(tasks, batch_size=3)</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>languages[-1]</code>: Negative index -1 points directly to the final list item.</li>
           <li><code>numbers[2:7]</code>: Extracts sublist starting at index 2 up to index 6 (upper index 7 is exclusive).</li>
           <li><code>numbers[::-1]</code>: Uses negative step -1 to produce a reversed sublist slice.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">First Language : Python
 Last Language  : Rust
 Second Last    : JavaScript
@@ -121,37 +121,37 @@ Batch 1: ['task1', 'task2', 'task3']
 Batch 2: ['task4', 'task5', 'task7']
 Batch 3: ['task8']</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>`IndexError: list index out of range`:</strong> Accessing a non-existent index (e.g. <code>lst[len(lst)]</code>). Slicing, however, never raises <code>IndexError</code> (it handles out-of-bounds indices gracefully).</li>
           <li><strong>Confusing `lst.reverse()` with `lst[::-1]`:</strong> <code>lst.reverse()</code> modifies the list in-place and returns <code>None</code>, whereas <code>lst[::-1]</code> returns a new reversed list.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>In Python slicing, the <code>stop</code> boundary is always exclusive.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Lists are ordered, mutable sequences. Access elements via 0-based or negative indexing, and sublists via <code>[start:stop:step]</code> slicing.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python List mutable hoti hai. Indexing 0 se start hoti hai, negative indexing -1 last element deti hai, aur slicing <code>[start:stop:step]</code> se sublist banti hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>List madhye negative indexing <code>-1</code> shevatcha item deto. Sublist ghenyasathi <code>[start:stop:step]</code> slicing vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why does accessing <code>lst[100]</code> raise an <code>IndexError</code> while <code>lst[100:200]</code> returns an empty list <code>[]</code>?</li>
           <li>How do you reverse a list using slicing syntax?</li>
           <li>What is the difference between positive indexing and negative indexing?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>playlist_manager.py</code> that defines a list of 6 song titles, uses slicing to display the first 3 songs, the last 2 songs, and a reversed playlist.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 09 Index</a> | <a href="02-list-methods-and-operations.html">Next: 02. List Methods &rarr;</a></p>
       </div>
     </main>

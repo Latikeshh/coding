@@ -34,28 +34,28 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>06. Increment &amp; Decrement Operators (Prefix vs Postfix)</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | ++/-- Unary Operators, Evaluation Timing &amp; Sequence Points</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | ++/-- Unary Operators, Evaluation Timing &amp; Sequence Points</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The <strong>increment operator</strong> (<code>++</code>) adds <code>1</code> to a modifiable integer or pointer variable, and the <strong>decrement operator</strong> (<code>--</code>) subtracts <code>1</code>. Both operators can be used in <strong>prefix notation</strong> (<code>++x</code>, <code>--x</code>) or <strong>postfix notation</strong> (<code>x++</code>, <code>x--</code>), which dictates whether the increment/decrement takes effect <em>before</em> or <em>after</em> evaluating the expression value.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Loop Control Counters:</strong> Used extensively in <code>for</code> loop increment steps (<code>for (int i=0; i &lt; n; i++)</code>).</li>
           <li><strong>Pointer Traversal:</strong> Advancing pointer addresses through arrays (<code>*ptr++</code>).</li>
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: Prefix vs Postfix Evaluation Order</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Prefix vs Postfix Evaluation Order</h2>
         <ul>
           <li><strong>Prefix Mode (<code>++x</code> / <code>--x</code>):</strong> Increments/decrements the variable <strong>first</strong>, then returns the <em>newly updated value</em> to the expression.</li>
           <li><strong>Postfix Mode (<code>x++</code> / <code>x--</code>):</strong> Returns the <em>original value</em> to the current expression <strong>first</strong>, then increments/decrements the variable in memory before the next sequence point.</li>
         </ul>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax Comparison Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax Comparison Table</h2>
         <table>
           <thead>
             <tr>
@@ -74,11 +74,11 @@
         </table>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Undefined Behavior Warning: Multiple Modifications</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Undefined Behavior Warning: Multiple Modifications</h2>
         <p>In ISO C, modifying the same scalar variable more than once between consecutive sequence points (e.g. <code>x = x++</code> or <code>i = ++i + i++</code>) is <strong>Undefined Behavior (UB)</strong>! Different compilers or optimization levels will yield different, unportable results. Never use multiple increment/decrement operators on the same variable in a single expression.</p>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -94,7 +94,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Pointer Incrementing &amp; Idiomatic String Copy</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Pointer Incrementing &amp; Idiomatic String Copy</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 void custom_strcpy(char *dest, const char *src) {
@@ -114,7 +114,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Sequence Point Rules &amp; Unsafe Code Demonstration</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Sequence Point Rules &amp; Unsafe Code Demonstration</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -133,7 +133,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>int res1 = ++a;</code>: Increments <code>a</code> from 5 to 6, then assigns 6 to <code>res1</code>.</li>
           <li><code>int res2 = b++;</code>: Assigns current value 5 to <code>res2</code>, then increments <code>b</code> from 5 to 6.</li>
@@ -141,40 +141,40 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Prefix ++a : res1 = 6, a = 6
 Postfix b++: res2 = 5, b = 6
 Copied String: C Language
 Safe i = 2, a = 2</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Writing <code>x = x++</code>:</strong> Modifying <code>x</code> twice without an intervening sequence point triggers Undefined Behavior.</li>
           <li><strong>Confusing Prefix and Postfix in Conditions:</strong> Using <code>if (count++ &lt; 5)</code> versus <code>if (++count &lt; 5)</code> causes off-by-one loop errors.</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Increment/decrement operators require a modifiable lvalue (e.g. <code>++5</code> is illegal).</li>
           <li>Never use <code>++</code> or <code>--</code> more than once on the same variable in a single statement.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Prefix (<code>++x</code>) increments before returning value; postfix (<code>x++</code>) returns original value before incrementing. Modifying a variable multiple times in one statement (like <code>x = x++</code>) causes Undefined Behavior.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Prefix <code>++x</code> pehle value badhata hai fir use karta hai. Postfix <code>x++</code> pehle purani value use karta hai fir 1 badhata hai. Ek hi statement mein ek variable ko do baar <code>i++</code> mat karein kyunki ye Undefined Behavior hai.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Prefix <code>++x</code> aadhi value 1 ne vadhavto. Postfix <code>x++</code> aadhi juni value vaparto aani nantar 1 ne vadhavto. Ekach line madhye <code>x = x++</code> lihine chuki che aahe.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the value of <code>y</code> after <code>int x = 10; int y = x++;</code>?</li>
           <li>Why is <code>i = i++</code> classified as Undefined Behavior in ISO C?</li>
@@ -182,11 +182,11 @@ Safe i = 2, a = 2</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a program named <code>countdown.c</code> that initializes a counter to 10 and uses a <code>while (count-- > 0)</code> loop to print a rocket launch countdown down to 0, followed by "Liftoff!".</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="05-assignment-operators.html">&larr; Previous: 05. Assignment Operators</a> | <a href="index.html">Module 05 Guide</a> | <a href="07-special-c-operators.html">Next: 07. Special C Operators &rarr;</a></p>
       </div>
     </main>

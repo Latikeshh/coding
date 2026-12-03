@@ -33,9 +33,9 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>Function Scope, Closures & IIFE in JavaScript</h1>
-        <blockquote><p>🟢 Beginner Level | JavaScript Core Syntax</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | JavaScript Core Syntax</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>A <strong>Closure</strong> is the combination of a function bundled together with references to its surrounding <strong>lexical environment</strong>. Closures allow an inner function to access variables from an outer function's scope even after the outer function has finished executing.</p>
 
         <h2>🌍 Multilingual Explanations</h2>
@@ -76,12 +76,12 @@ console.log(myAccount.balance);      // undefined (Private state protected!)
     console.log("Module initialized privately.");
 })();</code></pre>
 
-        <h2>⚠️ Common Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls</h2>
         <div class="warning-box">
           <p><strong>Loop Closure Bug with `var`:</strong> In <code>for (var i = 0; i < 3; i++) setTimeout(() => console.log(i), 100)</code>, all callbacks print <code>3</code> because <code>var</code> shares a single function scope! Fix by using block-scoped <code>let i</code>.</p>
         </div>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Create a counter function using closure that increments and returns a private count value.</li>
           <li><strong>Intermediate:</strong> Fix a <code>var</code> loop closure bug using <code>let</code> or an IIFE.</li>
@@ -89,7 +89,7 @@ console.log(myAccount.balance);      // undefined (Private state protected!)
         </ol>
 
         <hr>
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <p><a href="04-first-class-and-higher-order-functions.html">&larr; 04. First-Class & Higher-Order Functions</a> | <a href="index.html">Functions Hub</a> | <a href="06-call-apply-bind-and-this.html">06. Explicit Binding (call, apply, bind) & 'this' &rarr;</a></p>
       </div>
     </main>

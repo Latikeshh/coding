@@ -35,10 +35,10 @@
 <h1>🔄 Recursive CTEs in SQL
 </h1>
 
-<blockquote><p>🔴 Advanced
+<blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p>A <strong>Recursive CTE</strong> (Common Table Expression) is a self-referencing temporary result set defined using the <strong><code>WITH RECURSIVE</code></strong> clause. It is used to traverse hierarchical or network graph data structures—such as organizational org charts, multi-level category trees, folder file systems, and bill-of-material assemblies—where the depth of the hierarchy is not known in advance.</p>
@@ -49,7 +49,7 @@
 <p>3. <strong>Recursive Member:</strong> An inner query that references the CTE name itself, joining the CTE result set back to the source table to fetch the next level of child records while incrementing a <code>depth</code> counter (<code>depth + 1</code>).</p>
 <p>4. <strong>Termination Condition:</strong> A stopping condition that terminates recursion when the recursive query produces no new rows or hits a system depth limit.</p>
 
-<blockquote><p>🌐 <strong>MySQL Version Requirement:</strong> <code>WITH RECURSIVE</code> syntax requires <strong>MySQL 8.0 or later</strong> (or MariaDB 10.2.2+). Earlier MySQL versions (v5.7 and older) do not support recursive CTEs.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL Version Requirement:</strong> <code>WITH RECURSIVE</code> syntax requires <strong>MySQL 8.0 or later</strong> (or MariaDB 10.2.2+). Earlier MySQL versions (v5.7 and older) do not support recursive CTEs.
 </p></blockquote>
 
 <p>---</p>
@@ -192,7 +192,7 @@
 <p></table></p>
 <p>+-------------+------------+---------------+---------------+-------+</code></pre></p>
 
-<h3>🔍 Step-by-Step Execution Breakdown:
+<h3><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Step-by-Step Execution Breakdown:
 </h3>
 <ul>
 <p>  <li><strong>Iteration 0 (Anchor):</strong> Evaluates <code>WHERE employee_id = 1</code>. Returns <strong>Vikram Aditya</strong> at <code>depth = 0</code>.</li></p>
@@ -275,9 +275,9 @@
 <p>SELECT employee_id, manager_id, employee_name, depth, node_path</p>
 <p>FROM safe_hierarchy;</code></pre></p>
 
-<blockquote><p>📌 <strong>Why <code>CAST(... AS CHAR(500))</code> is Required:</strong> In MySQL recursive CTEs, the data type and character length of strings in the recursive member must match the anchor member. <code>CAST(... AS CHAR(500))</code> explicitly allocates sufficient string buffer memory to prevent path string truncation.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Why <code>CAST(... AS CHAR(500))</code> is Required:</strong> In MySQL recursive CTEs, the data type and character length of strings in the recursive member must match the anchor member. <code>CAST(... AS CHAR(500))</code> explicitly allocates sufficient string buffer memory to prevent path string truncation.
 </p></blockquote>
-<blockquote><p>📌 <strong>Why Delimiters <code>/1/2/</code> are Essential:</strong> Enclosing IDs in slashes (<code>/1/2/10/</code>) ensures exact integer ID matching and avoids partial substring matching errors (e.g. preventing ID <code>2</code> from falsely matching <code>20</code>).
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Why Delimiters <code>/1/2/</code> are Essential:</strong> Enclosing IDs in slashes (<code>/1/2/10/</code>) ensures exact integer ID matching and avoids partial substring matching errors (e.g. preventing ID <code>2</code> from falsely matching <code>20</code>).
 </p></blockquote>
 
 <p>---</p>
@@ -393,7 +393,7 @@
 
 <p>---</p>
 
-<h2>🎯 Mini Challenge: E-Commerce Category Breadcrumb Paths
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge: E-Commerce Category Breadcrumb Paths
 </h2>
 
 <p>1. Create a <code>categories</code> table schema:</p>
@@ -418,7 +418,7 @@
 <p></ul></p>
 
 <details>
-<summary>🔍 Click to view Exercise Solutions & Answer Key</summary>
+<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Exercise Solutions & Answer Key</summary>
 
 <h3>Answer Key:
 </h3>
@@ -556,7 +556,7 @@
 
 <p>---</p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="../23-advanced-sql/01-common-table-expressions.html">← Previous: Common Table Expressions</a> | <a href="./">SQL Home</a> | <a href="../23-advanced-sql/03-window-functions.html">Next: Window Functions →</a></p>

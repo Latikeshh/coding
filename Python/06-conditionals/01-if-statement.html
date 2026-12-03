@@ -30,28 +30,28 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. The `if` Statement &amp; Truthiness Evaluation in Python</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Conditional Branching, Block Scope Indentation &amp; Truthiness Rules</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Conditional Branching, Block Scope Indentation &amp; Truthiness Rules</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The <strong><code>if</code> statement</strong> is Python's fundamental decision-making control structure. It evaluates a conditional expression for boolean truthfulness. If the condition evaluates to <code>True</code> (or a <strong>truthy</strong> object value), Python executes the indented block of code immediately following the colon (<code>:</code>).</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Conditional Execution:</strong> Execute specific code blocks only when certain criteria are satisfied.</li>
           <li><strong>Input Validation:</strong> Guard operations against invalid or missing input values.</li>
           <li><strong>Implicit Truthiness:</strong> Test non-boolean objects (strings, lists, numbers) directly without explicit comparison methods.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Truthiness Matrix</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Truthiness Matrix</h2>
         <p>In Python, every object has an implicit boolean value evaluated via <code>bool(obj)</code>. Objects are <strong>falsy</strong> if they are <code>None</code>, <code>False</code>, numeric zero (<code>0</code>, <code>0.0</code>, <code>0j</code>), or empty collections (<code>""</code>, <code>[]</code>, <code>()</code>, <code>{}</code>, <code>set()</code>). All other objects are <strong>truthy</strong>.</p>
 
-        <h2>📝 Syntax Reference</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax Reference</h2>
         <pre><code class="language-python">if condition:
     # Indented block (4 spaces)
     statement_1
     statement_2</code></pre>
 
-        <h2>🌱 Beginner Example: Simple Condition Check</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Condition Check</h2>
         <pre><code class="language-python"># Simple if statement checking account balance
 account_balance = 5000.00
 withdrawal_amount = 1200.00
@@ -61,7 +61,7 @@ if account_balance >= withdrawal_amount:
     print("✅ Transaction Approved!")
     print(f"Remaining Balance: ₹{account_balance:.2f}")</code></pre>
 
-        <h2>🌼 Intermediate Example: Implicit Truthiness Testing</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Implicit Truthiness Testing</h2>
         <pre><code class="language-python"># Idiomatic Pythonic Truthiness Checks
 user_tags = ["python", "developer"]
 user_bio = ""
@@ -72,9 +72,9 @@ if user_tags:
 
 # Check for empty string (falsy)
 if not user_bio:
-    print("⚠️ User bio is empty! Please complete your profile.")</code></pre>
+    print("<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> User bio is empty! Please complete your profile.")</code></pre>
 
-        <h2>🌲 Advanced Production Example: Environmental Guard</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Environmental Guard</h2>
         <pre><code class="language-python"># Production Readiness Guarding Script
 import os
 
@@ -91,52 +91,52 @@ def initialize_database():
 if __name__ == "__main__":
     initialize_database()</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>if account_balance >= withdrawal_amount:</code>: Evaluates boolean condition; trailing colon <code>:</code> signals start of indented code block.</li>
           <li><code>if user_tags:</code>: Evaluates list truthiness directly—returns <code>True</code> if non-empty, avoiding verbose <code>len(user_tags) > 0</code>.</li>
           <li><code>if not db_url:</code>: Evaluates to <code>True</code> if <code>db_url</code> is <code>None</code> or an empty string.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">✅ Transaction Approved!
 Remaining Balance: ₹3800.00
 User has 2 active tags.
-⚠️ User bio is empty! Please complete your profile.
+<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> User bio is empty! Please complete your profile.
 ❌ CRITICAL: DATABASE_URL environment variable is missing!</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Indentation Errors:</strong> Mixing spaces and tabs or forgetting 4-space indentation raises <code>IndentationError: expected an indented block</code>.</li>
           <li><strong>Forgetting the Colon `: `:</strong> Omitting the colon at the end of the <code>if</code> line raises <code>SyntaxError: invalid syntax</code>.</li>
           <li><strong>Verbose Boolean Comparisons:</strong> Writing <code>if is_active == True:</code> instead of pythonic <code>if is_active:</code>.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Python uses strict 4-space indentation to define code blocks instead of curly braces <code>{}</code> used in C/C++/Java.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>The <code>if</code> statement executes an indented code block if its condition or object evaluates to truthy.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p><code>if</code> condition true hone par indented block (4 spaces) run karta hai. Empty lists <code>[]</code> aur empty strings <code>""</code> falsy hote hain.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Condition <code>True</code> aslyas <code>if</code> chya aatil indented block execute hoto. List kumi kiwa empty string falsy astat.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Which Python objects evaluate to <code>False</code> under truthiness rules?</li>
           <li>Why is writing <code>if my_list:</code> preferred over <code>if len(my_list) > 0:</code> in Python?</li>
           <li>What error occurs if you forget the trailing colon <code>:</code> on an <code>if</code> statement?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>discount_applier.py</code> that prompts for cart total amount, checks if cart qualifies for discount (total >= ₹2000), applies a 15% discount if true, and prints final payable amount.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 06 Index</a> | <a href="02-if-else-statement.html">Next: 02. `if-else` Statement &rarr;</a></p>
       </div>
     </main>

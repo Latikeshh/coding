@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="⚡ SQL Indexes & Query Performance Tuning">
+  <meta name="topic" content="SQL Indexes & Query Performance Tuning">
   <meta name="keywords" content="sql, 01 indexes and performance, drop, database, definition, understanding, composite, terms, types, mini, full, date, search, marathi, lookups, function, spatial, guidance">
 </head>
 <body>
@@ -35,12 +35,12 @@
 <h1>⚡ SQL Indexes & Query Performance Tuning
 </h1>
 
-<blockquote><p>🔴 Advanced
+<blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
 <p>---</p>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p>An <strong>index</strong> in a Relational Database Management System (RDBMS) is a persistent data structure (typically a <strong>B-Tree</strong>) maintained by the database engine to locate table rows efficiently without inspecting every page on disk.</p>
@@ -66,7 +66,7 @@
 
 <p>---</p>
 
-<h2>🔍 Understanding Full Table Scans vs Index Lookups
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Understanding Full Table Scans vs Index Lookups
 </h2>
 
 <p>When a query is executed, the database query optimizer evaluates the query structure and statistics to choose between two primary access strategies:</p>
@@ -158,7 +158,7 @@
 <p>-- 2. Create Composite Index on (country, state, city)</p>
 <p>CREATE INDEX idx_location_hierarchy ON user_locations (country, state, city);</code></pre></p>
 
-<h3>🎯 Leftmost-Prefix Matching Rules:
+<h3><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Leftmost-Prefix Matching Rules:
 </h3>
 
 <table>
@@ -172,12 +172,12 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<blockquote><p>📌 <strong>Guideline on Column Order:</strong> Do not blindly place high-cardinality columns first. Design composite index column order based on actual query filter patterns, putting equality-filtered columns (<code>=</code>) first and range-filtered columns (<code>></code>, <code><</code>) or sort columns (<code>ORDER BY</code>) trailing.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Guideline on Column Order:</strong> Do not blindly place high-cardinality columns first. Design composite index column order based on actual query filter patterns, putting equality-filtered columns (<code>=</code>) first and range-filtered columns (<code>></code>, <code><</code>) or sort columns (<code>ORDER BY</code>) trailing.
 </p></blockquote>
 
 <p>---</p>
 
-<h2>🔍 Reproducible <code>EXPLAIN</code> Walkthrough (MySQL)
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Reproducible <code>EXPLAIN</code> Walkthrough (MySQL)
 </h2>
 
 <p>The <strong><code>EXPLAIN</code></strong> statement reveals the query optimizer's execution plan, showing whether an index was chosen or if a full table scan was performed.</p>
@@ -292,7 +292,7 @@
 <p>FROM customer_orders </p>
 <p>WHERE order_date &gt;= &#39;2025-01-01&#39; AND order_date &lt; &#39;2026-01-01&#39;;</code></pre></p>
 
-<blockquote><p>🌐 <strong>MySQL 8.0+ Functional Indexes:</strong> In MySQL 8.0+, you can create functional indexes on expressions: <code>CREATE INDEX idx_order_year ON customer_orders ((YEAR(order_date)));</code>.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL 8.0+ Functional Indexes:</strong> In MySQL 8.0+, you can create functional indexes on expressions: <code>CREATE INDEX idx_order_year ON customer_orders ((YEAR(order_date)));</code>.
 </p></blockquote>
 
 <p>---</p>
@@ -399,7 +399,7 @@
 
 <p>---</p>
 
-<h2>🎯 Mini Challenge: Restaurant Search Query Optimization
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge: Restaurant Search Query Optimization
 </h2>
 
 <p>Analyze the following restaurant search query executed on a table with 500,000 rows:</p>
@@ -428,7 +428,7 @@
 <p>3. How would you verify whether your proposed index improved performance using <code>EXPLAIN</code>?</p>
 
 <details>
-<summary>🔍 Click to view Exercise Solutions & Answer Key</summary>
+<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Exercise Solutions & Answer Key</summary>
 
 <h3>Answer Key:
 </h3>
@@ -486,7 +486,7 @@
 
 <p>---</p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="../20-views/index.html">← Previous: Views</a> | <a href="./">SQL Home</a> | <a href="../21-db-administration/02-transactions.html">Next: Transactions →</a></p>

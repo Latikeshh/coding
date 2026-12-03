@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>04. Function Scope, Storage Classes &amp; Lifetime</h1>
-        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Block Scope, File Linkage &amp; Static State Retention</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Block Scope, File Linkage &amp; Static State Retention</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In C, <strong>scope</strong> dictates the region of program text where an identifier (variable or function) is visible and accessible. <strong>Lifetime</strong> defines the duration of time during program execution that a storage location remains allocated in RAM. <strong>Linkage</strong> determines whether an identifier can be referenced across different translation units (source files).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Encapsulation &amp; Variable Isolation:</strong> Restricting variable access to local function blocks prevents global state corruption.</li>
           <li><strong>Internal File Linkage (<code>static</code> Functions):</strong> Hiding helper functions inside a single <code>.c</code> file to avoid global symbol collisions when linking large projects.</li>
@@ -49,7 +49,7 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: Memory Segment Mapping</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Memory Segment Mapping</h2>
         <table>
           <thead>
             <tr>
@@ -69,7 +69,7 @@
         </table>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">// 1. Internal Linkage Function (Hidden from other .c files)
 static void private_helper_function(void) {
     // Hidden internal implementation
@@ -83,11 +83,11 @@ void increment_event_count(void) {
 }</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Static Local vs Global Variable Comparison</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Static Local vs Global Variable Comparison</h2>
         <p>A <code>static</code> local variable has <strong>static storage duration</strong> (like a global variable) but <strong>block scope</strong> (like a local variable). This provides the best of both worlds: persistent state without exposing the variable to unauthorized external modification.</p>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Static Local Call Counter</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Static Local Call Counter</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 void track_service_call(void) {
@@ -104,7 +104,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Static Internal Linkage for File Encapsulation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Static Internal Linkage for File Encapsulation</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 // File-scoped static function: Cannot be linked or called from outside this .c file!
@@ -124,7 +124,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Unique ID Generator Subsystem</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Unique ID Generator Subsystem</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdint.h&gt;
 
@@ -142,7 +142,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>static int call_count = 0;</code>: Placed in BSS/Data segment. Allocated and zeroed once when program starts.</li>
           <li><code>static double sanitize_input(...)</code>: Restricts symbol visibility to the current translation unit (Internal Linkage).</li>
@@ -150,7 +150,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Service invocation #1
 Service invocation #2
 Service invocation #3
@@ -161,33 +161,33 @@ Session ID 2: 10000002
 Session ID 3: 10000003</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Global Variable Pollution:</strong> Declaring variables as non-static globals when they are only needed inside a single function or file.</li>
           <li><strong>Assuming Static Local Variables Re-initialize:</strong> Writing <code>static int x = 5;</code> inside a function and expecting <code>x</code> to reset to 5 on subsequent calls (the assignment executes ONLY ONCE at program load time).</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Global and static variables without explicit initializers are automatically zero-initialized by the C runtime.</li>
           <li>Functions marked <code>static</code> have internal linkage and cannot be called from other source files during linking.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Scope defines visibility; lifetime defines memory duration. Local variables exist on the stack during block execution. Marking functions <code>static</code> restricts their linkage to the current file, and <code>static</code> local variables retain state between function calls.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Scope se pata chalta hai ki variable kahan tak dikhai dega, aur Lifetime batata hai ki wo RAM mein kab tak rahega. Function ke andar <code>static</code> local variable lgane se uski value har call ke baad yaad rehti hai.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Scope variable che visibility tharvto aani Lifetime memory madhil aayushya tharvto. Function madhye <code>static</code> variable vaparlyas uschi value previous call nantar pan persist rahte.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between a global variable and a <code>static</code> local variable inside a function?</li>
           <li>What does the <code>static</code> keyword do when applied to a top-level function signature?</li>
@@ -195,11 +195,11 @@ Session ID 3: 10000003</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a C program named <code>rate_limiter.c</code> with a function <code>bool check_rate_limit(void)</code> that uses a <code>static</code> call counter. Allow a maximum of 5 function calls, printing "Allowed" for the first 5 calls and "Rate Limit Exceeded" for any subsequent calls.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="03-recursion-in-c.html">&larr; Previous: 03. Recursion & Call Stack</a> | <a href="index.html">Module 08 Guide</a> | <a href="05-function-pointers-callbacks.html">Next: 05. Function Pointers & Callbacks &rarr;</a></p>
       </div>
     </main>

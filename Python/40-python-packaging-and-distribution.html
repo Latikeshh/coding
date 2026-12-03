@@ -30,19 +30,19 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>40. Python Packaging, Distribution &amp; PyPI Publishing (`pyproject.toml`, `build`, `twine`)</h1>
-        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Modern Packaging Standards, `pyproject.toml`, Wheel Distribution &amp; PyPI Publishing</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Modern Packaging Standards, `pyproject.toml`, Wheel Distribution &amp; PyPI Publishing</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>Python Packaging and Distribution</strong> is the process of bundling custom Python modules and packages into standardized distribution artifacts (Source Distributions <code>sdist</code> and Wheel binaries <code>.whl</code>) configured via modern <strong><code>pyproject.toml</code></strong> (PEP 517/518/621) build specifications and published to the Python Package Index (<strong>PyPI</strong>) using <code>build</code> and <code>twine</code>.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Distribute Open-Source Packages:</strong> Publish open-source Python libraries to PyPI so developers worldwide can install them via <code>pip install mypackage</code>.</li>
           <li><strong>Standardized Build System (`pyproject.toml`):</strong> Declaratively define project metadata, dependencies, build backends (<code>setuptools</code>, <code>flit</code>, <code>hatchling</code>), and entry point CLI executables.</li>
           <li><strong>Fast Installation Wheels (`.whl`):</strong> Pre-compiled Wheel packages install dramatically faster than building from source distributions.</li>
         </ul>
 
-        <h2>⚙️ How It Works: The Modern Packaging Lifecycle</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: The Modern Packaging Lifecycle</h2>
         <ol>
           <li>Structure package code inside <code>src/mypackage/</code> directory with <code>__init__.py</code>.</li>
           <li>Define project metadata and build requirements inside <code>pyproject.toml</code>.</li>
@@ -50,7 +50,7 @@
           <li>Check and upload package to TestPyPI or PyPI using <code>twine upload dist/*</code>.</li>
         </ol>
 
-        <h2>📝 Standard Directory Layout (`src`-layout)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Standard Directory Layout (`src`-layout)</h2>
         <pre><code class="language-text">my_python_package/
 ├── pyproject.toml        # Declarative PEP 621 package metadata & build config
 ├── README.md             # Package documentation page displayed on PyPI
@@ -63,7 +63,7 @@
 └── tests/
     └── test_core.py      # Unit tests</code></pre>
 
-        <h2>🌱 Beginner Example: Declarative `pyproject.toml` Metadata</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Declarative `pyproject.toml` Metadata</h2>
         <pre><code class="language-toml"># Modern pyproject.toml configuration file (PEP 621)
 [build-system]
 requires = ["setuptools>=61.0"]
@@ -90,7 +90,7 @@ dependencies = [
 [project.scripts]
 my-cli-tool = "mypackage.cli:main"</code></pre>
 
-        <h2>🌼 Intermediate Example: Package Entry Point Code</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Package Entry Point Code</h2>
         <pre><code class="language-python"># src/mypackage/__init__.py
 """My Awesome Utility Package."""
 
@@ -102,13 +102,13 @@ __all__ = ["format_message"]
 
 # src/mypackage/core.py
 def format_message(msg: str) -> str:
-    return f"🚀 [MY_PACKAGE v0.1.0]: {msg}"
+    return f"<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> [MY_PACKAGE v0.1.0]: {msg}"
 
 # src/mypackage/cli.py
 def main():
     print(format_message("CLI Executable Running!"))</code></pre>
 
-        <h2>🌲 Advanced Production Example: Build &amp; Upload Workflow Commands</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Build &amp; Upload Workflow Commands</h2>
         <pre><code class="language-bash"># Step 1: Install build and twine packaging tools
 python -m pip install --upgrade build twine
 
@@ -124,14 +124,14 @@ python -m twine upload --repository testpypi dist/*
 # Step 5: Test installing from TestPyPI
 pip install --index-url https://test.pypi.org/simple/ my_awesome_utility</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>[build-system]</code>: Specifies build engine backend (e.g. <code>setuptools.build_meta</code> or <code>flit_core.buildapi</code>).</li>
           <li><code>[project.scripts]</code>: Maps terminal executable commands (e.g. <code>my-cli-tool</code>) directly to Python function entry points.</li>
           <li><code>python -m build</code>: Invokes the PEP 517 build frontend to compile <code>sdist</code> and <code>.whl</code> files into <code>dist/</code> directory.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">$ python -m build
 * Creating venv isolated environment...
 * Installing packages in isolated environment...
@@ -143,37 +143,37 @@ $ python -m twine check dist/*
 Checking dist/my_awesome_utility-0.1.0-py3-none-any.whl: PASSED
 Checking dist/my_awesome_utility-0.1.0.tar.gz: PASSED</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Using Legacy `setup.py` Arguments Directly:</strong> Executing <code>python setup.py upload</code> or <code>python setup.py install</code> directly is deprecated! Use <code>python -m build</code> and <code>twine upload</code>.</li>
           <li><strong>Name Collisions on PyPI:</strong> PyPI package names must be unique across the entire global repository. Check name availability on PyPI before building.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Always store package source code inside a <code>src/</code> directory layout to prevent accidental imports of unbuilt local directories during testing.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Package Python libraries using <code>pyproject.toml</code>, build wheels with <code>python -m build</code>, and upload to PyPI using <code>twine</code>.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Modern Python packaging ke liye <code>pyproject.toml</code> use karein. Package build karne ke liye <code>python -m build</code> aur PyPI par upload karne ke liye <code>twine</code> tool use hota hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Python package PyPI var publish karnyansathi <code>pyproject.toml</code>, <code>build</code>, ani <code>twine</code> vaparatat.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why is <code>pyproject.toml</code> preferred over legacy <code>setup.py</code> for modern Python package configuration?</li>
           <li>What is the difference between a Source Distribution (<code>sdist</code>) and a Wheel (<code>.whl</code>) file?</li>
           <li>What is the purpose of the <code>[project.scripts]</code> section in <code>pyproject.toml</code>?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Create a mini project directory structure with <code>src/my_calculator/</code>, write a <code>pyproject.toml</code> file configuring package metadata, and run <code>python -m build</code> to generate distribution wheel artifacts.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="39-sqlite-database-connectivity.html">&larr; Previous: 39. SQLite Database</a> | <a href="index.html">Python Home</a> | <a href="31-mini-projects/index.html">Capstone Mini Projects &rarr;</a></p>
       </div>
     </main>

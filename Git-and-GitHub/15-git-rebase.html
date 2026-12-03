@@ -35,15 +35,15 @@
 <h1>Git Rebase (<code>git rebase</code>)
 </h1>
 
-<blockquote><p>🔴 Advanced
+<blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p><strong><code>git rebase</code></strong> is an advanced Git command that takes all commits from a feature branch and re-applies them one by one on top of another base branch's latest commit, creating a clean, completely linear commit history without merge commits.</p>
 
-<h2>🌐 Multilingual Explanation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation
 </h2>
 
 <h3>English
@@ -77,7 +77,7 @@
 <p>  <li><strong>Rebase</strong> picks up your 2-story extension and places it directly on top of the new 3rd floor roof (<strong>New Base</strong>), making the building a tall single tower.</li></p>
 <p></ul></p>
 
-<h2>📝 Merge vs Rebase Comparison
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Merge vs Rebase Comparison
 </h2>
 
 <pre><code class="language-text">BEFORE (Diverged Branch):
@@ -121,7 +121,7 @@
 <p>  <li><strong><code>drop</code> (d):</strong> Delete commit from history entirely.</li></p>
 <p></ul></p>
 
-<h2>🔍 Command Breakdown
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Command Breakdown
 </h2>
 
 <ul>
@@ -130,7 +130,7 @@
 <p>  <li><code>git rebase --abort</code>: Cancels rebase and restores original pre-rebase branch state.</li></p>
 <p></ul></p>
 
-<h2>⚠️ THE GOLDEN RULE OF REBASING
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> THE GOLDEN RULE OF REBASING
 </h2>
 
 <blockquote><p>🚨 <strong>NEVER REBASE COMMITS THAT HAVE ALREADY BEEN PUSHED TO A PUBLIC / SHARED REMOTE REPOSITORY!</strong>
@@ -174,7 +174,7 @@
 <p>2. Run <code>git rebase -i HEAD~2</code> in your terminal.</p>
 <p>3. Change the second commit word from <code>pick</code> to <code>squash</code> (or <code>s</code>), save and close the editor, and observe how Git combines the two commits into one!</p>
 
-<h2>🎯 Mini Challenge
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
 </h2>
 
 <p>Run <code>git log --oneline</code> after squashing and verify that the two small commits were replaced by a single combined commit.</p>
@@ -188,7 +188,7 @@
 <p>  <li><a href="14-merge-conflicts/index.html">Handling Merge Conflicts</a></li></p>
 <p></ul></p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="./">← Home</a> | <a href="14-merge-conflicts/index.html">← Previous: Conflicts</a> | <a href="16-git-stash.html">Next: Git Stash →</a></p>

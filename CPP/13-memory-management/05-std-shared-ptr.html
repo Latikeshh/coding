@@ -19,9 +19,9 @@
         <nav class="breadcrumb-nav" id="breadcrumb-container"></nav>
 
         <h1>std::shared_ptr Deep Dive (Shared Reference Counting)</h1>
-        <p><span class="badge badge-advanced">🔴 Advanced</span></p>
+        <p><span class="badge badge-advanced"><span class="badge-dot badge-advanced">●</span> Advanced</span></p>
 
-        <h2>📖 Definition &amp; Control Block Architecture</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition &amp; Control Block Architecture</h2>
         <p><code>std::shared_ptr&lt;T&gt;</code> manages shared ownership of a heap resource using a dynamically allocated <strong>Control Block</strong>. The control block contains an atomic reference counter (strong count) and weak reference counter (weak count). Copying a <code>shared_ptr</code> increments the reference count. When the strong reference count drops to 0, the heap object is deleted.</p>
 
         <h2>🛠️ Key Mechanics &amp; Factory Helper</h2>

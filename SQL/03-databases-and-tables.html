@@ -35,10 +35,10 @@
 <h1>Database & Table Basics (<code>CREATE</code>, <code>ALTER</code>, <code>DROP</code>)
 </h1>
 
-<blockquote><p>🟢 Beginner
+<blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p>In relational database systems, a <strong>Database</strong> is a named top-level container (or namespace) that holds database objects, while a <strong>Table</strong> is a structured grid inside that database consisting of <strong>Columns</strong> (fields defining data attributes) and <strong>Rows</strong> (individual data records).</p>
@@ -137,7 +137,7 @@
 <pre><code class="language-sql">-- MySQL / MariaDB specific command
 <p>SHOW DATABASES;</code></pre></p>
 
-<blockquote><p>🌐 <strong>Engine Compatibility Note:</strong> <code>SHOW DATABASES;</code> is specific to <strong>MySQL</strong> and <strong>MariaDB</strong>. In <strong>PostgreSQL</strong>, use the <code>\l</code> meta-command in <code>psql</code> or view databases in pgAdmin. In <strong>SQLite</strong>, databases are individual <code>.db</code> files on disk, so this command does not apply.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>Engine Compatibility Note:</strong> <code>SHOW DATABASES;</code> is specific to <strong>MySQL</strong> and <strong>MariaDB</strong>. In <strong>PostgreSQL</strong>, use the <code>\l</code> meta-command in <code>psql</code> or view databases in pgAdmin. In <strong>SQLite</strong>, databases are individual <code>.db</code> files on disk, so this command does not apply.
 </p></blockquote>
 
 <h3>3. Select an Active Database *(MySQL / MariaDB Specific)*
@@ -147,7 +147,7 @@
 <pre><code class="language-sql">-- MySQL / MariaDB specific command
 <p>USE school_db;</code></pre></p>
 
-<blockquote><p>🌐 <strong>Engine Compatibility Note:</strong> <code>USE database_name;</code> sets the session context in <strong>MySQL</strong>, <strong>MariaDB</strong>, and <strong>SQL Server</strong>. <strong>PostgreSQL</strong> uses <code>\c database_name</code> in <code>psql</code> or a GUI selector in pgAdmin.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>Engine Compatibility Note:</strong> <code>USE database_name;</code> sets the session context in <strong>MySQL</strong>, <strong>MariaDB</strong>, and <strong>SQL Server</strong>. <strong>PostgreSQL</strong> uses <code>\c database_name</code> in <code>psql</code> or a GUI selector in pgAdmin.
 </p></blockquote>
 
 <h3>4. Delete a Database *(High Risk!)*
@@ -157,7 +157,7 @@
 <pre><code class="language-sql">-- Permanent Deletion Warning: This cannot be undone!
 <p>DROP DATABASE IF EXISTS school_db;</code></pre></p>
 
-<blockquote><p>⚠️ <strong>Critical Risk Warning:</strong> <code>DROP DATABASE</code> permanently destroys all data inside the specified database. Executing this command requires administrative privileges (<code>DROP</code> privilege). Never execute <code>DROP DATABASE</code> on a production database server!
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Critical Risk Warning:</strong> <code>DROP DATABASE</code> permanently destroys all data inside the specified database. Executing this command requires administrative privileges (<code>DROP</code> privilege). Never execute <code>DROP DATABASE</code> on a production database server!
 </p></blockquote>
 
 <p>---</p>
@@ -181,7 +181,7 @@
 <p>    city VARCHAR(50)</p>
 <p>);</code></pre></p>
 
-<h3>🔍 Column Definition Breakdown:
+<h3><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Column Definition Breakdown:
 </h3>
 <ul>
 <p>  <li><strong><code>CREATE TABLE students (...)</code></strong>: Tells the database engine to construct a new table named <code>students</code>.</li></p>
@@ -196,7 +196,7 @@
 
 <p>---</p>
 
-<h2>🔍 Table Inspection Commands *(MySQL / MariaDB)*
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Table Inspection Commands *(MySQL / MariaDB)*
 </h2>
 
 <p>After creating a table, you can inspect its schema definition and confirm its column structure.</p>
@@ -237,7 +237,7 @@
 </h3>
 <pre><code class="language-sql">SHOW CREATE TABLE students;</code></pre>
 
-<blockquote><p>🌐 <strong>Other Engines:</strong> In <strong>PostgreSQL</strong>, use <code>\dt</code> to list tables and <code>\d students</code> to inspect table structure. In <strong>SQLite</strong>, use <code>.tables</code> to list tables and <code>.schema students</code> to inspect the creation statement.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>Other Engines:</strong> In <strong>PostgreSQL</strong>, use <code>\dt</code> to list tables and <code>\d students</code> to inspect table structure. In <strong>SQLite</strong>, use <code>.tables</code> to list tables and <code>.schema students</code> to inspect the creation statement.
 </p></blockquote>
 
 <p>---</p>
@@ -261,7 +261,7 @@
 <pre><code class="language-sql">ALTER TABLE students
 <p>MODIFY COLUMN student_name VARCHAR(150) NOT NULL;</code></pre></p>
 
-<blockquote><p>🌐 <strong>Dialect Note:</strong> Syntax for modifying column types varies across engines:
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>Dialect Note:</strong> Syntax for modifying column types varies across engines:
 </p></blockquote>
 <blockquote><p>- <strong>MySQL / MariaDB:</strong> <code>ALTER TABLE students MODIFY COLUMN student_name VARCHAR(150) NOT NULL;</code>
 </p></blockquote>
@@ -286,7 +286,7 @@
 
 <p>---</p>
 
-<h2>⚠️ Removing Tables & Data: <code>DROP</code> vs <code>TRUNCATE</code> vs <code>DELETE</code>
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Removing Tables & Data: <code>DROP</code> vs <code>TRUNCATE</code> vs <code>DELETE</code>
 </h2>
 
 <p>Beginners frequently confuse these three commands. Understand their critical differences:</p>
@@ -311,7 +311,7 @@
 
 <p>---</p>
 
-<h2>🚀 Complete Practical Workflow (MySQL / MariaDB)
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Complete Practical Workflow (MySQL / MariaDB)
 </h2>
 
 <p>Follow this complete, logically ordered workflow from start to finish in phpMyAdmin, MySQL Workbench, or CLI:</p>
@@ -440,7 +440,7 @@
 
 <p>---</p>
 
-<h2>🎯 Mini Challenge
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
 </h2>
 
 <p>Write the complete SQL script to:</p>
@@ -455,7 +455,7 @@
 <p>3. Alter the <code>books</code> table to add a <code>published_year</code> column of type <code>INT</code>.</p>
 
 <details>
-<summary>🔍 Click to view Mini Challenge Solution</summary>
+<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Mini Challenge Solution</summary>
 
 <pre><code class="language-sql">-- Step 1: Create and select library database
 <p>CREATE DATABASE IF NOT EXISTS library_db;</p>
@@ -511,7 +511,7 @@
 
 <p>---</p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="02-introduction-to-sql.html">← Previous: Introduction to SQL</a> | <a href="./">SQL Home</a> | <a href="04-data-types-and-null/index.html">Next: Data Types & NULL Values →</a></p>

@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>02. Introduction to C & System Memory Model</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | History, Language Fundamentals & Virtual Memory Layout</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | History, Language Fundamentals & Virtual Memory Layout</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>C</strong> is a procedural, general-purpose, compiled programming language created by Dennis Ritchie between 1969 and 1972 at Bell Labs. C is called the "mother of modern languages" because it provides clean syntax abstractions while retaining direct pointer access to physical and virtual memory addresses.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <p>Virtually all modern system infrastructure is built in C or relies on C runtimes:</p>
         <ul>
           <li><strong>Operating System Kernels:</strong> Linux kernel, Windows NT kernel components, macOS XNU kernel, iOS/Android base systems.</li>
@@ -51,7 +51,7 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: Virtual Memory Layout of a C Program</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Virtual Memory Layout of a C Program</h2>
         <p>When an operating system loads a C executable into RAM, it constructs a <strong>Virtual Address Space</strong> divided into five distinct segments:</p>
 
         <pre><code class="language-text">+---------------------------------------+ High Addresses (0x7FFF...)
@@ -73,7 +73,7 @@
 +---------------------------------------+ Low Addresses (0x0000...)</code></pre>
 
         <!-- 5. Syntax & Anatomy -->
-        <h2>📝 Syntax &amp; Anatomy of a Minimal C Program</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax &amp; Anatomy of a Minimal C Program</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt; // Preprocessor header inclusion
 
 int main(void) {   // Standard C entry point signature
@@ -82,7 +82,7 @@ int main(void) {   // Standard C entry point signature
 }</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 C Language Standards Evolution</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> C Language Standards Evolution</h2>
         <table>
           <thead>
             <tr>
@@ -101,7 +101,7 @@ int main(void) {   // Standard C entry point signature
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Printing System Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Printing System Output</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -112,7 +112,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Inspecting Data Types &amp; Memory Sizes</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Inspecting Data Types &amp; Memory Sizes</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -129,7 +129,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Memory Segment Address Exploration</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Memory Segment Address Exploration</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdlib.h&gt;
 
@@ -163,7 +163,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>int global_init_var = 42;</code>: Allocated in the read-write Data Segment at binary load time.</li>
           <li><code>int global_uninit_var;</code>: Placed in the BSS segment and automatically initialized to zero by OS CRT.</li>
@@ -174,7 +174,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">=== Process Virtual Memory Address Map ===
 Text Segment (main function)     : 0x55e41a2011a9
 Data Segment (global_init_var)  : 0x55e41a204010
@@ -183,7 +183,7 @@ Heap Segment (heap_var pointer)  : 0x55e41b8022a0
 Stack Segment (stack_var local)  : 0x7ffdb128448c</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Assuming Fixed Types Sizes:</strong> Assuming <code>sizeof(int)</code> is always 4 bytes. In C, sizes are implementation-defined; only minimum bounds are specified by the standard.</li>
           <li><strong>Confusing Stack and Heap:</strong> Local variables automatically disappear when functions exit, whereas Heap memory must be explicitly released using <code>free()</code>.</li>
@@ -192,7 +192,7 @@ Stack Segment (stack_var local)  : 0x7ffdb128448c</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Every standalone executable C program must have exactly one <code>main()</code> function.</li>
           <li>Use <code>int main(void)</code> in standard C rather than <code>void main()</code> to avoid compiler warnings.</li>
@@ -200,19 +200,19 @@ Stack Segment (stack_var local)  : 0x7ffdb128448c</code></pre>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>C is a low-level compiled language that manages memory through five primary virtual segments: Text (instructions), Data (initialized globals), BSS (uninitialized globals), Heap (dynamic allocations), and Stack (local variables). This architecture enables high execution speed and direct hardware control.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>C ek compiled language hai jo memory ko 5 segments mein baantti hai: Text, Data, BSS, Heap aur Stack. Stack par local variables bante hain jabki Heap par dynamic memory (malloc) allocate hoti hai. Direct memory access hone ki wajah se C mein likhe gaye programs fast run hote hain.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>C madhye memory 5 parts madhye divid keleli aste: Text, Data, BSS, Heap aani Stack. Local variables Stack var store hotat aani dynamic memory Heap var allocate hote. Direct pointer access mule C madhil execution speed sarvat jasta asto.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Which memory segment stores uninitialized global variables?</li>
           <li>What is the direction of stack growth versus heap growth in standard virtual memory layout?</li>
@@ -220,11 +220,11 @@ Stack Segment (stack_var local)  : 0x7ffdb128448c</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Create a program named <code>memory_map.c</code> that declares an initialized global variable, an uninitialized global variable, a static local variable, a stack local variable, and a heap variable allocated with <code>malloc()</code>. Print their addresses in order using <code>%p</code> and identify which memory segment each variable belongs to.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-setup-c.html">&larr; Previous: 01. Environment Setup</a> | <a href="index.html">C Master Syllabus</a> | <a href="03-variables-and-data-types/index.html">Next: 03. Variables & Data Types &rarr;</a></p>
       </div>
     </main>

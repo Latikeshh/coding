@@ -30,22 +30,22 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. Variables &amp; Dynamic Typing in Python</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Variable Names, Reference Tags &amp; Dynamic Binding Mechanics</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Variable Names, Reference Tags &amp; Dynamic Binding Mechanics</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In Python, a <strong>Variable</strong> is a named reference (or identifier) bound to an object in heap memory. Python uses <strong>dynamic typing</strong>, meaning variable types are determined automatically at runtime based on the assigned value rather than declared explicitly at compile-time.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Clean Abstraction:</strong> Eliminates verbosity like <code>int total = 100;</code>—simply write <code>total = 100</code>.</li>
           <li><strong>Dynamic Rebinding:</strong> Allows a single variable name to point to different data types over its execution lifecycle.</li>
           <li><strong>Memory Safety:</strong> Memory is managed automatically by Python's garbage collector when references are updated.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Sticky Label Analogy</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Sticky Label Analogy</h2>
         <p>In C/C++, a variable is a named memory box with a fixed type. In Python, a variable is a <strong>sticky reference tag</strong> attached to an object created in heap memory. Assigning <code>x = 10</code> creates an integer object <code>10</code> and attaches label <code>x</code> to it.</p>
 
-        <h2>📝 Syntax &amp; Naming Conventions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax &amp; Naming Conventions</h2>
         <pre><code class="language-python"># Syntax: variable_name = value
 user_age = 25              # Standard integer assignment
 user_name = "Rahul"        # Standard string assignment
@@ -53,7 +53,7 @@ is_verified = True         # Boolean state
 x = y = z = 0              # Multiple assignment to same value
 a, b, c = 1, 2.5, "Three"  # Tuple unpacking assignment</code></pre>
 
-        <h2>🔀 Python Naming Rules (PEP 8)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Python Naming Rules (PEP 8)</h2>
         <table>
           <thead>
             <tr>
@@ -70,7 +70,7 @@ a, b, c = 1, 2.5, "Three"  # Tuple unpacking assignment</code></pre>
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example</h2>
         <pre><code class="language-python"># Basic variable declaration & usage
 item_name = "Gaming Laptop"
 unit_price = 75000.00
@@ -82,7 +82,7 @@ print("Item    :", item_name)
 print("Quantity:", quantity)
 print("Total   : ₹", total_cost)</code></pre>
 
-        <h2>🌼 Intermediate Example: Multiple Unpacking &amp; Variable Swapping</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Multiple Unpacking &amp; Variable Swapping</h2>
         <pre><code class="language-python"># Multiple Assignment & Idiomatic Python Swapping
 x, y = 100, 200
 print(f"Before swap: x={x}, y={y}")
@@ -91,7 +91,7 @@ print(f"Before swap: x={x}, y={y}")
 x, y = y, x
 print(f"After swap : x={x}, y={y}")</code></pre>
 
-        <h2>🌲 Advanced Production Example: Dynamic Binding Diagnostics</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Dynamic Binding Diagnostics</h2>
         <pre><code class="language-python"># Demonstrating Dynamic Type Binding & Reference Identification
 def inspect_variable(name, var):
     print(f"Label: '{name}' | Value: {var!r} | Type: {type(var).__name__} | Memory ID: {id(var)}")
@@ -107,14 +107,14 @@ inspect_variable("state", state)
 state = [1, 2, 3]
 inspect_variable("state", state)</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>x, y = y, x</code>: Uses tuple packing and unpacking to swap variable references atomically without a temporary variable.</li>
           <li><code>type(var).__name__</code>: Returns the readable class name string of the referenced object.</li>
           <li><code>id(var)</code>: Returns the unique integer address representing the object in CPython heap memory.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">=== ORDER SUMMARY ===
 Item    : Gaming Laptop
 Quantity: 2
@@ -125,37 +125,37 @@ Label: 'state' | Value: 500 | Type: int | Memory ID: 140723847
 Label: 'state' | Value: 'System Active' | Type: str | Memory ID: 140723980
 Label: 'state' | Value: [1, 2, 3] | Type: list | Memory ID: 140724120</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Overwriting Built-in Functions:</strong> Naming a variable <code>list = [1, 2]</code> or <code>str = "text"</code> hides the built-in constructors.</li>
           <li><strong>Uninitialized Variable Use:</strong> Referencing a variable before assigning it raises <code>NameError: name 'x' is not defined</code>.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Variables in Python do not have types—<strong>objects</strong> have types. The variable simply points to the object.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Python variables are reference labels bound to heap objects. Dynamic typing automatically determines data types at runtime.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python variables memory objects ke name tags hote hain. Type declaration ki zaroorat nahi hoti—value assign karte hi type decide ho jata hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Python madhye variables mhanje memory objects sathi sticky tags ahet. Value assign kelya-kelya type swatach tharato.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why does Python not require explicit type declarations like <code>int x = 10;</code>?</li>
           <li>How does Python achieve zero-temp variable swapping with <code>a, b = b, a</code>?</li>
           <li>What happens when you assign a variable to another variable (<code>b = a</code>)?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>swap_demo.py</code> that declares three variables <code>a=10, b=20, c=30</code>, rotates their references so <code>a=20, b=30, c=10</code> in a single line, and prints their updated values and memory IDs.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 03 Index</a> | <a href="02-data-types-and-casting.html">Next: 02. Data Types &amp; Casting &rarr;</a></p>
       </div>
     </main>

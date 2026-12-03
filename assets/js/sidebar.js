@@ -33,7 +33,7 @@
     var courseRegistry = window.COURSE_REGISTRY ? window.COURSE_REGISTRY[courseKey] : {
       title: courseKey + " Curriculum",
       badge: "Modules",
-      icon: "📚"
+      icon: ""
     };
 
     var pageRelPath = getPageRelPath(courseKey);
@@ -97,7 +97,7 @@
     var html = '';
     html += '<div class="sidebar-header">';
     html += '  <a href="' + rootPrefix + 'index.html" class="site-brand">';
-    html += '    <span class="brand-logo">&#128187;</span>';
+    html += '    <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>';
     html += '    <div class="brand-text">';
     html += '      <span class="brand-name">Coding</span>';
     html += '      <span class="brand-tagline">Developer Hub</span>';
@@ -114,11 +114,11 @@
   function renderErrorState(rootPrefix, courseRegistry, err) {
     var html = '';
     html += '<div class="sidebar-header">';
-    html += '  <a href="' + rootPrefix + 'index.html" class="site-brand"><span class="brand-logo">&#128187;</span><div class="brand-text"><span class="brand-name">Coding</span></div></a>';
+    html += '  <a href="' + rootPrefix + 'index.html" class="site-brand"><span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span><div class="brand-text"><span class="brand-name">Coding</span></div></a>';
     html += '</div>';
     html += '<div class="sidebar-nav">';
     html += '  <div class="sidebar-error-box">';
-    html += '    <p>⚠️ Navigation Unavailable</p>';
+    html += '    <p>Navigation Unavailable</p>';
     html += '    <button onclick="window.location.reload()" class="retry-btn">Retry Connection</button>';
     html += '  </div>';
     html += '</div>';
@@ -128,11 +128,11 @@
   function renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix) {
     var html = '';
 
-    var brandIcon = window.Icons ? window.Icons.get('brand') : '💻';
-    var searchIcon = window.Icons ? window.Icons.get('search') : '🔍';
-    var backIcon = window.Icons ? window.Icons.get('arrow-left') : '←';
-    var chevronDownIcon = window.Icons ? window.Icons.get('chevron-down') : '▾';
-    var bulletIcon = window.Icons ? window.Icons.get('bullet') : '•';
+    var brandIcon = window.Icons ? window.Icons.get('brand') : '';
+    var searchIcon = window.Icons ? window.Icons.get('search') : '';
+    var backIcon = window.Icons ? window.Icons.get('arrow-left') : '';
+    var chevronDownIcon = window.Icons ? window.Icons.get('chevron-down') : '';
+    var bulletIcon = window.Icons ? window.Icons.get('bullet') : '';
 
     // 1. Sidebar Header
     html += '<div class="sidebar-header">';

@@ -34,9 +34,9 @@
       <div class="content-wrapper">
         <h1>🔗 Foreign Key (`FOREIGN KEY`)</h1>
 
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
 
         <p>A <strong>Foreign Key</strong> is a column (or set of columns) in a child table that points to the <strong>Primary Key</strong> (or Unique Key) of a parent table. Foreign keys establish relational links between tables and enforce <strong>referential integrity</strong>, preventing orphaned child records.</p>
 
@@ -126,7 +126,7 @@ SELECT o.order_id, c.first_name, c.email, o.total_amount
 FROM orders o
 INNER JOIN customers c ON o.customer_id = c.customer_id;</code></pre>
 
-        <h2>⚠️ Common Pitfalls &amp; Mistakes</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls &amp; Mistakes</h2>
 
         <ul>
           <li><strong>Inserting non-existent parent IDs:</strong> Attempting to insert a child row with an invalid Foreign Key throws a foreign key constraint violation error (`ERROR 1452: Cannot add or update a child row`).</li>
@@ -134,7 +134,7 @@ INNER JOIN customers c ON o.customer_id = c.customer_id;</code></pre>
           <li><strong>Forgetting Foreign Key indexes:</strong> Unindexed Foreign Key columns slow down `JOIN` queries and table locks during updates.</li>
         </ul>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
 
         <ol>
           <li><strong>Beginner:</strong> Create an <code>orders</code> table with a foreign key referencing a <code>customers</code> table.</li>
@@ -145,7 +145,7 @@ INNER JOIN customers c ON o.customer_id = c.customer_id;</code></pre>
         <hr>
 
         
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module Hub</a>
           <a href="index.html" class="nav-btn">Module Hub &rarr;</a>

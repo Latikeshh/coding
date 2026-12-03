@@ -30,19 +30,19 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>04. Object References, Aliasing, Shallow &amp; Deep Copying</h1>
-        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Pass-by-Object-Reference, Reference Counting, Shallow vs Deep Copying</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Pass-by-Object-Reference, Reference Counting, Shallow vs Deep Copying</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In Python, variables store <strong>object references</strong> (pointers to memory heap locations). Assigning a variable (<code>b = a</code>) creates an <strong>alias</strong> pointing to the exact same object. To duplicate data independently, Python provides <strong>shallow copying</strong> (duplicating outer container references) and <strong>deep copying</strong> (recursively duplicating container and nested child objects) via the standard <code>copy</code> module.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Data Independence:</strong> Prevent accidental mutation of original data structures when processing data subsets.</li>
           <li><strong>Nested Structure Duplication:</strong> Safely duplicate complex nested structures (JSON dictionaries, matrix lists) using <code>copy.deepcopy()</code>.</li>
           <li><strong>Reference Tracking:</strong> Understand Python's parameter passing model ("pass-by-assignment" or "pass-by-object-reference").</li>
         </ul>
 
-        <h2>⚙️ How It Works: Aliasing vs Shallow vs Deep Copying</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Aliasing vs Shallow vs Deep Copying</h2>
         <table>
           <thead>
             <tr>
@@ -59,7 +59,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Reference Aliasing Bug</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Reference Aliasing Bug</h2>
         <pre><code class="language-python"># Direct Assignment Aliasing Demonstration
 original_list = [10, 20, 30]
 alias_list = original_list  # Creates alias tag (Same heap reference!)
@@ -70,7 +70,7 @@ print("Original List:", original_list) # [10, 20, 30, 999] (Mutated!)
 print("Alias List   :", alias_list)    # [10, 20, 30, 999]
 print("Same Memory? :", original_list is alias_list) # True</code></pre>
 
-        <h2>🌼 Intermediate Example: Shallow Copy vs Deep Copy</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Shallow Copy vs Deep Copy</h2>
         <pre><code class="language-python">import copy
 
 # Nested List Structure
@@ -90,7 +90,7 @@ shallow_matrix[0][0] = 99
 print("Original nested [0][0]:", matrix[0][0])     # 99 (MUTATED by Shallow Copy!)
 print("Deep Copy nested [0][0]:", deep_matrix[0][0]) # 1  (Protected by Deep Copy!)</code></pre>
 
-        <h2>🌲 Advanced Production Example: Inspecting Reference Counts</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Inspecting Reference Counts</h2>
         <pre><code class="language-python">import sys
 import copy
 
@@ -113,14 +113,14 @@ def audit_references():
 if __name__ == "__main__":
     audit_references()</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>copy.copy(obj)</code>: Constructs a new collection object and populates it with references to child items contained in the original.</li>
           <li><code>copy.deepcopy(obj)</code>: Recursively copies child objects, creating a completely independent copy graph.</li>
           <li><code>sys.getrefcount(obj)</code>: Queries the CPython reference count field for an object.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Original List: [10, 20, 30, 999]
 Alias List   : [10, 20, 30, 999]
 Same Memory? : True
@@ -133,37 +133,37 @@ Sample List Ref Count: 1
 Ref Count after alias: 2
 Ref Count after del  : 1</code></pre>
 
-        <h2>⚠️ Common Mistakes & Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes & Pitfalls</h2>
         <ul>
           <li><strong>Assuming Shallow Copy Protects Nested Structures:</strong> Methods like <code>list.copy()</code> or <code>dict.copy()</code> or slicing <code>lst[:]</code> only perform shallow copies! Nested lists/dicts remain shared.</li>
           <li><strong>Modifying Objects Passed to Functions:</strong> Passing a mutable list to a function allows the function to mutate the original caller's data structure.</li>
         </ul>
 
-        <h2>📌 Important Rules & Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules & Limitations</h2>
         <ul>
           <li>Python passes arguments by <strong>assignment (object reference)</strong>. Rebinding a parameter name inside a function does not affect the caller, but mutating a passed mutable object DOES affect the caller.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Variable assignment creates an alias. Shallow copy (<code>copy.copy</code>) duplicates the top container; deep copy (<code>copy.deepcopy</code>) recursively copies nested objects.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Assignment <code>b = a</code> alias banata hai. Shallow copy sirf outer list copy karti hai (nested objects shared rehte hain). Deep copy (<code>copy.deepcopy</code>) poore nested structure ko recursively copy karta hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Assignment b = a mhanje alias. Shallow copy madhye nested elements shared rahtat. Completely independent copy sathi <code>copy.deepcopy()</code> vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between shallow copy and deep copy in Python?</li>
           <li>Why does <code>shallow_copy = list_a[:]</code> fail to isolate nested sublists?</li>
           <li>How does CPython's reference counting algorithm handle garbage collection when reference count reaches 0?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>clone_tester.py</code> that defines a complex user configuration dictionary containing nested lists and dicts, creates alias, shallow, and deep copies, and verifies which operations affect the original dictionary.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="03-mutability-and-immutability.html">&larr; Previous: 03. Mutability &amp; Immutability</a> | <a href="index.html">Module 03 Index</a> | <a href="../04-input-output.html">Next: Module 04 Input &amp; Output &rarr;</a></p>
       </div>
     </main>

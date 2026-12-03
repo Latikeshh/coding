@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>01. #include, #define &amp; Function-Like Macros</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Text Replacement, Macro Parenthesization &amp; Multi-Statement Idioms</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner to Intermediate</strong> | Text Replacement, Macro Parenthesization &amp; Multi-Statement Idioms</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The <code>#include</code> directive instructs the preprocessor to replace the directive line with the entire raw text contents of the specified header file. The <code>#define</code> directive defines **macros**—literal text replacement rules that substitute identifier tokens across the source code before compiler lexical analysis occurs.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Header Inclusions:</strong> Importing standard system declarations (<code>#include &lt;stdio.h&gt;</code>) or local project header declarations (<code>#include "my_header.h"</code>).</li>
           <li><strong>Symbolic Constants:</strong> Defining system-wide configuration values (e.g., <code>#define MAX_BUFFER_SIZE 1024</code>).</li>
@@ -49,14 +49,14 @@
         </ul>
 
         <!-- 4. How It Works: Angle Brackets vs Double Quotes -->
-        <h2>⚙️ How It Works: #include Search Paths</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: #include Search Paths</h2>
         <ul>
           <li><code>#include &lt;header.h&gt;</code> (Angle Brackets): Searches strictly in <strong>system standard library directories</strong> (e.g. <code>/usr/include</code>, MinGW include path).</li>
           <li><code>#include "header.h"</code> (Double Quotes): Searches first in the <strong>current local source file directory</strong>, falling back to system library directories if not found locally.</li>
         </ul>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">// 1. System Header vs Local Header
 #include &lt;stdio.h&gt;      // System include
 #include "my_config.h"  // Local include
@@ -73,7 +73,7 @@
 } while(0)</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Parenthesization &amp; Side-Effect Traps</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Parenthesization &amp; Side-Effect Traps</h2>
         <p>Because macros perform raw literal text substitution, omitting parentheses around macro arguments leads to operator precedence bugs:</p>
         <pre><code class="language-c">// BAD MACRO (No parentheses)
 #define BAD_SQUARE(x) x * x
@@ -84,7 +84,7 @@
 // GOOD_SQUARE(2 + 3) expands to: ((2 + 3) * (2 + 3)) = 5 * 5 = 25 (CORRECT!)</code></pre>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Symbolic Constants</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Symbolic Constants</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 #define PI 3.1415926535
@@ -100,7 +100,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Parenthesized Function-Like Macro</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Parenthesized Function-Like Macro</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 #define MAX(a, b) (((a) &gt; (b)) ? (a) : (b))
@@ -113,7 +113,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: The do { ... } while(0) Macro Wrapper Idiom</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: The do { ... } while(0) Macro Wrapper Idiom</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 // do { ... } while(0) ensures macro behaves as a SINGLE atomic statement
@@ -137,7 +137,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>#include &lt;stdio.h&gt;</code>: Includes standard I/O library prototypes by replacing line with system header text.</li>
           <li><code>#define MAX(a, b) (((a) &gt; (b)) ? (a) : (b))</code>: Expands inline at call site without stack frame overhead.</li>
@@ -145,7 +145,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Circle Area (PI = 3.14159): 78.54
 Max Buffer Size: 50 bytes
 Larger value between 15 and 25: 25
@@ -153,14 +153,14 @@ Precedence Check MAX(10+5, 2*8): 16
 Swapped values: m = 200, n = 100</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Side-Effect Double Evaluation:</strong> Calling <code>MAX(x++, y)</code> expands to <code>(((x++) &gt; (y)) ? (x++) : (y))</code>, evaluating <code>x++</code> TWICE and corrupting <code>x</code>! Use C99 <code>inline</code> functions for expressions with side effects.</li>
           <li><strong>Adding Trailing Semicolons to #define:</strong> Writing <code>#define SIZE 100;</code> causes syntax errors when expanded inside statements like <code>int arr[SIZE];</code> (expands to <code>int arr[100;];</code>!).</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Always wrap function-like macro arguments and overall expressions in parentheses.</li>
           <li>Do NOT place trailing semicolons at the end of <code>#define</code> macro declarations.</li>
@@ -168,19 +168,19 @@ Swapped values: m = 200, n = 100</code></pre>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>The preprocessor performs text replacement before compilation. Use parentheses around function-like macro arguments to prevent operator precedence bugs, and use <code>do { ... } while(0)</code> for multi-line macros.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Preprocessor compilation se pehle text substitution karta hai. Function-like macros mein arguments ko hamesha parenthesis <code>(x)</code> mein rakhein taaki operator precedence ki galtiyan na ho.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Preprocessor text replacement karto. Function-like macros sathi nehamhi arguments aani poorna expression parenthesis <code>(x)</code> madhye dhyave.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is the difference between <code>#include &lt;header.h&gt;</code> and <code>#include "header.h"</code>?</li>
           <li>Why does <code>#define SQUARE(x) x * x</code> produce an incorrect result for <code>SQUARE(2 + 3)</code>?</li>
@@ -188,11 +188,11 @@ Swapped values: m = 200, n = 100</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a C program named <code>safe_min_max.c</code> that defines a macro <code>CLAMP(val, min_val, max_val)</code> that restricts <code>val</code> between <code>min_val</code> and <code>max_val</code> using ternary operators with full parenthesization.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 17 Guide</a> | <a href="02-conditional-compilation.html">Next: 02. Conditional Compilation &rarr;</a></p>
       </div>
     </main>

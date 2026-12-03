@@ -30,22 +30,22 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. Defining Functions, Parameters &amp; Argument Mechanics (`def`, `*args`, `**kwargs`)</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Reusable Logic, Default Parameters, Variadic Arguments &amp; Return Tuples</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner to Intermediate</strong> | Reusable Logic, Default Parameters, Variadic Arguments &amp; Return Tuples</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>A <strong>Python function</strong> is a reusable block of code defined using the <code>def</code> keyword. Functions accept input <strong>parameters</strong> (positional, keyword, default, variable-length <code>*args</code>, and keyword-variadic <code>**kwargs</code>) and return results using the <code>return</code> statement. Functions without an explicit <code>return</code> statement implicitly return <code>None</code>.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Code Reusability &amp; DRY Principle:</strong> Eliminate repetitive code blocks by encapsulating logic in named functions.</li>
           <li><strong>Flexible Function Signatures:</strong> Accept arbitrary numbers of positional arguments (<code>*args</code>) and named keyword options (<code>**kwargs</code>).</li>
           <li><strong>Multiple Return Values:</strong> Return multiple values from a single function using tuple packing.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Argument Binding Order</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Argument Binding Order</h2>
         <p>When calling a function, arguments are evaluated and bound to parameters in strict order: Positional-Only Parameters (before <code>/</code>) $\rightarrow$ Standard Positional/Keyword Parameters $\rightarrow$ Variable Positional <code>*args</code> $\rightarrow$ Keyword-Only Parameters (after <code>*</code> or <code>*args</code>) $\rightarrow$ Variable Keyword <code>**kwargs</code>.</p>
 
-        <h2>📝 Argument Types Summary Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Argument Types Summary Table</h2>
         <table>
           <thead>
             <tr>
@@ -66,7 +66,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Simple Function with Defaults</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Function with Defaults</h2>
         <pre><code class="language-python"># Function with Positional & Default Parameters
 def calculate_invoice(price: float, tax_rate: float = 0.05, discount: float = 0.0) -> float:
     """Calculates final price after applying tax and discount."""
@@ -77,7 +77,7 @@ def calculate_invoice(price: float, tax_rate: float = 0.05, discount: float = 0.
 print(f"Standard Total: ₹{calculate_invoice(1000.0):.2f}")
 print(f"Custom Total  : ₹{calculate_invoice(1000.0, tax_rate=0.18, discount=100.0):.2f}")</code></pre>
 
-        <h2>🌼 Intermediate Example: Positional-Only (`/`), Keyword-Only (`*`), `*args` and `**kwargs`</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Positional-Only (`/`), Keyword-Only (`*`), `*args` and `**kwargs`</h2>
         <pre><code class="language-python"># Function combining Positional-Only (/), Keyword-Only (*), *args and **kwargs
 def create_user_profile(user_id: int, /, name: str, *, role: str = "Member", **metadata):
     """
@@ -104,7 +104,7 @@ print("User 2 Profile:", user2)
 
 # Universal Logger utilizing *args and **kwargs
 def flexible_logger(event_name, *args, **kwargs):
-    print(f"📌 EVENT: {event_name}")
+    print(f"<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> EVENT: {event_name}")
     if args:
         print("  Positional Details:", args)
     if kwargs:
@@ -112,7 +112,7 @@ def flexible_logger(event_name, *args, **kwargs):
 
 flexible_logger("USER_LOGIN", "IP: 192.168.1.1", "Browser: Chrome", user_id=101, status="SUCCESS")</code></pre>
 
-        <h2>🌲 Advanced Production Example: Returning Multiple Values &amp; Argument Unpacking</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Returning Multiple Values &amp; Argument Unpacking</h2>
         <pre><code class="language-python"># Statistical Analysis returning multiple values via tuple
 def compute_stats(numbers):
     if not numbers:
@@ -134,7 +134,7 @@ kwargs_dict = {"tax_rate": 0.12, "discount": 50.0}
 final_cost = calculate_invoice(*args_list, **kwargs_dict)
 print(f"Unpacked Call Total: ₹{final_cost:.2f}")</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>def create_user_profile(user_id, /, name, *, role="Member", ...)</code>: Declares <code>user_id</code> as positional-only (before <code>/</code>) and <code>role</code> as keyword-only (after <code>*</code>).</li>
           <li><code>*args</code>: Collects extra positional arguments into an immutable tuple object inside the function.</li>
@@ -142,18 +142,18 @@ print(f"Unpacked Call Total: ₹{final_cost:.2f}")</code></pre>
           <li><code>min_s, max_s, avg_s = compute_stats(...)</code>: Unpacks the returned tuple into three distinct local variables.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Standard Total: ₹1050.00
 Custom Total  : ₹1062.00
 User 1 Profile: {'user_id': 101, 'name': 'Alice', 'role': 'Admin', 'extra': {'department': 'Engineering', 'level': 5}}
 User 2 Profile: {'user_id': 102, 'name': 'Bob', 'role': 'Manager', 'extra': {}}
-📌 EVENT: USER_LOGIN
+<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> EVENT: USER_LOGIN
   Positional Details: ('IP: 192.168.1.1', 'Browser: Chrome')
   Metadata Settings : {'user_id': 101, 'status': 'SUCCESS'}
 Min: 75 | Max: 98 | Avg: 87.00
 Unpacked Call Total: ₹504.00</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Mutable Default Arguments Bug:</strong> Using a mutable object (like <code>def add(item, target=[])</code>) reuses the same list across calls! Use <code>target=None</code> instead.</li>
           <li><strong>Passing Positional-Only Arguments by Keyword:</strong> Writing <code>create_user_profile(user_id=101, name="Alice")</code> raises <code>TypeError: create_user_profile() got some positional-only arguments passed as keyword arguments: 'user_id'</code>.</li>
@@ -161,32 +161,32 @@ Unpacked Call Total: ₹504.00</code></pre>
           <li><strong>Positional Arguments After Keyword Arguments:</strong> Writing <code>func(a=10, 20)</code> raises <code>SyntaxError: positional argument follows keyword argument</code>.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>In Python, parameters before <code>/</code> are strictly positional-only. Parameters after <code>*</code> are strictly keyword-only.</li>
           <li>All parameters are passed by <strong>object reference</strong>. Mutating a passed mutable object inside a function affects the caller's object.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Functions defined via <code>def</code> take positional, default, <code>*args</code>, and <code>**kwargs</code> parameters, returning values or tuples.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python mein <code>def</code> se function banta hai. Multiple positional inputs ke liye <code>*args</code> (tuple) aur named options ke liye <code>**kwargs</code> (dict) ka use hota hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Function sathi <code>def</code> keyword vapara. Extra arguments sathi <code>*args</code> ani <code>**kwargs</code> cha vapar hoto.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why is using a mutable list as a default parameter value (e.g. <code>def f(lst=[])</code>) dangerous in Python?</li>
           <li>What is the difference between <code>*args</code> (tuple packing) and <code>**kwargs</code> (dictionary packing)?</li>
           <li>How does tuple unpacking allow a Python function to return multiple values?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>shopping_cart.py</code> that defines a function <code>build_cart(*items, **discounts)</code> which sums item prices in <code>*args</code> and applies named percentage discounts in <code>**kwargs</code>.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 08 Index</a> | <a href="02-scope-namespaces-and-legb.html">Next: 02. Scope &amp; LEGB Rule &rarr;</a></p>
       </div>
     </main>

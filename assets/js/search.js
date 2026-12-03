@@ -349,10 +349,11 @@
     if (!searchResults) return;
 
     selectedIndex = -1;
+    var noResultsSvg = window.Icons ? window.Icons.get('search') : '';
     if (matches.length === 0) {
       searchResults.innerHTML = `
         <div class="search-no-results">
-          <span class="no-results-icon">🔍</span>
+          <span class="no-results-icon">${noResultsSvg}</span>
           <p>No lessons found for "<strong>${escapeHtml(query)}</strong>"</p>
           <span class="search-tip">Try searching by topic (e.g., C++, Python, Flexbox, Pointers, Arrays, SQL)</span>
         </div>

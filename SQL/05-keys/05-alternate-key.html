@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="🔀 Alternate Key (Secondary Key)">
+  <meta name="topic" content="Alternate Key (Secondary Key)">
   <meta name="keywords" content="sql, 05 alternate key, emp_id pk, definition, vehicle_id, formula, production, vehicles, alternate, practice, mistakes, common, pan_card_no unique, unique, passport_no unique, explanations, syntax, create table">
 </head>
 <body>
@@ -32,11 +32,11 @@
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>🔀 Alternate Key (Secondary Key)</h1>
+        <h1><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Alternate Key (Secondary Key)</h1>
 
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
 
         <p>An <strong>Alternate Key</strong> (also known as a <em>Secondary Key</em>) is any <strong>Candidate Key</strong> that was NOT chosen to be the table's Primary Key. Even though an alternate key is not selected as the primary key, it is still enforced in SQL using a <code>UNIQUE NOT NULL</code> constraint to guarantee data integrity.</p>
 
@@ -80,14 +80,14 @@ CREATE TABLE application_users (
 -- Fast lookup by Alternate Key (PostgreSQL/MySQL automatically indexes UNIQUE columns)
 SELECT * FROM application_users WHERE email = 'dev@example.com';</code></pre>
 
-        <h2>⚠️ Common Pitfalls &amp; Mistakes</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls &amp; Mistakes</h2>
 
         <ul>
           <li><strong>Forgetting UNIQUE constraint on Alternate Keys:</strong> Leaving an alternate key like `email` unconstrained permits duplicate emails in your database.</li>
           <li><strong>Using Alternate Keys for Foreign Key links unnecessarily:</strong> While SQL permits linking foreign keys to alternate keys (`UNIQUE` columns), linking foreign keys to Primary Keys (`user_id`) is significantly cleaner and faster.</li>
         </ul>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
 
         <ol>
           <li><strong>Beginner:</strong> Identify the alternate keys in a table with columns <code>emp_id (PK)</code>, <code>pan_card_no (UNIQUE)</code>, <code>passport_no (UNIQUE)</code>, and <code>salary</code>.</li>
@@ -98,7 +98,7 @@ SELECT * FROM application_users WHERE email = 'dev@example.com';</code></pre>
         <hr>
 
         
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module Hub</a>
           <a href="index.html" class="nav-btn">Module Hub &rarr;</a>

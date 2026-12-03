@@ -30,12 +30,12 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>02. LIMIT &amp; OFFSET Pagination in SQL</h1>
-        <blockquote><p>🟢 Beginner Level | Query Result Capping &amp; UI Pagination</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | Query Result Capping &amp; UI Pagination</p></blockquote>
 
-        <h2>📖 What are LIMIT &amp; OFFSET?</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> What are LIMIT &amp; OFFSET?</h2>
         <p>The <strong><code>LIMIT</code></strong> clause bounds the maximum number of rows returned by a query. The optional <strong><code>OFFSET</code></strong> clause skips a specified number of initial rows before returning the result batch.</p>
 
-        <h2>📝 Code Example: Fetching Page 3 (10 items per page)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Code Example: Fetching Page 3 (10 items per page)</h2>
         <pre><code class="language-sql">SELECT product_id, product_name, price
 FROM products
 ORDER BY product_id ASC

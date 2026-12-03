@@ -30,22 +30,22 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>03. Object Mutability, Memory Identity (`id()`) &amp; `is` vs `==`</h1>
-        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Immutable Objects, Mutable Structures, Memory Caching &amp; Identity Comparisons</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Immutable Objects, Mutable Structures, Memory Caching &amp; Identity Comparisons</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In Python, every object has an identity, a type, and a value. An object is <strong>mutable</strong> if its internal state or content can be modified in-place after creation without changing its memory address (<code>id()</code>). An object is <strong>immutable</strong> if its content cannot be altered once created; modifying an immutable object creates a brand-new object in memory.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Dictionary Key Safety:</strong> Immutable objects (strings, integers, tuples) are hashable and can safely serve as dictionary keys.</li>
           <li><strong>State Predictability:</strong> Immutability prevents unwanted side effects when objects are passed to functions.</li>
           <li><strong>Performance Optimization:</strong> CPython caches small integers (-5 to 256) and short strings (interning) for memory reuse.</li>
         </ul>
 
-        <h2>⚙️ How It Works: `is` vs `==` Operators</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: `is` vs `==` Operators</h2>
         <p>The equality operator <code>==</code> compares whether two objects have <strong>equivalent values</strong>. The identity operator <code>is</code> checks whether two variables point to the <strong>exact same object in memory</strong> (i.e., <code>id(a) == id(b)</code>).</p>
 
-        <h2>📝 Classification of Python Data Types</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Classification of Python Data Types</h2>
         <table>
           <thead>
             <tr>
@@ -60,7 +60,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Modifying Immutable Strings vs Mutable Lists</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Modifying Immutable Strings vs Mutable Lists</h2>
         <pre><code class="language-python"># Immutable String Rebinding
 msg = "hello"
 print(f"Original msg ID: {id(msg)}")
@@ -75,7 +75,7 @@ print(f"Original list ID: {id(numbers)}")
 numbers.append(4)     # Modifies list IN-PLACE at same memory address!
 print(f"Updated list ID : {id(numbers)} (Memory ID Unchanged!)")</code></pre>
 
-        <h2>🌼 Intermediate Example: Integer Caching &amp; `is` vs `==`</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Integer Caching &amp; `is` vs `==`</h2>
         <pre><code class="language-python"># CPython Small Integer Caching (-5 to 256)
 x = 100
 y = 100
@@ -92,7 +92,7 @@ list2 = [10, 20]
 print("list1 == list2:", list1 == list2) # True (Values match)
 print("list1 is list2:", list1 is list2) # False (Different memory addresses)</code></pre>
 
-        <h2>🌲 Advanced Production Example: Unexpected Mutability Side Effects</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Unexpected Mutability Side Effects</h2>
         <pre><code class="language-python"># Common Bug: Passing Mutable Default Parameters
 def add_item(item, target_list=[]):
     target_list.append(item)
@@ -111,14 +111,14 @@ def add_item_safe(item, target_list=None):
 print(add_item_safe("Apple"))   # ['Apple']
 print(add_item_safe("Banana"))  # ['Banana'] - Clean isolated state!</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>id(object)</code>: Returns the memory address of the CPython C-struct representing the object.</li>
           <li><code>target_list=[]</code>: Evaluates default argument once when function is defined, causing state sharing across calls.</li>
           <li><code>target_list is None</code>: Idiomatic check for None using identity comparison.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Original msg ID: 140723840
 Updated msg ID : 140724992 (Memory ID Changed!)
 Original list ID: 140725100
@@ -133,37 +133,37 @@ list1 is list2: False
 ['Apple']
 ['Banana']</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Confusing `is` with `==`:</strong> Using <code>is</code> to compare string/numeric equality (e.g. <code>if name is "admin":</code>). Always use <code>==</code> for value equality.</li>
           <li><strong>Tuples Containing Mutable Objects:</strong> A tuple is immutable, but if it contains a list <code>t = ([1, 2], 3)</code>, the nested list can still be modified in-place!</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Only immutable data types can be hashed (<code>hash(obj)</code>) and used as dictionary keys or set elements.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Immutable types (int, str, tuple) cannot be changed in-place; mutable types (list, dict, set) can be modified without changing memory ID.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Immutable objects (str, int, tuple) ka content change nahi ho sakta. Mutable objects (list, dict) ka content same memory address (id) par modify ho jata hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Immutable types (str, int) badalta yet nahit; new object banto. Mutable types (list, dict) same memory address var modify hotat.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why does <code>a = 5; a += 1</code> change the memory ID of <code>a</code> while <code>lst = [1]; lst.append(2)</code> does not?</li>
           <li>What is the difference between <code>==</code> (value equality) and <code>is</code> (identity equality)?</li>
           <li>Why is using a mutable object as a default argument in functions dangerous?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>mutability_check.py</code> that tests mutability across <code>int</code>, <code>str</code>, <code>tuple</code>, and <code>list</code> by logging memory addresses before and after modification operations.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="02-data-types-and-casting.html">&larr; Previous: 02. Data Types &amp; Casting</a> | <a href="index.html">Module 03 Index</a> | <a href="04-references-and-copying.html">Next: 04. References &amp; Copying &rarr;</a></p>
       </div>
     </main>

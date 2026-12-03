@@ -34,25 +34,25 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>02. Formatted Input with scanf &amp; Return Validation</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Keyboard Input Parsing, Memory Addresses &amp; Validation</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Keyboard Input Parsing, Memory Addresses &amp; Validation</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The <code>scanf()</code> function reads formatted input from the standard input stream (<code>stdin</code>), parses the sequence of text characters typed by the user according to specified format specifiers, and stores the converted binary values into memory locations supplied by <strong>address-of pointers</strong> (<code>&amp;variable</code>).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Interactive Data Acquisition:</strong> Allows applications to accept integers, floats, characters, and tokens from keyboard input.</li>
           <li><strong>Input Validation via Return Value:</strong> <code>scanf()</code> returns the number of input items successfully matched and assigned. Checking this return value prevents reading uninitialized garbage variables when users type invalid data.</li>
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: Memory Pointers &amp; Stream Matching</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Memory Pointers &amp; Stream Matching</h2>
         <p>Because C passes parameters by value, passing a variable directly to <code>scanf()</code> (e.g. <code>scanf("%d", num)</code>) fails because <code>scanf()</code> receives a copy of <code>num</code>'s value. To mutate <code>num</code>, you must pass its memory address using the address-of operator <code>&amp;num</code> (e.g. <code>scanf("%d", &amp;num)</code>).</p>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">// Reading primitive data types require &amp; address operator
 int val;
 int items_scanned = scanf("%d", &amp;val);
@@ -62,7 +62,7 @@ char code[20];
 scanf("%19s", code); // Width limit 19 prevents buffer overflow!</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Unbounded vs Field-Bounded Specifiers</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Unbounded vs Field-Bounded Specifiers</h2>
         <table>
           <thead>
             <tr>
@@ -74,24 +74,24 @@ scanf("%19s", code); // Width limit 19 prevents buffer overflow!</code></pre>
           <tbody>
             <tr>
               <td><code>scanf("%s", buffer);</code></td>
-              <td>🔴 Highly Unsafe</td>
+              <td><span class="badge-dot badge-advanced">●</span> Highly Unsafe</td>
               <td>Does NOT check buffer limits. Typing a word longer than <code>buffer</code> overwrites RAM (Buffer Overflow Vulnerability).</td>
             </tr>
             <tr>
               <td><code>scanf("%39s", buffer);</code></td>
-              <td>🟢 Safe Token Read</td>
+              <td><span class="badge-dot badge-beginner">●</span> Safe Token Read</td>
               <td>Limits reading to 39 characters max plus <code>\0</code> null terminator. Stops at whitespace.</td>
             </tr>
             <tr>
               <td><code>if (scanf("%d", &amp;val) == 1)</code></td>
-              <td>🟢 Validated Primitive Read</td>
+              <td><span class="badge-dot badge-beginner">●</span> Validated Primitive Read</td>
               <td>Checks if user typed a valid integer before processing.</td>
             </tr>
           </tbody>
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Simple Integer Read</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Integer Read</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -104,7 +104,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Input Validation with Return Value Checking</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Input Validation with Return Value Checking</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -124,7 +124,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Handling Input Failure &amp; Clearing Buffer</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Handling Input Failure &amp; Clearing Buffer</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 void clear_stdin_buffer(void) {
@@ -149,7 +149,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>int matched = scanf("%d %lf", &amp;quantity, &amp;price);</code>: Scans 2 variables and returns total successfully converted items.</li>
           <li><code>if (matched != 2)</code>: Verifies that both <code>quantity</code> and <code>price</code> were parsed cleanly. If a user types "abc 12", <code>matched</code> will be 0 and the error block executes.</li>
@@ -157,14 +157,14 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Enter a positive integer target (1-100): abc
 Invalid input! Please enter a valid number between 1 and 100.
 Enter a positive integer target (1-100): 42
 Target set to: 42</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Forgetting <code>&amp;</code> Operator:</strong> Writing <code>scanf("%d", val)</code> passes the uninitialized value of <code>val</code> as a pointer address, causing Segmentation Fault crash.</li>
           <li><strong>Unbounded <code>scanf("%s")</code>:</strong> Using <code>%s</code> without field width limits causes severe buffer overflow security vulnerabilities.</li>
@@ -172,26 +172,26 @@ Target set to: 42</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li><code>scanf("%s")</code> stops reading at whitespace (spaces, tabs, newlines). For multi-word string inputs containing spaces, use <code>fgets()</code>.</li>
           <li>Format specifier for <code>double</code> in <code>scanf()</code> must be <code>%lf</code> (unlike <code>printf()</code> where <code>%f</code> handles both).</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p><code>scanf()</code> parses input from standard input and requires address-of pointers (<code>&amp;var</code>) for non-array variables. Always check <code>scanf()</code>'s return value to verify that user input was successfully parsed before using variables.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p><code>scanf()</code> keyboard se input read karta hai aur ise variable ka address (<code>&amp;var</code>) chahiye hota hai. Input sahi hai ya nahi ye check karne ke liye <code>scanf()</code> ke return value ko <code>if (scanf(...) == 1)</code> se hamesha check karein.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p><code>scanf()</code> vapartana variables cha address (<code>&amp;var</code>) dyava lagto. User ne dilela input barobar vachla gela aahe ki nahi he pahnaysathi <code>scanf()</code> chi return value check karni avashyak aahe.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why is the <code>&amp;</code> operator required for <code>int</code> variables in <code>scanf()</code> but not for character array strings?</li>
           <li>What does <code>scanf()</code> return if user input fails to match the expected format?</li>
@@ -199,11 +199,11 @@ Target set to: 42</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a program named <code>safe_calculator.c</code> that prompts the user for two integers and an operator char (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>). Validate all inputs using <code>scanf()</code> return value checking, handle division by zero safely, and print the calculated result.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-printf-formatting.html">&larr; Previous: 01. Formatted Output with printf</a> | <a href="index.html">Module 04 Guide</a> | <a href="03-getchar-putchar-puts.html">Next: 03. Character Streams (getchar, putchar) &rarr;</a></p>
       </div>
     </main>

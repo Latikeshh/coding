@@ -35,12 +35,12 @@
 <h1>Subqueries & Nested Queries in SQL
 </h1>
 
-<blockquote><p>🟡 Intermediate
+<blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
 <p>---</p>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p>A <strong>Subquery</strong> (also called an <strong>Inner Query</strong> or <strong>Nested Query</strong>) is an SQL query embedded inside an <strong>Outer Query</strong> (<code>SELECT</code>, <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>, or <code>FROM</code> clause) whose computed result is consumed by the outer statement.</p>
@@ -105,12 +105,12 @@
 <ul>
 <p>  <li><strong>Non-Correlated Subquery:</strong> The inner subquery operates independently. It does <strong>not</strong> reference any columns from the outer query and can be run as a standalone statement.</li></p>
 <p>  <li><strong>Correlated Subquery:</strong> The inner subquery references a column from the outer query row currently being processed (e.g., <code>WHERE d.department_id = e.department_id</code>). Logically, the inner query evaluates for each candidate row of the outer query.</li></p>
-<p>  <li>🌐 <strong>MySQL Optimizer Note:</strong> Modern MySQL (5.7+, 8.0+) query optimizers frequently rewrite, flatten, or materialize subqueries into semi-joins or hash tables for high performance, so logical correlation does not imply a slow physical loop.</li></p>
+<p>  <li><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL Optimizer Note:</strong> Modern MySQL (5.7+, 8.0+) query optimizers frequently rewrite, flatten, or materialize subqueries into semi-joins or hash tables for high performance, so logical correlation does not imply a slow physical loop.</li></p>
 <p></ul></p>
 
 <p>---</p>
 
-<h2>🎯 1. Scalar Subqueries (Returns 1 Value: 1 Row, 1 Column)
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> 1. Scalar Subqueries (Returns 1 Value: 1 Row, 1 Column)
 </h2>
 
 <p>A <strong>Scalar Subquery</strong> returns a single cell value. It can be used anywhere a literal constant or column expression is expected (e.g. in <code>SELECT</code> lists or comparison operators like <code>=</code>, <code>></code>, <code><</code>).</p>
@@ -136,7 +136,7 @@
 <p>    (SELECT ROUND(AVG(salary), 2) FROM emps) AS company_avg_salary</p>
 <p>FROM emps;</code></pre></p>
 
-<blockquote><p>⚠️ <strong>Scalar Subquery Error Warning:</strong> If a subquery placed next to a scalar comparison operator (<code>=</code>, <code>></code>, <code><</code>) returns more than 1 row, MySQL throws <code>ERROR 1242 (21000): Subquery returns more than 1 row</code>. Use <code>IN</code> or <code>LIMIT 1</code> to fix this error.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Scalar Subquery Error Warning:</strong> If a subquery placed next to a scalar comparison operator (<code>=</code>, <code>></code>, <code><</code>) returns more than 1 row, MySQL throws <code>ERROR 1242 (21000): Subquery returns more than 1 row</code>. Use <code>IN</code> or <code>LIMIT 1</code> to fix this error.
 </p></blockquote>
 
 <p>---</p>
@@ -221,7 +221,7 @@
 <p>    WHERE d.department_id = e.department_id -- Correlation condition!</p>
 <p>);</p>
 <pre><code class="language-text">
-<h3>🔍 Step-by-Step Execution Logic:
+<h3><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Step-by-Step Execution Logic:
 </h3>
 <p>1. For each candidate row $e$ evaluated by the outer query:</p>
 <p>2. The inner subquery executes, calculating </code>AVG(salary)<code> for only those employees $d$ where </code>d.department_id = e.department_id<code>.</p>
@@ -441,7 +441,7 @@
 
 <p>---</p>
 
-<h2>🎯 Mini Challenge
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
 </h2>
 
 <p>1. Create a </code>customers<code> table (</code>customer_id<code>, </code>customer_name<code>, </code>country<code>).</p>
@@ -571,7 +571,7 @@
 
 <p>---</p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="../16-case-expressions.html">← Previous: CASE Expressions</a> | <a href="./">SQL Home</a> | <a href="02-set-operations.html">Next: Set Operations →</a></p>

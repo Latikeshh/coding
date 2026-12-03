@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="⚙️ MySQL Stored Procedures & Functions">
+  <meta name="topic" content="MySQL Stored Procedures & Functions">
   <meta name="keywords" content="sql, 01 stored procedures, definition, understanding, modes:, employees, use, processing, mini, procedure:, marathi, function, security, business, practice, parameter, the, inout">
 </head>
 <body>
@@ -32,13 +32,13 @@
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-<h1>⚙️ MySQL Stored Procedures & Functions
+<h1><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> MySQL Stored Procedures & Functions
 </h1>
 
-<blockquote><p>🔴 Advanced
+<blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p>In MySQL, <strong>Stored Procedures</strong> and <strong>Stored Functions</strong> are named SQL routines created and compiled directly inside the database server. They encapsulate reusable business logic, multi-step queries, transaction blocks, and data modifications into clean, executable database routines.</p>
@@ -138,7 +138,7 @@
 <p>-- 3. Execute procedure</p>
 <p>CALL HelloWorld();</code></pre></p>
 
-<blockquote><p>🌐 <strong>phpMyAdmin GUI Notice:</strong> When creating routines in <strong>phpMyAdmin</strong>, if you use the web "Routines" GUI editor, phpMyAdmin provides a dedicated <strong>Delimiter</strong> input box below the text editor. You do not need to wrap your code in <code>DELIMITER //</code> when using phpMyAdmin's GUI Routine Form.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>phpMyAdmin GUI Notice:</strong> When creating routines in <strong>phpMyAdmin</strong>, if you use the web "Routines" GUI editor, phpMyAdmin provides a dedicated <strong>Delimiter</strong> input box below the text editor. You do not need to wrap your code in <code>DELIMITER //</code> when using phpMyAdmin's GUI Routine Form.
 </p></blockquote>
 
 <p>---</p>
@@ -363,7 +363,7 @@
 <p></table></p>
 <p>+------------+----------+---------------+</code></pre></p>
 
-<blockquote><p>🌐 <strong>MySQL Binary Logging & <code>DETERMINISTIC</code> Rule:</strong>
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL Binary Logging & <code>DETERMINISTIC</code> Rule:</strong>
 </p></blockquote>
 <blockquote><p>In MySQL, stored functions require declaring a deterministic characteristic (<code>DETERMINISTIC</code>, <code>READS SQL DATA</code>, or <code>NO SQL</code>).
 </p></blockquote>
@@ -433,7 +433,7 @@
 <p>test_2_result: NOTICE: Order is already paid.</p>
 <p>test_3_result: ERROR: Order ID not found.</code></pre></p>
 
-<blockquote><p>📌 <strong>Real-World Payment Architecture Note:</strong> In production enterprise systems, database procedures update database transaction states, but actual credit card payment processing is handled by payment provider APIs (e.g. Stripe, Razorpay) prior to executing database status updates.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Real-World Payment Architecture Note:</strong> In production enterprise systems, database procedures update database transaction states, but actual credit card payment processing is handled by payment provider APIs (e.g. Stripe, Razorpay) prior to executing database status updates.
 </p></blockquote>
 
 <p>---</p>
@@ -557,7 +557,7 @@
 
 <p>---</p>
 
-<h2>🎯 Mini Challenge: Automated Payment Processor Routine
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge: Automated Payment Processor Routine
 </h2>
 
 <p>1. Ensure the <code>orders</code> table exists with <code>order_id</code>, <code>customer_name</code>, <code>total_amount</code>, and <code>order_status</code>.</p>
@@ -571,7 +571,7 @@
 <p>3. Test all 3 test cases: Order 1001 (Pending), Order 1002 (Paid), Order 9999 (Missing).</p>
 
 <details>
-<summary>🔍 Click to view Exercise Solutions & Answer Key</summary>
+<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Exercise Solutions & Answer Key</summary>
 
 <h3>Answer Key:
 </h3>
@@ -687,7 +687,7 @@
 
 <p>---</p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="../23-advanced-sql/03-window-functions.html">← Previous: Window Functions</a> | <a href="./">SQL Home</a> | <a href="../26-programmable-sql/02-triggers.html">Next: Triggers →</a></p>

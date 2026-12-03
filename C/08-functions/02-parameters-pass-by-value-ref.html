@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>02. Parameters: Pass-by-Value vs Pointer Reference Mutation</h1>
-        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Parameter Passing Mechanics, Memory Copying &amp; Pointer Indirection</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Parameter Passing Mechanics, Memory Copying &amp; Pointer Indirection</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In C, <strong>all parameters are strictly passed by value</strong>. Passing a variable to a function copies its data onto the function's local call stack frame. To simulate <strong>pass-by-reference</strong> (allowing a function to mutate a variable in the caller's stack frame), the caller passes the <strong>memory address pointer</strong> of the variable (e.g., <code>&amp;var</code>), and the function dereferences it via pointer indirection (<code>*ptr</code>).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Caller State Mutation:</strong> Modifying caller variables directly (e.g. <code>swap(&amp;a, &amp;b)</code> or updating multi-field structs).</li>
           <li><strong>Returning Multiple Results:</strong> C functions can return only one value via <code>return</code>; passing pointers allows functions to populate multiple output parameters.</li>
@@ -49,11 +49,11 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works: Stack Copy vs Pointer Dereferencing</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Stack Copy vs Pointer Dereferencing</h2>
         <p>When calling <code>func(x)</code>, a 4-byte or 8-byte copy of <code>x</code>'s value is pushed onto the new stack frame. Modifying <code>x</code> inside <code>func</code> changes only the stack copy. When calling <code>func(&amp;x)</code>, the address of <code>x</code> is copied. Dereferencing <code>*ptr = 100</code> resolves directly to <code>x</code>'s original RAM location in the caller's stack frame.</p>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">// 1. Pass-by-Value (Copy - Caller variable unchanged)
 void modify_copy(int num) {
     num = 100; // Changes only local stack copy!
@@ -67,7 +67,7 @@ void modify_original(int *ptr) {
 }</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Pass-by-Value vs Pointer Reference Comparison</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Pass-by-Value vs Pointer Reference Comparison</h2>
         <table>
           <thead>
             <tr>
@@ -100,7 +100,7 @@ void modify_original(int *ptr) {
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: The Classic Swap Problem</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: The Classic Swap Problem</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 // Failed Swap: Pass-by-Value
@@ -131,7 +131,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Multiple Return Parameters</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Multiple Return Parameters</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdbool.h&gt;
 
@@ -156,7 +156,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Efficient Struct Mutation &amp; Read-Only Const Pointers</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Efficient Struct Mutation &amp; Read-Only Const Pointers</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 typedef struct {
@@ -191,7 +191,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>void swap_successful(int *a, int *b)</code>: Accepts pointer memory addresses of two integers.</li>
           <li><code>int temp = *a; *a = *b; *b = temp;</code>: Dereferences pointers to read and modify original variables in caller's stack frame.</li>
@@ -200,7 +200,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">After swap_failed    : x = 10, y = 20 (Unchanged!)
 After swap_successful: x = 20, y = 10 (Swapped!)
 17 / 5 => Quotient: 3, Remainder: 2
@@ -209,7 +209,7 @@ ID: 8841 | Balance: $1200.00 | Tier: G
 ID: 8841 | Balance: $1500.50 | Tier: G</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Forgetting <code>&amp;</code> Address Operator at Call Site:</strong> Calling <code>swap_successful(x, y)</code> passes integers instead of addresses, causing compiler type errors or crashes.</li>
           <li><strong>Dereferencing Null Pointers inside Functions:</strong> Attempting <code>*ptr = 100</code> without checking <code>if (ptr != NULL)</code> leads to segmentation faults.</li>
@@ -217,26 +217,26 @@ ID: 8841 | Balance: $1500.50 | Tier: G</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>All parameter passing in C is strictly pass-by-value. Pass-by-reference is simulated by passing pointer addresses by value.</li>
           <li>Always check pointer parameters for <code>NULL</code> before dereferencing.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>C strictly passes arguments by value. To allow a function to modify caller variables, pass memory address pointers (<code>&amp;var</code>) and dereference them (<code>*ptr</code>) inside the function.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>C mein saare arguments pass-by-value hote hain. Agar aap chahte hain ki function main variable ki value change kare, toh variable ka address <code>&amp;var</code> pass karein aur function ke andar <code>*ptr</code> se value modify karein.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>C madhye sagle arguments pass-by-value hotat. Caller function madhil variable badalnyasathi address <code>&amp;var</code> pass kara aani function madhye <code>*ptr</code> vapra.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why does <code>swap_failed(int a, int b)</code> fail to swap variables in the main function?</li>
           <li>How do pointer parameters allow a C function to return multiple results?</li>
@@ -244,11 +244,11 @@ ID: 8841 | Balance: $1500.50 | Tier: G</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a C program named <code>min_max_finder.c</code> with a function <code>void find_min_max(const int arr[], size_t size, int *out_min, int *out_max)</code> that iterates through an array and assigns the minimum and maximum values via output pointers.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-prototypes-definitions.html">&larr; Previous: 01. Function Prototypes</a> | <a href="index.html">Module 08 Guide</a> | <a href="03-recursion-in-c.html">Next: 03. Recursion & Call Stack &rarr;</a></p>
       </div>
     </main>

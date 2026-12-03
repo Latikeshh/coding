@@ -35,15 +35,15 @@
 <h1>SSH Keys & GitHub Authentication
 </h1>
 
-<blockquote><p>🟡 Intermediate
+<blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p><strong>SSH (Secure Shell)</strong> authentication uses an asymmetric cryptographic key pair — a <strong>Private Key</strong> kept secure on your local computer and a <strong>Public Key</strong> uploaded to GitHub — to authenticate terminal <code>git push</code> and <code>git pull</code> operations securely without entering account passwords or Personal Access Tokens (PATs).</p>
 
-<h2>🌐 Multilingual Explanation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation
 </h2>
 
 <h3>English
@@ -77,7 +77,7 @@
 <p>  <li>When you run <code>git push</code>, your local key turns the lock on GitHub. If they match, GitHub lets you in instantly!</li></p>
 <p></ul></p>
 
-<h2>📝 Step-by-Step SSH Setup Guide
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Step-by-Step SSH Setup Guide
 </h2>
 
 <h3>Step 1: Generate a New SSH Key Pair
@@ -117,7 +117,7 @@
 </h3>
 <pre><code class="language-bash">git remote set-url origin git@github.com:your-username/repository-name.git</code></pre>
 
-<h2>🔍 Command Breakdown
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Command Breakdown
 </h2>
 
 <ul>
@@ -133,7 +133,7 @@
 <p>$ ssh -T git@github.com</p>
 <p>Hi your-username! You&#39;ve successfully authenticated, but GitHub does not provide shell access.</code></pre></p>
 
-<h2>⚠️ Common Mistakes & Security Warnings
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes & Security Warnings
 </h2>
 
 <ul>
@@ -161,7 +161,7 @@
 <p>2. Generate an Ed25519 key pair using <code>ssh-keygen -t ed25519 -C "your_email@example.com"</code>.</p>
 <p>3. Display your public key using <code>cat ~/.ssh/id_ed25519.pub</code>.</p>
 
-<h2>🎯 Mini Challenge
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
 </h2>
 
 <p>Add your SSH Public Key to your GitHub Settings and verify successful authentication by running <code>ssh -T git@github.com</code>.</p>
@@ -175,7 +175,7 @@
 <p>  <li><a href="29-git-best-practices-and-security.html">Security Best Practices</a></li></p>
 <p></ul></p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="./">← Home</a> | <a href="21-forking-and-pull-requests/index.html">← Previous: Forking & PRs</a> | <a href="23-github-issues-and-project-boards.html">Next: GitHub Issues & Projects →</a></p>

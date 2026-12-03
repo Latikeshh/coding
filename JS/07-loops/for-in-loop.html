@@ -30,15 +30,15 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>The <code>for...in</code> Loop in JavaScript</h1>
-        <blockquote><p>🟢 Beginner Level | Object Key Enumeration</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | Object Key Enumeration</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The <strong><code>for...in</code> loop</strong> iterates over all enumerable string properties of an object, yielding the **key names** (property keys) in arbitrary order.</p>
 
         <h2>🤔 Purpose</h2>
         <p>Used to inspect or iterate over keys and values of plain JavaScript objects.</p>
 
-        <h2>🌐 Multilingual Explanations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanations</h2>
         <h3>English</h3>
         <p>The <code>for (const key in object)</code> statement iterates over object property keys, including inherited enumerable prototype properties.</p>
         <h3>Hindi</h3>
@@ -48,7 +48,7 @@
         <h3>Hinglish</h3>
         <p>Object inspection: <code>for (const prop in user) { console.log(prop, user[prop]); }</code> pattern follow karein.</p>
 
-        <h2>📝 Syntax & Parameters</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax & Parameters</h2>
         <pre><code class="language-js">for (const key in object) {
     if (object.hasOwnProperty(key)) {
         // Access property value using object[key]
@@ -80,13 +80,13 @@ for (const key in user) {
 role: Developer
 level: Senior</code></pre>
 
-        <h2>🔍 Line-by-Line Code Breakdown</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Code Breakdown</h2>
         <ul>
           <li><code>for (const key in user)</code>: Iterates over property names (`"name"`, `"role"`, `"level"`).</li>
           <li><code>user[key]</code>: Dynamically accesses value using bracket notation.</li>
         </ul>
 
-        <h2>⚠️ Variations & Edge Cases</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Variations & Edge Cases</h2>
         <p>Do NOT use <code>for...in</code> for arrays where order matters; use <code>for...of</code> or standard `for` loops instead!</p>
 
         <h2>❌ Common Beginner Mistakes</h2>
@@ -97,7 +97,7 @@ level: Senior</code></pre>
         <h2>🛠️ Real-World Practical Usage</h2>
         <p>Inspecting dynamically populated configuration or state objects.</p>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Write a `for...in` loop printing keys of a settings object.</li>
           <li><strong>Intermediate:</strong> Use `Object.hasOwn(obj, key)` inside `for...in` to filter prototype keys.</li>

@@ -35,10 +35,10 @@
 <h1>Working with CSV Files in Python (<code>csv</code> Module)
 </h1>
 
-<blockquote><p>🟡 Intermediate
+<blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p><strong>CSV (Comma-Separated Values)</strong> is a universal, tabular text format used to store table data where each row represents a record and columns are separated by commas or delimiters. Python's built-in <strong><code>csv</code></strong> module provides <code>csv.reader</code>, <code>csv.writer</code>, <code>csv.DictReader</code>, and <code>csv.DictWriter</code> for processing tabular spreadsheet datasets.</p>
@@ -53,7 +53,7 @@
 
 <p>Tabular data (Excel CSV) read aani write karnyasathi <code>csv</code> module vaparatat. <code>DictReader</code> aani <code>DictWriter</code> sope padtat.</p>
 
-<h2>📝 1. <code>csv.reader</code> vs <code>csv.DictReader</code>
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> 1. <code>csv.reader</code> vs <code>csv.DictReader</code>
 </h2>
 
 <ul>
@@ -70,10 +70,10 @@
 <p>    for row in reader:</p>
 <p>        print(row[&quot;name&quot;], row[&quot;marks&quot;])</code></pre></p>
 
-<h2>📝 2. Writing CSV Files (<code>newline=""</code>)
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> 2. Writing CSV Files (<code>newline=""</code>)
 </h2>
 
-<blockquote><p>⚠️ <strong>CRITICAL RULE:</strong> Always specify <strong><code>newline=""</code></strong> when opening a CSV file for writing!
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>CRITICAL RULE:</strong> Always specify <strong><code>newline=""</code></strong> when opening a CSV file for writing!
 </p></blockquote>
 <blockquote><p>Without <code>newline=""</code>, Windows operating systems will insert blank extra newline rows between every single record line!
 </p></blockquote>
@@ -143,7 +143,7 @@
 <p>ID: STU-102 | Name: Sneha Kapoor    | Score: 92 | Status: PASS</p>
 <p>ID: STU-103 | Name: Rohan Sharma    | Score: 42 | Status: FAIL</code></pre></p>
 
-<h2>⚠️ Common Mistakes
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes
 </h2>
 
 <ul>
@@ -167,7 +167,7 @@
 <p>1. Create a script that writes 3 contacts (<code>name</code>, <code>phone</code>) to a <code>contacts.csv</code> file using <code>DictWriter</code>.</p>
 <p>2. Read <code>contacts.csv</code> using <code>DictReader</code> and print each contact.</p>
 
-<h2>🎯 Mini Challenge
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
 </h2>
 
 <p>Write a program that reads a CSV file containing employee salaries, calculates the average salary across all records, and prints the result.</p>
@@ -180,7 +180,7 @@
 <p>  <li><a href="25-json-and-data-serialization.html">JSON Data Serialization</a></li></p>
 <p></ul></p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="./">← Python Home</a> | <a href="25-json-and-data-serialization.html">← Previous: JSON Data Serialization</a> | <a href="27-type-hints-and-dataclasses.html">Next: Type Hints and Dataclasses →</a></p>

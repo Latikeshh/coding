@@ -30,22 +30,22 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>04. Polymorphism, Dunder Magic Methods &amp; Abstract Base Classes (`abc.ABC`)</h1>
-        <blockquote><p>🔴 <strong>Difficulty: Advanced</strong> | Operator Overloading, Duck Typing, Dunder Methods &amp; Abstract Interfaces</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Operator Overloading, Duck Typing, Dunder Methods &amp; Abstract Interfaces</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>Polymorphism</strong> allows objects of different classes to respond to the same method call or operator. In Python, polymorphism is enabled through <strong>Duck Typing</strong> ("if it walks like a duck and quacks like a duck, it's a duck"), <strong>Dunder Magic Methods</strong> (e.g. <code>__str__</code>, <code>__repr__</code>, <code>__eq__</code>, <code>__len__</code>, <code>__add__</code>, <code>__getitem__</code>), and formal interface contracts enforced by <strong>Abstract Base Classes</strong> (<code>abc.ABC</code> and <code>@abstractmethod</code>).</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Native Operator Overloading:</strong> Overload operators like <code>+</code>, <code>==</code>, <code>len()</code>, and indexing <code>obj[i]</code> for custom classes.</li>
           <li><strong>Duck Typing Flexibility:</strong> Treat different objects uniformly as long as they implement expected methods.</li>
           <li><strong>Abstract Interface Enforcement:</strong> Guarantee that all derived subclasses implement mandatory API methods via <code>@abstractmethod</code>.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Magic Method Hooks</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Magic Method Hooks</h2>
         <p>When Python evaluates <code>a + b</code>, CPython internally calls <code>a.__add__(b)</code>. When <code>len(obj)</code> is called, CPython calls <code>obj.__len__()</code>. Abstract Base Classes (inheriting from <code>abc.ABC</code>) prevent instantiation of incomplete subclasses that fail to override methods marked with <code>@abstractmethod</code>.</p>
 
-        <h2>📝 Common Dunder Magic Methods Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Common Dunder Magic Methods Table</h2>
         <table>
           <thead>
             <tr>
@@ -63,7 +63,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Overloading `__str__` vs `__repr__` and `__eq__`</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Overloading `__str__` vs `__repr__` and `__eq__`</h2>
         <p>In Python, <code>__str__</code> provides a friendly, human-readable string representation (used by <code>print()</code> and <code>str()</code>), while <code>__repr__</code> provides an unambiguous, detailed representation for developers (used in REPL/debugging and <code>repr()</code>).</p>
         <pre><code class="language-python"># Custom Book Class implementing __str__, __repr__, and __eq__
 class Book:
@@ -93,7 +93,7 @@ print(str(b1))   # Triggers __str__  -> 📖 'Python 3 Guide' by Rahul
 print(repr(b1))  # Triggers __repr__ -> Book(title='Python 3 Guide', author='Rahul', isbn='978-0134685991')
 print("b1 == b2:", b1 == b2)  # Triggers __eq__ -> True!</code></pre>
 
-        <h2>🌼 Intermediate Example: Operator Overloading (`__add__` Vector)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Operator Overloading (`__add__` Vector)</h2>
         <pre><code class="language-python"># 2D Vector Addition Overloading
 class Vector2D:
     def __init__(self, x, y):
@@ -113,7 +113,7 @@ v2 = Vector2D(1, 3)
 v3 = v1 + v2  # Triggers __add__
 print("v1 + v2 =", v3)</code></pre>
 
-        <h2>🌲 Advanced Production Example: Abstract Base Classes (`abc.ABC`)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Abstract Base Classes (`abc.ABC`)</h2>
         <pre><code class="language-python">from abc import ABC, abstractmethod
 
 # Abstract Base Class Interface Contract
@@ -141,51 +141,51 @@ def checkout(processor: PaymentProcessor, amount: float):
 checkout(CreditCardProcessor(), 2500.0)
 checkout(UPIPaymentProcessor(), 1200.0)</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>class PaymentProcessor(ABC):</code>: Declares an abstract base class that cannot be directly instantiated.</li>
           <li><code>@abstractmethod</code>: Decorator marking <code>process_payment</code> as compulsory for all concrete subclasses.</li>
           <li><code>def __add__(self, other):</code>: Overloads the <code>+</code> binary operator for custom <code>Vector2D</code> objects.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">📖 'Python 3 Guide' by Rahul
 b1 == b2: True
 v1 + v2 = Vector2D(3, 7)
 💳 Processed Credit Card payment of ₹2,500.00
 📱 Processed UPI payment of ₹1,200.00</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Instantiating Unfinished ABC Subclasses:</strong> Failing to override all <code>@abstractmethod</code> items in a subclass raises <code>TypeError: Can't instantiate abstract class ... with abstract method ...</code>.</li>
           <li><strong>Confusing `__str__` with `__repr__`:</strong> <code>__str__</code> provides human-readable text for users, while <code>__repr__</code> provides unambiguous developer representation.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>If <code>__str__</code> is not defined on a class, Python automatically falls back to <code>__repr__</code>.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Polymorphism enables uniform method execution. Dunder methods overload native operators, while Abstract Base Classes enforce interface contracts.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Dunder methods (<code>__str__</code>, <code>__add__</code>) se built-in operators overload hote hain. Subclasses ke liye mandatory methods enforce karne ke liye <code>abc.ABC</code> aur <code>@abstractmethod</code> use karein.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Magic methods (<code>__add__</code>, <code>__len__</code>) dware native operators custom classes madhye kaam kartat.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>What is Duck Typing in Python and how does it relate to Polymorphism?</li>
           <li>How do Abstract Base Classes (<code>abc.ABC</code>) enforce method implementation contracts in subclasses?</li>
           <li>What is the difference between <code>__str__</code> and <code>__repr__</code> in Python objects?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>shape_hierarchy.py</code> that defines an abstract class <code>Shape(ABC)</code> with an <code>@abstractmethod area()</code>, and implements concrete subclasses <code>Circle</code> and <code>Rectangle</code> with <code>__str__</code> and <code>__eq__</code> methods.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="03-encapsulation-property.html">&larr; Previous: 03. Encapsulation</a> | <a href="index.html">Module 19 Index</a> | <a href="../20-iterators-and-generators/index.html">Next: Module 20 Iterators &rarr;</a></p>
       </div>
     </main>

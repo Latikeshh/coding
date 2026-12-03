@@ -25,12 +25,12 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()`</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner to Intermediate</strong> | Missing Data Representation, `IS NULL` Predicates &amp; Fallback Expression Functions</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner to Intermediate</strong> | Missing Data Representation, `IS NULL` Predicates &amp; Fallback Expression Functions</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In SQL, <strong><code>NULL</code></strong> represents missing, unknown, or inapplicable data. <code>NULL</code> is not equal to zero (0) or an empty string (<code>""</code>). SQL operates on <strong>Three-Valued Logic (3VL)</strong>: expressions evaluate to <code>TRUE</code>, <code>FALSE</code>, or <code>UNKNOWN</code>. Comparing anything with <code>NULL</code> using <code>=</code> yields <code>UNKNOWN</code>; special operators (<code>IS NULL</code>, <code>IS NOT NULL</code>) and functions (<code>COALESCE()</code>, <code>NULLIF()</code>) are required.</p>
 
-        <h2>🌱 Code Example</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Code Example</h2>
         <pre><code class="language-sql">CREATE TABLE employees (
     emp_id INT PRIMARY KEY,
     name VARCHAR(50) NOT NULL,
@@ -49,7 +49,7 @@ FROM employees;
 -- Proper NULL comparison
 SELECT name FROM employees WHERE commission IS NULL;</code></pre>
 
-        <h2>💻 Expected Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Output</h2>
         <pre><code class="language-text">+-------+----------+------------+--------------------+
 | name  | salary   | commission | total_compensation |
 +-------+----------+------------+--------------------+
@@ -58,25 +58,25 @@ SELECT name FROM employees WHERE commission IS NULL;</code></pre>
 +-------+----------+------------+--------------------+
 Priya</code></pre>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p><code>NULL</code> represents unknown data. Use <code>IS NULL</code> to test for missing values and <code>COALESCE(val, fallback)</code> to supply default replacements.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>SQL mein <code>NULL</code> ka matlab unknown data hota hai. <code>NULL</code> ko compare karne ke liye <code>= NULL</code> nahi chalega, <code>IS NULL</code> ya <code>COALESCE()</code> use karein.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p><code>NULL</code> mhanje missing value. Check karnyasathi <code>IS NULL</code> ani default value sathi <code>COALESCE()</code> vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why does the expression <code>SELECT * FROM users WHERE status = NULL;</code> return zero rows?</li>
           <li>What does <code>COALESCE(phone, mobile, 'No Contact')</code> evaluate to when <code>phone</code> is <code>NULL</code> and <code>mobile</code> is <code>'9876543210'</code>?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a query using <code>COALESCE</code> to display user names and their preferred contact number from <code>work_phone</code>, <code>home_phone</code>, or <code>mobile_phone</code>.</p>
 
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="04-boolean-and-bit-data-types.html" class="nav-btn">&larr; Previous: 04. Boolean Types</a>
           <a href="index.html" class="nav-btn">Module 04 Index &rarr;</a>

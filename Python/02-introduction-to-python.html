@@ -30,26 +30,26 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>02. Introduction to Python 3 &amp; Execution Model</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | High-Level Syntax, Bytecode Compilation, GIL &amp; Dynamic Typing</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | High-Level Syntax, Bytecode Compilation, GIL &amp; Dynamic Typing</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>Python</strong> is an interpreted, high-level, general-purpose programming language created by Guido van Rossum in 1991. It features dynamic typing, automatic memory management (reference counting and garbage collection), and a multi-paradigm architecture supporting procedural, object-oriented, and functional programming styles.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Readability First:</strong> Clean syntax emphasizing code readability through standard indentation (PEP 8).</li>
           <li><strong>Massive Ecosystem:</strong> Comprehensive standard library ("batteries included") and PyPI packages for web backend, data science, machine learning, and automation.</li>
           <li><strong>Rapid Prototyping:</strong> Write expressive code in fewer lines compared to low-level compiled languages like C/C++.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Python Execution Architecture</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Python Execution Architecture</h2>
         <p>Python code is not compiled directly to machine binary instructions. Instead, execution occurs in two stages:</p>
         <ol>
           <li><strong>Source to Bytecode Compilation:</strong> Source code (<code>.py</code>) is parsed into an Abstract Syntax Tree (AST) and compiled into platform-independent intermediate <strong>Bytecode</strong> (<code>.pyc</code>).</li>
           <li><strong>Python Virtual Machine (PVM):</strong> The CPython PVM interprets and executes the bytecode line-by-line using native C host instructions.</li>
         </ol>
 
-        <h2>📝 Key Characteristics Comparison</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Key Characteristics Comparison</h2>
         <table>
           <thead>
             <tr>
@@ -66,7 +66,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Simple Script &amp; Dynamic Rebinding</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Script &amp; Dynamic Rebinding</h2>
         <pre><code class="language-python"># Demonstrating dynamic typing in Python
 data = 42
 print(f"Data value: {data}, Type: {type(data).__name__}")
@@ -75,7 +75,7 @@ print(f"Data value: {data}, Type: {type(data).__name__}")
 data = "Learning Python 3"
 print(f"Data value: {data}, Type: {type(data).__name__}")</code></pre>
 
-        <h2>🌼 Intermediate Example: Inspecting Bytecode with `dis` Module</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Inspecting Bytecode with `dis` Module</h2>
         <pre><code class="language-python">import dis
 
 def calculate_square(n):
@@ -84,7 +84,7 @@ def calculate_square(n):
 print("=== BYTECODE INSTRUCTIONS ===")
 dis.dis(calculate_square)</code></pre>
 
-        <h2>🌲 Advanced Production Example: Module Entry Point Pattern</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Module Entry Point Pattern</h2>
         <pre><code class="language-python"># app.py - Standard Python Module Template
 import sys
 
@@ -96,14 +96,14 @@ if __name__ == "__main__":
     exit_code = main(sys.argv[1:])
     sys.exit(exit_code)</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>import dis</code>: Imports Python's built-in disassembler module to inspect bytecode instructions.</li>
           <li><code>dis.dis(calculate_square)</code>: Prints opcodes (e.g., <code>LOAD_FAST</code>, <code>BINARY_OP</code>, <code>RETURN_VALUE</code>).</li>
           <li><code>if __name__ == "__main__":</code>: Checks whether the script is run directly from terminal or imported as a module.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Data value: 42, Type: int
 Data value: Learning Python 3, Type: str
 === BYTECODE INSTRUCTIONS ===
@@ -112,37 +112,37 @@ Data value: Learning Python 3, Type: str
               4 BINARY_OP                5 (*)
               8 RETURN_VALUE</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Mixing Tabs and Spaces:</strong> Mixing tabs and 4 spaces causes <code>TabError: inconsistent use of tabs and spaces in indentation</code>.</li>
           <li><strong>Expecting Compile-Time Type Checking:</strong> Assuming type errors will be caught before execution. Python checks types dynamically at runtime.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li><strong>Global Interpreter Lock (GIL):</strong> CPython uses a mutex lock (GIL) preventing multiple CPU cores from executing Python bytecodes simultaneously within a single process. Use <code>multiprocessing</code> for CPU-bound parallelism.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Python 3 combines dynamic typing with bytecode compilation. Scripts are compiled into intermediate bytecode and executed by the Python Virtual Machine (PVM).</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python ek dynamically typed, high-level language hai. Python code pehle bytecode (<code>.pyc</code>) mein compile hota hai aur fir Python Virtual Machine (PVM) isko execute karta hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Python ek dynamic typed bhasha ahe. Code pehlyaanda bytecode madhye convert hoto ani mag PVM (Python Virtual Machine) dware run hoto.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Explain the role of the Python Virtual Machine (PVM) and bytecode compilation.</li>
           <li>What is the Global Interpreter Lock (GIL) and how does it affect multi-threaded CPU tasks?</li>
           <li>Why does Python enforce strict 4-space indentation rules?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a program named <code>bytecode_demo.py</code> that defines a simple math function and uses <code>dis.dis()</code> to print its underlying PVM bytecode instructions.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-setup-python.html">&larr; Previous: 01. Setup Python</a> | <a href="index.html">Python Home</a> | <a href="03-variables-and-data-types/index.html">Next: 03. Variables &amp; Data Types &rarr;</a></p>
       </div>
     </main>

@@ -34,9 +34,9 @@
       <div class="content-wrapper">
         <h1>🆔 Surrogate Key</h1>
 
-        <blockquote><p>🟢 Beginner</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
 
         <p>A <strong>Surrogate Key</strong> is a system-generated, artificial unique identifier assigned to a row in a table. Unlike a Natural Key (which is derived from real-world application data like SSN, Aadhaar, or Email), a Surrogate Key has <strong>no business meaning</strong>. Common surrogate key implementations include <code>AUTO_INCREMENT</code> integers, PostgreSQL <code>SERIAL</code>/<code>IDENTITY</code> columns, and <code>UUID</code> values.</p>
 
@@ -131,14 +131,14 @@ CREATE TABLE account_transactions (
     amount DECIMAL(12, 2) NOT NULL
 );</code></pre>
 
-        <h2>⚠️ Common Mistakes</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes</h2>
 
         <ul>
           <li><strong>Forgetting UNIQUE constraints on Natural Alternate Keys:</strong> Relying on a surrogate `account_id` does not stop duplicate `tax_identification_no` entries if you forget to add a `UNIQUE` constraint to the natural column!</li>
           <li><strong>Exposing sequential auto-increment IDs in public APIs:</strong> Sequential IDs like `user_id=1, 2, 3` allow attackers to enumerate your total user count or scrape endpoint data. Use `UUID` identifiers for public-facing URLs.</li>
         </ul>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
 
         <ol>
           <li><strong>Beginner:</strong> Create a table with an auto-incrementing surrogate key <code>id</code>.</li>
@@ -149,7 +149,7 @@ CREATE TABLE account_transactions (
         <hr>
 
         
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module Hub</a>
           <a href="index.html" class="nav-btn">Module Hub &rarr;</a>

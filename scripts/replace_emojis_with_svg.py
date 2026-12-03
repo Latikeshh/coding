@@ -7,6 +7,22 @@ SVG_BRAND = '<svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" st
 SVG_SEARCH = '<svg class="svg-icon icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>'
 SVG_MENU = '<svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>'
 
+# Section Heading Icons
+SVG_DEF = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>'
+SVG_WHY = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>'
+SVG_HOW = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>'
+SVG_SYNTAX = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>'
+SVG_BEGINNER = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>'
+SVG_EXAMPLES = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>'
+SVG_EXPLANATION = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>'
+SVG_OUTPUT = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>'
+SVG_PITFALLS = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>'
+SVG_RULES = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg>'
+SVG_LANG = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>'
+SVG_QUESTION = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>'
+SVG_ROCKET = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg>'
+SVG_NAV = '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg>'
+
 TECH_SVGS = {
     'c': '<svg class="svg-icon icon-tech icon-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2z"></path><path d="M14.5 9a3.5 3.5 0 1 0 0 6"></path></svg>',
     'cpp': '<svg class="svg-icon icon-tech icon-cpp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2z"></path><path d="M10 9a3 3 0 1 0 0 6"></path><path d="M14 12h2m-1-1v2m3-1h2m-1-1v2"></path></svg>',
@@ -28,49 +44,97 @@ def clean_html_file(file_path):
 
     orig = content
 
-    # 1. Replace brand logo emoji/entity inside .brand-logo
-    content = re.sub(
-        r'<span\s+class=["\']brand-logo["\']>(?:&#128187;|💻|&#x1F4BB;)</span>',
-        f'<span class="brand-logo">{SVG_BRAND}</span>',
-        content,
-        flags=re.IGNORECASE
-    )
+    # 1. Header elements
+    content = re.sub(r'<span\s+class=["\']brand-logo["\']>(?:&#128187;|💻|&#x1F4BB;)</span>', f'<span class="brand-logo">{SVG_BRAND}</span>', content, flags=re.IGNORECASE)
+    content = re.sub(r'<span\s+class=["\']hamburger-icon["\']>(?:&#9776;|☰)</span>', f'<span class="hamburger-icon">{SVG_MENU}</span>', content, flags=re.IGNORECASE)
+    content = re.sub(r'<span\s+class=["\']search-icon["\']>(?:&#128269;|🔍|&#x1F50D;)</span>', f'<span class="search-icon">{SVG_SEARCH}</span>', content, flags=re.IGNORECASE)
 
-    # 2. Replace hamburger icon emoji/entity inside .hamburger-icon
-    content = re.sub(
-        r'<span\s+class=["\']hamburger-icon["\']>(?:&#9776;|☰)</span>',
-        f'<span class="hamburger-icon">{SVG_MENU}</span>',
-        content,
-        flags=re.IGNORECASE
-    )
+    # 2. Technology badge icons in .nav-icon or .card-icon
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#9881;|⚙️)</span>', f'<span class="nav-icon">{TECH_SVGS["c"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#128640;|🚀)</span>', f'<span class="nav-icon">{TECH_SVGS["cpp"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#127760;|🌐)</span>', f'<span class="nav-icon">{TECH_SVGS["html"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#127912;|🎨)</span>', f'<span class="nav-icon">{TECH_SVGS["css"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#9889;|⚡)</span>', f'<span class="nav-icon">{TECH_SVGS["js"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#128013;|🐍)</span>', f'<span class="nav-icon">{TECH_SVGS["python"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#9749;|☕)</span>', f'<span class="nav-icon">{TECH_SVGS["java"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#128452;|🗄️)</span>', f'<span class="nav-icon">{TECH_SVGS["sql"]}</span>', content)
+    content = re.sub(r'<span\s+class=["\'](?:nav-icon|card-icon)["\']>(?:&#128368;|🐙|🔀)</span>', f'<span class="nav-icon">{TECH_SVGS["git-and-github"]}</span>', content)
 
-    # 3. Replace search icon emoji/entity inside .search-icon
-    content = re.sub(
-        r'<span\s+class=["\']search-icon["\']>(?:&#128269;|🔍|&#x1F50D;)</span>',
-        f'<span class="search-icon">{SVG_SEARCH}</span>',
-        content,
-        flags=re.IGNORECASE
-    )
+    # Tech pills and tags
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#9881;|⚙️)\s*', f'<span class="tech-pill">{TECH_SVGS["c"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#128640;|🚀)\s*', f'<span class="tech-pill">{TECH_SVGS["cpp"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#127760;|🌐)\s*', f'<span class="tech-pill">{TECH_SVGS["html"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#127912;|🎨)\s*', f'<span class="tech-pill">{TECH_SVGS["css"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#9889;|⚡)\s*', f'<span class="tech-pill">{TECH_SVGS["js"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#128013;|🐍)\s*', f'<span class="tech-pill">{TECH_SVGS["python"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#9749;|☕)\s*', f'<span class="tech-pill">{TECH_SVGS["java"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#128452;|🗄️)\s*', f'<span class="tech-pill">{TECH_SVGS["sql"]} ', content)
+    content = re.sub(r'<span\s+class=["\'](?:tech-pill|tech-tag)["\']>\s*(?:&#128368;|🐙|🔀)\s*', f'<span class="tech-pill">{TECH_SVGS["git-and-github"]} ', content)
 
-    # 4. Replace .nav-icon technology emoji/entities
-    # C
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#9881;|⚙️)</span>', f'<span class="nav-icon">{TECH_SVGS["c"]}</span>', content)
-    # CPP
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#128640;|🚀)</span>', f'<span class="nav-icon">{TECH_SVGS["cpp"]}</span>', content)
-    # HTML
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#127760;|🌐)</span>', f'<span class="nav-icon">{TECH_SVGS["html"]}</span>', content)
-    # CSS
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#127912;|🎨)</span>', f'<span class="nav-icon">{TECH_SVGS["css"]}</span>', content)
-    # JS
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#9889;|⚡)</span>', f'<span class="nav-icon">{TECH_SVGS["js"]}</span>', content)
-    # Python
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#128013;|🐍)</span>', f'<span class="nav-icon">{TECH_SVGS["python"]}</span>', content)
-    # Java
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#9749;|☕)</span>', f'<span class="nav-icon">{TECH_SVGS["java"]}</span>', content)
-    # SQL
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#128452;|🗄️)</span>', f'<span class="nav-icon">{TECH_SVGS["sql"]}</span>', content)
-    # Git
-    content = re.sub(r'<span\s+class=["\']nav-icon["\']>(?:&#128368;|🐙|🔀)</span>', f'<span class="nav-icon">{TECH_SVGS["git-and-github"]}</span>', content)
+    # 3. Headings <h1> - <h6> Emojis
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:📖|&#x1F4D6;|&#128214;)\s*', rf'<h\1\2>{SVG_DEF} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🎯|&#x1F3AF;|&#127919;)\s*', rf'<h\1\2>{SVG_WHY} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:⚙️|⚙|&#x2699;)\s*', rf'<h\1\2>{SVG_HOW} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:📝|&#x1F4DD;|&#128221;)\s*', rf'<h\1\2>{SVG_SYNTAX} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🔀|&#x1F500;|&#128000;)\s*', rf'<h\1\2>{SVG_SYNTAX} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🌱|&#x1F331;|&#127809;)\s*', rf'<h\1\2>{SVG_BEGINNER} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🌼|&#x1F33C;|&#127804;)\s*', rf'<h\1\2>{SVG_EXAMPLES} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🌲|&#x1F332;|&#127794;)\s*', rf'<h\1\2>{SVG_EXAMPLES} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🔍|&#x1F50D;|&#128269;)\s*', rf'<h\1\2>{SVG_EXPLANATION} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:💻|&#x1F4BB;|&#128187;)\s*', rf'<h\1\2>{SVG_OUTPUT} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:⚠️|&#x26A0;)\s*', rf'<h\1\2>{SVG_PITFALLS} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:📌|&#x1F420;|&#128204;)\s*', rf'<h\1\2>{SVG_RULES} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🌐|&#x1F310;|&#127760;)\s*', rf'<h\1\2>{SVG_LANG} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:❓|&#x2753;)\s*', rf'<h\1\2>{SVG_QUESTION} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🚀|&#x1F680;|&#128640;)\s*', rf'<h\1\2>{SVG_ROCKET} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:🧭|&#x1F9ED;)\s*', rf'<h\1\2>{SVG_NAV} ', content)
+    content = re.sub(r'<h([1-6])([^>]*)>\s*(?:📚|&#x1F4DA;|&#128218;)\s*', rf'<h\1\2>{SVG_DEF} ', content)
+
+    # 4. Meta topic tags & summaries
+    content = re.sub(r'<meta\s+name=["\']topic["\']\s+content=["\']\s*(?:🚀|🔀|🌐|⚙️|🎨|⚡|🐍|☕|🗄️|🔍)\s*', '<meta name="topic" content="', content, flags=re.IGNORECASE)
+    content = re.sub(r'<summary>\s*(?:🔍|📌|⚠️|🌐)\s*', f'<summary>{SVG_EXPLANATION} ', content)
+
+    # 5. Difficulty Badges & inline callouts
+    content = re.sub(r'🟢\s*', '<span class="badge-dot badge-beginner">●</span> ', content)
+    content = re.sub(r'🟡\s*', '<span class="badge-dot badge-intermediate">●</span> ', content)
+    content = re.sub(r'🔴\s*', '<span class="badge-dot badge-advanced">●</span> ', content)
+
+    # 6. Callout inline emojis
+    content = re.sub(r'⚠️\s*', f'{SVG_PITFALLS} ', content)
+    content = re.sub(r'📌\s*', f'{SVG_RULES} ', content)
+    content = re.sub(r'🌐\s*', f'{SVG_LANG} ', content)
+    content = re.sub(r'🚀\s*', f'{SVG_ROCKET} ', content)
+
+    # 7. Additional page emojis
+    content = re.sub(r'📢\s*', '', content)
+    content = re.sub(r'🤝\s*', '', content)
+    content = re.sub(r'👥\s*', '', content)
+    content = re.sub(r'🌟\s*', '', content)
+    content = re.sub(r'👨‍💻\s*', '', content)
+    content = re.sub(r'⭐\s*', '', content)
+    content = re.sub(r'💼\s*', '', content)
+    content = re.sub(r'💬\s*', '', content)
+    content = re.sub(r'✈️\s*', '', content)
+    content = re.sub(r'👉\s*', '', content)
+    content = re.sub(r'✨\s*', '', content)
+
+    if content != orig:
+        with open(file_path, 'w', encoding='utf-8') as f:
+            f.write(content)
+        return True
+    return False
+
+def clean_js_file(file_path):
+    try:
+        with open(file_path, 'r', encoding='utf-8', errors='ignore') as f:
+            content = f.read()
+    except Exception:
+        return False
+
+    orig = content
+    content = re.sub(r'&#128187;', SVG_BRAND, content)
+    content = re.sub(r'&#128269;', SVG_SEARCH, content)
+    content = re.sub(r'&#9776;', SVG_MENU, content)
 
     if content != orig:
         with open(file_path, 'w', encoding='utf-8') as f:
@@ -83,13 +147,15 @@ def main():
     total_cleaned = 0
 
     for root, dirs, files in os.walk(ROOT_DIR):
-        dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['assets', 'node_modules', '_components']]
+        dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['node_modules', '_components']]
         for file in files:
+            full_p = os.path.join(root, file)
             if file.endswith('.html') and not file.startswith('.'):
                 total_processed += 1
-                full_p = os.path.join(root, file)
                 if clean_html_file(full_p):
                     total_cleaned += 1
+            elif file.endswith('.js') and not file.startswith('.'):
+                clean_js_file(full_p)
 
     print(f"SVG Emoji Replacer Complete! Processed: {total_processed} HTML files. Updated: {total_cleaned} HTML files.")
 

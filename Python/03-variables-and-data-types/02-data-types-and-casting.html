@@ -30,23 +30,23 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>02. Primitive Data Types &amp; Type Conversion in Python</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | Built-in Primitives, Implicit Promotion &amp; Explicit Casting Functions</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Built-in Primitives, Implicit Promotion &amp; Explicit Casting Functions</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>Python provides standard built-in data types categorized into numbers (<code>int</code>, <code>float</code>, <code>complex</code>), sequence text (<code>str</code>), truth values (<code>bool</code>), and singleton non-values (<code>NoneType</code>). <strong>Type casting</strong> is the process of converting an object from one data type to another using explicit constructor functions or automatic implicit type coercion.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>Data Sanitization:</strong> Convert string inputs from command line (<code>input()</code>) into numeric values (<code>int</code>, <code>float</code>) for math operations.</li>
           <li><strong>Precision Control:</strong> Convert between integers and floating-point precision for financial calculations.</li>
           <li><strong>Type Validation:</strong> Ensure runtime arguments conform to expected types using <code>isinstance()</code>.</li>
         </ul>
 
-        <h2>⚙️ How It Works: Implicit Coercion vs Explicit Casting</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Implicit Coercion vs Explicit Casting</h2>
         <p><strong>Implicit Conversion:</strong> Python automatically promotes smaller types (e.g., <code>int</code>) to wider types (e.g., <code>float</code>) during arithmetic operations to prevent data loss (e.g., <code>5 + 2.0 -> 7.0</code>).</p>
         <p><strong>Explicit Conversion:</strong> Developers use built-in functions (<code>int()</code>, <code>float()</code>, <code>str()</code>, <code>bool()</code>) to convert data types explicitly.</p>
 
-        <h2>📝 Core Primitive Types &amp; Casting Functions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Core Primitive Types &amp; Casting Functions</h2>
         <table>
           <thead>
             <tr>
@@ -65,7 +65,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Parsing User Input</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Parsing User Input</h2>
         <pre><code class="language-python"># Simulating user text input parsing
 age_input = "25"
 price_input = "499.99"
@@ -80,7 +80,7 @@ total_with_tax = price * 1.18
 print(f"Age next year : {next_year_age} (Type: {type(next_year_age).__name__})")
 print(f"Total with Tax : ₹{total_with_tax:.2f} (Type: {type(total_with_tax).__name__})")</code></pre>
 
-        <h2>🌼 Intermediate Example: Implicit Promotion &amp; Truthiness Testing</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Implicit Promotion &amp; Truthiness Testing</h2>
         <pre><code class="language-python"># Implicit Promotion Example
 int_val = 10
 float_val = 5.5
@@ -96,7 +96,7 @@ print("bool('Hello')  :", bool('Hello'))
 print("bool([])       :", bool([]))
 print("bool(None)     :", bool(None))</code></pre>
 
-        <h2>🌲 Advanced Production Example: Safe Casting Utility</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Safe Casting Utility</h2>
         <pre><code class="language-python"># Safe Type Converter Utility Function
 def safe_cast(val, target_type, default=None):
     try:
@@ -112,14 +112,14 @@ for item in inputs:
     as_float = safe_cast(item, float, default=0.0)
     print(f"Input: {item!r:16} -> as_int: {as_int:4} | as_float: {as_float}")</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>result = int_val + float_val</code>: Python automatically promotes <code>int_val</code> to a float before performing addition.</li>
           <li><code>bool('')</code> vs <code>bool('Hello')</code>: Empty sequences, 0, and <code>None</code> evaluate to <code>False</code> (falsy); non-empty objects evaluate to <code>True</code> (truthy).</li>
           <li><code>safe_cast(...)</code>: Uses <code>try-except</code> blocks to safely handle conversion exceptions like <code>ValueError</code>.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Age next year : 26 (Type: int)
 Total with Tax : ₹589.99 (Type: float)
 10 + 5.5 = 15.5 (Type: float)
@@ -136,37 +136,37 @@ Input: 'invalid_number' -> as_int:   -1 | as_float: 0.0
 Input: None             -> as_int:   -1 | as_float: 0.0
 Input: '42px'           -> as_int:   -1 | as_float: 0.0</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Casting Non-Numeric Strings to int:</strong> Writing <code>int("12.34")</code> raises <code>ValueError</code>. Convert to float first: <code>int(float("12.34"))</code>.</li>
           <li><strong>Direct String Concatenation with Int:</strong> Writing <code>"Age: " + 25</code> raises <code>TypeError</code>. Use <code>f"Age: {25}"</code> or <code>str(25)</code>.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>In Python 3, integers have <strong>arbitrary precision</strong>—they can expand to fill available RAM without integer overflow errors!</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Python primitives include int, float, bool, str, and NoneType. Explicit type conversion uses constructor functions like <code>int()</code>, <code>float()</code>, and <code>str()</code>.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python primitive datatypes: int, float, bool, str, aur NoneType. Type cast karne ke liye <code>int()</code>, <code>float()</code>, <code>str()</code> constructors ka use hota hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Python primitve data types: int, float, bool, str, ani NoneType. Explicitly conversion sathi <code>int()</code>, <code>float()</code> constructors vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why does <code>int("45.67")</code> fail with a <code>ValueError</code> while <code>float("45.67")</code> succeeds?</li>
           <li>What values in Python evaluate to <code>False</code> under <code>bool()</code> truthiness rules?</li>
           <li>How does Python handle arbitrary-precision integers compared to 32-bit integers in C?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a program <code>type_converter.py</code> that accepts raw input strings, attempts conversion to <code>int</code>, <code>float</code>, or <code>bool</code>, and prints the resolved data type without crashing on invalid inputs.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-variables-and-dynamic-typing.html">&larr; Previous: 01. Variables</a> | <a href="index.html">Module 03 Index</a> | <a href="03-mutability-and-immutability.html">Next: 03. Mutability &amp; Immutability &rarr;</a></p>
       </div>
     </main>

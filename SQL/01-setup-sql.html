@@ -35,10 +35,10 @@
 <h1>Set Up SQL Environment
 </h1>
 
-<blockquote><p>🟢 Beginner
+<blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner
 </p></blockquote>
 
-<h2>📖 Definition
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
 </h2>
 
 <p>Setting up an <strong>SQL Environment</strong> involves installing or connecting to a <strong>Database Engine</strong> (the server software that stores data and executes queries) and configuring a <strong>Database Client</strong> (the user interface tool where you write and execute SQL statements).</p>
@@ -65,7 +65,7 @@
 
 <p>---</p>
 
-<h2>💬 Hinglish
+<h2>Hinglish
 </h2>
 
 <p>SQL code likhne ke liye aapko local machine par Database Environment setup karna padta hai. Beginners ke liye WampServer (phpMyAdmin ke saath) ya DB Browser for SQLite sabse easy options hain. Client tool mein SQL query type karke <strong>Execute / Go</strong> button dabaane par Database Engine query process karke screen par exact output table display karta hai.</p>
@@ -106,7 +106,7 @@
 
 <p>---</p>
 
-<h2>📝 Database Setup Options Comparison
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Database Setup Options Comparison
 </h2>
 
 <p>Depending on your operating system and project requirements, choose one of the following database environments:</p>
@@ -121,7 +121,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<blockquote><p>📌 <strong>Key Takeaway:</strong> <strong>SQLite</strong> is an embedded database engine that reads and writes directly to a single file on your hard drive (e.g., <code>practice.db</code>). It does <strong>not</strong> run a background server process. In contrast, <strong>MySQL</strong>, <strong>MariaDB</strong>, and <strong>PostgreSQL</strong> are client-server databases that require a running background service.
+<blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Key Takeaway:</strong> <strong>SQLite</strong> is an embedded database engine that reads and writes directly to a single file on your hard drive (e.g., <code>practice.db</code>). It does <strong>not</strong> run a background server process. In contrast, <strong>MySQL</strong>, <strong>MariaDB</strong>, and <strong>PostgreSQL</strong> are client-server databases that require a running background service.
 </p></blockquote>
 
 <p>---</p>
@@ -145,12 +145,12 @@
 <p>1. Open WampServer from your Windows Start Menu or Desktop shortcut.</p>
 <p>2. Look at the WampServer status icon in your Windows System Tray (bottom right near the clock):</p>
 <ul>
-<p>  <li>🔴 <strong>Red Icon:</strong> All services are stopped.</li></p>
+<p>  <li><span class="badge-dot badge-advanced">●</span> <strong>Red Icon:</strong> All services are stopped.</li></p>
 <p>  <li>🟠 <strong>Orange Icon:</strong> One service (Apache or MySQL/MariaDB) is starting or blocked by a port conflict.</li></p>
-<p>  <li>🟢 <strong>Green Icon:</strong> <strong>All services (Apache + Database) are running successfully!</strong></li></p>
+<p>  <li><span class="badge-dot badge-beginner">●</span> <strong>Green Icon:</strong> <strong>All services (Apache + Database) are running successfully!</strong></li></p>
 <p></ul></p>
 
-<pre><code class="language-text">[ System Tray ] ──&gt; 🟢 WampServer (All services running - Server Online)</code></pre>
+<pre><code class="language-text">[ System Tray ] ──&gt; <span class="badge-dot badge-beginner">●</span> WampServer (All services running - Server Online)</code></pre>
 
 <h3>Step 3: Open phpMyAdmin in Your Web Browser
 </h3>
@@ -213,12 +213,12 @@
 <p></table></p>
 <p>+-------------------+</code></pre></p>
 
-<h4>🔍 What This Test Actually Verifies:
+<h4><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> What This Test Actually Verifies:
 </h4>
 <ul>
 <p>  <li>✅ Proves your Database Client (phpMyAdmin) is connected to your Database Engine.</li></p>
 <p>  <li>✅ Proves the SQL syntax parser is working and evaluating expressions correctly.</li></p>
-<p>  <li>⚠️ <strong>Important:</strong> This query does <strong>not</strong> create database tables or store data on disk yet. It simply projects a temporary scalar value.</li></p>
+<p>  <li><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Important:</strong> This query does <strong>not</strong> create database tables or store data on disk yet. It simply projects a temporary scalar value.</li></p>
 <p></ul></p>
 
 <p>---</p>
@@ -254,12 +254,12 @@
 <p></table></p>
 <p>+------------------------------+</code></pre></p>
 
-<h4>🔍 Code Breakdown & Engine Specifics:
+<h4><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Code Breakdown & Engine Specifics:
 </h4>
 <ul>
 <p>  <li><code>CREATE DATABASE IF NOT EXISTS sql_practice;</code>: Instructs the engine to create a new database namespace called <code>sql_practice</code>. Using <code>IF NOT EXISTS</code> prevents SQL Error 1007 if you run the script multiple times. *(Requires administrative <code>CREATE</code> privilege).*</li></p>
 <p>  <li><code>USE sql_practice;</code>: Sets <code>sql_practice</code> as the active default database for all subsequent table queries in MySQL/MariaDB.</li></p>
-<p>  <li>🌐 <strong>Engine Compatibility Note:</strong> <code>USE database_name;</code> is specific to <strong>MySQL</strong>, <strong>MariaDB</strong>, and <strong>SQL Server</strong>. It is <strong>not</strong> portable to <strong>PostgreSQL</strong> (which uses <code>\c database_name</code> in <code>psql</code> or a database selector in pgAdmin) or <strong>SQLite</strong> (which operates on a single file context).</li></p>
+<p>  <li><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>Engine Compatibility Note:</strong> <code>USE database_name;</code> is specific to <strong>MySQL</strong>, <strong>MariaDB</strong>, and <strong>SQL Server</strong>. It is <strong>not</strong> portable to <strong>PostgreSQL</strong> (which uses <code>\c database_name</code> in <code>psql</code> or a database selector in pgAdmin) or <strong>SQLite</strong> (which operates on a single file context).</li></p>
 <p>  <li><code>SELECT ... AS StatusMessage;</code>: Projects a confirmation string.</li></p>
 <p></ul></p>
 
@@ -323,7 +323,7 @@
 
 <p>---</p>
 
-<h2>🎯 Mini Challenge
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
 </h2>
 
 <p>Write a single, valid SQL query that projects two columns:</p>
@@ -333,7 +333,7 @@
 <p></ul></p>
 
 <details>
-<summary>🔍 Click to view Mini Challenge Solution</summary>
+<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Mini Challenge Solution</summary>
 
 <pre><code class="language-sql">SELECT &#39;Mechanical Keyboard&#39; AS ProductName, 4500.00 AS Price;</code></pre>
 
@@ -367,7 +367,7 @@
 
 <p>---</p>
 
-<h2>🧭 Navigation
+<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
 </h2>
 
 <p><a href="./">← SQL Home</a> | <a href="02-introduction-to-sql.html">Next: Introduction to SQL & Databases →</a></p>

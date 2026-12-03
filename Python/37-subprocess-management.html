@@ -30,23 +30,23 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>37. System Subprocess Management (`subprocess` Module)</h1>
-        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Executing OS Commands, Capturing Standard Output &amp; Pipe Communication</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Executing OS Commands, Capturing Standard Output &amp; Pipe Communication</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>The standard <strong><code>subprocess</code> module</strong> allows Python scripts to spawn new operating system processes, execute external terminal binaries and shell commands, connect to input/output/error pipes (<code>stdout</code>, <code>stderr</code>), and retrieve exit codes.</p>
 
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong>System Automation:</strong> Execute external CLI utilities (e.g. <code>git</code>, <code>ffmpeg</code>, <code>docker</code>, <code>ping</code>) from Python.</li>
           <li><strong>Output Capture:</strong> Capture external program terminal output as strings for validation or processing.</li>
           <li><strong>Legacy Replacement:</strong> Safely replaces deprecated functions like <code>os.system()</code> and <code>os.popen()</code> with protection against shell injection vulnerabilities.</li>
         </ul>
 
-        <h2>⚙️ How It Works: `subprocess.run()` vs `Popen`</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: `subprocess.run()` vs `Popen`</h2>
         <p><strong><code>subprocess.run(...)</code>:</strong> High-level blocking execution function (introduced in Python 3.5). Waits for process completion and returns a <code>CompletedProcess</code> object containing <code>stdout</code>, <code>stderr</code>, and <code>returncode</code>.</p>
         <p><strong><code>subprocess.Popen(...)</code>:</strong> Low-level non-blocking process manager for long-running processes requiring asynchronous pipe streaming.</p>
 
-        <h2>📝 Subprocess Parameters Reference</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Subprocess Parameters Reference</h2>
         <table>
           <thead>
             <tr>
@@ -64,7 +64,7 @@
           </tbody>
         </table>
 
-        <h2>🌱 Beginner Example: Executing Simple OS Commands</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Executing Simple OS Commands</h2>
         <pre><code class="language-python">import subprocess
 import os
 
@@ -76,7 +76,7 @@ result = subprocess.run(cmd, capture_output=True, text=True, check=True)
 print("Return Code:", result.returncode)
 print("Output Text:", result.stdout.strip())</code></pre>
 
-        <h2>🌼 Intermediate Example: Capturing Output &amp; Handling Errors</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Capturing Output &amp; Handling Errors</h2>
         <pre><code class="language-python">import subprocess
 
 # Executing CLI command with timeout and exception handling
@@ -93,7 +93,7 @@ try:
 except subprocess.TimeoutExpired:
     print("⏰ Process execution timed out!")</code></pre>
 
-        <h2>🌲 Advanced Production Example: Asynchronous Process Streaming with `Popen`</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Asynchronous Process Streaming with `Popen`</h2>
         <pre><code class="language-python">import subprocess
 import sys
 
@@ -112,14 +112,14 @@ def Stream_command_output(cmd_list):
 if __name__ == "__main__":
     Stream_command_output(["python", "--version"])</code></pre>
 
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>subprocess.run(["git", "status"], ...)</code>: Passes command and options as a list of argument strings, avoiding shell injection risks.</li>
           <li><code>capture_output=True, text=True</code>: Captures output and automatically decodes binary bytes into text strings.</li>
           <li><code>subprocess.Popen(...)</code>: Spawns process asynchronously without blocking the Python main thread.</li>
         </ul>
 
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Return Code: 0
 Output Text: Hello from Unix OS
 ✅ Ping Successful!
@@ -128,37 +128,37 @@ Ping Output Snippet: PING 127.0.0.1 (127.0.0.1): 56 data bytes
   [STREAM]: Python 3.11.4
 Process exited with code: 0</code></pre>
 
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Using `shell=True` on Untrusted Inputs:</strong> Using <code>shell=True</code> passes commands directly to the system shell, exposing the application to dangerous shell command injection attacks! Pass command arguments as a list instead.</li>
           <li><strong>Forgetting `text=True`:</strong> Omitting <code>text=True</code> (or <code>universal_newlines=True</code>) returns <code>stdout</code> as raw <code>bytes</code> (e.g. <code>b'output\n'</code>) rather than text strings.</li>
         </ul>
 
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li>Always specify a <code>timeout=N</code> value when executing external commands to prevent infinite blocking if an external command hangs.</li>
         </ul>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Use <code>subprocess.run(["cmd", "arg"], capture_output=True, text=True)</code> to execute OS commands safely.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>OS terminal commands execute karne ke liye <code>subprocess.run()</code> use karein. Security ke liye <code>shell=True</code> avoid karein aur args list format mein pass karein.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>System commands execute karnyansathi <code>subprocess</code> module vaparatat.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why is passing command arguments as a list (<code>["ls", "-l"]</code>) safer than passing a single string with <code>shell=True</code>?</li>
           <li>What is the difference between <code>subprocess.run()</code> and <code>subprocess.Popen()</code>?</li>
           <li>What does <code>capture_output=True</code> and <code>text=True</code> accomplish in <code>subprocess.run()</code>?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a script <code>git_checker.py</code> that uses <code>subprocess.run()</code> to check if <code>git</code> is installed (<code>git --version</code>), captures output, and prints repository branch status.</p>
 
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="36-threading-and-multiprocessing.html">&larr; Previous: 36. Threading</a> | <a href="index.html">Python Home</a> | <a href="38-networking-sockets.html">Next: 38. Networking Sockets &rarr;</a></p>
       </div>
     </main>

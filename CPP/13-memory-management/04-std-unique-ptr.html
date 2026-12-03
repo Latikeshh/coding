@@ -19,9 +19,9 @@
         <nav class="breadcrumb-nav" id="breadcrumb-container"></nav>
 
         <h1>std::unique_ptr Deep Dive (Exclusive Ownership)</h1>
-        <p><span class="badge badge-advanced">🔴 Advanced</span></p>
+        <p><span class="badge badge-advanced"><span class="badge-dot badge-advanced">●</span> Advanced</span></p>
 
-        <h2>📖 Definition &amp; Core Mechanics</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition &amp; Core Mechanics</h2>
         <p><code>std::unique_ptr&lt;T&gt;</code> is a zero-overhead smart pointer that enforces <strong>Exclusive Ownership</strong> over a heap resource. It deleted its copy constructor (<code>unique_ptr(const unique_ptr&amp;) = delete</code>) so it cannot be copied, but supports move semantics (<code>std::move</code>) to transfer ownership. When a <code>unique_ptr</code> leaves scope, it automatically invokes <code>delete</code> on its managed raw pointer.</p>
 
         <h2>🛠️ Key Operations &amp; Helper Functions</h2>

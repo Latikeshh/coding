@@ -34,14 +34,14 @@
       <div class="content-wrapper">
         <!-- 1. Title & Difficulty Badge -->
         <h1>03. Constants &amp; Type Qualifiers (const, volatile, restrict)</h1>
-        <blockquote><p>🟡 <strong>Difficulty: Intermediate</strong> | Read-Only Constants, Volatile Memory &amp; Alias Optimizations</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Read-Only Constants, Volatile Memory &amp; Alias Optimizations</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p>In C, <strong>type qualifiers</strong> (<code>const</code>, <code>volatile</code>, and <code>restrict</code>) modify the behavior and compiler optimization assumptions for declared types. <strong>Constants</strong> are immutable values that cannot be modified after initialization, enforced by the compiler or stored in read-only memory.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2>🎯 Why It Is Used</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
         <ul>
           <li><strong><code>const</code> (Immutability):</strong> Prevents accidental modification of configuration parameters, function arguments, and constant tables.</li>
           <li><strong><code>volatile</code> (Hardware Register Access):</strong> Informs the compiler that a variable's value can change asynchronously outside program control (e.g., hardware I/O registers or signal handlers). Prevents the compiler from caching loads in CPU registers.</li>
@@ -49,7 +49,7 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2>⚙️ How It Works &amp; Critical Misconceptions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works &amp; Critical Misconceptions</h2>
         <p>It is vital to understand the precise ISO C definitions of these qualifiers:</p>
         <ul>
           <li><strong><code>const</code>:</strong> Making a variable <code>const</code> guarantees read-only access through that specific identifier. Global <code>const</code> variables are placed in the read-only Text/ROData segment.</li>
@@ -58,7 +58,7 @@
         </ul>
 
         <!-- 5. Syntax -->
-        <h2>📝 Syntax</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
         <pre><code class="language-c">// 1. Const variable declaration
 const double PI = 3.141592653589793;
 
@@ -69,7 +69,7 @@ volatile uint32_t * const UART_STATUS_REG = (uint32_t*)0x40001000;
 void vector_add(size_t n, float * restrict a, float * restrict b, const float * restrict c);</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2>🔀 Qualifier Summary Table</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Qualifier Summary Table</h2>
         <table>
           <thead>
             <tr>
@@ -98,7 +98,7 @@ void vector_add(size_t n, float * restrict a, float * restrict b, const float * 
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2>🌱 Beginner Example: Const Variables</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Const Variables</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -110,7 +110,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2>🌼 Intermediate Example: Volatile Hardware Simulation Flag</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Volatile Hardware Simulation Flag</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdbool.h&gt;
 
@@ -136,7 +136,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2>🌲 Advanced Example: Restrict Pointer Optimization</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Restrict Pointer Optimization</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 // Using 'restrict' guarantees pointers 'out', 'in1', and 'in2' do not overlap
@@ -159,7 +159,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2>🔍 Line-by-Line Explanation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
         <ul>
           <li><code>volatile bool hardware_event_flag = false;</code>: Forces the compiler to re-read RAM at every inspection instead of caching in a register.</li>
           <li><code>int * restrict out</code>: Promising the compiler that <code>out</code> does not overlap with <code>in1</code> or <code>in2</code>, enabling SIMD register instructions.</li>
@@ -167,14 +167,14 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2>💻 Expected Terminal Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
         <pre><code class="language-text">Waiting for hardware event...
 [ISR] Hardware Interrupt Fired!
 Hardware Event Handled Successfully!
 Vectorized Addition Result: 11, 22, 33, 44</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2>⚠️ Common Mistakes &amp; Pitfalls</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Confusing <code>volatile</code> with Multithreaded Atomics:</strong> <code>volatile</code> does NOT make operations thread-safe or atomic. For thread safety, use <code>&lt;stdatomic.h&gt;</code> or mutex locks.</li>
           <li><strong>Violating <code>restrict</code> Contracts:</strong> Passing overlapping memory regions to <code>restrict</code> pointer parameters causes Undefined Behavior.</li>
@@ -182,26 +182,26 @@ Vectorized Addition Result: 11, 22, 33, 44</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2>📌 Important Rules &amp; Limitations</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
         <ul>
           <li><code>const</code> protects against assignment through that specific variable or pointer expression.</li>
           <li><code>restrict</code> applies only to pointer declarations (added in C99).</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Type qualifiers change compiler optimization behavior. <code>const</code> creates read-only variables, <code>volatile</code> forces direct RAM re-reads for hardware registers, and <code>restrict</code> guarantees no pointer aliasing for fast vector optimizations.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p><code>const</code> se variable read-only banta hai. <code>volatile</code> compiler ko bolta hai ki memory value bahar se change ho sakti hai isliye RAM se dubara padho (hardware registers ke liye). <code>restrict</code> compiler ko optimized SIMD code banane mein madad karta hai.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p><code>const</code> mule value badalta yet nahi. <code>volatile</code> mule compiler la RAM madhunach dhyave lagte (hardware registers sathi). <code>restrict</code> pointer alias nastil tar code fast optimize karnyasathi vapartat.</p>
 
         <!-- 17. Practice Questions -->
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why is <code>volatile</code> insufficient for thread-safe concurrent programming in C?</li>
           <li>What compiler optimization does the <code>restrict</code> keyword enable?</li>
@@ -209,11 +209,11 @@ Vectorized Addition Result: 11, 22, 33, 44</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a C function <code>void array_scale(size_t len, double * restrict dest, const double * restrict src, double factor)</code> that scales elements of <code>src</code> by <code>factor</code> into <code>dest</code>. Verify that compiling with <code>gcc -O3 -std=c11</code> generates clean, non-aliased assembly loops.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2>🧭 Navigation &amp; Breadcrumbs</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
         <p><a href="02-data-types.html">&larr; Previous: 02. Primitive Data Types</a> | <a href="index.html">Module 03 Guide</a> | <a href="04-type-conversion-casting.html">Next: 04. Type Conversion & Casting &rarr;</a></p>
       </div>
     </main>

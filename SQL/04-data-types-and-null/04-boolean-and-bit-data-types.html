@@ -25,12 +25,12 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`)</h1>
-        <blockquote><p>🟢 <strong>Difficulty: Beginner</strong> | True/False Boolean Flags &amp; Bitwise Mask Storage</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | True/False Boolean Flags &amp; Bitwise Mask Storage</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
         <p><strong>Boolean &amp; Bit Data Types</strong> store binary state flags in SQL. Standard SQL supports <code>BOOLEAN</code> (storing <code>TRUE</code>, <code>FALSE</code>, or <code>NULL</code>), while databases like MySQL represent booleans internally as <code>TINYINT(1)</code> (1 for True, 0 for False). <code>BIT(N)</code> stores bit-field values up to $N$ bits.</p>
 
-        <h2>🌱 Code Example</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Code Example</h2>
         <pre><code class="language-sql">CREATE TABLE user_settings (
     user_id INT PRIMARY KEY,
     is_active BOOLEAN DEFAULT TRUE,
@@ -43,32 +43,32 @@ VALUES (101, TRUE, TRUE);
 
 SELECT user_id, is_active, email_verified FROM user_settings WHERE is_active = TRUE;</code></pre>
 
-        <h2>💻 Expected Output</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Output</h2>
         <pre><code class="language-text">+---------+-----------+----------------+
 | user_id | is_active | email_verified |
 +---------+-----------+----------------+
 |     101 |         1 |              1 |
 +---------+-----------+----------------+</code></pre>
 
-        <h2>🌐 Multilingual Explanation: English</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
         <p>Use <code>BOOLEAN</code> for binary True/False flags. In MySQL, <code>BOOLEAN</code> is an alias for <code>TINYINT(1)</code>.</p>
 
-        <h2>🌐 Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>True/False status flags ke liye <code>BOOLEAN</code> use hota hai. MySQL mein <code>TRUE</code> = 1 aur <code>FALSE</code> = 0 hota hai.</p>
 
-        <h2>🌐 Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Yes/No kinva True/False flags sathi <code>BOOLEAN</code> type vapara.</p>
 
-        <h2>❓ Practice Questions</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
         <ol>
           <li>Why can a <code>BOOLEAN</code> column in SQL hold 3 distinct state values instead of 2? (Hint: <code>TRUE</code>, <code>FALSE</code>, <code>NULL</code>)</li>
           <li>How does MySQL represent boolean literals internally?</li>
         </ol>
 
-        <h2>🚀 Practical Coding Challenge</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
         <p>Write a query creating a <code>tasks</code> table with <code>is_completed BOOLEAN DEFAULT FALSE</code> and filter completed tasks.</p>
 
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="03-date-and-time-data-types.html" class="nav-btn">&larr; Previous: 03. Date &amp; Time Types</a>
           <a href="05-null-value-mechanics-and-coalesce.html" class="nav-btn">Next: 05. NULL Mechanics &rarr;</a>

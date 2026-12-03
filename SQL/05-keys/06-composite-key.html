@@ -34,9 +34,9 @@
       <div class="content-wrapper">
         <h1>🧩 Composite Key (Multi-Column Key)</h1>
 
-        <blockquote><p>🟡 Intermediate</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
 
-        <h2>📖 Definition</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
 
         <p>A <strong>Composite Key</strong> is a key consisting of <strong>two or more columns</strong> combined together to uniquely identify a record in a table. Composite keys are essential when no single column alone is unique, but the combination of multiple columns guarantees uniqueness.</p>
 
@@ -122,14 +122,14 @@ CREATE TABLE student_enrollments (
 SELECT * FROM student_enrollments
 WHERE student_id = 202401 AND course_id = 101 AND semester = 'FALL2026';</code></pre>
 
-        <h2>⚠️ Common Pitfalls &amp; Mistakes</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls &amp; Mistakes</h2>
 
         <ul>
           <li><strong>Attempting column-level Composite Key declaration:</strong> You CANNOT declare `PRIMARY KEY` on multiple individual columns in column definition list. Composite Primary Keys MUST be declared at table level: `PRIMARY KEY (col1, col2)`.</li>
           <li><strong>Over-expanding Composite Keys:</strong> Using 4 or 5 columns in a Composite Key makes Foreign Key referencing complex. In such cases, consider using a single <code>Surrogate Key</code> with a <code>UNIQUE</code> multi-column constraint instead.</li>
         </ul>
 
-        <h2>🎯 Tiered Practice Exercises</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
 
         <ol>
           <li><strong>Beginner:</strong> Create an <code>order_items</code> table with a composite primary key on <code>order_id</code> and <code>product_id</code>.</li>
@@ -140,7 +140,7 @@ WHERE student_id = 202401 AND course_id = 101 AND semester = 'FALL2026';</code><
         <hr>
 
         
-        <h2>🧭 Navigation</h2>
+        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module Hub</a>
           <a href="index.html" class="nav-btn">Module Hub &rarr;</a>
