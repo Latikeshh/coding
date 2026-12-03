@@ -206,6 +206,25 @@
     if (typeof document === 'undefined') return;
     var root = context || document;
 
+    // 0. Process all explicit data-icon placeholder elements
+    var dataIconEls = root.querySelectorAll('[data-icon]');
+    for (var d = 0; d < dataIconEls.length; d++) {
+      var iconEl = dataIconEls[d];
+      if (!iconEl.querySelector('svg')) {
+        var iconName = iconEl.getAttribute('data-icon');
+        if (iconName) {
+          var svgNode = createIcon(iconName);
+          if (svgNode) {
+            if (iconEl.childNodes.length > 0) {
+              iconEl.insertBefore(svgNode, iconEl.firstChild);
+            } else {
+              iconEl.appendChild(svgNode);
+            }
+          }
+        }
+      }
+    }
+
     // 1. Process Container Icon Wrappers (.brand-logo, .hamburger-icon, .search-icon, .nav-icon)
     var brandLogos = root.querySelectorAll('.brand-logo');
     for (var b = 0; b < brandLogos.length; b++) {
