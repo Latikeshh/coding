@@ -37,8 +37,9 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Inject Meta Tags & Generate Search Index
+      - name: Replace Emojis with SVGs, Inject Meta Tags & Generate Search Index
         run: |
+          python scripts/replace_emojis_with_svg.py
           python scripts/add_meta_tags.py
           python scripts/generate_sidebar_data.py
 

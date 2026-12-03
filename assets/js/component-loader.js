@@ -34,6 +34,10 @@
         var processedHtml = rawHtml.replace(/\{\{ROOT_PREFIX\}\}/g, rootPrefix);
         container.innerHTML = processedHtml;
 
+        if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+          window.Icons.replaceOnDOM(container);
+        }
+
         var eventName = 'componentLoaded:' + componentFile.replace('.html', '');
         document.dispatchEvent(new CustomEvent(eventName, { detail: { container: container, file: componentFile } }));
 

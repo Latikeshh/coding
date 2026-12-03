@@ -36,8 +36,68 @@
     return SVG_MAP[key] || fallback || '';
   }
 
+  function replaceOnDOM(context) {
+    var root = context || document;
+
+    // 1. Replace .brand-logo containing emojis or entities with 'brand' SVG
+    var brandLogos = root.querySelectorAll('.brand-logo');
+    for (var b = 0; b < brandLogos.length; b++) {
+      if (!brandLogos[b].querySelector('svg')) {
+        brandLogos[b].innerHTML = SVG_MAP['brand'];
+      }
+    }
+
+    // 2. Replace .hamburger-icon containing emojis or entities with 'menu' SVG
+    var hamburgerIcons = root.querySelectorAll('.hamburger-icon');
+    for (var h = 0; h < hamburgerIcons.length; h++) {
+      if (!hamburgerIcons[h].querySelector('svg')) {
+        hamburgerIcons[h].innerHTML = SVG_MAP['menu'];
+      }
+    }
+
+    // 3. Replace .search-icon containing emojis or entities with 'search' SVG
+    var searchIcons = root.querySelectorAll('.search-icon');
+    for (var s = 0; s < searchIcons.length; s++) {
+      if (!searchIcons[s].querySelector('svg')) {
+        searchIcons[s].innerHTML = SVG_MAP['search'];
+      }
+    }
+
+    // 4. Replace .nav-icon containing emojis/entities with corresponding tech SVG
+    var navIcons = root.querySelectorAll('.nav-icon');
+    for (var n = 0; n < navIcons.length; n++) {
+      var iconNode = navIcons[n];
+      if (!iconNode.querySelector('svg')) {
+        var link = iconNode.closest('a');
+        var href = link ? (link.getAttribute('href') || '').toLowerCase() : '';
+
+        var techKey = null;
+        if (href.indexOf('/c/') !== -1 || href.indexOf('c/index.html') !== -1) techKey = 'c';
+        else if (href.indexOf('/cpp/') !== -1 || href.indexOf('cpp/index.html') !== -1) techKey = 'cpp';
+        else if (href.indexOf('/html/') !== -1 || href.indexOf('html/index.html') !== -1) techKey = 'html';
+        else if (href.indexOf('/css/') !== -1 || href.indexOf('css/index.html') !== -1) techKey = 'css';
+        else if (href.indexOf('/js/') !== -1 || href.indexOf('js/index.html') !== -1) techKey = 'js';
+        else if (href.indexOf('/python/') !== -1 || href.indexOf('python/index.html') !== -1) techKey = 'python';
+        else if (href.indexOf('/java/') !== -1 || href.indexOf('java/index.html') !== -1) techKey = 'java';
+        else if (href.indexOf('/sql/') !== -1 || href.indexOf('sql/index.html') !== -1) techKey = 'sql';
+        else if (href.indexOf('/git') !== -1 || href.indexOf('git-and-github') !== -1) techKey = 'git-and-github';
+
+        if (techKey && SVG_MAP[techKey]) {
+          iconNode.innerHTML = SVG_MAP[techKey];
+        }
+      }
+    }
+  }
+
   window.Icons = {
     get: getIcon,
-    map: SVG_MAP
+    map: SVG_MAP,
+    replaceOnDOM: replaceOnDOM
   };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { replaceOnDOM(); });
+  } else {
+    replaceOnDOM();
+  }
 })();
