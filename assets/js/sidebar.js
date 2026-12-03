@@ -128,11 +128,11 @@
   function renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix) {
     var html = '';
 
-    var brandIcon = window.Icons ? window.Icons.get('brand') : '';
-    var searchIcon = window.Icons ? window.Icons.get('search') : '';
-    var backIcon = window.Icons ? window.Icons.get('arrow-left') : '';
-    var chevronDownIcon = window.Icons ? window.Icons.get('chevron-down') : '';
-    var bulletIcon = window.Icons ? window.Icons.get('bullet') : '';
+    var brandIcon = (window.Icons && window.Icons.get('brand')) || '<svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg>';
+    var searchIcon = (window.Icons && window.Icons.get('search')) || '<svg class="svg-icon icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>';
+    var backIcon = (window.Icons && window.Icons.get('arrow-left')) || '<svg class="svg-icon icon-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>';
+    var chevronDownIcon = (window.Icons && window.Icons.get('chevron-down')) || '<svg class="svg-icon icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+    var bulletIcon = (window.Icons && window.Icons.get('bullet')) || '<svg class="svg-icon icon-bullet" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle></svg>';
 
     // 1. Sidebar Header
     html += '<div class="sidebar-header">';

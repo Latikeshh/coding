@@ -288,14 +288,28 @@
   background-color: #1e293b;
 }
 
-.nav-folder-toggle[aria-expanded="true"] .toggle-icon {
+.nav-folder-toggle[aria-expanded="true"] .toggle-icon,
+.nav-folder-toggle[aria-expanded="true"] .toggle-icon svg {
   transform: rotate(180deg);
 }
 
 .toggle-icon {
-  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transition: transform 0.2s ease;
-  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+}
+
+.toggle-icon svg,
+.toggle-icon .svg-icon {
+  width: 0.9rem !important;
+  height: 0.9rem !important;
+  display: inline-block !important;
+  stroke: currentColor;
+  fill: none;
+  transition: transform 0.2s ease;
 }
 
 .nav-item.active-parent > .nav-item-header .nav-link {
