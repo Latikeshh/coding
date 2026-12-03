@@ -91,10 +91,12 @@
     if (!breadcrumbEl) return;
 
     // 2. Build Breadcrumb Links HTML
-    var sep = ' <span class="breadcrumb-separator">&gt;</span> ';
+    var homeIcon = window.Icons ? window.Icons.get('home') : '';
+    var chevronRightIcon = window.Icons ? window.Icons.get('chevron-right') : '&gt;';
+    var sep = ' <span class="breadcrumb-separator">' + chevronRightIcon + '</span> ';
     var courseTitleShort = courseRegistry.title ? courseRegistry.title.replace(' Curriculum', '').replace(' Language', '') : courseKey;
 
-    var bHtml = '<a href="' + rootPrefix + 'index.html" class="breadcrumb-home">Home</a>' + sep;
+    var bHtml = '<a href="' + rootPrefix + 'index.html" class="breadcrumb-home">' + (homeIcon ? homeIcon + ' ' : '') + 'Home</a>' + sep;
 
     if (isRootIndex) {
       bHtml += '<a href="index.html">' + escapeHtml(courseTitleShort) + '</a>' + sep + '<span class="breadcrumb-current">Syllabus Overview</span>';

@@ -128,10 +128,16 @@
   function renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix) {
     var html = '';
 
+    var brandIcon = window.Icons ? window.Icons.get('brand') : '💻';
+    var searchIcon = window.Icons ? window.Icons.get('search') : '🔍';
+    var backIcon = window.Icons ? window.Icons.get('arrow-left') : '←';
+    var chevronDownIcon = window.Icons ? window.Icons.get('chevron-down') : '▾';
+    var bulletIcon = window.Icons ? window.Icons.get('bullet') : '•';
+
     // 1. Sidebar Header
     html += '<div class="sidebar-header">';
     html += '  <a href="' + rootPrefix + 'index.html" class="site-brand">';
-    html += '    <span class="brand-logo">&#128187;</span>';
+    html += '    <span class="brand-logo">' + brandIcon + '</span>';
     html += '    <div class="brand-text">';
     html += '      <span class="brand-name">Coding</span>';
     html += '      <span class="brand-tagline">Developer Hub</span>';
@@ -139,7 +145,7 @@
     html += '  </a>';
     html += '  <div class="search-container">';
     html += '    <div class="search-input-wrapper">';
-    html += '      <span class="search-icon">&#128269;</span>';
+    html += '      <span class="search-icon">' + searchIcon + '</span>';
     html += '      <input type="text" id="search-input" class="search-input" placeholder="Search lessons..." autocomplete="off">';
     html += '      <span class="search-shortcut">Ctrl K</span>';
     html += '    </div>';
@@ -151,7 +157,7 @@
     html += '<div class="sidebar-nav">';
     html += '  <div class="nav-back-container">';
     html += '    <a href="' + rootPrefix + 'index.html" class="nav-back-btn">';
-    html += '      <span class="back-arrow">&larr;</span> All Courses';
+    html += '      <span class="back-arrow">' + backIcon + '</span> All Courses';
     html += '    </a>';
     html += '  </div>';
     html += '  <div class="course-nav-header">';
@@ -187,14 +193,14 @@
       html += '    <li class="nav-item' + activeClass + '">';
       html += '      <div class="nav-item-header">';
       html += '        <a href="' + itemHref + '" class="nav-link' + linkActiveClass + '"' + ariaCurrent + '>';
-      html += '          <span class="nav-bullet">&bull;</span>';
+      html += '          <span class="nav-bullet">' + bulletIcon + '</span>';
       html += '          <span class="nav-title">' + escapeHtml(item.title) + '</span>';
       html += '        </a>';
 
       if (hasSubItems) {
         var expandedAttr = (isActive || isSubActiveParent) ? ' aria-expanded="true"' : ' aria-expanded="false"';
         html += '        <button class="nav-folder-toggle" type="button"' + expandedAttr + ' aria-label="Toggle sub-menu for ' + escapeHtml(item.title) + '">';
-        html += '          <span class="toggle-icon">&#9662;</span>';
+        html += '          <span class="toggle-icon">' + chevronDownIcon + '</span>';
         html += '        </button>';
       }
       html += '      </div>';

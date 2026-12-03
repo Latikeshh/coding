@@ -65,8 +65,8 @@ jobs:
 
           if git status --porcelain | grep -q "assets/js/"; then
             echo "Committing search index and router updates..."
-            git add assets/js/search-data.js assets/js/sidebar-data.js assets/js/component-loader.js assets/js/sidebar.js assets/js/course-navigation.js 2>/dev/null || true
-            git commit -m "Auto-update search index and sidebar router data" || true
+            git add assets/js/search-data.js assets/js/sidebar-data.js assets/js/component-loader.js assets/js/icons.js assets/js/course-registry.js assets/js/sidebar.js assets/js/course-navigation.js 2>/dev/null || true
+            git commit -m "Auto-update search index, icons, and sidebar router data" || true
           fi
 
           if git status --porcelain | grep -q "scripts/"; then

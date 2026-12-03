@@ -45,10 +45,25 @@
     xhr.send();
   }
 
+  function ensureIconsLoaded(callback) {
+    if (window.Icons) {
+      callback();
+      return;
+    }
+    var rootPrefix = getRootPrefix();
+    var script = document.createElement('script');
+    script.src = rootPrefix + 'assets/js/icons.js';
+    script.onload = callback;
+    script.onerror = callback;
+    document.head.appendChild(script);
+  }
+
   function initAllComponents() {
-    loadComponent('navbar-container', 'navbar.html');
-    loadComponent('sidebar', 'sidebar.html');
-    loadComponent('breadcrumb-container', 'breadcrumbs.html');
+    ensureIconsLoaded(function () {
+      loadComponent('navbar-container', 'navbar.html');
+      loadComponent('sidebar', 'sidebar.html');
+      loadComponent('breadcrumb-container', 'breadcrumbs.html');
+    });
   }
 
   window.ComponentLoader = {

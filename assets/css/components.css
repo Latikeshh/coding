@@ -2,6 +2,60 @@
    3. UI Components & Widgets - Learn Coding
    ============================================================================== */
 
+/* Universal SVG Vector Icons */
+.svg-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  vertical-align: -0.15em;
+  display: inline-block;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, stroke 0.2s ease, fill 0.2s ease;
+}
+
+.brand-logo .svg-icon,
+.brand-icon-svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #38bdf8;
+}
+
+.search-icon .svg-icon,
+.icon-search {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.35rem;
+  opacity: 0.75;
+  color: #94a3b8;
+}
+
+.hamburger-icon .svg-icon,
+.icon-menu {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: #f8fafc;
+}
+
+.nav-icon .svg-icon,
+.icon-tech {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-right: 0.5rem;
+}
+
+.toggle-icon .svg-icon,
+.icon-chevron-down {
+  width: 0.85rem;
+  height: 0.85rem;
+  color: #94a3b8;
+}
+
+.back-arrow .svg-icon,
+.icon-arrow-left {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.35rem;
+}
+
 /* Smart Search Bar Component */
 .search-container {
   position: relative;
