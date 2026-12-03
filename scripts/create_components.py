@@ -1,6 +1,6 @@
 import os
 
-ROOT_DIR = r"C:\Users\Latikesh\Desktop\coding"
+ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 comp_dir = os.path.join(ROOT_DIR, "_components")
 os.makedirs(comp_dir, exist_ok=True)
 

@@ -51,7 +51,10 @@
 
   if (activeCourse && ALL_COURSES.indexOf(activeCourse) !== -1 && !window.SEARCH_INDEX_COURSES[activeCourse]) {
     var activeScriptUrl = rootPrefix + 'assets/js/search-data/' + activeCourse + '.js';
-    document.write('<script src="' + activeScriptUrl + '"><\/script>');
+    var script = document.createElement('script');
+    script.src = activeScriptUrl;
+    script.async = false;
+    document.head.appendChild(script);
   }
 
   window.loadAllSearchIndexes = function (onComplete) {

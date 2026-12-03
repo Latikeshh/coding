@@ -11,10 +11,15 @@ COURSES = {
     "CPP": { "title": "C++ Curriculum", "badge": "23 Modules" },
     "HTML": { "title": "HTML5 Curriculum", "badge": "32 Modules" },
     "JS": { "title": "JavaScript Curriculum", "badge": "25 Modules" },
-    "Python": { "title": "Python 3 Curriculum", "badge": "40 Modules" },
+    "Python": { "title": "Python 3 Curriculum", "badge": "32 Modules" },
     "Java": { "title": "Java SE Curriculum", "badge": "24 Modules" },
     "SQL": { "title": "SQL Database Curriculum", "badge": "30 Modules" },
     "Git-and-GitHub": { "title": "Git & GitHub Curriculum", "badge": "30 Modules" }
+}
+
+EXCLUDED_NAMES = {
+    'index.html', '00-README.html', 'assets', 'node_modules', '_components',
+    '_pages', 'scratch', '.git', '.idea', '.github'
 }
 
 def write_if_changed(file_path, new_content):
@@ -51,6 +56,13 @@ def format_title(filename):
     words = [w.capitalize() for w in name.split(' ')]
     return ' '.join(words)
 
+def is_valid_item(name):
+    if not name or name.startswith('.'):
+        return False
+    if name in EXCLUDED_NAMES:
+        return False
+    return True
+
 def validate_components():
     comp_dir = os.path.join(ROOT_DIR, "_components")
     navbar_comp = os.path.join(comp_dir, "navbar.html")
@@ -60,6 +72,49 @@ def validate_components():
         print("Warning: HTML Component files missing in _components/ directory.")
     else:
         print("Verified HTML Component Templates: navbar.html, sidebar.html & breadcrumbs.html in _components/ [OK]")
+
+def scan_folder_recursive(current_dir, rel_prefix=""):
+    """
+    Recursively scans a directory for HTML lessons and subdirectories,
+    supporting unlimited directory nesting.
+    """
+    if not os.path.exists(current_dir):
+        return []
+
+    items = os.listdir(current_dir)
+    sorted_items = sorted(items, key=natural_sort_key)
+    nodes = []
+
+    for item in sorted_items:
+        if not is_valid_item(item):
+            continue
+
+        item_full_path = os.path.join(current_dir, item)
+        rel_path = f"{rel_prefix}/{item}".strip("/") if rel_prefix else item
+
+        if os.path.isfile(item_full_path) and item.endswith('.html'):
+            nodes.append({
+                "title": format_title(item),
+                "href": rel_path
+            })
+        elif os.path.isdir(item_full_path):
+            sub_nodes = scan_folder_recursive(item_full_path, rel_prefix=rel_path)
+            index_path = os.path.join(item_full_path, "index.html")
+            
+            module_href = f"{rel_path}/index.html" if os.path.exists(index_path) else (
+                sub_nodes[0]["href"] if sub_nodes else "#"
+            )
+
+            folder_node = {
+                "title": format_title(item),
+                "href": module_href
+            }
+            if sub_nodes:
+                folder_node["subItems"] = sub_nodes
+
+            nodes.append(folder_node)
+
+    return nodes
 
 def scan_course_directory(course_dir):
     course_path = os.path.join(ROOT_DIR, course_dir)
@@ -71,41 +126,8 @@ def scan_course_directory(course_dir):
     if os.path.exists(os.path.join(course_path, "index.html")):
         lessons.append({ "title": "Curriculum Overview", "href": "index.html" })
 
-    items = os.listdir(course_path)
-    sorted_items = sorted(items, key=natural_sort_key)
-
-    for item in sorted_items:
-        item_path = os.path.join(course_path, item)
-
-        if item.startswith('.') or item in ['index.html', '00-README.html', 'assets', 'node_modules']:
-            continue
-
-        if os.path.isfile(item_path) and item.endswith('.html'):
-            lessons.append({
-                "title": format_title(item),
-                "href": item
-            })
-        elif os.path.isdir(item_path):
-            sub_files = os.listdir(item_path)
-            sorted_sub = sorted(sub_files, key=natural_sort_key)
-            sub_items = []
-
-            for sub in sorted_sub:
-                if sub.startswith('.') or sub == 'index.html' or not sub.endswith('.html'):
-                    continue
-                sub_items.append({
-                    "title": format_title(sub),
-                    "href": f"{item}/{sub}"
-                })
-
-            module_node = {
-                "title": format_title(item),
-                "href": f"{item}/index.html" if os.path.exists(os.path.join(item_path, "index.html")) else (sub_items[0]["href"] if sub_items else "#")
-            }
-            if sub_items:
-                module_node["subItems"] = sub_items
-
-            lessons.append(module_node)
+    recursive_nodes = scan_folder_recursive(course_path, rel_prefix="")
+    lessons.extend(recursive_nodes)
 
     return lessons
 
@@ -174,9 +196,9 @@ def scan_course_search_entries(course_dir):
 
     search_entries = []
     for root, dirs, files in os.walk(course_path):
-        dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['assets', 'node_modules']]
+        dirs[:] = [d for d in dirs if is_valid_item(d)]
         for file in files:
-            if file.endswith('.html') and not file.startswith('.') and file != '00-README.html':
+            if file.endswith('.html') and is_valid_item(file):
                 full_path = os.path.join(root, file)
                 entry = extract_page_metadata(full_path, course_dir)
                 search_entries.append(entry)
@@ -198,7 +220,8 @@ def generate_sidebar_data_js():
     # 1. Process Modular Sidebar & Search Data for Each Course
     for course_dir, meta in COURSES.items():
         lessons = scan_course_directory(course_dir)
-        badge = f"{len(lessons) - 1} Modules" if len(lessons) > 1 else meta["badge"]
+        top_level_modules = len(lessons) - 1 if len(lessons) > 1 else 0
+        badge = f"{top_level_modules} Modules" if top_level_modules > 0 else meta["badge"]
         course_sidebar_data = {
             "title": meta["title"],
             "badge": badge,
@@ -253,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
     for (var i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         var depth = parts.length - i - 1;
@@ -269,7 +292,10 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
     if (courseKey && !window.SIDEBAR_DATA[courseKey]) {
       var rootPrefix = getRootPrefix();
       var scriptUrl = rootPrefix + 'assets/js/sidebar-data/' + courseKey.toLowerCase() + '.js';
-      document.write('<script src="' + scriptUrl + '"><\\/script>');
+      var script = document.createElement('script');
+      script.src = scriptUrl;
+      script.async = false;
+      document.head.appendChild(script);
     }
   }
 })();
@@ -332,7 +358,10 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
 
   if (activeCourse && ALL_COURSES.indexOf(activeCourse) !== -1 && !window.SEARCH_INDEX_COURSES[activeCourse]) {
     var activeScriptUrl = rootPrefix + 'assets/js/search-data/' + activeCourse + '.js';
-    document.write('<script src="' + activeScriptUrl + '"><\\/script>');
+    var script = document.createElement('script');
+    script.src = activeScriptUrl;
+    script.async = false;
+    document.head.appendChild(script);
   }
 
   window.loadAllSearchIndexes = function (onComplete) {

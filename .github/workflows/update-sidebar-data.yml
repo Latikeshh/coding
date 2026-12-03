@@ -15,8 +15,8 @@ on:
       - 'SQL/**'
       - 'Git-and-GitHub/**'
       - '_components/**'
-      - 'scripts/add_meta_tags.py'
-      - 'scripts/generate_sidebar_data.py'
+      - 'scripts/**'
+      - 'assets/js/**'
 
 concurrency:
   group: update-sidebar-data-main

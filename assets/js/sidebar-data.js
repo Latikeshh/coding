@@ -10,7 +10,7 @@
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
     for (var i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         var depth = parts.length - i - 1;
@@ -26,7 +26,10 @@
     if (courseKey && !window.SIDEBAR_DATA[courseKey]) {
       var rootPrefix = getRootPrefix();
       var scriptUrl = rootPrefix + 'assets/js/sidebar-data/' + courseKey.toLowerCase() + '.js';
-      document.write('<script src="' + scriptUrl + '"><\/script>');
+      var script = document.createElement('script');
+      script.src = scriptUrl;
+      script.async = false;
+      document.head.appendChild(script);
     }
   }
 })();
