@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/01-setup-sql.html",
     "snippet": "01 setup sql - SQL Database Learn Coding Menu Set Up SQL Environment \u25cf Beginner Definition Setting up an SQL Environment involves installing or connecting to a Database Engine (the server software that stores data and executes queries) and configuring a Database Client (the user ...",
     "topic": "Set Up SQL Environment",
-    "keywords": "sql, 01 setup sql, marathi, simple, mini, exercises, topics, select, use, guide, mysql, practice db, http: localhost phpmyadmin, database, select from menu, environment, guide:, 01-setup-sql"
+    "keywords": "sql, 01 setup sql, script, troubleshooting, mariadb, usage, navigation, join, environment, test, roman, phpmyadmin, examples, they, root, use, wampserver 3 x x, options"
   },
   {
     "title": "Introduction to SQL & Relational Databases - SQL Database Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/02-introduction-to-sql.html",
     "snippet": "02 introduction to sql - SQL Database Learn Coding Menu Introduction to SQL & Relational Databases \u25cf Beginner Definition SQL (Structured Query Language) is the standardized computer language used to define, query, manipulate, and control data stored in a Relational Database Manag...",
     "topic": "Introduction to SQL & Relational Databases",
-    "keywords": "sql, 02 introduction to sql, marathi, simple, mini, employees, exercises, id, topics, position, walkthrough, 1 rahul developer 75000, use, databases, terminology, categories, 02-introduction-to-sql, database"
+    "keywords": "sql, 02 introduction to sql, script, example, commands, common, departments, first-query, databases, usage, navigation, key, position, first_name, terminology, comments, roman, department_id 10"
   },
   {
     "title": "Database & Table Basics (CREATE, ALTER, DROP) - SQL Database Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/03-databases-and-tables.html",
     "snippet": "03 databases and tables - SQL Database Learn Coding Menu Database & Table Basics ( CREATE , ALTER , DROP ) \u25cf Beginner Definition In relational database systems, a Database is a named top-level container (or namespace) that holds database objects, while a Table is a structured gri...",
     "topic": "Database & Table Basics (CREATE, ALTER, DROP)",
-    "keywords": "sql, 03 databases and tables, truncate, marathi, simple, complete, mini, exercises, topics, use, create table, management, mysql, modifying, drop, int, database, removing"
+    "keywords": "sql, 03 databases and tables, viewing, script, commands, sample, common, troubleshooting, primary key, mariadb, complete, usage, navigation, drop, alter, roman, workflow, data"
   },
   {
     "title": "01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`) - SQL Database Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/04-data-types-and-null/01-numeric-data-types.html",
     "snippet": "01. Numeric SQL Data Types - SQL Curriculum Learn Coding Menu 01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`) \u25cf Difficulty: Beginner | Exact Fixed-Point vs Approximate Floating-Point Storage Definition Numeric Data Types in SQL store integer and fractional numeric va...",
     "topic": "01. Numeric Data Types (`INT`, `BIGINT`, `DECIMAL`, `FLOAT`)",
-    "keywords": "sql, 01 numeric data types, marathi, 01-numeric-data-types, output, types, english, coding, decimal p s, int, smallint, numeric, bigint, practical, float, practice, hindi, tinyint"
+    "keywords": "sql, 01 numeric data types, script, example, numeric, smallint, integer, navigation, practice, double precision, double, roman, data, multilingual, questions, tinyint, decimal p s, int"
   },
   {
     "title": "02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`) - SQL Database Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/04-data-types-and-null/02-string-and-character-data-types.html",
     "snippet": "02. String &amp; Character SQL Data Types - SQL Curriculum Learn Coding Menu 02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`) \u25cf Difficulty: Beginner | Fixed-Length vs Variable-Length Text Storage &amp; Character Collations Definition String &amp; Characte...",
     "topic": "02. String &amp; Character Data Types (`CHAR`, `VARCHAR`, `TEXT`, `BLOB`)",
-    "keywords": "sql, 02 string and character data types, marathi, output, types, english, coding, varchar n, string, varchar, clob, 02-string-and-character-data-types, practical, practice, hindi, comparison, code, explanation:"
+    "keywords": "sql, 02 string and character data types, script, example, navigation, practice, roman, char n, data, multilingual, questions, varchar n, text, char, expected, varchar, clob, 02-string-and-character-data-types"
   },
   {
     "title": "03. Date &amp; Time Data Types (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`) - SQL Database Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/04-data-types-and-null/03-date-and-time-data-types.html",
     "snippet": "03. Date &amp; Time SQL Data Types - SQL Curriculum Learn Coding Menu 03. Date &amp; Time Data Types (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`) \u25cf Difficulty: Beginner | Temporal Storage, Time Zone Conversions &amp; ISO 8601 Formats Definition Date &amp; Time Data Types store tempo...",
     "topic": "03. Date &amp; Time Data Types (`DATE`, `TIME`, `TIMESTAMP`, `INTERVAL`)",
-    "keywords": "sql, 03 date and time data types, marathi, timestamp with time zone, time, output, types, english, coding, hh:mm:ss, x days hours, yyyy-mm-dd, 03-date-and-time-data-types, datetime, practical, practice, hindi, yyyy-mm-dd hh:mm:ss tz"
+    "keywords": "sql, 03 date and time data types, time, script, example, navigation, practice, roman, data, multilingual, questions, date, timestamp with time zone, expected, yyyy-mm-dd hh:mm:ss tz, datetime, 03-date-and-time-data-types, timestamp"
   },
   {
     "title": "04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`) - SQL Database Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/04-data-types-and-null/04-boolean-and-bit-data-types.html",
     "snippet": "04. Boolean &amp; Bit SQL Data Types - SQL Curriculum Learn Coding Menu 04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`) \u25cf Difficulty: Beginner | True/False Boolean Flags &amp; Bitwise Mask Storage Definition Boolean &amp; Bit Data Types store binary state flags ...",
     "topic": "04. Boolean &amp; Bit Data Types (`BOOLEAN`, `BIT`, `TINYINT(1)`)",
-    "keywords": "sql, 04 boolean and bit data types, marathi, tinyint 1, bit, bit n, true, output, types, english, coding, false, practical, practice, hindi, null, tinyint, code"
+    "keywords": "sql, 04 boolean and bit data types, script, example, true, bit, navigation, practice, 04-boolean-and-bit-data-types, roman, data, multilingual, questions, tinyint, bit n, false, expected, boolean"
   },
   {
     "title": "05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()` - SQL Database Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/04-data-types-and-null/05-null-value-mechanics-and-coalesce.html",
     "snippet": "05. NULL Mechanics &amp; COALESCE - SQL Curriculum Learn Coding Menu 05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()` \u25cf Difficulty: Beginner to Intermediate | Missing Data Representation, `IS NULL` Predicates &amp; Fallback Expression Functions Definition In SQL,...",
     "topic": "05. `NULL` Value Mechanics, Three-Valued Logic &amp; `COALESCE()`",
-    "keywords": "sql, 05 null value mechanics and coalesce, value, marathi, nullif, unknown, true, is not null, output, english, coding, is null, false, three-valued, coalesce, practical, practice, hindi"
+    "keywords": "sql, 05 null value mechanics and coalesce, script, example, true, navigation, practice, roman, multilingual, questions, nullif, logic, false, expected, mechanics, coalesce, coding, 05-null-value-mechanics-and-coalesce"
   },
   {
     "title": "04. SQL Data Types &amp; NULL Value Mechanics Module - SQL Database Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/04-data-types-and-null/index.html",
     "snippet": "04. SQL Data Types &amp; NULL Value Mechanics - SQL Curriculum Learn Coding Menu 04. SQL Data Types &amp; NULL Value Mechanics Module Master numeric types (INT, DECIMAL), character types (CHAR, VARCHAR, TEXT), temporal types (DATE, TIMESTAMP), boolean/bit types, and three-valued ...",
     "topic": "04. SQL Data Types &amp; NULL Value Mechanics Module",
-    "keywords": "sql, index, value, module, null, navigation, lessons, amp, types, mechanics, data"
+    "keywords": "sql, index, lessons, data, value, mechanics, null, types, navigation, amp, module"
   },
   {
     "title": "\ud83d\udd11 Primary Key (`PRIMARY KEY`) - SQL Database Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/01-primary-key.html",
     "snippet": "01 Primary Key - SQL Database Learn Coding Menu \ud83d\udd11 Primary Key (`PRIMARY KEY`) \u25cf Beginner Definition A Primary Key is a column (or combination of columns) that uniquely identifies each individual record/row in a relational database table. A primary key automatically enforces two f...",
     "topic": "\ud83d\udd11 Primary Key (`PRIMARY KEY`)",
-    "keywords": "sql, 01 primary key, student_id, exercises, 01-primary-key, tiered, key, students, mistakes, common, orders, explanations, alter table, practice, null, pitfalls, definition, rules"
+    "keywords": "sql, 01 primary key, example, common, unique, primary, navigation, practice, key, 01-primary-key, pitfalls, multilingual, production, students, tiered, syntax, mistakes, rules"
   },
   {
     "title": "\ud83d\udd17 Foreign Key (`FOREIGN KEY`) - SQL Database Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/02-foreign-key.html",
     "snippet": "02 Foreign Key - SQL Database Learn Coding Menu \ud83d\udd17 Foreign Key (`FOREIGN KEY`) \u25cf Beginner Definition A Foreign Key is a column (or set of columns) in a child table that points to the Primary Key (or Unique Key) of a parent table. Foreign keys establish relational links between tab...",
     "topic": "\ud83d\udd17 Foreign Key (`FOREIGN KEY`)",
-    "keywords": "sql, 02 foreign key, no action, exercises, inner join, tiered, mistakes, common, orders, cascade, 02-foreign-key, explanations, practice, foreign, customers, null, navigation, pitfalls"
+    "keywords": "sql, 02 foreign key, example, common, inner join, navigation, cascading, key, practice, pitfalls, referential, multilingual, production, on delete restrict, tiered, 02-foreign-key, cascade, syntax"
   },
   {
     "title": "Candidate Key - SQL Database Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/03-candidate-key.html",
     "snippet": "03 Candidate Key - SQL Database Learn Coding Menu Candidate Key \u25cf Beginner Definition A Candidate Key is a column or a set of minimal columns that uniquely identifies a row in a database table without any redundant attributes. A table can have multiple Candidate Keys. From these ...",
     "topic": "Candidate Key",
-    "keywords": "sql, 03 candidate key, student_id, exercises, user_id, create table, tiered, key, mistakes, common, 03-candidate-key, explanations, aadhaar_no, practice, null, comparison, email, pitfalls"
+    "keywords": "sql, 03 candidate key, example, common, primary key, aadhaar_no, unique, primary, navigation, practice, key, pitfalls, class_name, unique not null, 03-candidate-key, multilingual, production, candidate"
   },
   {
     "title": "\ud83e\uddb8 Super Key - SQL Database Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/04-super-key.html",
     "snippet": "04 Super Key - SQL Database Learn Coding Menu \ud83e\uddb8 Super Key \u25cf Beginner Definition A Super Key is any set of one or more columns that uniquely identifies a row in a database table. A Super Key may contain extra/redundant columns that are not strictly necessary for unique identificat...",
     "topic": "\ud83e\uddb8 Super Key",
-    "keywords": "sql, 04 super key, student_id, exercises, super, tiered, tabular, 04-super-key, key, ssn, mistakes, common, full_name, student_id age, phone, matrix:, age, explanations"
+    "keywords": "sql, 04 super key, example, common, full_name age, navigation, practice, key, 04-super-key, pitfalls, tabular, multilingual, candidate, full_name, relationship, student_id full_name, roll_no, super"
   },
   {
     "title": "Alternate Key (Secondary Key) - SQL Database Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/05-alternate-key.html",
     "snippet": "05 Alternate Key - SQL Database Learn Coding Menu Alternate Key (Secondary Key) \u25cf Beginner Definition An Alternate Key (also known as a Secondary Key ) is any Candidate Key that was NOT chosen to be the table's Primary Key. Even though an alternate key is not selected as the prim...",
     "topic": "Alternate Key (Secondary Key)",
-    "keywords": "sql, 05 alternate key, exercises, create table, tiered, key, alternate, mistakes, common, chassis_no, formula, 05-alternate-key, explanations, secondary, practice, vehicles, pitfalls, registration_no"
+    "keywords": "sql, 05 alternate key, example, common, unique, navigation, practice, key, pitfalls, unique not null, secondary, multilingual, production, create table, pan_card_no unique, vehicle_id, registration_no, tiered"
   },
   {
     "title": "\ud83e\udde9 Composite Key (Multi-Column Key) - SQL Database Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/06-composite-key.html",
     "snippet": "06 Composite Key - SQL Database Learn Coding Menu \ud83e\udde9 Composite Key (Multi-Column Key) \u25cf Intermediate Definition A Composite Key is a key consisting of two or more columns combined together to uniquely identify a record in a table. Composite keys are essential when no single column...",
     "topic": "\ud83e\udde9 Composite Key (Multi-Column Key)",
-    "keywords": "sql, 06 composite key, order_items, 06-composite-key, exercises, use, products, tiered, surrogate key, mistakes, common, orders, case:, tables, explanations, practice, product_id, composite"
+    "keywords": "sql, 06 composite key, example, common, unique, navigation, practice, key, pitfalls, multilingual, production, order_items, use, multi-column, products, composite, tiered, case:"
   },
   {
     "title": "\ud83c\udd94 Surrogate Key - SQL Database Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/07-surrogate-key.html",
     "snippet": "07 Surrogate Key - SQL Database Learn Coding Menu \ud83c\udd94 Surrogate Key \u25cf Beginner Definition A Surrogate Key is a system-generated, artificial unique identifier assigned to a row in a table. Unlike a Natural Key (which is derived from real-world application data like SSN, Aadhaar, or ...",
     "topic": "\ud83c\udd94 Surrogate Key",
-    "keywords": "sql, 07 surrogate key, exercises, id, tiered, database, mistakes, common, surrogate, explanations, practice, comparison, navigation, serial, definition, 07-surrogate-key, natural, production"
+    "keywords": "sql, 07 surrogate key, auto_increment, example, common, navigation, practice, key, multilingual, production, 07-surrogate-key, id, tiered, engines, syntax, mistakes, uuid, database"
   },
   {
     "title": "05. Relational Database Keys in SQL - SQL Database Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/05-keys/index.html",
     "snippet": "05. Database Keys - SQL Learn Coding Menu 05. Relational Database Keys in SQL Database keys enforce entity integrity, prevent duplicate records, and establish relational links between SQL tables. Explore each key type in detail below: \ud83d\udd11 Sub-Topics in Database Keys 01. Primary Key...",
     "topic": "05. Relational Database Keys in SQL",
-    "keywords": "sql, index, database, unique, navigation, sub-topics, unique not null, primary key, foreign key, keys, relational"
+    "keywords": "sql, index, keys, primary key, unique, relational, database, navigation, sub-topics, foreign key, unique not null"
   },
   {
     "title": "INSERT \u2013 Adding Data to Tables - SQL Database Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/06-insert.html",
     "snippet": "06 insert - SQL Database Learn Coding Menu INSERT \u2013 Adding Data to Tables \u25cf Beginner Definition The INSERT INTO statement is a Data Manipulation Language (DML) command used to add new data rows (records) into an existing database table. When you execute an INSERT command, the dat...",
     "topic": "INSERT \u2013 Adding Data to Tables",
-    "keywords": "sql, 06 insert, insert into, marathi, simple, complete, employee, exercises, mini, topics, select, use, create table, into, variation:, drawer, columns, mistakes"
+    "keywords": "sql, 06 insert, script, example, columns, common, troubleshooting, complete, and, unique, usage, navigation, explained, analogy:, nulls, roman, insert into, workflow"
   },
   {
     "title": "01. The `SELECT` Clause &amp; Column Projection in SQL - SQL Database Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/07-select/01-select-clause-and-columns.html",
     "snippet": "01. SELECT Clause &amp; Column Projection - SQL Learn Coding Menu 01. The `SELECT` Clause &amp; Column Projection in SQL \u25cf Difficulty: Beginner | Querying Tables, Column Selection &amp; Calculated Fields Definition The SELECT statement retrieves data rows from database tables. Co...",
     "topic": "01. The `SELECT` Clause &amp; Column Projection in SQL",
-    "keywords": "sql, 01 select clause and columns, marathi, employees, example:, breadcrumbs, price 1 18 as price_with_tax, select, select first_name last_name, english, coding, line-by-line, salary 12, clause, columns, 01-select-clause-and-columns, column, explanation"
+    "keywords": "sql, 01 select clause and columns, script, columns, column, navigation, practice, roman, salary 12, clause, multilingual, questions, line-by-line, selecting, 01-select-clause-and-columns, beginner, select first_name last_name, coding"
   },
   {
     "title": "02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`) - SQL Database Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/07-select/02-distinct-and-aliases.html",
     "snippet": "02. DISTINCT Keyword &amp; Aliases - SQL Learn Coding Menu 02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`) \u25cf Difficulty: Beginner | Removing Duplicate Rows &amp; Readable Column Headers Definition The DISTINCT keyword suppresses duplicate values in the result set, r...",
     "topic": "02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`)",
-    "keywords": "sql, 02 distinct and aliases, marathi, employees, example:, breadcrumbs, 02-distinct-and-aliases, as alias name, english, coding, line-by-line, aliased, with, select distinct city, as alias, column, select distinct city state, as"
+    "keywords": "sql, 02 distinct and aliases, script, city, with, unique, column, select distinct city, navigation, practice, as alias name, roman, as annual income, distinct, multilingual, questions, aliases, 02-distinct-and-aliases"
   },
   {
     "title": "Module 07: The `SELECT` Statement &amp; Column Projection - SQL Database Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/07-select/index.html",
     "snippet": "07. SELECT Clause - SQL Module Learn Coding Menu Module 07: The `SELECT` Statement &amp; Column Projection \u25cf Difficulty: Beginner | 2 Detailed Lessons Master querying table data in SQL using the SELECT clause, column projection, DISTINCT duplicate suppression, column aliasing ( A...",
     "topic": "Module 07: The `SELECT` Statement &amp; Column Projection",
-    "keywords": "sql, index, module, projection, statement, lessons, as, select, amp, column, this, 07:, distinct, the, navigation"
+    "keywords": "sql, index, lessons, as, projection, the, 07:, column, this, navigation, select, statement, distinct, amp, module"
   },
   {
     "title": "01. The `WHERE` Clause &amp; Comparison Filtering - SQL Database Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/08-where/01-where-filtering-basics.html",
     "snippet": "01. WHERE Filtering Basics - SQL Learn Coding Menu 01. The `WHERE` Clause &amp; Comparison Filtering \u25cf Difficulty: Beginner | Row Predicate Filtering &amp; Basic Comparisons Definition The WHERE clause filters database table rows based on specified condition predicates. Only rows...",
     "topic": "01. The `WHERE` Clause &amp; Comparison Filtering",
-    "keywords": "sql, 01 where filtering basics, marathi, example:, where salary 50000, breadcrumbs, true, select, english, coding, where condition, line-by-line, clause, comparisons, basic, numeric, stock_quantity lt 10, explanation"
+    "keywords": "sql, 01 where filtering basics, script, true, basic, numeric, navigation, practice, 01-where-filtering-basics, roman, where salary 60000, clause, multilingual, questions, text, line-by-line, beginner, where condition"
   },
   {
     "title": "02. Logical Predicates: `AND`, `OR` &amp; `NOT` - SQL Database Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/08-where/02-and-or-not-predicates.html",
     "snippet": "02. AND, OR &amp; NOT Predicates - SQL Learn Coding Menu 02. Logical Predicates: `AND`, `OR` &amp; `NOT` \u25cf Difficulty: Beginner | Compound Filtering, Precedence &amp; Boolean Logic Definition Logical operators combine multiple search criteria inside a WHERE clause: AND requires b...",
     "topic": "02. Logical Predicates: `AND`, `OR` &amp; `NOT`",
-    "keywords": "sql, 02 and or not predicates, marathi, example:, breadcrumbs, 02-and-or-not-predicates, not, predicates:, english, coding, line-by-line, where, conditions, and, explanation, practical, beginner, practice"
+    "keywords": "sql, 02 and or not predicates, script, or, with, and, conditions, navigation, practice, roman, not, multilingual, questions, compound, line-by-line, logical, beginner, coding"
   },
   {
     "title": "03. Special Operators: `IN`, `BETWEEN` &amp; Pattern Matching (`LIKE`) - SQL Database Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/08-where/03-in-between-like-operators.html",
     "snippet": "03. IN, BETWEEN &amp; LIKE Wildcards - SQL Learn Coding Menu 03. Special Operators: `IN`, `BETWEEN` &amp; Pattern Matching (`LIKE`) \u25cf Difficulty: Beginner | List Membership, Inclusive Ranges &amp; String Wildcards (`%`, `_`) Definition Special SQL comparison operators simplify fi...",
     "topic": "03. Special Operators: `IN`, `BETWEEN` &amp; Pattern Matching (`LIKE`)",
-    "keywords": "sql, 03 in between like operators, marathi, example:, breadcrumbs, matching, english, coding, range, line-by-line, 03-in-between-like-operators, between 10 and 50, in 10 20 30, pattern, special, like a, explanation, practical"
+    "keywords": "sql, 03 in between like operators, script, or, like, like a, operators:, special, navigation, practice, between, in, roman, between 10 and 50, queries, multilingual, questions, in 10 20 30"
   },
   {
     "title": "Module 08: Row Filtering with the `WHERE` Clause - SQL Database Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/08-where/index.html",
     "snippet": "08. WHERE Clause - SQL Module Learn Coding Menu Module 08: Row Filtering with the `WHERE` Clause \u25cf Difficulty: Beginner | 3 Detailed Lessons Master filtering table rows in SQL using WHERE predicates, logical operators ( AND , OR , NOT ), range checks ( BETWEEN ), list membership ...",
     "topic": "Module 08: Row Filtering with the `WHERE` Clause",
-    "keywords": "sql, index, filtering, like, module, where, navigation, lessons, not, in, between, row, 08:, and, this, or, the, with"
+    "keywords": "sql, index, clause, lessons, in, or, with, the, like, and, this, navigation, between, filtering, row, where, module, 08:"
   },
   {
     "title": "Arithmetic Operators in SQL Database - SQL Database Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/01-arithmetic-operators.html",
     "snippet": "01 Arithmetic Operators - SQL Database Learn Coding Menu Arithmetic Operators in SQL Database \u25cf Beginner Definition SQL Arithmetic Operators perform math calculations on table columns ( + , - , * , / , % ). \u26a1 Code Example SELECT product_name, price * 1.18 AS price_with_tax FROM p...",
     "topic": "Arithmetic Operators in SQL Database",
-    "keywords": "sql, 01 arithmetic operators, database, hindi, roman, script, marathi, code, navigation, arithmetic, multilingual, explanation:, operators, definition, english, 01-arithmetic-operators, example"
+    "keywords": "sql, 01 arithmetic operators, hindi, marathi, script, example, multilingual, 01-arithmetic-operators, english, operators, database, navigation, arithmetic, explanation:, roman, definition, code"
   },
   {
     "title": "Comparison & NULL Operators in SQL Database - SQL Database Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/02-comparison-operators.html",
     "snippet": "02 Comparison & NULL Operators - SQL Database Learn Coding Menu Comparison & NULL Operators in SQL Database \u25cf Beginner Definition SQL Comparison Operators compare column values ( = , != , &lt;&gt; , &lt; , &gt; , IS NULL , IS NOT NULL ). \u26a1 Code Example SELECT * FROM employees WHE...",
     "topic": "Comparison & NULL Operators in SQL Database",
-    "keywords": "sql, 02 comparison operators, marathi, is not null, operators, english, is null, database, hindi, null, comparison, lt gt, code, explanation:, 02-comparison-operators, definition, example, script"
+    "keywords": "sql, 02 comparison operators, script, example, navigation, lt gt, gt, roman, multilingual, 02-comparison-operators, operators, database, explanation:, lt, comparison, hindi, marathi, is null"
   },
   {
     "title": "Logical Operators in SQL Database - SQL Database Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/03-logical-operators.html",
     "snippet": "03 Logical Operators - SQL Database Learn Coding Menu Logical Operators in SQL Database \u25cf Beginner Definition SQL Logical Operators combine query filter conditions using AND , OR , and NOT . \u26a1 Code Example SELECT * FROM orders WHERE status = 'COMPLETED' AND NOT total_amount Multi...",
     "topic": "Logical Operators in SQL Database",
-    "keywords": "sql, 03 logical operators, marathi, not, operators, english, database, and, hindi, 03-logical-operators, code, explanation:, definition, or, script, roman, multilingual, logical"
+    "keywords": "sql, 03 logical operators, script, example, or, and, navigation, roman, not, multilingual, operators, logical, 03-logical-operators, database, explanation:, hindi, marathi, english"
   },
   {
     "title": "Pattern Matching Operators in SQL Database - SQL Database Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/04-special-pattern-operators.html",
     "snippet": "04 Pattern Matching Operators - SQL Database Learn Coding Menu Pattern Matching Operators in SQL Database \u25cf Beginner Definition SQL Pattern Matching Operators search text strings using wildcards ( LIKE , ILIKE , REGEXP / ~ ). \u26a1 Code Example SELECT * FROM customers WHERE email LIK...",
     "topic": "Pattern Matching Operators in SQL Database",
-    "keywords": "sql, 04 special pattern operators, marathi, regexp, operators, matching, english, 04-special-pattern-operators, database, ilike, pattern, hindi, code, explanation:, definition, script, roman, like"
+    "keywords": "sql, 04 special pattern operators, script, example, like, regexp, navigation, roman, multilingual, matching, operators, ilike, database, explanation:, hindi, marathi, pattern, english"
   },
   {
     "title": "Set & Range Operators in SQL Database - SQL Database Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/05-set-range-operators.html",
     "snippet": "05 Set & Range Operators - SQL Database Learn Coding Menu Set & Range Operators in SQL Database \u25cf Beginner Definition SQL Set &amp; Range Operators filter values within lists or ranges ( IN , NOT IN , BETWEEN ... AND , EXISTS ). \u26a1 Code Example SELECT * FROM products WHERE price B...",
     "topic": "Set & Range Operators in SQL Database",
-    "keywords": "sql, 05 set range operators, marathi, operators, english, range, database, 05-set-range-operators, not in, hindi, code, explanation:, in, definition, script, roman, multilingual, exists"
+    "keywords": "sql, 05 set range operators, script, example, 05-set-range-operators, navigation, in, not in, roman, between and, multilingual, operators, set, exists, database, explanation:, hindi, marathi"
   },
   {
     "title": "Quantified Operators in SQL Database - SQL Database Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/06-quantified-operators.html",
     "snippet": "06 Quantified Operators - SQL Database Learn Coding Menu Quantified Operators in SQL Database \u25cf Beginner Definition SQL Quantified Operators compare a single scalar value against every result in a subquery ( ALL , ANY / SOME ). \u26a1 Code Example SELECT * FROM products WHERE price > ...",
     "topic": "Quantified Operators in SQL Database",
-    "keywords": "sql, 06 quantified operators, marathi, operators, quantified, english, database, all, any, some, hindi, code, explanation:, definition, script, roman, multilingual, 06-quantified-operators"
+    "keywords": "sql, 06 quantified operators, script, example, navigation, roman, multilingual, quantified, operators, database, 06-quantified-operators, explanation:, hindi, marathi, any, english, some, all"
   },
   {
     "title": "09. Operators in SQL Database - SQL Database Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/09-operators/index.html",
     "snippet": "09. Operators in SQL Database - SQL Database Learn Coding Menu 09. Operators in SQL Database Welcome to the 09. Operators in SQL Database ! Explore each individual operator type lesson below. Operators Lessons # Operator Type Level Link 01 Arithmetic Operators \u25cf Beginner Open les...",
     "topic": "09. Operators in SQL Database",
-    "keywords": "sql, index, database, navigation, lessons, operators"
+    "keywords": "sql, index, lessons, operators, database, navigation"
   },
   {
     "title": "01. ORDER BY Multi-column Sorting in SQL - SQL Database Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/10-sorting-and-pagination/01-order-by-sorting.html",
     "snippet": "01. ORDER BY Sorting - SQL Database Learn Coding Menu 01. ORDER BY Multi-column Sorting in SQL \u25cf Beginner Level | Result Ordering &amp; ASC/DESC Direction What is ORDER BY? The ORDER BY clause sorts query results by one or more columns in ascending ( ASC , default) or descending ...",
     "topic": "01. ORDER BY Multi-column Sorting in SQL",
-    "keywords": "sql, 01 order by sorting, asc, code, order by, 01-order-by-sorting, multi-column, order, sorting, desc, what, example"
+    "keywords": "sql, 01 order by sorting, example, multi-column, 01-order-by-sorting, order by, sorting, what, order, desc, asc, code"
   },
   {
     "title": "02. LIMIT &amp; OFFSET Pagination in SQL - SQL Database Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/10-sorting-and-pagination/02-limit-offset-pagination.html",
     "snippet": "02. LIMIT & OFFSET Pagination - SQL Database Learn Coding Menu 02. LIMIT &amp; OFFSET Pagination in SQL \u25cf Beginner Level | Query Result Capping &amp; UI Pagination What are LIMIT &amp; OFFSET? The LIMIT clause bounds the maximum number of rows returned by a query. The optional OF...",
     "topic": "02. LIMIT &amp; OFFSET Pagination in SQL",
-    "keywords": "sql, 02 limit offset pagination, limit, items, pagination, example:, code, 02-limit-offset-pagination, are, amp, per, page, what, offset, fetching"
+    "keywords": "sql, 02 limit offset pagination, are, limit, example:, page, fetching, what, pagination, per, offset, amp, 02-limit-offset-pagination, items, code"
   },
   {
     "title": "10. SQL Sorting &amp; Pagination Module - SQL Database Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/10-sorting-and-pagination/index.html",
     "snippet": "10 Sorting & Pagination Module - SQL Database Learn Coding Menu 10. SQL Sorting &amp; Pagination Module Master result set ordering using ORDER BY and query result capping and pagination using LIMIT / OFFSET . Module Lessons 01. ORDER BY Multi-column Sorting Sort queries ascending...",
     "topic": "10. SQL Sorting &amp; Pagination Module",
-    "keywords": "sql, index, asc, limit, pagination, module, order by, lessons, amp, sorting, desc, offset"
+    "keywords": "sql, index, lessons, desc, limit, order by, sorting, pagination, offset, amp, asc, module"
   },
   {
     "title": "UPDATE & DELETE \u2013 Modifying Data - SQL Database Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/11-update-and-delete.html",
     "snippet": "11 update and delete - SQL Database Learn Coding Menu UPDATE & DELETE \u2013 Modifying Data \u25cf Beginner Definition UPDATE : A Data Manipulation Language (DML) command that modifies existing column values in specific database table rows. DELETE : A DML command that permanently removes s...",
     "topic": "UPDATE & DELETE \u2013 Modifying Data",
-    "keywords": "sql, 11 update and delete, truncate, marathi, simple, complete, employee, exercises, mini, topics, use, student, safety, mysql, modifying, removing, mistakes, common"
+    "keywords": "sql, 11 update and delete, script, example, common, troubleshooting, complete, usage, navigation, analogy:, roman, transactions, workflow, data, use, 11-update-and-delete, mini, simple"
   },
   {
     "title": "01. Row Counting &amp; Summary Aggregation (`COUNT`, `SUM`, `AVG`) - SQL Database Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/12-aggregate-functions/01-count-sum-avg.html",
     "snippet": "01. COUNT, SUM &amp; AVG Functions - SQL Learn Coding Menu 01. Row Counting &amp; Summary Aggregation (`COUNT`, `SUM`, `AVG`) \u25cf Difficulty: Beginner | Statistical Aggregation, Total Sums &amp; Mean Averages Definition Aggregate functions collapse multiple row values into a single...",
     "topic": "01. Row Counting &amp; Summary Aggregation (`COUNT`, `SUM`, `AVG`)",
-    "keywords": "sql, 01 count sum avg, marathi, example:, breadcrumbs, counting, row, english, coding, line-by-line, statistics, count, avg salary, sum, avg col, sum col, explanation, practical"
+    "keywords": "sql, 01 count sum avg, script, count, navigation, practice, avg col, sum col, roman, multilingual, questions, line-by-line, avg, row, beginner, statistics, sum, coding"
   },
   {
     "title": "02. Extremes Extraction (`MIN`, `MAX`) &amp; `NULL` Value Handling in Aggregations - SQL Database Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/12-aggregate-functions/02-min-max-and-null-handling.html",
     "snippet": "02. MIN, MAX &amp; NULL Handling - SQL Learn Coding Menu 02. Extremes Extraction (`MIN`, `MAX`) &amp; `NULL` Value Handling in Aggregations \u25cf Difficulty: Beginner | Extremes, Null Ignoring Rules &amp; Coalescing Definition MIN(col) and MAX(col) extract the lowest and highest non-...",
     "topic": "02. Extremes Extraction (`MIN`, `MAX`) &amp; `NULL` Value Handling in Aggregations",
-    "keywords": "sql, 02 min max and null handling, value, aggregations, marathi, example:, breadcrumbs, min salary, extraction, english, coding, line-by-line, coalesce bonus 0, avg commission, count, commission, explanation, extremes"
+    "keywords": "sql, 02 min max and null handling, script, min salary, count, min col, navigation, max col, practice, coalesce bonus 0, roman, multilingual, questions, commission, avg commission, line-by-line, extraction, beginner"
   },
   {
     "title": "Module 12: SQL Aggregate Functions - SQL Database Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/12-aggregate-functions/index.html",
     "snippet": "12. Aggregate Functions - SQL Module Learn Coding Menu Module 12: SQL Aggregate Functions \u25cf Difficulty: Beginner | 2 Detailed Lessons Master summary statistical calculations across table sets using aggregate functions: COUNT() , SUM() , AVG() , MIN() , MAX() , and NULL handling i...",
     "topic": "Module 12: SQL Aggregate Functions",
-    "keywords": "sql, index, min, module, aggregate, avg, count, navigation, 12:, lessons, sum, functions, max, this"
+    "keywords": "sql, index, lessons, min, sum, 12:, count, this, aggregate, navigation, max, functions, avg, module"
   },
   {
     "title": "01. Data Grouping (`GROUP BY`) &amp; Per-Category Summaries - SQL Database Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/13-group-by-and-having/01-group-by-grouping.html",
     "snippet": "01. GROUP BY Clause - SQL Learn Coding Menu 01. Data Grouping (`GROUP BY`) &amp; Per-Category Summaries \u25cf Difficulty: Beginner | Categorical Grouping &amp; Group Aggregations Definition The GROUP BY clause groups rows sharing identical values in specified columns into summary row...",
     "topic": "01. Data Grouping (`GROUP BY`) &amp; Per-Category Summaries",
-    "keywords": "sql, 01 group by grouping, marathi, example:, breadcrumbs, department_id, select, english, coding, line-by-line, count, avg salary, sum, explanation, practical, beginner, grouping, practice"
+    "keywords": "sql, 01 group by grouping, script, group by column_name, count, department_id, 01-group-by-grouping, navigation, per-category, practice, roman, group by column, sum amount, data, multilingual, questions, grouping, group by department_id"
   },
   {
     "title": "02. Aggregate Group Filtering (`HAVING`) vs Row Filtering (`WHERE`) - SQL Database Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/13-group-by-and-having/02-having-clause-filtering.html",
     "snippet": "02. HAVING Clause - SQL Learn Coding Menu 02. Aggregate Group Filtering (`HAVING`) vs Row Filtering (`WHERE`) \u25cf Difficulty: Intermediate | Group Filtering, Execution Order &amp; HAVING Predicates Definition The HAVING clause filters aggregated groups produced by GROUP BY based on...",
     "topic": "02. Aggregate Group Filtering (`HAVING`) vs Row Filtering (`WHERE`)",
-    "keywords": "sql, 02 having clause filtering, marathi, example:, breadcrumbs, row, english, coding, line-by-line, aggregate, having count 5, explanation, practical, beginner, where status active, practice, filtering, hindi"
+    "keywords": "sql, 02 having clause filtering, script, navigation, practice, 02-having-clause-filtering, roman, having, multilingual, questions, line-by-line, row, beginner, where status active, group, groups, coding, explanation:"
   },
   {
     "title": "Module 13: Data Grouping (`GROUP BY`) &amp; Aggregate Filtering (`HAVING`) - SQL Database Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/13-group-by-and-having/index.html",
     "snippet": "13. GROUP BY &amp; HAVING - SQL Module Learn Coding Menu Module 13: Data Grouping (`GROUP BY`) &amp; Aggregate Filtering (`HAVING`) \u25cf Difficulty: Beginner to Intermediate | 2 Detailed Lessons Master grouping table rows by categorical values using GROUP BY , computing per-group su...",
     "topic": "Module 13: Data Grouping (`GROUP BY`) &amp; Aggregate Filtering (`HAVING`)",
-    "keywords": "sql, index, filtering, module, aggregate, where, having, lessons, group, amp, group by, this, data, navigation, 13:, grouping"
+    "keywords": "sql, index, having, lessons, data, group by, grouping, this, aggregate, amp, navigation, filtering, where, 13:, module, group"
   },
   {
     "title": "01. The INNER JOIN Clause in SQL - SQL Database Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/01-inner-join.html",
     "snippet": "01. INNER JOIN Clause - SQL Curriculum Learn Coding Menu 01. The INNER JOIN Clause in SQL \u25cf Difficulty: Beginner to Intermediate | Matching Rows Across Relational Tables &amp; Foreign Keys Definition An INNER JOIN selects records that have matching values in both queried relation...",
     "topic": "01. The INNER JOIN Clause in SQL",
-    "keywords": "sql, 01 inner join, marathi, on, inner join, output, english, coding, clause, users id orders user_id, inner, practical, the, practice, hindi, 01-inner-join, customers, code"
+    "keywords": "sql, 01 inner join, script, example, inner join, navigation, practice, join, roman, clause, multilingual, questions, users id orders user_id, inner, expected, on, invoices, customers"
   },
   {
     "title": "02. The LEFT JOIN (Outer Join) Clause in SQL - SQL Database Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/02-left-join.html",
     "snippet": "02. LEFT JOIN Clause - SQL Curriculum Learn Coding Menu 02. The LEFT JOIN (Outer Join) Clause in SQL \u25cf Difficulty: Beginner to Intermediate | Retaining All Left Table Rows &amp; NULL Preservation Definition A LEFT JOIN (or LEFT OUTER JOIN ) returns ALL records from the left table...",
     "topic": "02. The LEFT JOIN (Outer Join) Clause in SQL",
-    "keywords": "sql, 02 left join, marathi, left outer join, inner join, output, 02-left-join, english, coding, clause, outer, left, practical, the, practice, hindi, where right_table id is null, null"
+    "keywords": "sql, 02 left join, script, example, 02-left-join, inner join, left, navigation, practice, join, roman, clause, multilingual, questions, left join, expected, outer, coding"
   },
   {
     "title": "03. The RIGHT JOIN (Outer Join) Clause in SQL - SQL Database Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/03-right-join.html",
     "snippet": "03. RIGHT JOIN Clause - SQL Curriculum Learn Coding Menu 03. The RIGHT JOIN (Outer Join) Clause in SQL \u25cf Difficulty: Beginner to Intermediate | Retaining All Right Table Rows &amp; Symmetric Outer Joins Definition A RIGHT JOIN (or RIGHT OUTER JOIN ) returns ALL records from the r...",
     "topic": "03. The RIGHT JOIN (Outer Join) Clause in SQL",
-    "keywords": "sql, 03 right join, marathi, right, output, english, coding, right join, clause, outer, right outer join, practical, the, practice, hindi, 03-right-join, null, code"
+    "keywords": "sql, 03 right join, script, example, 03-right-join, departments, navigation, practice, join, roman, clause, multilingual, questions, left join, expected, right join, right outer join, outer"
   },
   {
     "title": "04. The FULL OUTER JOIN Clause in SQL - SQL Database Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/04-full-outer-join.html",
     "snippet": "04. FULL OUTER JOIN Clause - SQL Curriculum Learn Coding Menu 04. The FULL OUTER JOIN Clause in SQL \u25cf Difficulty: Beginner to Intermediate | Combining All Rows &amp; Full Relational Inclusion Definition A FULL OUTER JOIN (or FULL JOIN ) returns ALL records when there is a match i...",
     "topic": "04. The FULL OUTER JOIN Clause in SQL",
-    "keywords": "sql, 04 full outer join, marathi, 04-full-outer-join, union, output, full join, english, coding, right join, clause, outer, practical, the, practice, hindi, null, code"
+    "keywords": "sql, 04 full outer join, script, example, navigation, practice, join, roman, clause, multilingual, questions, full, union, 04-full-outer-join, left join, expected, right join, outer"
   },
   {
     "title": "05. The CROSS JOIN Clause &amp; Cartesian Product - SQL Database Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/05-cross-join.html",
     "snippet": "05. CROSS JOIN Clause - SQL Curriculum Learn Coding Menu 05. The CROSS JOIN Clause &amp; Cartesian Product \u25cf Difficulty: Beginner to Intermediate | Cartesian Product, All Permutation Pairings Definition A CROSS JOIN produces the Cartesian Product of two tables, pairing every sing...",
     "topic": "05. The CROSS JOIN Clause &amp; Cartesian Product",
-    "keywords": "sql, 05 cross join, marathi, on, output, english, coding, ranks, clause, practical, the, 05-cross-join, practice, hindi, code, explanation:, cross, questions"
+    "keywords": "sql, 05 cross join, cartesian, script, example, ranks, navigation, practice, product, join, roman, clause, 05-cross-join, multilingual, questions, expected, on, cross join"
   },
   {
     "title": "06. The SELF JOIN Pattern in SQL - SQL Database Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/06-self-join.html",
     "snippet": "06. SELF JOIN Clause - SQL Curriculum Learn Coding Menu 06. The SELF JOIN Pattern in SQL \u25cf Difficulty: Beginner to Intermediate | Hierarchical Self-Referential Table Queries Definition A SELF JOIN is a regular join in which a table is joined with itself. It is essential for query...",
     "topic": "06. The SELF JOIN Pattern in SQL",
-    "keywords": "sql, 06 self join, marathi, output, mgr, english, coding, categories, pattern, 06-self-join, self join, practical, the, practice, hindi, code, explanation:, questions"
+    "keywords": "sql, 06 self join, script, example, navigation, practice, join, roman, 06-self-join, multilingual, questions, self, self join, emp, categories, left join, expected, mgr"
   },
   {
     "title": "14. Relational Table Joins Module - SQL Database Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/14-joins/index.html",
     "snippet": "14. SQL Table Joins Module - SQL Curriculum Learn Coding Menu 14. Relational Table Joins Module Master INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, CROSS JOIN (Cartesian product), and SELF JOIN relational queries in SQL. Module Lessons # Lesson Title Difficulty Link 01 01....",
     "topic": "14. Relational Table Joins Module",
-    "keywords": "sql, index, table, module, lessons, joins, navigation, relational"
+    "keywords": "sql, index, table, lessons, joins, relational, navigation, module"
   },
   {
     "title": "SQL Built-in Functions: String, Numeric, Date & NULL Handling - SQL Database Curriculum",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/15-sql-functions.html",
     "snippet": "15 sql functions - SQL Database Learn Coding Menu SQL Built-in Functions: String, Numeric, Date & NULL Handling \u25cf Intermediate --- Definition An SQL Function is a built-in operation that accepts input values (column data or literals), performs a calculation or transformation, and...",
     "topic": "SQL Built-in Functions: String, Numeric, Date & NULL Handling",
-    "keywords": "sql, 15 sql functions, marathi, complete, nullif, performance, exercises, mini, topics, round, concat, time, mathematical, functions:, product_catalog, string, datediff, mistakes"
+    "keywords": "sql, 15 sql functions, time, script, example, common, numeric, calculations, troubleshooting, count, complete, usage, navigation, product_catalog, practice, upper, char_length, floor"
   },
   {
     "title": "Conditional Logic with CASE Expressions in SQL - SQL Database Curriculum",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/16-case-expressions.html",
     "snippet": "16 case expressions - SQL Database Learn Coding Menu Conditional Logic with CASE Expressions in SQL \u25cf Intermediate --- Definition The SQL CASE expression is a conditional expression that evaluates a sequence of boolean conditions and returns a scalar value when the first conditio...",
     "topic": "Conditional Logic with CASE Expressions in SQL",
-    "keywords": "sql, 16 case expressions, metrics, marathi, simple, mini, exercises, then, topics, order by, when, true, select, conditional, use, bulk, categorizing, with"
+    "keywords": "sql, 16 case expressions, script, example, metrics, common, troubleshooting, with, true, when, usage, order by, navigation, sizes, practice, priority, searched, expressions"
   },
   {
     "title": "Subqueries & Nested Queries in SQL - SQL Database Curriculum",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/17-complex-queries/01-subqueries.html",
     "snippet": "17 subqueries - SQL Database Learn Coding Menu Subqueries & Nested Queries in SQL \u25cf Intermediate --- Definition A Subquery (also called an Inner Query or Nested Query ) is an SQL query embedded inside an Outer Query ( SELECT , INSERT , UPDATE , DELETE , or FROM clause) whose comp...",
     "topic": "Subqueries & Nested Queries in SQL",
-    "keywords": "sql, 01 subqueries, unified, 01-subqueries, marathi, derived, complete, mini, exercises, topics, not, select, operators, row, behavior:, categories, from, clause"
+    "keywords": "sql, 01 subqueries, script, example, common, nested, scalar, value:, troubleshooting, complete, column, usage, navigation, correlated, practice, returns, in, 01-subqueries"
   },
   {
     "title": "Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT - SQL Database Curriculum",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/17-complex-queries/02-set-operations.html",
     "snippet": "18 set operations - SQL Database Learn Coding Menu Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT \u25cf Intermediate --- Definition & Fundamental Concepts An SQL Set Operation combines the result sets of two or more independent SELECT queries into a single unified ...",
     "topic": "Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT",
-    "keywords": "sql, 02 set operations, essential, marathi, mini, combining, exercises, select, chapter, operators, reproducible, avoid, mysql, outputs, fundamental, them, database, all"
+    "keywords": "sql, 02 set operations, them, for, sample, common, with, primary, version, navigation, practice, all, examples, four, data, avoid, compatibility, mini"
   },
   {
     "title": "17. Complex Queries & Set Operations Module - SQL Database Curriculum",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/17-complex-queries/index.html",
     "snippet": "17. Complex Queries & Set Operations Module - SQL Database Learn Coding Menu 17. Complex Queries & Set Operations Module Welcome to the 17. Complex Queries & Set Operations Module ! Follow the structured sub-topic lessons below. Module Lessons # Lesson Title Level Link 01 Subquer...",
     "topic": "17. Complex Queries & Set Operations Module",
-    "keywords": "sql, index, operations, module, complex, queries, lessons, set, navigation"
+    "keywords": "sql, index, queries, lessons, complex, set, navigation, module, operations"
   },
   {
     "title": "01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`) - SQL Database Curriculum",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/18-constraints-and-data-integrity/01-not-null-unique-check-default.html",
     "snippet": "01. SQL Column Constraints (NOT NULL, UNIQUE, CHECK, DEFAULT) - SQL Curriculum Learn Coding Menu 01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`) \u25cf Difficulty: Beginner to Intermediate | Enforcing Domain Integrity, Validation Rules &amp; Default Fallbacks Definit...",
     "topic": "01. Column Constraints (`NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`)",
-    "keywords": "sql, 01 not null unique check default, marathi, 01-not-null-unique-check-default, not, output, types, english, coding, email varchar 100 unique, column, practical, why, practice, hindi, null, default, code"
+    "keywords": "sql, 01 not null unique check default, script, example, constraint, unique, column, navigation, practice, roman, not, default, multilingual, questions, email varchar 100 unique, expected, check, types"
   },
   {
     "title": "02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`) - SQL Database Curriculum",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/18-constraints-and-data-integrity/02-referential-integrity-cascading.html",
     "snippet": "02. Referential Integrity &amp; Cascading Foreign Keys - SQL Curriculum Learn Coding Menu 02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`) \u25cf Difficulty: Intermediate | Foreign Key Relationships, Orphan Rows &amp; Cascade Rules Definition Referential Integri...",
     "topic": "02. Referential Integrity &amp; Cascading Actions (`ON DELETE CASCADE`)",
-    "keywords": "sql, 02 referential integrity cascading, integrity, marathi, no action, output, english, coding, authors, cascade, delete, practical, why, practice, foreign, hindi, null, code"
+    "keywords": "sql, 02 referential integrity cascading, script, example, author_id, navigation, cascading, key, practice, roman, referential, books, multilingual, questions, on delete restrict, authors, 02-referential-integrity-cascading, delete"
   },
   {
     "title": "18. Constraints &amp; Data Integrity Module - SQL Database Curriculum",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/18-constraints-and-data-integrity/index.html",
     "snippet": "18. Constraints &amp; Data Integrity Module - SQL Curriculum Learn Coding Menu 18. Constraints &amp; Data Integrity Module Master domain integrity constraints (NOT NULL, UNIQUE, CHECK, DEFAULT), foreign keys, referential integrity, orphan row prevention, and cascading deletion ru...",
     "topic": "18. Constraints &amp; Data Integrity Module",
-    "keywords": "sql, index, integrity, module, constraints, lessons, amp, data, navigation"
+    "keywords": "sql, index, lessons, data, constraints, navigation, integrity, amp, module"
   },
   {
     "title": "01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal - SQL Database Curriculum",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/19-normalization/01-first-normal-form-1nf.html",
     "snippet": "01. First Normal Form (1NF) - SQL Curriculum Learn Coding Menu 01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal \u25cf Difficulty: Intermediate | Relational Normalization, Atomic Cell Values &amp; Primary Key Integrity Definition A relational database table is...",
     "topic": "01. First Normal Form (1NF): Atomic Values &amp; Repeating Groups Removal",
-    "keywords": "sql, 01 first normal form 1nf, non-1nf, marathi, example:, schema, removal, output, english, coding, 1nf, cricket football, form, repeating, un-normalized, where, first, 01-first-normal-form-1nf"
+    "keywords": "sql, 01 first normal form 1nf, script, first, navigation, 01-first-normal-form-1nf, practice, roman, multilingual, questions, phone1 phone2, form, values, expected, groups, schema, coding, output"
   },
   {
     "title": "02. Second Normal Form (2NF): Eliminating Partial Dependencies - SQL Database Curriculum",
@@ -596,7 +596,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/19-normalization/02-second-normal-form-2nf.html",
     "snippet": "02. Second Normal Form (2NF) - SQL Curriculum Learn Coding Menu 02. Second Normal Form (2NF): Eliminating Partial Dependencies \u25cf Difficulty: Intermediate | Composite Primary Keys &amp; Full Functional Dependency Definition A table is in Second Normal Form (2NF) if it is in 1NF an...",
     "topic": "02. Second Normal Form (2NF): Eliminating Partial Dependencies",
-    "keywords": "sql, 02 second normal form 2nf, marathi, second, partial, example:, output, english, coding, 02-second-normal-form-2nf, eliminating, form, into, 2nf, practical, practice, hindi, code"
+    "keywords": "sql, 02 second normal form 2nf, script, 2nf, navigation, practice, key, roman, multilingual, questions, resolving, eliminating, second, form, 02-second-normal-form-2nf, expected, coding, into"
   },
   {
     "title": "03. Third Normal Form (3NF): Eliminating Transitive Dependencies - SQL Database Curriculum",
@@ -606,7 +606,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/19-normalization/03-third-normal-form-3nf.html",
     "snippet": "03. Third Normal Form (3NF) - SQL Curriculum Learn Coding Menu 03. Third Normal Form (3NF): Eliminating Transitive Dependencies \u25cf Difficulty: Intermediate | Transitive Functional Dependencies &amp; Non-Key Attribute Decoupling Definition A table is in Third Normal Form (3NF) if i...",
     "topic": "03. Third Normal Form (3NF): Eliminating Transitive Dependencies",
-    "keywords": "sql, 03 third normal form 3nf, marathi, example:, transitive, output, english, coding, 03-third-normal-form-3nf, eliminating, form, into, practical, practice, hindi, code, explanation:, 3nf"
+    "keywords": "sql, 03 third normal form 3nf, script, navigation, practice, transitive, roman, multilingual, questions, resolving, eliminating, form, expected, 03-third-normal-form-3nf, coding, into, explanation:, challenge"
   },
   {
     "title": "04. Boyce-Codd Normal Form (BCNF / 3.5NF) - SQL Database Curriculum",
@@ -616,7 +616,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/19-normalization/04-boyce-codd-normal-form-bcnf.html",
     "snippet": "04. Boyce-Codd Normal Form (BCNF) - SQL Curriculum Learn Coding Menu 04. Boyce-Codd Normal Form (BCNF / 3.5NF) \u25cf Difficulty: Advanced | Superkey Constraints &amp; Overlapping Candidate Keys Definition Boyce-Codd Normal Form (BCNF) , also called 3.5NF, is a stricter version of 3NF...",
     "topic": "04. Boyce-Codd Normal Form (BCNF / 3.5NF)",
-    "keywords": "sql, 04 boyce codd normal form bcnf, marathi, 04-boyce-codd-normal-form-bcnf, output, english, coding, form, 5nf, practical, practice, hindi, code, explanation:, questions, definition, challenge, script"
+    "keywords": "sql, 04 boyce codd normal form bcnf, script, example, boyce-codd, 5nf, navigation, practice, roman, 04-boyce-codd-normal-form-bcnf, multilingual, questions, form, bcnf, expected, coding, explanation:, challenge"
   },
   {
     "title": "05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs - SQL Database Curriculum",
@@ -626,7 +626,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/19-normalization/05-fourth-normal-form-4nf-and-denormalization.html",
     "snippet": "05. 4NF &amp; Controlled Denormalization - SQL Curriculum Learn Coding Menu 05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs \u25cf Difficulty: Advanced | Multi-Valued Dependencies (MVDs) &amp; OLAP Denormalization Definition A table is in Fourth Normal Form (4...",
     "topic": "05. Fourth Normal Form (4NF) &amp; Controlled Denormalization Trade-offs",
-    "keywords": "sql, 05 fourth normal form 4nf and denormalization, marathi, controlled, 05-fourth-normal-form-4nf-and-denormalization, output, english, coding, form, denormalization, practical, practice, hindi, code, explanation:, questions, 4nf, trade-offs"
+    "keywords": "sql, 05 fourth normal form 4nf and denormalization, script, example, 05-fourth-normal-form-4nf-and-denormalization, navigation, practice, fourth, controlled, roman, multilingual, questions, form, expected, 4nf, coding, explanation:, challenge"
   },
   {
     "title": "19. Database Normalization &amp; Normal Forms Module - SQL Database Curriculum",
@@ -636,7 +636,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/19-normalization/index.html",
     "snippet": "19. Database Normalization &amp; Normal Forms Module - SQL Curriculum Learn Coding Menu 19. Database Normalization &amp; Normal Forms Module Master First Normal Form (1NF), Second Normal Form (2NF), Third Normal Form (3NF), Boyce-Codd Normal Form (BCNF), Fourth Normal Form (4NF),...",
     "topic": "19. Database Normalization &amp; Normal Forms Module",
-    "keywords": "sql, index, database, module, lessons, normalization, amp, normal, forms, navigation"
+    "keywords": "sql, index, lessons, database, navigation, normalization, normal, amp, module, forms"
   },
   {
     "title": "01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction - SQL Database Curriculum",
@@ -646,7 +646,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/20-views/01-standard-views.html",
     "snippet": "01. Standard Database Views - SQL Curriculum Learn Coding Menu 01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction \u25cf Difficulty: Intermediate | Virtual Table Views, Query Abstraction &amp; Column Access Control Definition A **Standard View** in SQL is a virtual ...",
     "topic": "01. Standard Virtual Views (`CREATE VIEW`) &amp; Security Abstraction",
-    "keywords": "sql, 01 standard views, marathi, views, create view, output, english, coding, active_orders_view, standard, view, create, practical, security, why, practice, hindi, 01-standard-views"
+    "keywords": "sql, 01 standard views, script, example, view, standard, navigation, practice, roman, views, multilingual, questions, active_orders_view, 01-standard-views, expected, abstraction, virtual, coding"
   },
   {
     "title": "02. Updatable Views &amp; `WITH CHECK OPTION` Clause - SQL Database Curriculum",
@@ -656,7 +656,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/20-views/02-updatable-views.html",
     "snippet": "02. Updatable Views &amp; WITH CHECK OPTION - SQL Curriculum Learn Coding Menu 02. Updatable Views &amp; `WITH CHECK OPTION` Clause \u25cf Difficulty: Advanced | Modifying Data Through Views &amp; Integrity Check Constraints Definition An Updatable View allows INSERT , UPDATE , and DE...",
     "topic": "02. Updatable Views &amp; `WITH CHECK OPTION` Clause",
-    "keywords": "sql, 02 updatable views, option, marathi, views, select, union, output, english, coding, clause, where, delete, update, practical, practice, with check option, hindi"
+    "keywords": "sql, 02 updatable views, for, example, script, with, option, navigation, practice, roman, views, clause, multilingual, questions, updatable, union, delete, expected"
   },
   {
     "title": "03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies - SQL Database Curriculum",
@@ -666,7 +666,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/20-views/03-materialized-views.html",
     "snippet": "03. Materialized Views - SQL Curriculum Learn Coding Menu 03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies \u25cf Difficulty: Advanced | Physical Query Result Persistence, Refresh Mechanics &amp; Indexing Views Definition A Materialized View (supported in d...",
     "topic": "03. Materialized Views (`CREATE MATERIALIZED VIEW`) &amp; Refresh Strategies",
-    "keywords": "sql, 03 materialized views, marathi, refresh, views, concurrently, output, english, coding, strategies, 03-materialized-views, view, create, practical, why, practice, hindi, code"
+    "keywords": "sql, 03 materialized views, script, example, view, navigation, practice, materialized, roman, views, multilingual, questions, 03-materialized-views, expected, strategies, refresh materialized view, coding, explanation:"
   },
   {
     "title": "20. Database Views &amp; Materialized Views Module - SQL Database Curriculum",
@@ -676,7 +676,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/20-views/index.html",
     "snippet": "20. Database Views &amp; Materialized Views Module - SQL Curriculum Learn Coding Menu 20. Database Views &amp; Materialized Views Module Master standard virtual views, security abstractions, updatable views with WITH CHECK OPTION, materialized views, refresh strategies, and view ...",
     "topic": "20. Database Views &amp; Materialized Views Module",
-    "keywords": "sql, index, database, module, views, navigation, lessons, amp, materialized"
+    "keywords": "sql, index, views, lessons, database, navigation, materialized, amp, module"
   },
   {
     "title": "\u26a1 SQL Indexes & Query Performance Tuning - SQL Database Curriculum",
@@ -685,8 +685,8 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "file": "01-indexes-and-performance.html",
     "url": "SQL/21-db-administration/01-indexes-and-performance.html",
     "snippet": "21 indexes and performance - SQL Database Learn Coding Menu \u26a1 SQL Indexes & Query Performance Tuning \u25cf Advanced --- Definition An index in a Relational Database Management System (RDBMS) is a persistent data structure (typically a B-Tree ) maintained by the database engine to loc...",
-    "topic": "SQL Indexes & Query Performance Tuning",
-    "keywords": "sql, 01 indexes and performance, marathi, performance, selection, mini, exercises, 01-indexes-and-performance, invalidation, topics, removal, optimization, walkthrough, select, rule, types, reproducible, range"
+    "topic": "\u26a1 SQL Indexes & Query Performance Tuning",
+    "keywords": "sql, 01 indexes and performance, script, troubleshooting, columns, common, balanced, guidance, full-text, engine, tuning, show, usage, selection, drop, navigation, indexes:, full table scan"
   },
   {
     "title": "Chapter 22 \u2014 Transactions & ACID in SQL - SQL Database Curriculum",
@@ -696,7 +696,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/21-db-administration/02-transactions.html",
     "snippet": "22 transactions - SQL Database Learn Coding Menu Chapter 22 \u2014 Transactions & ACID in SQL \u25cf Advanced --- Definition An SQL Transaction is a single logical unit of database work consisting of one or more SQL execution steps. A transaction ensures that either all statements execute ...",
     "topic": "Chapter 22 \u2014 Transactions & ACID in SQL",
-    "keywords": "sql, 02 transactions, marathi, levels, partial, mini, exercises, topics, anomalies, chapter, reproducible, avoid, mysql, them, autocommit, 02-transactions, transfer, pattern"
+    "keywords": "sql, 02 transactions, them, sample, common, concurrency, transfer, navigation, practice, demonstrations:, commit, savepoint, transactions, data, avoid, mini, chapter, money"
   },
   {
     "title": "21. Database Administration Module (Indexes & Transactions) - SQL Database Curriculum",
@@ -706,7 +706,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/21-db-administration/index.html",
     "snippet": "21. Database Administration Module (Indexes & Transactions) - SQL Database Learn Coding Menu 21. Database Administration Module (Indexes & Transactions) Welcome to the 21. Database Administration Module (Indexes & Transactions) ! Follow the structured sub-topic lessons below. Mod...",
     "topic": "21. Database Administration Module (Indexes & Transactions)",
-    "keywords": "sql, index, database, module, transactions, indexes, lessons, administration, navigation"
+    "keywords": "sql, index, administration, lessons, database, navigation, module, indexes, transactions"
   },
   {
     "title": "01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`) - SQL Database Curriculum",
@@ -716,7 +716,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/22-transactions-and-concurrency/01-acid-properties-and-commit-rollback.html",
     "snippet": "01. ACID Properties &amp; Transaction Control - SQL Curriculum Learn Coding Menu 01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`) \u25cf Difficulty: Advanced | Transaction Boundaries, Atomic Execution &amp; Rollback Persistence Definition A database tr...",
     "topic": "01. ACID Properties &amp; Transaction Control (`COMMIT`, `ROLLBACK`, `SAVEPOINT`)",
-    "keywords": "sql, 01 acid properties and commit rollback, marathi, output, english, coding, begin transaction, commit, practical, why, practice, hindi, code, explanation:, acid, questions, control, definition"
+    "keywords": "sql, 01 acid properties and commit rollback, script, example, navigation, practice, roman, savepoint, commit, multilingual, questions, 01-acid-properties-and-commit-rollback, transaction, expected, rollback, coding, explanation:, why"
   },
   {
     "title": "02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking - SQL Database Curriculum",
@@ -726,7 +726,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/22-transactions-and-concurrency/02-isolation-levels-and-locking.html",
     "snippet": "02. Isolation Levels &amp; Database Locking - SQL Curriculum Learn Coding Menu 02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking \u25cf Difficulty: Advanced | Dirty Reads, Non-Repeatable Reads, Phantom Reads &amp; Locking Strategies Definition Transaction Isolation...",
     "topic": "02. Transaction Isolation Levels, Concurrency Anomalies &amp; Locking",
-    "keywords": "sql, 02 isolation levels and locking, repeatable read, levels, marathi, example:, select for update, anomalies, serializable, output, row, english, coding, read uncommitted, setting, update, read committed, concurrency"
+    "keywords": "sql, 02 isolation levels and locking, for, script, locking, concurrency, navigation, 02-isolation-levels-and-locking, practice, select for update, roman, read uncommitted, multilingual, questions, repeatable read, transaction, explicit, anomalies"
   },
   {
     "title": "22. Transactions &amp; Concurrency Module - SQL Database Curriculum",
@@ -736,7 +736,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/22-transactions-and-concurrency/index.html",
     "snippet": "22. Transactions &amp; Concurrency Module - SQL Curriculum Learn Coding Menu 22. Transactions &amp; Concurrency Module Master database transaction boundaries, ACID properties (Atomicity, Consistency, Isolation, Durability), COMMIT, ROLLBACK, SAVEPOINT, Isolation Levels, dirty rea...",
     "topic": "22. Transactions &amp; Concurrency Module",
-    "keywords": "sql, index, module, transactions, lessons, amp, navigation, concurrency"
+    "keywords": "sql, index, lessons, concurrency, navigation, amp, module, transactions"
   },
   {
     "title": "Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause - SQL Database Curriculum",
@@ -746,7 +746,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/23-advanced-sql/01-common-table-expressions.html",
     "snippet": "23 ctes - SQL Database Learn Coding Menu Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause \u25cf Advanced --- Definition & Fundamental Concepts A Common Table Expression (CTE) is a temporary, named result set defined using the WITH clause that exists exclusively within the e...",
     "topic": "Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause",
-    "keywords": "sql, 01 common table expressions, marathi, performance, mini, employees, exercises, create view, select, chapter, reproducible, select version, fundamental, with cte_name as, clause, subqueries, basic, mistakes"
+    "keywords": "sql, 01 common table expressions, sample, common, basic, with, departments, create temporary table, 01-common-table-expressions, navigation, practice, select version, pitfalls, expressions, examples, clause, ctes, data"
   },
   {
     "title": "\ud83d\udd04 Recursive CTEs in SQL - SQL Database Curriculum",
@@ -756,7 +756,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/23-advanced-sql/02-recursive-ctes.html",
     "snippet": "24 recursive ctes - SQL Database Learn Coding Menu \ud83d\udd04 Recursive CTEs in SQL \u25cf Advanced Definition A Recursive CTE (Common Table Expression) is a self-referencing temporary result set defined using the WITH RECURSIVE clause. It is used to traverse hierarchical or network graph data...",
     "topic": "\ud83d\udd04 Recursive CTEs in SQL",
-    "keywords": "sql, 02 recursive ctes, ancestry, marathi, simple, employee, mini, limits, exercises, breadcrumb, topics, maximum, employees, hierarchy, walkthrough, use, dataset, reproducible"
+    "keywords": "sql, 02 recursive ctes, 02-recursive-ctes, script, troubleshooting, common, numeric, breadcrumb, sequences, maximum, usage, navigation, with recursive, practice, depth 1, analogy:, join, roman"
   },
   {
     "title": "Chapter 25 \u2014 SQL Window Functions - SQL Database Curriculum",
@@ -766,7 +766,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/23-advanced-sql/03-window-functions.html",
     "snippet": "25 window functions - SQL Database Learn Coding Menu Chapter 25 \u2014 SQL Window Functions \u25cf Advanced --- Definition & Fundamental Concepts An SQL Window Function performs a calculation across a set of table rows that are related to the current row (called a Window Frame ). Unlike st...",
     "topic": "Chapter 25 \u2014 SQL Window Functions",
-    "keywords": "sql, 03 window functions, value, marathi, mini, performance, over partition by order by, exercises, dense_rank, order by, chapter, reproducible, lead, select version, range, fundamental, functions:, function_name expression"
+    "keywords": "sql, 03 window functions, 03-window-functions, sample, common, guidance, moving, first, and, ranking, navigation, over partition by order by, practice, contrast, order by, access, select version, pitfalls"
   },
   {
     "title": "23. Advanced SQL Module (CTEs & Window Functions) - SQL Database Curriculum",
@@ -776,7 +776,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/23-advanced-sql/index.html",
     "snippet": "23. Advanced SQL Module (CTEs & Window Functions) - SQL Database Learn Coding Menu 23. Advanced SQL Module (CTEs & Window Functions) Welcome to the 23. Advanced SQL Module (CTEs & Window Functions) ! Follow the structured sub-topic lessons below. Module Lessons # Lesson Title Lev...",
     "topic": "23. Advanced SQL Module (CTEs & Window Functions)",
-    "keywords": "sql, index, module, ctes, navigation, lessons, window, functions, advanced"
+    "keywords": "sql, index, ctes, lessons, advanced, window, navigation, functions, module"
   },
   {
     "title": "01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary) - SQL Database Curriculum",
@@ -786,7 +786,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/24-indexing-and-optimization/01-index-types-b-tree-hash.html",
     "snippet": "01. Database Index Types (B-Tree, Hash, Clustered) - SQL Curriculum Learn Coding Menu 01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary) \u25cf Difficulty: Advanced | B-Tree Data Structures, Index Lookups, Clustered Indexes &amp; Write Trade-offs Definition A Datab...",
     "topic": "01. Database Index Architecture (B-Tree, Hash, Clustered vs Secondary)",
-    "keywords": "sql, 01 index types b tree hash, marathi, clustered, output, architecture, english, coding, database, where, delete, update, secondary, practical, b-tree, why, create index, idx_orders_customer_date"
+    "keywords": "sql, 01 index types b tree hash, script, example, primary key, 01-index-types-b-tree-hash, unique, architecture, navigation, practice, roman, clustered, create index, secondary, multilingual, questions, delete, expected"
   },
   {
     "title": "02. `EXPLAIN` Execution Plans, Index Scans &amp; Query Tuning - SQL Database Curriculum",
@@ -796,7 +796,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/24-indexing-and-optimization/02-explain-execution-plans-query-tuning.html",
     "snippet": "02. EXPLAIN Execution Plans &amp; Query Tuning - SQL Curriculum Learn Coding Menu 02. `EXPLAIN` Execution Plans, Index Scans &amp; Query Tuning \u25cf Difficulty: Advanced | Query Optimizer Analysis, Execution Cost Metrics &amp; Table Scans Definition The EXPLAIN statement (or EXPLAIN...",
     "topic": "02. `EXPLAIN` Execution Plans, Index Scans &amp; Query Tuning",
-    "keywords": "sql, 02 explain execution plans query tuning, marathi, 02-explain-execution-plans-query-tuning, output, english, coding, execution, explain, practical, why, practice, hindi, code, explanation:, where year created_at 2026, questions, query"
+    "keywords": "sql, 02 explain execution plans query tuning, script, example, tuning, navigation, practice, roman, multilingual, questions, plans, explain, where year created_at 2026, scans, expected, explain analyze, 02-explain-execution-plans-query-tuning, execution"
   },
   {
     "title": "24. Indexing &amp; Query Optimization Module - SQL Database Curriculum",
@@ -806,7 +806,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/24-indexing-and-optimization/index.html",
     "snippet": "24. Indexing &amp; Query Optimization Module - SQL Curriculum Learn Coding Menu 24. Indexing &amp; Query Optimization Module Master database index structures (B-Tree, Hash, Clustered vs Secondary), EXPLAIN execution plans, index scans vs full table scans, and query performance tu...",
     "topic": "24. Indexing &amp; Query Optimization Module",
-    "keywords": "sql, index, module, optimization, lessons, amp, query, navigation, indexing"
+    "keywords": "sql, index, lessons, query, optimization, navigation, amp, module, indexing"
   },
   {
     "title": "01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules - SQL Database Curriculum",
@@ -816,7 +816,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/25-database-design-and-er-diagrams/01-er-modeling-entities-relationships.html",
     "snippet": "01. Entity-Relationship (E-R) Modeling - SQL Curriculum Learn Coding Menu 01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules \u25cf Difficulty: Advanced | Conceptual Schemas, Entities, Attributes &amp; Cardinalities (1:1, 1:N, M:N) Definition Entity-Relationship (E-R) Mode...",
     "topic": "01. Entity-Relationship (E-R) Modeling &amp; Cardinality Rules",
-    "keywords": "sql, 01 er modeling entities relationships, order_items, marathi, example:, 01-er-modeling-entities-relationships, output, implementing, e-r, types, modeling, english, coding, create table, products, unit_price, entity-relationship, orders"
+    "keywords": "sql, 01 er modeling entities relationships, script, m:n, unit_price, unique, navigation, practice, entity-relationship, roman, multilingual, implementing, questions, create table, order_items, relationship, products, expected"
   },
   {
     "title": "02. Relational Schema Design Best Practices &amp; Controlled Denormalization - SQL Database Curriculum",
@@ -826,7 +826,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/25-database-design-and-er-diagrams/02-schema-design-best-practices.html",
     "snippet": "02. Relational Schema Design &amp; Denormalization - SQL Curriculum Learn Coding Menu 02. Relational Schema Design Best Practices &amp; Controlled Denormalization \u25cf Difficulty: Advanced | Schema Design Patterns, Data Type Optimization &amp; Read/Write Trade-offs Definition Relati...",
     "topic": "02. Relational Schema Design Best Practices &amp; Controlled Denormalization",
-    "keywords": "sql, 02 schema design best practices, marathi, controlled, schema, example:, output, english, coding, 02-schema-design-best-practices, int, best, denormalization, bigint, practical, design, relational, practice"
+    "keywords": "sql, 02 schema design best practices, script, navigation, practice, controlled, roman, multilingual, questions, text, 02-schema-design-best-practices, design, int, expected, schema, coding, explanation:, challenge"
   },
   {
     "title": "25. Database Design &amp; E-R Modeling Module - SQL Database Curriculum",
@@ -836,7 +836,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/25-database-design-and-er-diagrams/index.html",
     "snippet": "25. Database Design &amp; E-R Modeling Module - SQL Curriculum Learn Coding Menu 25. Database Design &amp; E-R Modeling Module Master conceptual Entity-Relationship (E-R) modeling, entities, attributes, cardinalities (1:1, 1:N, M:N), junction tables, relational schema design, and...",
     "topic": "25. Database Design &amp; E-R Modeling Module",
-    "keywords": "sql, index, database, module, lessons, amp, e-r, modeling, navigation, design"
+    "keywords": "sql, index, lessons, modeling, e-r, database, navigation, design, amp, module"
   },
   {
     "title": "MySQL Stored Procedures & Functions - SQL Database Curriculum",
@@ -846,7 +846,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/26-programmable-sql/01-stored-procedures.html",
     "snippet": "26 stored procedures - SQL Database Learn Coding Menu MySQL Stored Procedures & Functions \u25cf Advanced Definition In MySQL, Stored Procedures and Stored Functions are named SQL routines created and compiled directly inside the database server. They encapsulate reusable business log...",
     "topic": "MySQL Stored Procedures & Functions",
-    "keywords": "sql, 01 stored procedures, marathi, simple, employees, mini, exercises, meaningful, topics, call, 01-stored-procedures, select, use, dataset, reproducible, mysql, error, handler"
+    "keywords": "sql, 01 stored procedures, script, meaningful, declare, procedures, basic, common, troubleshooting, processor, and, usage, navigation, practice, analogy:, command, in, returns"
   },
   {
     "title": "Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing - SQL Database Curriculum",
@@ -856,7 +856,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/26-programmable-sql/02-triggers.html",
     "snippet": "27 triggers - SQL Database Learn Coding Menu Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing \u25cf Advanced --- Definition & Fundamental Concepts A Database Trigger is a named, automated database object associated with a specific table that fires (executes) automatically when ...",
     "topic": "Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing",
-    "keywords": "sql, 02 triggers, new, for each row, marathi, mini, exercises, chapter, reproducible, mysql, fundamental, mistakes, common, matrix, triggers, 02-triggers, after, before"
+    "keywords": "sql, 02 triggers, sample, troubleshooting, common, for each row, navigation, practice, old, examples, data, trigger, restrictions, matrix, mini, event, chapter, auditing"
   },
   {
     "title": "26. Programmable SQL Module (Procedures & Triggers) - SQL Database Curriculum",
@@ -866,7 +866,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/26-programmable-sql/index.html",
     "snippet": "26. Programmable SQL Module (Procedures & Triggers) - SQL Database Learn Coding Menu 26. Programmable SQL Module (Procedures & Triggers) Welcome to the 26. Programmable SQL Module (Procedures & Triggers) ! Follow the structured sub-topic lessons below. Module Lessons # Lesson Tit...",
     "topic": "26. Programmable SQL Module (Procedures & Triggers)",
-    "keywords": "sql, index, module, navigation, lessons, triggers, procedures, programmable"
+    "keywords": "sql, index, programmable, lessons, procedures, triggers, navigation, module"
   },
   {
     "title": "01. User-Defined Functions (Scalar &amp; Table-Valued UDFs) - SQL Database Curriculum",
@@ -876,7 +876,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/27-user-defined-functions/01-scalar-and-table-valued-functions.html",
     "snippet": "01. User-Defined Functions (UDFs) - SQL Curriculum Learn Coding Menu 01. User-Defined Functions (Scalar &amp; Table-Valued UDFs) \u25cf Difficulty: Advanced | Custom Function Declarations, Deterministic Returns &amp; Table Expressions Definition A User-Defined Function (UDF) in SQL is...",
     "topic": "01. User-Defined Functions (Scalar &amp; Table-Valued UDFs)",
-    "keywords": "sql, 01 scalar and table valued functions, marathi, user-defined, table-valued, example:, select, output, english, coding, where, function, practical, why, practice, hindi, code, explanation:"
+    "keywords": "sql, 01 scalar and table valued functions, script, scalar, udfs, navigation, practice, join, table-valued, roman, multilingual, questions, 01-scalar-and-table-valued-functions, functions, expected, create function, deterministic, coding"
   },
   {
     "title": "02. Stored Procedures vs User-Defined Functions - SQL Database Curriculum",
@@ -886,7 +886,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/27-user-defined-functions/02-stored-procedures-vs-functions.html",
     "snippet": "02. Stored Procedures vs Functions in SQL - SQL Curriculum Learn Coding Menu 02. Stored Procedures vs User-Defined Functions \u25cf Difficulty: Advanced | Side Effects, Transaction Control, Invocation Rules &amp; Best Practices Definition Both Stored Procedures and User-Defined Functi...",
     "topic": "02. Stored Procedures vs User-Defined Functions",
-    "keywords": "sql, 02 stored procedures vs functions, marathi, user-defined, call, select, output, english, coding, exec, call proc_name, where, matrix, procedures, commit, delete, update, practical"
+    "keywords": "sql, 02 stored procedures vs functions, script, example, procedures, call proc_name, 02-stored-procedures-vs-functions, navigation, practice, join, roman, commit, multilingual, questions, matrix, exec, functions, delete"
   },
   {
     "title": "27. User-Defined Functions Module - SQL Database Curriculum",
@@ -896,7 +896,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/27-user-defined-functions/index.html",
     "snippet": "27. User-Defined Functions Module - SQL Curriculum Learn Coding Menu 27. User-Defined Functions Module Master custom scalar functions, table-valued functions, deterministic routines, and functional comparison against stored procedures in SQL. Module Lessons # Lesson Title Difficu...",
     "topic": "27. User-Defined Functions Module",
-    "keywords": "sql, index, module, user-defined, lessons, functions, navigation"
+    "keywords": "sql, index, lessons, user-defined, navigation, functions, module"
   },
   {
     "title": "01. Preventing SQL Injection (SQLi) with Parameterized Queries - SQL Database Curriculum",
@@ -906,7 +906,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/28-sql-security/01-sql-injection-prevention.html",
     "snippet": "01. SQL Injection Prevention - SQL Learn Coding Menu 01. Preventing SQL Injection (SQLi) with Parameterized Queries \u25cf Difficulty: Advanced | Vulnerability Mechanisms, Unsanitized Concatenation &amp; Prepared Statements Definition SQL Injection (SQLi) is a critical web security vu...",
     "topic": "01. Preventing SQL Injection (SQLi) with Parameterized Queries",
-    "keywords": "sql, 01 sql injection prevention, sqli, marathi, example:, dangerous, breadcrumbs, english, coding, line-by-line, preventing, secure, pattern, injection, username, parameterized, 01-sql-injection-prevention, explanation"
+    "keywords": "sql, 01 sql injection prevention, script, with, sqli, navigation, practice, roman, queries, multilingual, questions, 01-sql-injection-prevention, line-by-line, beginner, preventing, parameterized, coding, injection"
   },
   {
     "title": "02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements - SQL Database Curriculum",
@@ -916,7 +916,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/28-sql-security/02-user-privileges-grant-revoke.html",
     "snippet": "02. GRANT &amp; REVOKE Privileges - SQL Learn Coding Menu 02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements \u25cf Difficulty: Advanced | Data Control Language (DCL), User Roles &amp; Principle of Least Privilege Definition Data Control Language (DCL) statements manag...",
     "topic": "02. Database Access Control: `GRANT` &amp; `REVOKE` DCL Statements",
-    "keywords": "sql, 02 user privileges grant revoke, control:, marathi, example:, breadcrumbs, analyst_user, grant, select, 02-user-privileges-grant-revoke, english, coding, line-by-line, managing, database, revoke, privileges, dcl"
+    "keywords": "sql, 02 user privileges grant revoke, script, user, managing, navigation, practice, analyst_user, access, grant, roman, multilingual, questions, 02-user-privileges-grant-revoke, privileges, line-by-line, beginner, delete"
   },
   {
     "title": "Module 28: Database Security, SQL Injection &amp; User Privileges - SQL Database Curriculum",
@@ -926,7 +926,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/28-sql-security/index.html",
     "snippet": "28. SQL Security - SQL Module Learn Coding Menu Module 28: Database Security, SQL Injection &amp; User Privileges \u25cf Difficulty: Advanced | 2 Detailed Lessons Master database security principles, including SQL Injection (SQLi) vulnerabilities and prevention via parameterized queri...",
     "topic": "Module 28: Database Security, SQL Injection &amp; User Privileges",
-    "keywords": "sql, index, database, module, revoke, navigation, injection, privileges, lessons, grant, user, amp, 28:, this, security"
+    "keywords": "sql, index, lessons, user, security, privileges, this, database, navigation, injection, grant, 28:, amp, module, revoke"
   },
   {
     "title": "Chapter 29 \u2014 Working with JSON Data in MySQL - SQL Database Curriculum",
@@ -936,7 +936,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/29-json-data-in-sql.html",
     "snippet": "29 json data in sql - SQL Database Learn Coding Menu Chapter 29 \u2014 Working with JSON Data in MySQL \u25cf Advanced --- Definition & Fundamental Concepts JSON (JavaScript Object Notation) is a lightweight, human-readable data-interchange format structured as key-value pairs ( {\"key\": \"v...",
     "topic": "Chapter 29 \u2014 Working with JSON Data in MySQL",
-    "keywords": "sql, 29 json data in sql, marathi, mini, exercises, users, extraction, chapter, operators, reproducible, 29-json-data-in-sql, mysql, generated, fundamental, keys, int, columns, mistakes"
+    "keywords": "sql, 29 json data in sql, sample, troubleshooting, columns, missing, common, with, navigation, practice, examples, transactions, keys, data, date, mini, operators, chapter"
   },
   {
     "title": "01. Capstone Project: E-Commerce Analytics Database - SQL Database Curriculum",
@@ -946,7 +946,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/30-sql-projects/01-ecommerce-analytics.html",
     "snippet": "01. E-Commerce Analytics Project - SQL Learn Coding Menu 01. Capstone Project: E-Commerce Analytics Database \u25cf Difficulty: Advanced | Multi-Table Analytics, Sales KPIs &amp; Revenue Aggregations Project Overview This project builds an e-commerce sales analytics database schema an...",
     "topic": "01. Capstone Project: E-Commerce Analytics Database",
-    "keywords": "sql, 01 ecommerce analytics, database, analytics, overview, code, breadcrumbs, 01-ecommerce-analytics, amp, e-commerce, query, project, project:, navigation, capstone"
+    "keywords": "sql, 01 ecommerce analytics, capstone, e-commerce, project:, breadcrumbs, code, query, database, overview, navigation, amp, 01-ecommerce-analytics, analytics, project"
   },
   {
     "title": "02. Capstone Project: Banking Transaction &amp; Audit Logging - SQL Database Curriculum",
@@ -956,7 +956,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/30-sql-projects/02-banking-transaction-audit.html",
     "snippet": "02. Banking Transaction Audit Project - SQL Learn Coding Menu 02. Capstone Project: Banking Transaction &amp; Audit Logging \u25cf Difficulty: Advanced | ACID Transactions, Balance Triggers &amp; Audit Trail Project Overview This project implements atomic ACID fund transfers between b...",
     "topic": "02. Capstone Project: Banking Transaction &amp; Audit Logging",
-    "keywords": "sql, 02 banking transaction audit, overview, code, audit, breadcrumbs, transaction, amp, logging, 02-banking-transaction-audit, query, banking, project, project:, navigation, capstone"
+    "keywords": "sql, 02 banking transaction audit, capstone, project:, logging, breadcrumbs, code, 02-banking-transaction-audit, query, overview, navigation, transaction, banking, audit, amp, project"
   },
   {
     "title": "03. Capstone Project: Library Book Loan Management System - SQL Database Curriculum",
@@ -966,7 +966,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/30-sql-projects/03-library-management.html",
     "snippet": "03. Library Management System Project - SQL Learn Coding Menu 03. Capstone Project: Library Book Loan Management System \u25cf Difficulty: Advanced | Relational Foreign Keys, Overdue Tracking CTEs &amp; Views Project Overview This project designs a relational library management system...",
     "topic": "03. Capstone Project: Library Book Loan Management System",
-    "keywords": "sql, 03 library management, overview, 03-library-management, code, breadcrumbs, book, amp, library, project, management, query, project:, system, navigation, capstone, loan"
+    "keywords": "sql, 03 library management, capstone, project:, management, breadcrumbs, code, query, book, overview, loan, system, navigation, 03-library-management, amp, library, project"
   },
   {
     "title": "Module 30: Production SQL Capstone Mini Projects - SQL Database Curriculum",
@@ -976,7 +976,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "url": "SQL/30-sql-projects/index.html",
     "snippet": "30. SQL Projects - SQL Module Learn Coding Menu Module 30: Production SQL Capstone Mini Projects \u25cf Difficulty: Advanced | 3 Complete End-to-End Projects Apply full-stack SQL knowledge\u2014DDL schema creation, relationships, complex joins, subqueries, CTEs, window functions, indexing,...",
     "topic": "Module 30: Production SQL Capstone Mini Projects",
-    "keywords": "sql, index, module, mini, production, navigation, lessons, 30:, projects, this, capstone"
+    "keywords": "sql, index, capstone, lessons, production, 30:, projects, mini, this, navigation, module"
   },
   {
     "title": "\u26a1 Learn SQL Database & Querying - SQL Database Curriculum",
@@ -985,8 +985,8 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "file": "index.html",
     "url": "SQL/index.html",
     "snippet": "SQL Master Syllabus - SQL Database Learn Coding Menu \u26a1 Learn SQL Database & Querying SQL (Structured Query Language) is the global standard language for relational database management systems. It enables software engineers, data analysts, and backend developers to design database...",
-    "topic": "Learn SQL Database & Querying",
-    "keywords": "sql, index, insert into, complete, lesson, suggested, querying, you, create table, will, int, database, varchar, learning, flow, create database, null, default"
+    "topic": "\u26a1 Learn SQL Database & Querying",
+    "keywords": "sql, index, flow, primary key, complete, unique, navigation, you, default, suggested, insert into, create table, date, learning, create database, querying, int, check"
   }
 ]);
 }
