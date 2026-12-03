@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,17 +32,17 @@
         <h1>02. Essential List Methods, In-Place Mutation &amp; Built-in Functions</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Adding, Removing, Sorting, Reversing &amp; Statistical Aggregations</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>Python lists provide rich built-in methods for dynamic mutation (adding, inserting, removing, and reordering elements in-place) alongside built-in functions (<code>len()</code>, <code>min()</code>, <code>max()</code>, <code>sum()</code>, <code>sorted()</code>) that operate on iterable sequence collections.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Dynamic Data Mutation:</strong> Grow or shrink lists at runtime as data items arrive or are processed.</li>
           <li><strong>In-Place vs Non-Destructive Operations:</strong> Use <code>lst.sort()</code> to sort in-place without memory allocation, or <code>sorted(lst)</code> to generate a brand-new sorted list while preserving the original.</li>
           <li><strong>Statistical Aggregations:</strong> Compute totals (<code>sum</code>), counts (<code>len</code>), and extremes (<code>min</code>/<code>max</code>) instantly.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Methods Reference Table</h2>
+        <h2>How It Works: Methods Reference Table</h2>
         <table>
           <thead>
             <tr>
@@ -64,7 +64,7 @@
           </tbody>
         </table>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Modifying Lists (Append, Pop, Remove)</h2>
+        <h2>Beginner Example: Modifying Lists (Append, Pop, Remove)</h2>
         <pre><code class="language-python"># Demonstrating List Mutations
 tasks = ["Write Code", "Test Application", "Deploy"]
 
@@ -79,7 +79,7 @@ print("Completed Task    :", completed)
 tasks.remove("Test Application")  # Removes specific item value
 print("Remaining Tasks   :", tasks)</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Sorting &amp; Statistical Aggregations</h2>
+        <h2>Intermediate Example: Sorting &amp; Statistical Aggregations</h2>
         <pre><code class="language-python"># Statistical Analysis & Sorting
 scores = [78, 92, 45, 88, 63, 95, 52]
 
@@ -100,7 +100,7 @@ print("New Sorted List         :", descending_scores)
 scores.sort()
 print("Original Sorted In-Place:", scores)</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Custom Key Sorting with `key=lambda`</h2>
+        <h2>Advanced Production Example: Custom Key Sorting with `key=lambda`</h2>
         <pre><code class="language-python"># Sorting Complex Objects with Custom Key
 employees = [
     {"name": "Rahul", "salary": 75000, "age": 28},
@@ -115,14 +115,14 @@ print("=== EMPLOYEES SORTED BY SALARY ===")
 for emp in employees:
     print(f"{emp['name']:<10} : ₹{emp['salary']:,}")</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>tasks.append(...)</code> vs <code>tasks.extend(...)</code>: <code>append</code> adds its argument as a single element, while <code>extend</code> unrolls an iterable.</li>
           <li><code>scores.sort()</code>: Modifies <code>scores</code> directly in-place using Timsort ($O(N \log N)$) and returns <code>None</code>.</li>
           <li><code>sorted(scores, reverse=True)</code>: Generates a brand new list sorted in descending order without modifying <code>scores</code>.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Tasks after addition: ['Review Requirements', 'Write Code', 'Test Application', 'Deploy', 'Write Docs']
 Completed Task    : Write Docs
 Remaining Tasks   : ['Review Requirements', 'Write Code', 'Deploy']
@@ -136,37 +136,37 @@ Priya      : ₹92,000
 Rahul      : ₹75,000
 Amit       : ₹64,000</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Assigning the Result of `.sort()` or `.append()`:</strong> Writing <code>result = lst.sort()</code> sets <code>result</code> to <code>None</code> because in-place mutating list methods return <code>None</code>!</li>
           <li><strong>Calling `.remove(item)` for Non-Existent Item:</strong> Attempting to remove an item not present in the list raises a <code>ValueError</code>. Check with <code>if item in lst:</code> first.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li><code>lst.extend(iterable)</code> takes a single iterable argument. To extend with multiple items, pass a list <code>lst.extend([1, 2, 3])</code>.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>In-place methods like <code>.append()</code>, <code>.pop()</code>, and <code>.sort()</code> mutate the original list directly and return <code>None</code>.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>List ke <code>.append()</code>, <code>.pop()</code>, aur <code>.sort()</code> methods original list ko in-place modify karte hain aur <code>None</code> return karte hain.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>List methods (<code>append</code>, <code>sort</code>) list var in-place badal kartat aani <code>None</code> return kartat.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why does <code>result = my_list.sort()</code> set <code>result</code> to <code>None</code> instead of the sorted list?</li>
           <li>What is the difference between <code>lst.append([1, 2])</code> and <code>lst.extend([1, 2])</code>?</li>
           <li>How does <code>sorted(lst)</code> differ from <code>lst.sort()</code>?</li>
         </ol>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a script <code>inventory_manager.py</code> that defines a list of product prices, adds new prices with <code>.append()</code>, removes the cheapest price using <code>.remove(min(prices))</code>, and displays the top 3 highest prices using <code>sorted()</code>.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-list-basics-and-indexing.html">&larr; Previous: 01. List Basics</a> | <a href="index.html">Module 09 Index</a> | <a href="03-unpacking-and-copying.html">Next: 03. Unpacking &amp; Copying &rarr;</a></p>
       </div>
     </main>

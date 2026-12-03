@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,13 +32,13 @@
         <h1>The <code>for</code> Loop in JavaScript</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | Counter Iteration</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>The <strong><code>for</code> loop</strong> repeats a block of code a specific number of times using an initialization variable, a termination condition, and a step increment expression.</p>
 
         <h2>🤔 Purpose</h2>
         <p>When you know in advance how many times an operation must repeat—such as processing all elements in an array of size $N$—a <code>for</code> loop provides a concise counter-driven control structure.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanations</h2>
+        <h2>Multilingual Explanations</h2>
         <h3>English</h3>
         <p>A <code>for</code> loop consists of three expressions enclosed in parentheses: <code>for (initialization; condition; increment)</code>. The initialization runs once, the condition checks before every iteration, and the increment executes after every loop body completion.</p>
         <h3>Hindi</h3>
@@ -48,7 +48,7 @@
         <h3>Hinglish</h3>
         <p>Count-based repetition ke liye <code>for (let i = 0; i < n; i++)</code> use karein. Index-based array traversal ke liye step-by-step execution follow hota hai.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax & Parameters</h2>
+        <h2>Syntax & Parameters</h2>
         <pre><code class="language-js">for (initialization; condition; increment) {
   // Code executed on each iteration
 }</code></pre>
@@ -99,7 +99,7 @@ Cell (1, 2)
 Cell (2, 1)
 Cell (2, 2)</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Code Breakdown</h2>
+        <h2>Line-by-Line Code Breakdown</h2>
         <ul>
           <li><code>let i = 0</code>: Initializes counter variable <code>i</code> to 0 in block scope.</li>
           <li><code>i < 3</code>: Evaluates if <code>i</code> is strictly less than 3.</li>
@@ -107,7 +107,7 @@ Cell (2, 2)</code></pre>
           <li><code>i++</code>: Increases <code>i</code> by 1 after each loop body execution.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Variations & Edge Cases</h2>
+        <h2>Variations & Edge Cases</h2>
         <p>If the termination condition is initially false (e.g. <code>i < 0</code> when <code>i = 0</code>), the loop body executes zero times!</p>
 
         <h2>❌ Common Beginner Mistakes</h2>
@@ -125,7 +125,7 @@ for (let i = 0; i < transactions.length; i++) {
 }
 console.log("Total Revenue: $" + total);</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
+        <h2>Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Write a <code>for</code> loop printing even numbers from 2 to 10.</li>
           <li><strong>Intermediate:</strong> Write a <code>for</code> loop that reverses an array without using the built-in <code>.reverse()</code> method.</li>

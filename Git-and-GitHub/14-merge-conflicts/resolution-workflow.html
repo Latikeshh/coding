@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,13 +32,13 @@
         <h1>Git Merge Conflict Resolution Workflow</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> Intermediate Level | Version Control DevOps</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>A <strong>Git Merge Conflict Resolution Workflow</strong> is the systematic process of identifying conflicting file blocks marked by Git (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>), manually editing the file to keep intended changes, staging the file with <code>git add</code>, and completing the merge via <code>git commit</code>.</p>
 
         <h2>🤔 Purpose</h2>
         <p>Team software engineering involves parallel feature branches. When two developers edit the same function signature concurrently, Git protects the codebase by requiring explicit human resolution.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanations</h2>
+        <h2>Multilingual Explanations</h2>
         <h3>English</h3>
         <p>When Git encounters competing edits during <code>git merge</code> or <code>git rebase</code>, it halts execution, marks files as "Unmerged paths", and inserts conflict markers into the source file.</p>
         <h3>Hindi</h3>
@@ -48,7 +48,7 @@
         <h3>Hinglish</h3>
         <p>Conflict resolution steps: <code>git status</code> run karein, file open karke correct code retain karein, conflict markers delete karein, then <code>git add .</code> & <code>git commit</code>.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax & Parameters</h2>
+        <h2>Syntax & Parameters</h2>
         <pre><code class="language-text">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
 // Your current branch changes
 =======
@@ -78,14 +78,14 @@ git commit -m "fix: resolve merge conflict between main and feature/login"</code
         <h2>🖥️ Expected Output</h2>
         <pre><code class="language-text">[main 4f8b1a2] fix: resolve merge conflict between main and feature/login</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Code Breakdown</h2>
+        <h2>Line-by-Line Code Breakdown</h2>
         <ul>
           <li><code>git status</code>: Lists files under "Unmerged paths".</li>
           <li><code>git add file.kt</code>: Marks conflict as resolved in the Staging Index.</li>
           <li><code>git commit</code>: Creates merge commit completing the branch integration.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Variations & Edge Cases</h2>
+        <h2>Variations & Edge Cases</h2>
         <p>To abort a problematic merge completely and restore your branch to pre-merge state, run <code>git merge --abort</code>.</p>
 
         <h2>❌ Common Beginner Mistakes</h2>
@@ -96,7 +96,7 @@ git commit -m "fix: resolve merge conflict between main and feature/login"</code
         <h2>🛠️ Real-World Practical Usage</h2>
         <p>Pull Request merge resolution on GitHub.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
+        <h2>Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Run `git status` during a merge conflict to identify unmerged files.</li>
           <li><strong>Intermediate:</strong> Create two local branches, modify the same line in both, merge them to trigger a conflict, and resolve it manually.</li>

@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,16 +32,16 @@
         <h1>03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`)</h1>
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Machine-Readable Timestamps, Native Interactive Toggles &amp; FAQ Accordions</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>The <strong><code>&lt;time&gt;</code> element</strong> defines a machine-readable date or time stamp using the <code>datetime="YYYY-MM-DD"</code> attribute. The <strong><code>&lt;details&gt;</code></strong> and <strong><code>&lt;summary&gt;</code></strong> elements create a native, accessible interactive disclosure widget (collapsible accordion/FAQ toggle) requiring zero JavaScript.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Search Engine Event Parsing (`&lt;time&gt;`):</strong> Allows search engine crawlers to parse publication dates and event calendars accurately.</li>
           <li><strong>Native Interactive Accordions:</strong> Create collapsible FAQ toggling sections natively in HTML without external JavaScript libraries.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Machine Timestamp &amp; Collapsible FAQ</h2>
+        <h2>Beginner Example: Machine Timestamp &amp; Collapsible FAQ</h2>
         <pre><code class="language-html">&lt;!-- Machine-Readable Time Element --&gt;
 &lt;p&gt;
   Article published on
@@ -54,31 +54,31 @@
   &lt;p&gt;Semantic HTML uses elements that clearly describe the role of their content.&lt;/p&gt;
 &lt;/details&gt;</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>datetime="2026-09-24"</code>: Machine-readable ISO 8601 date string for search crawlers.</li>
           <li><code>&lt;details&gt;</code> &amp; <code>&lt;summary&gt;</code>: Creates native clickable disclosure box; clicking summary toggles details body.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>Use <code>&lt;time datetime="..."&gt;</code> for dates and <code>&lt;details&gt;</code> / <code>&lt;summary&gt;</code> for collapsible accordions.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Dates ke liye <code>&lt;time datetime="YYYY-MM-DD"&gt;</code> aur native collapsible FAQ accordion ke liye <code>&lt;details&gt;</code> + <code>&lt;summary&gt;</code> use karein.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Dates sathi <code>&lt;time&gt;</code> ani native collapsible widget sathi <code>&lt;details&gt;</code> tag vapara.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why should dates be wrapped in <code>&lt;time datetime="YYYY-MM-DD"&gt;</code>?</li>
           <li>How does <code>&lt;details&gt;</code> create collapsible UI widgets without JavaScript?</li>
         </ol>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Build a 3-question collapsible FAQ section using <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code>, including publication dates with <code>&lt;time&gt;</code>.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="02-article-section-aside.html">&larr; Previous: 02. Article &amp; Section</a> | <a href="index.html">Module 22 Index</a> | <a href="../23-html5-features.html">Next: HTML5 Features &rarr;</a></p>
       </div>
     </main>

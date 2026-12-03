@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,20 +32,20 @@
         <h1>33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module)</h1>
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | CLI Parsing, Positional &amp; Optional Flags, Type Validation &amp; Help Menus</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p><strong>Command-Line Argument Parsing</strong> allows Python scripts to accept input options and configuration flags directly from terminal execution commands. Simple arguments are accessed via <code>sys.argv</code>, while complex CLI applications use the standard <strong><code>argparse</code> module</strong> to define positional arguments, optional flags, automatic type conversions, default values, and professional <code>--help</code> menus.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Production Automation:</strong> Run scripts inside CI/CD pipelines, cron jobs, and terminal automation tools with dynamic CLI flags.</li>
           <li><strong>Automatic Help Menus:</strong> Automatically generate detailed <code>--help</code> CLI user manuals and error validation messages.</li>
           <li><strong>Type Casting &amp; Defaults:</strong> Automatically convert CLI input strings into integers, floats, file handles, or booleans.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: `argparse.ArgumentParser`</h2>
+        <h2>How It Works: `argparse.ArgumentParser`</h2>
         <p>You instantiate <code>parser = argparse.ArgumentParser()</code>, configure arguments using <code>parser.add_argument()</code>, and parse terminal commands via <code>args = parser.parse_args()</code>, returning a namespace object containing parsed attributes.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Argparse Option Configuration Reference</h2>
+        <h2>Argparse Option Configuration Reference</h2>
         <table>
           <thead>
             <tr>
@@ -63,7 +63,7 @@
           </tbody>
         </table>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Low-Level `sys.argv`</h2>
+        <h2>Beginner Example: Simple Low-Level `sys.argv`</h2>
         <pre><code class="language-python"># Low-level command line argument parsing with sys.argv
 import sys
 
@@ -75,7 +75,7 @@ if len(sys.argv) > 1:
 else:
     print("No additional command-line arguments provided.")</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Basic `argparse` Script</h2>
+        <h2>Intermediate Example: Basic `argparse` Script</h2>
         <pre><code class="language-python">import argparse
 
 # Configuring Argparse CLI Interface
@@ -92,7 +92,7 @@ print(f"Hello, {args.name}!")
 if args.verbose:
     print(f"Verbose Mode Active: User is {args.age} years old.")</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Full-Featured File Processing Tool</h2>
+        <h2>Advanced Production Example: Full-Featured File Processing Tool</h2>
         <pre><code class="language-python">import argparse
 import sys
 from pathlib import Path
@@ -136,14 +136,14 @@ def main():
 if __name__ == "__main__":
     main()</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>sys.argv</code>: List of command line arguments where <code>sys.argv[0]</code> is the script name.</li>
           <li><code>parser.add_argument("-a", "--age", type=int)</code>: Configures optional flag with short (<code>-a</code>) and long (<code>--age</code>) forms and <code>int</code> casting.</li>
           <li><code>action="store_true"</code>: Creates a boolean flag that defaults to <code>False</code> unless supplied on the command line.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">$ python script.py --help
 usage: file_tool [-h] [-o OUTPUT] [-l LINES] [-u] source
 
@@ -158,37 +158,37 @@ options:
   -l, --lines LINES     Number of lines to read
   -u, --uppercase       Convert output to uppercase</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Assuming `sys.argv` Elements Are Typed:</strong> <code>sys.argv</code> elements are ALWAYS strings (e.g. <code>sys.argv[1] == "10"</code>). Cast explicitly or use <code>argparse</code> with <code>type=int</code>.</li>
           <li><strong>Confusing Positional and Optional Arguments:</strong> Arguments starting without <code>-</code> are mandatory positional arguments; arguments starting with <code>-</code> or <code>--</code> are optional flags.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>Running a script with <code>-h</code> or <code>--help</code> automatically triggers <code>argparse</code> to display the help menu and exit with code 0.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>Use <code>sys.argv</code> for raw arguments and <code>argparse</code> for production CLI argument parsing, flags, and help menus.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Command line arguments ke liye <code>argparse</code> module use karein. Yeh automatic <code>--help</code> menu, type validation, aur flags (<code>--verbose</code>) manage karta hai.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>CLI application sathi <code>argparse</code> module vaparatat.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>How does <code>sys.argv</code> differ from <code>argparse.ArgumentParser</code>?</li>
           <li>What is the difference between positional arguments and optional flags in <code>argparse</code>?</li>
           <li>What does <code>action="store_true"</code> do when defining a command-line argument?</li>
         </ol>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a script <code>calc_cli.py</code> using <code>argparse</code> that accepts two numbers and an <code>--operation</code> flag (<code>add</code>, <code>sub</code>, <code>mul</code>, <code>div</code>) and outputs the calculated math result.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="32-asynchronous-programming-asyncio.html">&larr; Previous: 32. Asyncio</a> | <a href="index.html">Python Home</a> | <a href="34-collections-itertools-functools.html">Next: 34. Collections &amp; Itertools &rarr;</a></p>
       </div>
     </main>

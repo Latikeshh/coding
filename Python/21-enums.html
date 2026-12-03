@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,20 +32,20 @@
         <h1>21. Enumerations in Python (`enum.Enum`, `IntEnum`, `auto()`)</h1>
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Type-Safe Symbolic Constants, Unique Enums &amp; Flag Enumerations</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>An <strong>Enumeration (Enum)</strong> is a set of symbolic names (members) bound to unique, constant values. Provided by Python's standard <code>enum</code> module (PEP 435), Enums provide type-safe, readable, and immutable constant definitions that prevent subtle bugs caused by arbitrary string or integer magic constants.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Type Safety:</strong> Eliminate magic numbers and loose strings (e.g. replacing loose <code>"STATUS_PENDING"</code> strings with <code>Status.PENDING</code>).</li>
           <li><strong>Symbolic Names:</strong> Provide meaningful names for system states, HTTP codes, user roles, and order tracking steps.</li>
           <li><strong>Iteration &amp; Lookup:</strong> Iterate through all enumeration members or look up members by name or underlying value.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Enum Classes</h2>
+        <h2>How It Works: Enum Classes</h2>
         <p>Enums are created by subclassing <code>enum.Enum</code>. Members are immutable class attributes. Attempting to assign new values to Enum attributes raises <code>AttributeError</code>. Using <code>enum.auto()</code> automatically assigns sequential integer values to members.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Enum Types Comparison Table</h2>
+        <h2>Enum Types Comparison Table</h2>
         <table>
           <thead>
             <tr>
@@ -62,7 +62,7 @@
           </tbody>
         </table>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Creating &amp; Accessing Enums</h2>
+        <h2>Beginner Example: Creating &amp; Accessing Enums</h2>
         <pre><code class="language-python">from enum import Enum, auto
 
 # Defining Order Status Enum
@@ -80,7 +80,7 @@ print("Member Name :", current_status.name)    # "PROCESSING"
 print("Member Value:", current_status.value)   # 2 (auto-assigned integer)
 print("Type Safety :", current_status == OrderStatus.PROCESSING) # True</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Iteration &amp; Value Lookup</h2>
+        <h2>Intermediate Example: Iteration &amp; Value Lookup</h2>
         <pre><code class="language-python">from enum import Enum
 
 class HttpStatusCode(Enum):
@@ -100,7 +100,7 @@ print("\n=== SUPPORTED HTTP CODES ===")
 for item in HttpStatusCode:
     print(f"  {item.name:<15} : {item.value}")</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Bitwise `Flag` Permissions</h2>
+        <h2>Advanced Production Example: Bitwise `Flag` Permissions</h2>
         <pre><code class="language-python">from enum import Flag, auto
 
 # Defining Bitwise Flag Permissions
@@ -117,14 +117,14 @@ print("Editor Permissions:", editor_perm)
 print("Has Write Permission?", Permission.WRITE in editor_perm)  # True
 print("Has Delete Permission?", Permission.DELETE in editor_perm) # False</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>class OrderStatus(Enum):</code>: Inherits from <code>Enum</code> to define a symbolic constant container.</li>
           <li><code>PENDING = auto()</code>: Uses <code>auto()</code> to dynamically assign sequential integer values.</li>
           <li><code>HttpStatusCode(404)</code>: Instantiates/looks up the Enum member matching the integer value 404.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Member      : OrderStatus.PROCESSING
 Member Name : PROCESSING
 Member Value: 2
@@ -141,37 +141,37 @@ Editor Permissions: Permission.READ|WRITE
 Has Write Permission? True
 Has Delete Permission? False</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Comparing `Enum` Members Directly to Raw Ints:</strong> Standard <code>Enum</code> members do not compare equal to raw integers (<code>OrderStatus.PENDING == 1</code> is <code>False</code>). Use <code>IntEnum</code> if numeric comparison is required.</li>
           <li><strong>Duplicate Member Names:</strong> Defining two Enum members with the same name raises <code>TypeError</code>. Use <code>@enum.unique</code> to enforce unique member values as well.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>Enum members are immutable and singleton instances.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>The <code>enum.Enum</code> class provides type-safe symbolic constants, <code>auto()</code> value assignment, and <code>Flag</code> bitmasking.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Python <code>enum</code> module se symbolic constants banaye jaate hain. Magic numbers ki jagah <code>Enum</code> use karne se code clear aur type-safe rehta hai.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Constants sathi <code>enum.Enum</code> cha vapar kela jato.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why are Enums preferred over loose global string or integer constants?</li>
           <li>What is the difference between <code>Enum</code> and <code>IntEnum</code>?</li>
           <li>How does <code>Flag</code> enable bitwise operations on enumeration members?</li>
         </ol>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a script <code>user_roles.py</code> that defines a <code>Role(Enum)</code> with values (<code>ADMIN</code>, <code>MEMBER</code>, <code>GUEST</code>) and a function <code>authorize_action(role)</code> that uses <code>match-case</code> on Enum members.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="20-iterators-and-generators/index.html">&larr; Previous: Module 20 Iterators</a> | <a href="index.html">Python Home</a> | <a href="22-context-managers.html">Next: 22. Context Managers &rarr;</a></p>
       </div>
     </main>

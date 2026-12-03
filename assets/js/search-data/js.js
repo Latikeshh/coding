@@ -785,7 +785,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "file": "index.html",
     "url": "JS/index.html",
     "snippet": "JS Master Syllabus - JavaScript Learn Coding Menu \u26a1 Learn JavaScript JavaScript is the programming language of the Web. It brings web pages to life by making them interactive, handling user events, updating content dynamically, managing asynchronous operations, and building full-...",
-    "topic": "\u26a1 Learn JavaScript",
+    "topic": "Learn JavaScript",
     "keywords": "js, index, progress, filter, flow, await, lessons, what, export, you, this, suggested, map, checklist, learning, navigation, reduce, routine"
   }
 ]);

@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -37,11 +37,11 @@
         <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Byte Streams, EOF Handling &amp; Low-Level Stream Controls</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>In C, character stream functions operate at the individual byte/character level on standard streams. <code>getchar()</code> reads the next character from <code>stdin</code> (returning an <code>int</code>), <code>putchar()</code> writes a character to <code>stdout</code>, and <code>puts()</code> writes a string followed by an automatic newline character (<code>\n</code>).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Lightweight Character Processing:</strong> Processing raw streams byte-by-byte without parsing overhead of <code>printf</code>/<code>scanf</code>.</li>
           <li><strong>EOF Stream Detection:</strong> Detecting End-of-File conditions (e.g. redirected file inputs or <code>Ctrl+D</code>/<code>Ctrl+Z</code>).</li>
@@ -49,11 +49,11 @@
         </ul>
 
         <!-- 4. How It Works: Why getchar Returns int -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Why getchar() Returns int (Not char)</h2>
+        <h2>How It Works: Why getchar() Returns int (Not char)</h2>
         <p>A common C design pattern trap is storing the return value of <code>getchar()</code> in a <code>char</code> variable. ISO C defines <code>getchar()</code> to return an <code>int</code> because it must return all valid <code>unsigned char</code> values (0 to 255) <strong>plus</strong> a distinct negative constant <code>EOF</code> (typically <code>-1</code>) when standard input reaches end-of-file. Storing the result in a <code>char</code> may cause <code>EOF</code> matching to fail or trigger truncation bugs on platforms where <code>char</code> is unsigned.</p>
 
         <!-- 5. Syntax -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
+        <h2>Syntax</h2>
         <pre><code class="language-c">// Correct signature storing return value in int
 int ch = getchar();
 
@@ -64,7 +64,7 @@ putchar(ch);
 puts("Operation completed successfully.");</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Character Function Summary</h2>
+        <h2>Character Function Summary</h2>
         <table>
           <thead>
             <tr>
@@ -93,7 +93,7 @@ puts("Operation completed successfully.");</code></pre>
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Simple Character Echo</h2>
+        <h2>Beginner Example: Simple Character Echo</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -107,7 +107,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Character Stream Filtering &amp; Case Conversion</h2>
+        <h2>Intermediate Example: Character Stream Filtering &amp; Case Conversion</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;ctype.h&gt;
 
@@ -126,7 +126,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Robust Non-blocking Buffer Flush Pattern</h2>
+        <h2>Advanced Example: Robust Non-blocking Buffer Flush Pattern</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 void flush_input_buffer(void) {
@@ -159,7 +159,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>while ((ch = getchar()) != EOF)</code>: Standard C idiomatic loop that reads characters until EOF or stream closure.</li>
           <li><code>putchar(toupper(ch))</code>: Transforms lowercase characters to uppercase using <code>&lt;ctype.h&gt;</code> and writes them immediately to <code>stdout</code>.</li>
@@ -167,14 +167,14 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Enter User ID number: 1042
 User ID accepted: 1042
 Confirm operation (Y/N): y
 Action Confirmed!</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Storing <code>getchar()</code> in a <code>char</code> Variable:</strong> Storing the return value in a <code>char</code> variable causes <code>EOF</code> checking to fail on systems with unsigned <code>char</code>. Always use <code>int</code>!</li>
           <li><strong>Forgetting Leftover Newlines:</strong> Calling <code>getchar()</code> after <code>scanf("%d", &amp;val)</code> reads the leftover <code>\n</code> from the previous Enter keypress instead of waiting for new input.</li>
@@ -182,26 +182,26 @@ Action Confirmed!</code></pre>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li><code>getchar()</code> return type is strictly <code>int</code>.</li>
           <li><code>puts()</code> accepts a null-terminated string and writes it faster than <code>printf()</code> because it requires no format string parsing.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>Character stream functions read and write single bytes. <code>getchar()</code> returns an <code>int</code> so it can distinguish valid 8-bit character codes from the negative <code>EOF</code> constant. <code>puts()</code> prints a string with an automatic trailing newline.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p><code>getchar()</code> single character read karta hai aur iska return type <code>int</code> hona chahiye taaki ye <code>EOF</code> signal ko sahi se check kar sake. <code>puts()</code> ek string print karta hai aur aakhri mein automatically new line <code>\n</code> add kar deta hai.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p><code>getchar()</code> cha return type hamesha <code>int</code> asava lagto karan to <code>EOF</code> detect karu shakto. <code>puts()</code> string print kelyanantar aapoap navin line (<code>\n</code>) add karto.</p>
 
         <!-- 17. Practice Questions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why must the return value of <code>getchar()</code> be assigned to an <code>int</code> variable rather than a <code>char</code>?</li>
           <li>What is the difference between <code>puts("Hello")</code> and <code>printf("Hello")</code>?</li>
@@ -209,11 +209,11 @@ Action Confirmed!</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a program named <code>word_counter.c</code> that reads characters from <code>stdin</code> using a <code>while ((ch = getchar()) != EOF)</code> loop and counts the total number of characters, words (separated by spaces or newlines), and lines. Print the final summary.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="02-scanf-input.html">&larr; Previous: 02. Formatted Input with scanf</a> | <a href="index.html">Module 04 Guide</a> | <a href="04-fgets-buffer-handling.html">Next: 04. Line Input & Buffer Handling with fgets &rarr;</a></p>
       </div>
     </main>

@@ -685,7 +685,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "file": "01-indexes-and-performance.html",
     "url": "SQL/21-db-administration/01-indexes-and-performance.html",
     "snippet": "21 indexes and performance - SQL Database Learn Coding Menu \u26a1 SQL Indexes & Query Performance Tuning \u25cf Advanced --- Definition An index in a Relational Database Management System (RDBMS) is a persistent data structure (typically a B-Tree ) maintained by the database engine to loc...",
-    "topic": "\u26a1 SQL Indexes & Query Performance Tuning",
+    "topic": "SQL Indexes & Query Performance Tuning",
     "keywords": "sql, 01 indexes and performance, real-world, removal, usage, eq_ref, understanding, lookups, mysql, columns, database, walkthrough, type: ref, challenge:, specialized, full table scan, definition, optimization"
   },
   {
@@ -985,7 +985,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "file": "index.html",
     "url": "SQL/index.html",
     "snippet": "SQL Master Syllabus - SQL Database Learn Coding Menu \u26a1 Learn SQL Database & Querying SQL (Structured Query Language) is the global standard language for relational database management systems. It enables software engineers, data analysts, and backend developers to design database...",
-    "topic": "\u26a1 Learn SQL Database & Querying",
+    "topic": "Learn SQL Database & Querying",
     "keywords": "sql, index, int, create database, insert into, database, flow, default, decimal, what, foreign key, you, suggested, primary key, check, not null, unique, learning"
   }
 ]);

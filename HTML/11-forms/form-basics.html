@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,13 +32,13 @@
         <h1>HTML5 Form Basics & User Input</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | HTML Forms Architecture</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>An <strong>HTML Form</strong> is defined using the <code>&lt;form&gt;</code> element. It contains interactive controls (such as text fields, buttons, and checkboxes) to collect user data and transmit it to a server destination specified by the <code>action</code> attribute.</p>
 
         <h2>🤔 Purpose</h2>
         <p>Forms are fundamental to web applications—enabling user login, search queries, profile updates, and e-commerce checkouts.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanations</h2>
+        <h2>Multilingual Explanations</h2>
         <h3>English</h3>
         <p>The <code>&lt;form action="/submit" method="POST"&gt;</code> wrapper defines the submission endpoint and HTTP protocol method. Accessible forms require every input element to be paired with a <code>&lt;label for="element-id"&gt;</code> tag.</p>
         <h3>Hindi</h3>
@@ -48,7 +48,7 @@
         <h3>Hinglish</h3>
         <p>Input controls format: <code>&lt;label for="email"&gt;Email:&lt;/label&gt; &lt;input id="email" name="user_email"&gt;</code> structure use karein.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax & Parameters</h2>
+        <h2>Syntax & Parameters</h2>
         <pre><code class="language-html">&lt;form action="/api/login" method="POST"&gt;
   &lt;label for="username"&gt;Username:&lt;/label&gt;
   &lt;input type="text" id="username" name="username" required&gt;
@@ -82,14 +82,14 @@
         <h2>🖥️ Expected Output</h2>
         <pre><code class="language-text">[ Form containing Email Address text field and a Log In submit button ]</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Code Breakdown</h2>
+        <h2>Line-by-Line Code Breakdown</h2>
         <ul>
           <li><code>&lt;form action="/login" method="POST"&gt;</code>: Configures form payload destination and HTTP POST method.</li>
           <li><code>&lt;label for="email"&gt;</code>: Binds click target to input element with <code>id="email"</code>.</li>
           <li><code>&lt;input type="email" id="email" name="user_email" required&gt;</code>: Renders email input with client validation.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Variations & Edge Cases</h2>
+        <h2>Variations & Edge Cases</h2>
         <p>Using <code>method="GET"</code> exposes sensitive form data (like passwords) in the browser address URL bar! Always use <code>POST</code> for sensitive user data.</p>
 
         <h2>❌ Common Beginner Mistakes</h2>
@@ -100,7 +100,7 @@
         <h2>🛠️ Real-World Practical Usage</h2>
         <p>E-commerce checkout form submission.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
+        <h2>Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Write a basic HTML form with a text input for Name and a submit button.</li>
           <li><strong>Intermediate:</strong> Create an accessible signup form with Email and Password fields using <code>&lt;label&gt;</code> pairing.</li>

@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -36,7 +36,7 @@
 
 <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+<h2>Definition</h2>
 
 <p><strong>HTML Entities</strong> are special code sequences used to display reserved HTML syntax characters (like <code>&lt;</code> or <code>&gt;</code>) that browsers would otherwise interpret as tag markup, or specific symbols that may not be easily typed on standard computer keyboards (like <code>©</code> or <code>™</code>).</p>
 
@@ -55,7 +55,7 @@
 
 <p>Certain characters are reserved in HTML syntax (<code>&lt;</code>, <code>&gt;</code>, <code>&amp;</code>, <code>"</code>, <code>'</code>). If you type <code>&lt;p&gt;</code> inside body text, web browsers treat it as an opening HTML paragraph tag instead of displaying literal <code>&lt;p&gt;</code> text. HTML entities instruct browsers to render literal symbol characters without breaking HTML syntax parsing.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Common HTML Entities Reference</h2>
+<h2>Common HTML Entities Reference</h2>
 
 <table>
   <thead><tr><th>Symbol / Character</th><th>Description</th><th>Entity Name</th><th>Entity Code</th></tr></thead>
@@ -81,7 +81,7 @@
 <li><strong>Note on UTF-8:</strong> Because modern HTML boilerplate uses <code>&lt;meta charset="UTF-8"&gt;</code>, you can type standard Unicode symbols directly. Entities are primarily used for syntax safety (<code>&lt;</code>, <code>&gt;</code>, <code>&amp;</code>).</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Code Example</h2>
+<h2>Code Example</h2>
 
 <pre><code class="language-html">&lt;!DOCTYPE html&gt;
 &lt;html lang=&quot;en&quot;&gt;
@@ -125,14 +125,14 @@
 <p>Write an HTML sentence displaying:</p>
 <p><code>In HTML, we write &amp;lt;a&amp;gt; for hyperlinks and &amp; for ampersand.</code> using proper HTML entities (<code>&amp;lt;</code>, <code>&amp;gt;</code>, <code>&amp;amp;</code>).</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes</h2>
+<h2>Common Mistakes</h2>
 
 <ul>
 <li><strong>Forgetting trailing semicolons <code>;</code>:</strong> Writing <code>&amp;lt</code> or <code>&amp;copy</code> instead of <code>&amp;lt;</code> or <code>&amp;copy;</code>.</li>
 <li><strong>Using <code>&amp;nbsp;</code> repeatedly for visual layout gaps:</strong> Inserting <code>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;</code> to force gaps between text instead of using CSS <code>margin</code> or <code>padding</code>.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Real-World Usage</h2>
+<h2>Real-World Usage</h2>
 
 <p>Tech documentation sites, code tutorial portals, e-commerce stores, and website footers use HTML entities for code snippets and legal symbol display.</p>
 
@@ -153,7 +153,7 @@
 <li>Always end entity codes with a semicolon <code>;</code>.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
+<h2>Navigation</h2>
 
 <p><a href="17-html-colors.html">← Previous: Colors</a> | <a href="./">HTML Home</a> | <a href="19-audio.html">Next: Audio →</a></p>
 

@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="⚡ SQL Indexes & Query Performance Tuning">
+  <meta name="topic" content="SQL Indexes & Query Performance Tuning">
   <meta name="keywords" content="sql, 01 indexes and performance, real-world, removal, usage, eq_ref, understanding, lookups, mysql, columns, database, walkthrough, type: ref, challenge:, specialized, full table scan, definition, optimization">
 </head>
 <body>
@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -40,7 +40,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
+<h2>Definition
 </h2>
 
 <p>An <strong>index</strong> in a Relational Database Management System (RDBMS) is a persistent data structure (typically a <strong>B-Tree</strong>) maintained by the database engine to locate table rows efficiently without inspecting every page on disk.</p>
@@ -66,7 +66,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Understanding Full Table Scans vs Index Lookups
+<h2>Understanding Full Table Scans vs Index Lookups
 </h2>
 
 <p>When a query is executed, the database query optimizer evaluates the query structure and statistics to choose between two primary access strategies:</p>
@@ -158,7 +158,7 @@
 <p>-- 2. Create Composite Index on (country, state, city)</p>
 <p>CREATE INDEX idx_location_hierarchy ON user_locations (country, state, city);</code></pre></p>
 
-<h3><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Leftmost-Prefix Matching Rules:
+<h3>Leftmost-Prefix Matching Rules:
 </h3>
 
 <table>
@@ -177,7 +177,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Reproducible <code>EXPLAIN</code> Walkthrough (MySQL)
+<h2>Reproducible <code>EXPLAIN</code> Walkthrough (MySQL)
 </h2>
 
 <p>The <strong><code>EXPLAIN</code></strong> statement reveals the query optimizer's execution plan, showing whether an index was chosen or if a full table scan was performed.</p>
@@ -399,7 +399,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge: Restaurant Search Query Optimization
+<h2>Mini Challenge: Restaurant Search Query Optimization
 </h2>
 
 <p>Analyze the following restaurant search query executed on a table with 500,000 rows:</p>
@@ -428,7 +428,7 @@
 <p>3. How would you verify whether your proposed index improved performance using <code>EXPLAIN</code>?</p>
 
 <details>
-<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Exercise Solutions & Answer Key</summary>
+<summary>Click to view Exercise Solutions & Answer Key</summary>
 
 <h3>Answer Key:
 </h3>
@@ -486,7 +486,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
+<h2>Navigation
 </h2>
 
 <p><a href="../20-views/index.html">← Previous: Views</a> | <a href="./">SQL Home</a> | <a href="../21-db-administration/02-transactions.html">Next: Transactions →</a></p>

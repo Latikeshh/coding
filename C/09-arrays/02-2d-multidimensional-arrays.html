@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -37,24 +37,24 @@
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Grid Layouts, Row-Major Order &amp; Matrix Operations</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>A <strong>2D array</strong> (matrix) in C is an array of 1D arrays, logically structured into rows and columns. In RAM physical memory, all elements are laid out sequentially in <strong>Row-Major Order</strong> (elements of row 0 come first, followed by row 1, row 2, etc.).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Grid &amp; Board Representations:</strong> Essential for representing game boards (chess, tic-tac-toe), images (pixels), and mathematical matrices.</li>
           <li><strong>Linear Address Translation:</strong> The compiler automatically converts 2D bracket syntax <code>matrix[r][c]</code> into 1D memory offset arithmetic: <code>*(BaseAddress + (r * COLS) + c)</code>.</li>
         </ul>
 
         <!-- 4. How It Works -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Row-Major Address Formula</h2>
+        <h2>How It Works: Row-Major Address Formula</h2>
         <p>Given <code>int matrix[ROWS][COLS]</code>, the physical memory byte offset for element <code>matrix[r][c]</code> is calculated as:</p>
         <pre><code class="language-text">Physical Address = BaseAddress + ((r * COLS) + c) * sizeof(ElementType)</code></pre>
         <p>Notice that the total column count (<code>COLS</code>) is mandatory for index calculations!</p>
 
         <!-- 5. Syntax -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
+        <h2>Syntax</h2>
         <pre><code class="language-c">// 1. Declaration with explicit Row and Column dimensions
 int grid[3][4]; // 3 rows, 4 columns (12 total integers)
 
@@ -71,11 +71,11 @@ int matrix[][3] = {
 }; // Outer row count inferred automatically; inner column dimension MANDATORY!</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Multidimensional (3D) Arrays</h2>
+        <h2>Multidimensional (3D) Arrays</h2>
         <p>C supports 3D or higher dimensions (e.g. <code>int cube[depth][rows][cols]</code>). A 3D array is represented physically as a contiguous 1D sequence using nested offset multiplications.</p>
 
         <!-- 7. Beginner Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example</h2>
+        <h2>Beginner Example</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 int main(void) {
@@ -95,7 +95,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Matrix Addition &amp; Transposition</h2>
+        <h2>Intermediate Example: Matrix Addition &amp; Transposition</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 #define N 3
@@ -117,7 +117,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Standard Matrix Multiplication O(N^3)</h2>
+        <h2>Advanced Example: Standard Matrix Multiplication O(N^3)</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 #define R1 2
@@ -151,7 +151,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>int Result[R1][C2] = {0};</code>: Zero-initializes product matrix to accumulate dot products.</li>
           <li><code>Result[i][j] += A[i][k] * B[k][j];</code>: Performs row-by-column inner product summation.</li>
@@ -159,7 +159,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">=== 2D Grid Elements ===
 grid[0][0] =  5  grid[0][1] = 10  grid[0][2] = 15
 grid[1][0] = 20  grid[1][1] = 25  grid[1][2] = 30
@@ -172,33 +172,33 @@ grid[1][0] = 20  grid[1][1] = 25  grid[1][2] = 30
   85   55 </code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Omitting Inner Column Dimension in Declarations:</strong> Writing <code>int arr[][] = ...</code> or <code>void fn(int arr[][])</code> causes compilation errors. Column width MUST be specified!</li>
           <li><strong>Row-Column Index Order Confusion:</strong> Writing <code>matrix[col][row]</code> instead of <code>matrix[row][col]</code> causes index out-of-bounds errors and memory corruption.</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>2D arrays are stored sequentially in Row-Major order in physical RAM.</li>
           <li>When declaring or passing 2D arrays, all dimensions except the leftmost (outermost) dimension must be fixed constants.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>A 2D array is an array of arrays stored in row-major order. The column dimension must always be specified so the compiler can perform linear offset calculations.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>2D array row-major order mein RAM mein store hota hai. Declare ya pass karte waqt columns ki dimension batana compulsory hota hai.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>2D array RAM madhye row-major order madhye contiguous store hoto. Columns chi dimension tharvane bandhanakarak aste.</p>
 
         <!-- 17. Practice Questions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>What formula translates a 2D index <code>[r][c]</code> into a 1D linear offset?</li>
           <li>Why must the column dimension be specified when declaring or passing a 2D array?</li>
@@ -206,11 +206,11 @@ grid[1][0] = 20  grid[1][1] = 25  grid[1][2] = 30
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a C program named <code>matrix_transpose.c</code> that initializes a 3x3 matrix, prints it, and then computes and displays its transposed matrix (swapping <code>matrix[i][j]</code> with <code>matrix[j][i]</code>).</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-1d-arrays-memory.html">&larr; Previous: 01. 1D Arrays</a> | <a href="index.html">Module 09 Guide</a> | <a href="03-passing-arrays-to-functions.html">Next: 03. Passing Arrays to Functions &rarr;</a></p>
       </div>
     </main>

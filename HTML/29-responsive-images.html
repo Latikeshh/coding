@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
+<h2>Definition
 </h2>
 
 <p><strong>Responsive Images</strong> in HTML enable web browsers to select and download the optimal image file based on a device's screen size, display resolution (pixel density), and layout width. This is achieved using the <strong><code>srcset</code></strong> and <strong><code>sizes</code></strong> attributes on <code>&lt;img&gt;</code> elements, the <strong><code>&lt;picture&gt;</code></strong> element for art direction, and performance attributes like <strong><code>loading="lazy"</code></strong>.</p>
@@ -110,7 +110,7 @@
 <li><strong><code>decoding="async"</code>:</strong> Allows browsers to decode image bytes asynchronously off the main thread, preventing UI stuttering.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Code Example
+<h2>Code Example
 </h2>
 
 <pre><code class="language-html">&lt;!DOCTYPE html&gt;
@@ -147,7 +147,7 @@
 <p>1. Build a <code>&lt;picture&gt;</code> element with two <code>&lt;source&gt;</code> tags using <code>media="(min-width: 768px)"</code> for desktop and fallback <code>&lt;img&gt;</code> for mobile.</p>
 <p>2. Add <code>loading="lazy"</code> and explicit <code>width</code>/<code>height</code> attributes to prevent layout shifts.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes
+<h2>Common Mistakes
 </h2>
 
 <ul>
@@ -155,7 +155,7 @@
 <li><strong>Forgetting <code>width</code> and <code>height</code>:</strong> Causes Cumulative Layout Shift (CLS) as images load into the viewport.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Real-World Usage
+<h2>Real-World Usage
 </h2>
 
 <p>E-commerce stores, news publishers, and photography portals use responsive images with WebP/AVIF formats and lazy loading for maximum speed and performance.</p>
@@ -178,7 +178,7 @@
 <li>Add <code>loading="lazy"</code> for off-screen images.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
+<h2>Navigation
 </h2>
 
 <p><a href="28-advanced-form-controls.html">← Previous: Advanced Form Controls</a> | <a href="./">HTML Home</a> | <a href="30-interactive-elements.html">Next: Interactive Elements →</a></p>

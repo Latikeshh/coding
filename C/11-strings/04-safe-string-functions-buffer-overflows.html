@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -37,18 +37,18 @@
         <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Buffer Overflow Vulnerabilities, snprintf, strncpy &amp; Secure Inputs</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>A <strong>buffer overflow</strong> occurs when a program writes more character data into a destination buffer than the buffer was allocated to hold. In C, unbounded string functions (like <code>gets()</code>, <code>strcpy()</code>, <code>strcat()</code>, and <code>sprintf()</code>) do not check destination bounds, making them prime targets for stack corruption and security exploits.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Eliminating Security Exploits:</strong> Modern production C code bans unsafe functions to prevent stack smashing and remote code execution (RCE) attacks.</li>
           <li><strong>Guaranteed Null Termination with <code>snprintf</code>:</strong> Bounded functions respect explicit byte limits (<code>sizeof(buffer)</code>) and guarantee null termination when truncating long input data.</li>
         </ul>
 
         <!-- 4. How It Works: Replacing Unsafe String Functions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Unsafe vs Safe Bounded Replacements</h2>
+        <h2>How It Works: Unsafe vs Safe Bounded Replacements</h2>
         <table>
           <thead>
             <tr>
@@ -71,7 +71,7 @@
         </table>
 
         <!-- 5. Syntax -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
+        <h2>Syntax</h2>
         <pre><code class="language-c">char buffer[32];
 
 // 1. Safe Line Reading from Console/File
@@ -84,11 +84,11 @@ if (fgets(buffer, sizeof(buffer), stdin) != NULL) {
 snprintf(buffer, sizeof(buffer), "User: %s | ID: %d", username, user_id);</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Pitfalls of <code>strncpy()</code></h2>
+        <h2>Pitfalls of <code>strncpy()</code></h2>
         <p>Although <code>strncpy(dest, src, n)</code> was created as a bounded copy function, it has a dangerous caveat: <strong>if <code>strlen(src) &gt;= n</code>, <code>strncpy()</code> does NOT append a null terminator to <code>dest</code>!</strong> In production code, <code>snprintf()</code> is preferred over <code>strncpy()</code> because <code>snprintf()</code> guarantees null termination.</p>
 
         <!-- 7. Beginner Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Safe Console Input Reading with fgets()</h2>
+        <h2>Beginner Example: Safe Console Input Reading with fgets()</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;string.h&gt;
 
@@ -108,7 +108,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Safe String Formatting with snprintf()</h2>
+        <h2>Intermediate Example: Safe String Formatting with snprintf()</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;string.h&gt;
 
@@ -130,7 +130,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Defensive String Copy Utility Function</h2>
+        <h2>Advanced Example: Defensive String Copy Utility Function</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;stdbool.h&gt;
 #include &lt;string.h&gt;
@@ -159,7 +159,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>fgets(name_buf, sizeof(name_buf), stdin);</code>: Reads up to 15 characters plus <code>'\0'</code> safely without overflowing <code>name_buf[16]</code>.</li>
           <li><code>name_buf[strcspn(name_buf, "\r\n")] = '\0';</code>: Uses <code>strcspn</code> to find the newline character and replace it with a null terminator.</li>
@@ -167,7 +167,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Enter your full name (max 15 chars): Alexander Hamilton
 Welcome, Alexander Hamil!
 Buffer Size: 16 bytes | String Length: 15 chars
@@ -178,33 +178,33 @@ Copy Success Status : TRUNCATED
 Safely Clamped Text : "Supercali"</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Using Banned <code>gets()</code>:</strong> The <code>gets()</code> function was removed in C11 because it is impossible to use safely. Calling <code>gets()</code> causes compilation errors or major security vulnerabilities.</li>
           <li><strong>Assuming <code>strncpy()</code> Always Null-Terminates:</strong> If <code>src</code> length equals or exceeds the specified size <code>n</code>, <code>strncpy()</code> leaves the destination buffer WITHOUT a null terminator! Always use <code>snprintf()</code> or manually write <code>dest[n - 1] = '\0'</code>.</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>Never use <code>gets()</code>, <code>strcpy()</code>, or <code>sprintf()</code> in production code.</li>
           <li>Always pass buffer sizes explicitly using <code>sizeof(buffer)</code> to <code>fgets()</code> and <code>snprintf()</code>.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>Unbounded functions like <code>strcpy</code> cause buffer overflows. Use bounded functions like <code>fgets</code> for input and <code>snprintf</code> for safe copying and formatting with guaranteed null termination.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Unbounded functions jaise <code>strcpy</code> se buffer overflow ho jata hai. Hamesha safe functions jaise <code>fgets()</code> aur <code>snprintf()</code> ka upyog karein jo buffer size (<code>sizeof(buf)</code>) ko strictly respect karte hain.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p><code>strcpy</code> cha vapar kelyas buffer overflow mhanje memory corrupt hou shakte. Security sathi <code>fgets()</code> aani <code>snprintf()</code> cha vapar kara.</p>
 
         <!-- 17. Practice Questions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why was the <code>gets()</code> function completely removed from the C11 standard?</li>
           <li>Why is <code>snprintf()</code> safer than <code>strncpy()</code> when copying strings into a fixed-size buffer?</li>
@@ -212,11 +212,11 @@ Safely Clamped Text : "Supercali"</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a C program named <code>safe_user_registration.c</code> that prompts for a username, email, and password using <code>fgets</code>, strips newlines, and uses <code>snprintf</code> to build a formatted JSON user record in a fixed 128-byte buffer.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="03-string-traversal-manipulation.html">&larr; Previous: 03. String Traversal & Manipulation</a> | <a href="index.html">Module 11 Guide</a> | <a href="../12-dynamic-memory/index.html">Next Module: 12. Dynamic Memory (Heap) &rarr;</a></p>
       </div>
     </main>

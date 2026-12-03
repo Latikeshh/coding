@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -36,7 +36,7 @@
 
 <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+<h2>Definition</h2>
 
 <p>Every standard HTML5 document follows a mandatory structural boilerplate. The document is split into two primary sections: the <strong><code>&lt;head&gt;</code></strong> section (which holds page metadata, title, favicons, character encoding, and settings invisible to users) and the <strong><code>&lt;body&gt;</code></strong> section (which contains all visible content shown on screen).</p>
 
@@ -72,7 +72,7 @@
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Detailed Breakdown of Boilerplate Elements</h2>
+<h2>Detailed Breakdown of Boilerplate Elements</h2>
 
 <p>1. <strong><code>&lt;!DOCTYPE html&gt;</code>:</strong></p>
 <ul>
@@ -114,7 +114,7 @@
 <li>Contains all visible user content: headings, text, images, buttons, forms, tables, audio, and video.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Complete HTML Example</h2>
+<h2>Complete HTML Example</h2>
 
 <pre><code class="language-html">&lt;!DOCTYPE html&gt;
 &lt;html lang=&quot;en&quot;&gt;
@@ -149,7 +149,7 @@
 <p>4. Add an <code>&lt;h1&gt;</code> heading and <code>&lt;p&gt;</code> paragraph inside <code>&lt;body&gt;</code>.</p>
 <p>5. Open Developer Tools in your browser (<code>F12</code>) to inspect the rendered <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code> tags.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes</h2>
+<h2>Common Mistakes</h2>
 
 <ul>
 <li><strong>Placing visible content inside <code>&lt;head&gt;</code>:</strong> Placing <code>&lt;p&gt;</code> or <code>&lt;h1&gt;</code> tags inside <code>&lt;head&gt;</code> is invalid and breaks DOM parsing.</li>
@@ -157,7 +157,7 @@
 <li><strong>Forgetting <code>&lt;title&gt;</code>:</strong> Leaves browser tab headers displaying raw file paths (e.g., <code>file:///C:/index.html</code>).</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Real-World Usage</h2>
+<h2>Real-World Usage</h2>
 
 <p>Every professional website on the internet includes boilerplate metadata to ensure search engine indexability, mobile device responsiveness, and social media card previews.</p>
 
@@ -177,7 +177,7 @@
 <li>Always include <code>&lt;meta name="viewport"&gt;</code> for mobile responsiveness.</li>
 </ul>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
+<h2>Navigation</h2>
 
 <p><a href="02-introduction.html">← Previous: Introduction</a> | <a href="./">HTML Home</a> | <a href="04-headings.html">Next: Headings →</a></p>
 
