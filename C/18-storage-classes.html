@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -37,11 +37,11 @@
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Variable Lifetime, Scope Visibility &amp; Linkage Rules</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>A <strong>storage class</strong> in C defines the scope (visibility), location (RAM segment or CPU register), default initial value, and lifetime (duration) of a variable or function. C provides four primary storage class specifiers: <code>auto</code>, <code>register</code>, <code>static</code>, and <code>extern</code>.</p>
 
         <!-- 3. Why It Is Used -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Variable Encapsulation:</strong> Confining variables to local blocks (<code>auto</code>) or translation units (<code>static</code>) to prevent naming collisions.</li>
           <li><strong>State Retention:</strong> Retaining values across function calls (<code>static</code> local variables).</li>
@@ -49,7 +49,7 @@
         </ul>
 
         <!-- 4. How It Works: Storage Classes Comparison Table -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Storage Classes Matrix</h2>
+        <h2>How It Works: Storage Classes Matrix</h2>
         <table>
           <thead>
             <tr>
@@ -106,7 +106,7 @@
         </table>
 
         <!-- 5. Syntax -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
+        <h2>Syntax</h2>
         <pre><code class="language-c">// 1. auto (Default for local variables inside blocks)
 auto int local_var = 10; // 'auto' keyword is optional in modern C
 
@@ -120,11 +120,11 @@ static int file_private_var = 100;
 extern int global_shared_counter;</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> The register Keyword Constraint</h2>
+        <h2>The register Keyword Constraint</h2>
         <p>The <code>register</code> keyword asks the compiler to store a variable directly in a high-speed CPU register instead of RAM. Because CPU registers do not reside at RAM byte locations, taking the address of a register variable (<code>&amp;counter</code>) is strictly <strong>ILLEGAL in C</strong> and causes a compilation error!</p>
 
         <!-- 7. Beginner Example: Static Local Call Counter -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Static Local State Retention</h2>
+        <h2>Beginner Example: Static Local State Retention</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 void invoke_counter(void) {
@@ -145,7 +145,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: File Scope Static Encapsulation</h2>
+        <h2>Intermediate Example: File Scope Static Encapsulation</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 // File-scope static variable: Cannot be accessed from another .c file!
@@ -166,7 +166,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: Extern Global Symbol Sharing Demonstration</h2>
+        <h2>Advanced Example: Extern Global Symbol Sharing Demonstration</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 
 // Simulating external variable definition
@@ -186,7 +186,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>static int static_val = 0;</code>: Preserves value between function calls because it is stored in the Data/BSS segment rather than the temporary stack.</li>
           <li><code>static int internal_system_seed</code>: Restricts global variable visibility strictly to the current <code>.c</code> file (Internal Linkage).</li>
@@ -194,7 +194,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">auto_val = 1 | static_val = 1
 auto_val = 1 | static_val = 2
 auto_val = 1 | static_val = 3
@@ -203,14 +203,14 @@ Pre-mutation global_shared_counter : 500
 Post-mutation global_shared_counter: 600</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Taking Address of <code>register</code> Variable:</strong> Writing <code>&amp;counter</code> when <code>counter</code> is declared as <code>register int counter;</code> causes a compilation error!</li>
           <li><strong>Multiple Definitions of <code>extern</code> Variables:</strong> Declaring <code>int x = 10;</code> in two separate <code>.c</code> files causes a duplicate symbol linker error. Define it in ONE <code>.c</code> file and use <code>extern int x;</code> in others.</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>You cannot take the address-of (<code>&amp;</code>) a variable declared with <code>register</code> storage class.</li>
           <li>Static and global variables are automatically zero-initialized by default.</li>
@@ -218,19 +218,19 @@ Post-mutation global_shared_counter: 600</code></pre>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>Storage classes govern variable lifetime, scope, and linkage. Use <code>auto</code> for block variables, <code>static</code> for internal linkage or persistent state, and <code>extern</code> for cross-file global access.</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Storage classes variables ki scope, lifetime aur memory location tharvati hain. Local variable mein state yaad rakhne ke liye <code>static</code> aur doosri file ke variables ke liye <code>extern</code> use karein.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Storage classes variable chi scope, lifetime aani memory tharvatat. Persistent state sathi <code>static</code> aani multi-file global access sathi <code>extern</code> vapra.</p>
 
         <!-- 17. Practice Questions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why does taking the address <code>&amp;var</code> fail for a <code>register</code> variable?</li>
           <li>What is the difference between internal linkage (<code>static</code>) and external linkage (<code>extern</code>)?</li>
@@ -238,11 +238,11 @@ Post-mutation global_shared_counter: 600</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a C program named <code>session_tracker.c</code> with a function <code>int get_next_ticket_number(void)</code> that uses a <code>static</code> local variable to generate unique consecutive ticket numbers starting from 1001.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="17-preprocessor/index.html">&larr; Previous Module: 17. Preprocessor & Macros</a> | <a href="index.html">Master Syllabus</a> | <a href="19-command-line-arguments.html">Next Module: 19. Command Line Arguments &rarr;</a></p>
       </div>
     </main>

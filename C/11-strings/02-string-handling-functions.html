@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -37,11 +37,11 @@
         <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | String Length, Copying, Concatenation, Comparison &amp; Tokenization</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>The standard C library header <code>&lt;string.h&gt;</code> provides a comprehensive suite of utility functions for operating on null-terminated character strings, including measuring length (<code>strlen</code>), copying memory (<code>strcpy</code>), appending (<code>strcat</code>), lexicographical comparison (<code>strcmp</code>), and searching (<code>strstr</code>, <code>strtok</code>).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Standardized String Processing:</strong> Highly optimized assembly-level implementations for string copying, comparison, and substring searching.</li>
           <li><strong>Lexicographical Sorting:</strong> Providing return codes ($&lt;0$, $0$, $&gt;0$) for alphabetical sorting algorithms.</li>
@@ -49,7 +49,7 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: Lexicographical Comparison (strcmp)</h2>
+        <h2>How It Works: Lexicographical Comparison (strcmp)</h2>
         <p>The function <code>strcmp(s1, s2)</code> compares strings character-by-character using ASCII character codes:</p>
         <ul>
           <li>Returns <code>0</code> if <code>s1</code> and <code>s2</code> are identical.</li>
@@ -58,7 +58,7 @@
         </ul>
 
         <!-- 5. Syntax -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
+        <h2>Syntax</h2>
         <pre><code class="language-c">#include &lt;string.h&gt;
 
 size_t len = strlen(str);             // Measures characters excluding '\0'
@@ -74,7 +74,7 @@ char *match = strstr(haystack, needle);// Substring search (returns pointer or N
 char *tok = strtok(str, ",");          // Tokenizes string around delimiters</code></pre>
 
         <!-- 6. Different Variations / Flavors -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Key string.h Functions Summary</h2>
+        <h2>Key string.h Functions Summary</h2>
         <table>
           <thead>
             <tr>
@@ -95,7 +95,7 @@ char *tok = strtok(str, ",");          // Tokenizes string around delimiters</co
         </table>
 
         <!-- 7. Beginner Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Copying &amp; Concatenation</h2>
+        <h2>Beginner Example: Copying &amp; Concatenation</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;string.h&gt;
 
@@ -115,7 +115,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 8. Intermediate Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Lexicographical Comparison, Substring &amp; Character Searching</h2>
+        <h2>Intermediate Example: Lexicographical Comparison, Substring &amp; Character Searching</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;string.h&gt;
 
@@ -155,7 +155,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 9. Advanced Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Example: CSV Tokenization using strtok()</h2>
+        <h2>Advanced Example: CSV Tokenization using strtok()</h2>
         <pre><code class="language-c">#include &lt;stdio.h&gt;
 #include &lt;string.h&gt;
 
@@ -181,7 +181,7 @@ int main(void) {
 }</code></pre>
 
         <!-- 10. Line-by-Line Code Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>strcpy(full_name, first_name);</code>: Copies <code>"Dennis"</code> including the null terminator into destination buffer <code>full_name</code>.</li>
           <li><code>strstr(sentence, search_term)</code>: Scans <code>sentence</code> for <code>"Programming"</code>, returning a pointer to the matching letter 'P'.</li>
@@ -190,7 +190,7 @@ int main(void) {
         </ul>
 
         <!-- 11. Expected Output -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Full Name: Dennis Ritchie
 Total String Length: 14 characters
 "Apple" comes BEFORE "Banana" lexicographically.
@@ -202,33 +202,33 @@ Field #3: Engineering
 Field #4: Active</code></pre>
 
         <!-- 12. Common Mistakes & Pitfalls -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Buffer Overflow with Unbounded <code>strcpy</code> / <code>strcat</code>:</strong> Copying a 100-character string into a 20-character destination buffer corrupts adjacent stack memory! Use bounded functions like <code>snprintf</code> or <code>strncpy</code> instead.</li>
           <li><strong>Passing Read-Only String Literals to <code>strtok()</code>:</strong> Calling <code>strtok("A,B,C", ",")</code> causes a Segmentation Fault crash because <code>strtok</code> writes <code>'\0'</code> into the string!</li>
         </ul>
 
         <!-- 13. Important Rules & Limitations -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>Destination buffers passed to <code>strcpy</code> and <code>strcat</code> must have sufficient space allocated.</li>
           <li><code>strtok()</code> is destructive (modifies input string) and non-reentrant (not thread-safe). Use <code>strtok_r()</code> in multi-threaded code.</li>
         </ul>
 
         <!-- 14. English Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>The <code>&lt;string.h&gt;</code> library provides functions for length calculation (<code>strlen</code>), copying (<code>strcpy</code>), concatenation (<code>strcat</code>), comparison (<code>strcmp</code>), and tokenization (<code>strtok</code>).</p>
 
         <!-- 15. Hindi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p><code>&lt;string.h&gt;</code> library string operations ke liye functions deti hai. Destination buffer hamesha itna bada rakhein ki poori string aur null terminator aasani se fit ho sake.</p>
 
         <!-- 16. Marathi Explanation (Roman Script) -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p><code>&lt;string.h&gt;</code> library mhadhe string length, copy, compare aani split karnyasathi tayar functions ahet. Destination buffer puresha size cha asava.</p>
 
         <!-- 17. Practice Questions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why does <code>strcmp("apple", "banana")</code> return a negative value?</li>
           <li>Why does passing a string literal to <code>strtok()</code> cause a Segmentation Fault?</li>
@@ -236,11 +236,11 @@ Field #4: Active</code></pre>
         </ol>
 
         <!-- 18. Practical Coding Challenge -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a C program named <code>palindrome_checker.c</code> that accepts a word, creates a reversed copy using <code>strcpy</code> and custom reversing, and uses <code>strcmp</code> to check if the word is a palindrome.</p>
 
         <!-- 19. Navigation & Breadcrumbs -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="01-string-basics-null-terminator.html">&larr; Previous: 01. String Basics</a> | <a href="index.html">Module 11 Guide</a> | <a href="03-string-traversal-manipulation.html">Next: 03. String Traversal & Manipulation &rarr;</a></p>
       </div>
     </main>

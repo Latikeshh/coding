@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -35,7 +35,7 @@
         <h1>Explicit Binding (call, apply, bind) & 'this' in JavaScript</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | JavaScript Core Syntax</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>JavaScript provides three explicit methods—<strong><code>.call()</code></strong>, <strong><code>.apply()</code></strong>, and <strong><code>.bind()</code></strong>—to manually control and set the execution context (<code>this</code> value) of any function.</p>
 
         <h2>🌍 Multilingual Explanations</h2>
@@ -94,12 +94,12 @@ introduce.apply(user2, ["Hi", "London"]);
 const introduceBob = introduce.bind(user2, "Hey");
 introduceBob("Tokyo"); // Bound function call</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Pitfalls</h2>
+        <h2>Common Pitfalls</h2>
         <div class="warning-box">
           <p><strong>Losing `this` in Callbacks:</strong> Passing an object method like <code>button.addEventListener('click', user.handleClick)</code> loses object context unless you write <code>user.handleClick.bind(user)</code> or use an arrow wrapper.</p>
         </div>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Tiered Practice Exercises</h2>
+        <h2>Tiered Practice Exercises</h2>
         <ol>
           <li><strong>Beginner:</strong> Borrow a greeting function from one object and invoke it on another using <code>.call()</code>.</li>
           <li><strong>Intermediate:</strong> Use <code>.apply()</code> with <code>Math.max()</code> to find the maximum value in an array.</li>
@@ -107,7 +107,7 @@ introduceBob("Tokyo"); // Bound function call</code></pre>
         </ol>
 
         <hr>
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation</h2>
+        <h2>Navigation</h2>
         <p><a href="05-function-scope-closures-and-iife.html">&larr; 05. Function Scope, Closures & IIFE</a> | <a href="index.html">Functions Hub</a> | <a href="index.html">Module Hub &rarr;</a></p>
       </div>
     </main>

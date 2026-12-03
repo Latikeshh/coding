@@ -199,6 +199,46 @@
     }
   }
 
+  var HEADING_SECTION_MAP = [
+    { name: 'book', regex: /\b(definition|overview|introduction|concept|basics|about)\b/i },
+    { name: 'target', regex: /\b(why|purpose|importance|use case|benefits)\b/i },
+    { name: 'gear', regex: /\b(how|working|mechanism|enabling|setup|installation|execution|pipeline)\b/i },
+    { name: 'syntax', regex: /\b(syntax|structure|declaration|signature|prototype)\b/i },
+    { name: 'beginner', regex: /\b(example|examples|usage|demo|sample|code)\b/i },
+    { name: 'explanation', regex: /\b(explanation|breakdown|analysis|deep dive|understanding)\b/i },
+    { name: 'terminal', regex: /\b(output|console|result|terminal|run)\b/i },
+    { name: 'warning', regex: /\b(pitfall|pitfalls|warning|risk|caution|avoid|error|gotcha)\b/i },
+    { name: 'pin', regex: /\b(rule|rules|guideline|takeaway|key|best practice|summary)\b/i },
+    { name: 'globe', regex: /\b(language|multilingual|translation|hindi|english|marathi|hinglish)\b/i },
+    { name: 'question', regex: /\b(quiz|question|challenge|exercise|practice|faq)\b/i },
+    { name: 'compass', regex: /\b(roadmap|navigation|explore|track|curriculum|reference|documentation)\b/i }
+  ];
+
+  function hydrateHeadings(root) {
+    var headings = root.querySelectorAll('h1, h2, h3, h4, h5, h6, summary');
+    for (var i = 0; i < headings.length; i++) {
+      var heading = headings[i];
+      if (!heading.querySelector('svg') && !heading.querySelector('[data-icon]')) {
+        var text = heading.textContent || '';
+        for (var j = 0; j < HEADING_SECTION_MAP.length; j++) {
+          var rule = HEADING_SECTION_MAP[j];
+          if (rule.regex.test(text)) {
+            var svgNode = createIcon(rule.name);
+            if (svgNode) {
+              heading.insertBefore(svgNode, heading.firstChild);
+              if (heading.firstChild === svgNode && svgNode.nextSibling && svgNode.nextSibling.nodeType === 3) {
+                if (!/^\s/.test(svgNode.nextSibling.nodeValue)) {
+                  svgNode.nextSibling.nodeValue = ' ' + svgNode.nextSibling.nodeValue;
+                }
+              }
+            }
+            break;
+          }
+        }
+      }
+    }
+  }
+
   /**
    * Safe TreeWalker-based DOM Replacement Engine.
    */
@@ -276,7 +316,10 @@
       }
     }
 
-    // 2. Safe TreeWalker Text Traversal for Emojis
+    // 2. Hydrate Section Headings without hardcoded inline SVGs
+    hydrateHeadings(root);
+
+    // 3. Safe TreeWalker Text Traversal for Emojis
     if (document.createTreeWalker) {
       var walker = document.createTreeWalker(
         root,

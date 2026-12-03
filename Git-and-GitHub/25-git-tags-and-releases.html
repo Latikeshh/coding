@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -38,12 +38,12 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
+<h2>Definition
 </h2>
 
 <p>A <strong>Git Tag</strong> is a reference pointer that marks a specific commit in history with a human-readable release version label (such as <code>v1.0.0</code>). A <strong>GitHub Release</strong> packages a Git Tag with formal changelog release notes and compiled binary assets for users to download.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation
+<h2>Multilingual Explanation
 </h2>
 
 <h3>English
@@ -76,7 +76,7 @@
 <p>  <li>A <strong>Tag</strong> is a permanent printed chapter marker stuck to Page 100 labeled <strong>"Chapter 1: Initial Release"</strong>. No matter how many pages are added later, Page 100 remains tagged as Chapter 1.</li></p>
 <p></ul></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Semantic Versioning (SemVer) Standard
+<h2>Semantic Versioning (SemVer) Standard
 </h2>
 
 <p>Industry release version numbers follow the <code>vMAJOR.MINOR.PATCH</code> format:</p>
@@ -131,7 +131,7 @@
 </h1>
 <p>git push origin --delete v1.0.0</code></pre></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Publishing a GitHub Release
+<h2>Publishing a GitHub Release
 </h2>
 
 <p>1. Navigate to your GitHub repository web page -> Click <strong>Releases</strong> (right sidebar).</p>
@@ -157,7 +157,7 @@
 <p>📦 Source code (zip)</p>
 <p>📦 Source code (tar.gz)</code></pre></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes
+<h2>Common Mistakes
 </h2>
 
 <ul>
@@ -184,7 +184,7 @@
 <p>2. Run <code>git tag</code> to list your tags.</p>
 <p>3. Run <code>git show v1.0.0</code> to inspect tag metadata.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
+<h2>Mini Challenge
 </h2>
 
 <p>Push your tag to GitHub using <code>git push origin v1.0.0</code> (or <code>git push origin --tags</code>), open your repo on GitHub web, and navigate to the <strong>Releases</strong> tab to view your live tag!</p>
@@ -198,7 +198,7 @@
 <p>  <li><a href="26-github-actions-and-ci-cd/index.html">GitHub Actions & CI/CD Basics</a></li></p>
 <p></ul></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
+<h2>Navigation
 </h2>
 
 <p><a href="./">← Home</a> | <a href="24-github-pages-and-hosting.html">← Previous: GitHub Pages</a> | <a href="26-github-actions-and-ci-cd/index.html">Next: GitHub Actions →</a></p>

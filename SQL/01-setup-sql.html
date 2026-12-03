@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner
 </p></blockquote>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
+<h2>Definition
 </h2>
 
 <p>Setting up an <strong>SQL Environment</strong> involves installing or connecting to a <strong>Database Engine</strong> (the server software that stores data and executes queries) and configuring a <strong>Database Client</strong> (the user interface tool where you write and execute SQL statements).</p>
@@ -106,7 +106,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Database Setup Options Comparison
+<h2>Database Setup Options Comparison
 </h2>
 
 <p>Depending on your operating system and project requirements, choose one of the following database environments:</p>
@@ -213,7 +213,7 @@
 <p></table></p>
 <p>+-------------------+</code></pre></p>
 
-<h4><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> What This Test Actually Verifies:
+<h4>What This Test Actually Verifies:
 </h4>
 <ul>
 <p>  <li>✅ Proves your Database Client (phpMyAdmin) is connected to your Database Engine.</li></p>
@@ -254,7 +254,7 @@
 <p></table></p>
 <p>+------------------------------+</code></pre></p>
 
-<h4><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Code Breakdown & Engine Specifics:
+<h4>Code Breakdown & Engine Specifics:
 </h4>
 <ul>
 <p>  <li><code>CREATE DATABASE IF NOT EXISTS sql_practice;</code>: Instructs the engine to create a new database namespace called <code>sql_practice</code>. Using <code>IF NOT EXISTS</code> prevents SQL Error 1007 if you run the script multiple times. *(Requires administrative <code>CREATE</code> privilege).*</li></p>
@@ -323,7 +323,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
+<h2>Mini Challenge
 </h2>
 
 <p>Write a single, valid SQL query that projects two columns:</p>
@@ -333,7 +333,7 @@
 <p></ul></p>
 
 <details>
-<summary><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Click to view Mini Challenge Solution</summary>
+<summary>Click to view Mini Challenge Solution</summary>
 
 <pre><code class="language-sql">SELECT &#39;Mechanical Keyboard&#39; AS ProductName, 4500.00 AS Price;</code></pre>
 
@@ -367,7 +367,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
+<h2>Navigation
 </h2>
 
 <p><a href="./">← SQL Home</a> | <a href="02-introduction-to-sql.html">Next: Introduction to SQL & Databases →</a></p>

@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -34,11 +34,11 @@
         <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Console Input, Output &amp; Stream Operators</p></blockquote>
 
         <!-- 2. Definition -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>In C++, console Input and Output operations are managed via stream objects provided by the <code>&lt;iostream&gt;</code> header. <code>std::cout</code> represents the standard output stream (terminal) operated using the insertion operator (<code>&lt;&lt;</code>). <code>std::cin</code> represents the standard input stream (keyboard) operated using the extraction operator (<code>&gt;&gt;</code>).</p>
 
         <!-- 3. Why It Is Used -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <p>Stream I/O provides type-safe, extensible console operations without requiring format specifier strings (like C's <code>%d</code> or <code>%s</code>):</p>
         <ul>
           <li><strong>Type Safety:</strong> The compiler automatically selects overloaded <code>operator&lt;&lt;</code> and <code>operator&gt;&gt;</code> functions based on the variable's type.</li>
@@ -46,11 +46,11 @@
         </ul>
 
         <!-- 4. How It Works -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works</h2>
+        <h2>How It Works</h2>
         <p>Streams act as abstraction buffers between your C++ application and OS terminal device drivers. Writing to <code>std::cout</code> appends bytes to an output buffer until flushed (by <code>std::endl</code> or buffer saturation).</p>
 
         <!-- 5. Syntax -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Syntax</h2>
+        <h2>Syntax</h2>
         <pre><code class="language-cpp">#include &lt;iostream&gt;
 
 // Output Chaining
@@ -60,7 +60,7 @@ std::cout &lt;&lt; "Message: " &lt;&lt; value &lt;&lt; "\n";
 std::cin &gt;&gt; variableName;</code></pre>
 
         <!-- 6. Beginner Example -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example</h2>
+        <h2>Beginner Example</h2>
         <pre><code class="language-cpp">#include &lt;iostream&gt;
 
 int main() {
@@ -73,7 +73,7 @@ int main() {
 }</code></pre>
 
         <!-- 7. Line-by-Line Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>#include &lt;iostream&gt;</code>: Includes declarations for <code>std::cout</code> and <code>std::cin</code>.</li>
           <li><code>std::cout &lt;&lt; "Enter your age: ";</code>: Inserts string literal into console output buffer.</li>
@@ -81,38 +81,38 @@ int main() {
         </ul>
 
         <!-- 8. Expected Terminal Output -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Enter your age: 25
 You are 25 years old.</code></pre>
 
         <!-- 9. Common Mistakes -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Confusing Operators:</strong> Using <code>&gt;&gt;</code> with <code>cout</code> or <code>&lt;&lt;</code> with <code>cin</code> causes compilation errors! (Remember: <code>cout &lt;&lt;</code> points text OUT to screen; <code>cin &gt;&gt;</code> pushes text IN to variable).</li>
           <li><strong>Overusing <code>std::endl</code>:</strong> <code>std::endl</code> forces an explicit OS buffer flush every iteration. Prefer <code>"\n"</code> in heavy loops for higher execution speed.</li>
         </ul>
 
         <!-- 10. Multilingual Explanation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p><code>std::cout</code> outputs data to screen using <code>&lt;&lt;</code>, while <code>std::cin</code> reads keyboard input into variables using <code>&gt;&gt;</code> with automatic type parsing.</p>
 
         <!-- 11. Multilingual Explanation: Hindi -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Console par output dikhane ke liye <code>std::cout &lt;&lt;</code> aur user se input lene ke liye <code>std::cin &gt;&gt;</code> ka istemal kiya jata hai.</p>
 
         <!-- 12. Multilingual Explanation: Marathi -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Screen var output dakhavanyasathi <code>std::cout &lt;&lt;</code> aani user kadun input ghenyasathi <code>std::cin &gt;&gt;</code> cha vapar kartat.</p>
 
         <!-- 13. Practice Questions -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why is <code>"\n"</code> faster than <code>std::endl</code> inside high-performance loops?</li>
           <li>What happens when non-numeric text is entered into <code>std::cin &gt;&gt; intVar</code>?</li>
         </ol>
 
         <!-- 14. Navigation -->
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <div class="navigation-footer">
           <a href="index.html" class="nav-btn">&larr; Module Overview</a>
           <a href="02-cerr-and-clog.html" class="nav-btn">Next: 02. cerr &amp; clog Streams &rarr;</a>

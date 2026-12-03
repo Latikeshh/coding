@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -40,7 +40,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition & Fundamental Concepts
+<h2>Definition & Fundamental Concepts
 </h2>
 
 <p><strong>JSON (JavaScript Object Notation)</strong> is a lightweight, human-readable data-interchange format structured as key-value pairs (<code>{"key": "value"}</code>) and ordered lists/arrays (<code>["val1", "val2"]</code>).</p>
@@ -128,7 +128,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> JSON Extraction Operators (<code>-></code> vs <code>->></code>)
+<h2>JSON Extraction Operators (<code>-></code> vs <code>->></code>)
 </h2>
 
 <p>MySQL provides two primary shorthand operators and two functions for extracting JSON path values:</p>
@@ -323,7 +323,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Missing Keys vs. JSON <code>null</code> vs. SQL <code>NULL</code>
+<h2>Missing Keys vs. JSON <code>null</code> vs. SQL <code>NULL</code>
 </h2>
 
 <p>Understanding null states in JSON path extraction is essential for bug prevention:</p>
@@ -397,7 +397,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes & Troubleshooting
+<h2>Common Mistakes & Troubleshooting
 </h2>
 
 <p>1. <strong>Attempting PostgreSQL <code>USING GIN</code> Syntax in MySQL</strong>: <code>CREATE INDEX ... USING GIN (attributes)</code> is PostgreSQL-specific. In MySQL, use <strong>Generated Columns</strong> with standard indexes.</p>
@@ -518,7 +518,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
+<h2>Mini Challenge
 </h2>
 
 <p>Query an <code>events_log</code> table storing REST API payload logs to identify all failed API events.</p>
@@ -579,7 +579,7 @@
 
 <p>---</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
+<h2>Navigation
 </h2>
 
 <p><a href="./">← SQL Home</a> | <a href="28-sql-security/index.html">← Previous: SQL Security</a> | <a href="30-sql-projects/index.html">Next: SQL Projects →</a></p>

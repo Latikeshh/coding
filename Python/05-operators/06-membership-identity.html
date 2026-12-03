@@ -16,11 +16,11 @@
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -32,21 +32,21 @@
         <h1>06. Special Python Operators: Membership (`in`, `not in`) &amp; Identity (`is`, `is not`)</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Sequence Searching, Hash Lookup, Memory Address Comparison &amp; Singleton Inspections</p></blockquote>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition</h2>
+        <h2>Definition</h2>
         <p>Python provides two unique categories of operators: <strong>Membership operators</strong> (<code>in</code>, <code>not in</code>) which test whether a value exists inside a sequence or collection (strings, lists, tuples, sets, dictionaries), and <strong>Identity operators</strong> (<code>is</code>, <code>is not</code>) which evaluate whether two variable names point to the exact same object in heap memory (<code>id(a) == id(b)</code>).</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Why It Is Used</h2>
+        <h2>Why It Is Used</h2>
         <ul>
           <li><strong>Clean Sequence Membership:</strong> Express item presence checks as <code>if item in list_obj:</code> instead of writing manual searching loops or <code>indexOf()</code> methods.</li>
           <li><strong>Constant-Time Set/Dict Lookups:</strong> When used on sets or dictionaries, <code>in</code> operates in $O(1)$ average time complexity using hash tables.</li>
           <li><strong>Idiomatic None Checking:</strong> Standard Python practice enforces testing for <code>None</code> using identity operators (<code>if val is None:</code>) rather than equality (<code>if val == None:</code>).</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> How It Works: `in` vs `is` Mechanics</h2>
+        <h2>How It Works: `in` vs `is` Mechanics</h2>
         <p><strong>`x in collection`:</strong> Calls <code>collection.__contains__(x)</code>. For strings, checks substring containment. For dictionaries, checks if <code>x</code> is a <strong>key</strong>.</p>
         <p><strong>`x is y`:</strong> Evaluates whether memory addresses match (<code>id(x) == id(y)</code>). It does NOT call <code>__eq__()</code> value comparison methods.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Special Operators Reference Table</h2>
+        <h2>Special Operators Reference Table</h2>
         <table>
           <thead>
             <tr>
@@ -65,7 +65,7 @@
           </tbody>
         </table>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg> Beginner Example: Membership in Strings &amp; Lists</h2>
+        <h2>Beginner Example: Membership in Strings &amp; Lists</h2>
         <pre><code class="language-python"># Membership Checks in Text & Lists
 allowed_roles = ["admin", "editor", "moderator"]
 user_role = "editor"
@@ -77,7 +77,7 @@ print("Is 'guest' not in allowed_roles?", "guest" not in allowed_roles) # True
 message = "Welcome to Python 3 Programming"
 print("'Python' in message:", "Python" in message) # True</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Intermediate Example: Dictionary Key Lookup &amp; `is` vs `==`</h2>
+        <h2>Intermediate Example: Dictionary Key Lookup &amp; `is` vs `==`</h2>
         <pre><code class="language-python"># Dictionary Membership operates on KEYS (not values!)
 user_data = {"id": 101, "name": "Rahul", "status": "active"}
 
@@ -92,7 +92,7 @@ list2 = [1, 2, 3]
 print("list1 == list2 (Equal Values?)    :", list1 == list2) # True
 print("list1 is list2 (Same Memory Object?):", list1 is list2) # False</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg> Advanced Production Example: Singleton Guards &amp; Performance Comparison</h2>
+        <h2>Advanced Production Example: Singleton Guards &amp; Performance Comparison</h2>
         <pre><code class="language-python">import time
 
 # Idiomatic None Guarding Function
@@ -116,14 +116,14 @@ set_time = (time.perf_counter() - start) * 1000
 
 print(f"List Search: {list_time:.4f} ms | Set Search: {set_time:.4f} ms")</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Line-by-Line Explanation</h2>
+        <h2>Line-by-Line Explanation</h2>
         <ul>
           <li><code>user_role in allowed_roles</code>: Evaluates if string element exists in list collection.</li>
           <li><code>"Rahul" in user_data.values()</code>: Explicitly searches dictionary values view.</li>
           <li><code>target in large_set</code>: Uses hash table lookup for constant-time $O(1)$ membership checking.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Expected Terminal Output</h2>
+        <h2>Expected Terminal Output</h2>
         <pre><code class="language-text">Is 'editor' in allowed_roles?  True
 Is 'guest' not in allowed_roles? True
 'Python' in message: True
@@ -135,37 +135,37 @@ list1 is list2 (Same Memory Object?): False
 Processing dataset with 0 records.
 List Search: 8.5000 ms | Set Search: 0.0020 ms</code></pre>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes &amp; Pitfalls</h2>
+        <h2>Common Mistakes &amp; Pitfalls</h2>
         <ul>
           <li><strong>Using `is` for Value Comparisons:</strong> Writing <code>if score is 100:</code> causes subtle bugs when integer values exceed CPython's small int cache (-5 to 256). Use <code>==</code> for values.</li>
           <li><strong>Expecting `in` to Search Dict Values:</strong> Writing <code>"value" in dict_obj</code> checks keys, not values!</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> Important Rules &amp; Limitations</h2>
+        <h2>Important Rules &amp; Limitations</h2>
         <ul>
           <li>Always use <code>is</code> or <code>is not</code> when testing for <code>None</code> or <code>True</code> / <code>False</code> singletons.</li>
         </ul>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: English</h2>
+        <h2>Multilingual Explanation: English</h2>
         <p>Membership operators (<code>in</code>, <code>not in</code>) check element presence in collections. Identity operators (<code>is</code>, <code>is not</code>) compare memory addresses.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Hindi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
         <p>Collection mein element check karne ke liye <code>in</code> operator use karein. Memory object ID compare karne ke liye <code>is</code> ka use hota hai (jaise <code>val is None</code>).</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Multilingual Explanation: Marathi (Roman Script)</h2>
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
         <p>Collection madhye item shodhnyasathi <code>in</code> vaparala jato. Memory address saarha ahe ki nahi he check karnyansathi <code>is</code> vapara.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Practice Questions</h2>
+        <h2>Practice Questions</h2>
         <ol>
           <li>Why is <code>"key" in dict_obj</code> significantly faster than <code>"item" in list_obj</code> for large collections?</li>
           <li>Why is <code>if val is None:</code> preferred over <code>if val == None:</code> according to PEP 8?</li>
           <li>What is the difference between <code>a is not b</code> and <code>not (a == b)</code>?</li>
         </ol>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> Practical Coding Challenge</h2>
+        <h2>Practical Coding Challenge</h2>
         <p>Write a script <code>spam_detector.py</code> that accepts a user comment string, checks if any blacklisted keywords (e.g. <code>["win", "free", "cash", "crypto"]</code>) exist using <code>in</code>, and flags suspicious messages.</p>
 
-        <h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation &amp; Breadcrumbs</h2>
+        <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="05-assignment-operators.html">&larr; Previous: 05. Assignment Operators</a> | <a href="index.html">Module 05 Index</a> | <a href="../06-conditionals/index.html">Next: Module 06 Conditionals &rarr;</a></p>
       </div>
     </main>

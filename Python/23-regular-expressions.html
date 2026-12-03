@@ -17,11 +17,11 @@
     <!-- Sticky Mobile Header -->
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo"><svg class="svg-icon icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><polyline points="7 8 10 11 7 14"></polyline><line x1="13" y1="14" x2="17" y2="14"></line></svg></span>
+        <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
       <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
-        <span class="hamburger-icon"><svg class="svg-icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span> Menu
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
       </button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg> Definition
+<h2>Definition
 </h2>
 
 <p><strong>Regular Expressions (Regex)</strong> are special character search patterns used to match, extract, validate, and replace complex text sequences inside strings using Python's built-in <strong><code>re</code></strong> module.</p>
@@ -53,7 +53,7 @@
 
 <p>Text patterns (Emails, Phone numbers) validate aani replace karnyasathi <code>re</code> module cha wapar kela jato. Pattern sathi Raw Strings (<code>r"pattern"</code>) vapara.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> 1. Core Regex Metacharacters
+<h2>1. Core Regex Metacharacters
 </h2>
 
 <table>
@@ -71,7 +71,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> 2. Key <code>re</code> Module Functions
+<h2>2. Key <code>re</code> Module Functions
 </h2>
 
 <ul>
@@ -142,7 +142,7 @@
 <p>Original Log : User Rahul (rahul@company.org) raised ticket #501.</p>
 <p>Masked Log   : User Rahul ([REDACTED_EMAIL]) raised ticket #501.</code></pre></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Common Mistakes
+<h2>Common Mistakes
 </h2>
 
 <ul>
@@ -166,7 +166,7 @@
 <p>1. Write a regex pattern <code>r"\d+"</code> and use <code>re.findall()</code> to extract all numbers from <code>"Order #501 with 3 items costing $450"</code>.</p>
 <p>2. Replace all spaces in <code>"Hello  World  Python"</code> with a single hyphen <code>-</code> using <code>re.sub()</code>.</p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Mini Challenge
+<h2>Mini Challenge
 </h2>
 
 <p>Write a function <code>extract_hashtags(text)</code> using <code>re.findall()</code> that extracts all Twitter-style hashtags starting with <code>#</code> (e.g. <code>"#python #coding"</code>).</p>
@@ -179,7 +179,7 @@
 <p>  <li><a href="18-exception-handling/index.html">Exception Handling</a></li></p>
 <p></ul></p>
 
-<h2><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 19 21 12 17 5 21 12 2"></polygon></svg> Navigation
+<h2>Navigation
 </h2>
 
 <p><a href="./">← Python Home</a> | <a href="15-lambda-map-filter-reduce.html">← Previous: Lambda, Map, Filter, Reduce</a> | <a href="24-datetime.html">Next: Datetime →</a></p>

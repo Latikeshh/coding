@@ -1005,7 +1005,7 @@ if (!window.SEARCH_INDEX_COURSES['java']) {
     "file": "index.html",
     "url": "Java/index.html",
     "snippet": "Java Master Syllabus - Java SE Learn Coding Menu \u2615 Learn Java Programming (Java SE / JDK 25) Java is a high-performance, object-oriented, strongly-typed programming language that powers enterprise microservices, cloud applications, backend systems, financial tools, and high-throu...",
-    "topic": "\u2615 Learn Java Programming (Java SE / JDK 25)",
+    "topic": "Learn Java Programming (Java SE / JDK 25)",
     "keywords": "java, index, stringbuilder, scanner, programming, flow, java time, navigation, practice, you, 01 05 java fundamentals, default, suggested, checklist, static, learning, set, list"
   }
 ]);
