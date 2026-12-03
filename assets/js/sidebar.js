@@ -10,13 +10,7 @@
     var pathLower = path.toLowerCase();
     var markerLower = '/' + courseKey.toLowerCase() + '/';
 
-    // Find course marker index ignoring Windows drive letters (e.g. /C:/)
-    var searchStart = 0;
-    if (path.length > 2 && path.charAt(2) === ':') {
-      searchStart = 3;
-    }
-
-    var idx = pathLower.indexOf(markerLower, searchStart);
+    var idx = pathLower.lastIndexOf(markerLower);
     if (idx !== -1) {
       return path.substring(idx + markerLower.length);
     }

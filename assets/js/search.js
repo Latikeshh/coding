@@ -72,10 +72,10 @@
     const path = window.location.pathname.replace(/\\/g, '/');
     const parts = path.split('/').filter(Boolean);
     const courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
-    for (let i = 0; i < parts.length; i++) {
+    for (let i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         const depth = parts.length - i - 1;
-        return '../'.repeat(depth + 1);
+        return '../'.repeat(depth);
       }
     }
     return './';

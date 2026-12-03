@@ -15,7 +15,7 @@
     var path = window.location.pathname.replace(/\\/g, '/');
     var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
     for (var i = 0; i < courses.length; i++) {
-      if (path.indexOf('/' + courses[i] + '/') !== -1) {
+      if (path.lastIndexOf('/' + courses[i] + '/') !== -1) {
         return courses[i];
       }
     }
@@ -25,7 +25,7 @@
   function getPageRelPath(courseKey) {
     var path = window.location.pathname.replace(/\\/g, '/');
     var marker = '/' + courseKey + '/';
-    var idx = path.indexOf(marker);
+    var idx = path.lastIndexOf(marker);
     if (idx !== -1) {
       return path.substring(idx + marker.length);
     }
