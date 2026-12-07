@@ -49,6 +49,9 @@
       renderSidebarContent(sidebarEl, courseKey, courseRegistry, staticData, pageRelPath, prefix, rootPrefix);
     } else {
       sidebarEl.innerHTML = renderSkeleton(rootPrefix, courseRegistry);
+      if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+        window.Icons.replaceOnDOM(sidebarEl);
+      }
       // Attempt loading modular course navigation JS (e.g. assets/js/sidebar-data/python.js)
       loadModularCourseData(courseKey, rootPrefix).then(function (modularData) {
         staticData = modularData;
@@ -67,6 +70,9 @@
       }).catch(function (err) {
         if (!staticData) {
           sidebarEl.innerHTML = renderErrorState(rootPrefix, courseRegistry, err);
+          if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+            window.Icons.replaceOnDOM(sidebarEl);
+          }
         }
       });
     }
@@ -231,6 +237,10 @@
 
     sidebarEl.innerHTML = html;
     sidebarEl.setAttribute('data-rendered', 'true');
+
+    if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+      window.Icons.replaceOnDOM(sidebarEl);
+    }
 
     // Setup Interactive Event Listeners
     setupFolderToggles(sidebarEl);
