@@ -49,9 +49,11 @@
       renderSidebarContent(sidebarEl, courseKey, courseRegistry, staticData, pageRelPath, prefix, rootPrefix);
     } else {
       sidebarEl.innerHTML = renderSkeleton(rootPrefix, courseRegistry);
-      if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
-        window.Icons.replaceOnDOM(sidebarEl);
-      }
+      ensureIconsLoaded(rootPrefix, function () {
+        if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+          window.Icons.replaceOnDOM(sidebarEl);
+        }
+      });
       // Attempt loading modular course navigation JS (e.g. assets/js/sidebar-data/python.js)
       loadModularCourseData(courseKey, rootPrefix).then(function (modularData) {
         staticData = modularData;
@@ -70,9 +72,11 @@
       }).catch(function (err) {
         if (!staticData) {
           sidebarEl.innerHTML = renderErrorState(rootPrefix, courseRegistry, err);
-          if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
-            window.Icons.replaceOnDOM(sidebarEl);
-          }
+          ensureIconsLoaded(rootPrefix, function () {
+            if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+              window.Icons.replaceOnDOM(sidebarEl);
+            }
+          });
         }
       });
     }
@@ -97,6 +101,22 @@
       };
       document.head.appendChild(script);
     });
+  }
+
+  function ensureIconsLoaded(rootPrefix, callback) {
+    if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+      if (typeof callback === 'function') callback();
+      return;
+    }
+    var script = document.createElement('script');
+    script.src = rootPrefix + 'assets/js/icons.js';
+    script.onload = function () {
+      if (typeof callback === 'function') callback();
+    };
+    script.onerror = function () {
+      if (typeof callback === 'function') callback();
+    };
+    document.head.appendChild(script);
   }
 
   function renderSkeleton(rootPrefix, courseRegistry) {
@@ -238,9 +258,11 @@
     sidebarEl.innerHTML = html;
     sidebarEl.setAttribute('data-rendered', 'true');
 
-    if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
-      window.Icons.replaceOnDOM(sidebarEl);
-    }
+    ensureIconsLoaded(rootPrefix, function () {
+      if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+        window.Icons.replaceOnDOM(sidebarEl);
+      }
+    });
 
     // Setup Interactive Event Listeners
     setupFolderToggles(sidebarEl);
