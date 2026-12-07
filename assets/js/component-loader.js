@@ -1,7 +1,7 @@
 /**
  * Enterprise Component Loader Engine - Learn Coding Developer Hub
  * Dynamically loads and injects modular HTML components from _components/
- * Handles automatic rootPrefix resolution and token replacement.
+ * Handles automatic rootPrefix resolution, component loading, and icon hydration.
  */
 (function () {
   'use strict';
@@ -9,11 +9,11 @@
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
     for (var i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         var depth = parts.length - i - 1;
-        return '../'.repeat(depth);
+        return depth > 0 ? '../'.repeat(depth) : './';
       }
     }
     return './';
@@ -50,7 +50,7 @@
   }
 
   function ensureIconsLoaded(callback) {
-    if (window.Icons) {
+    if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
       callback();
       return;
     }
@@ -65,8 +65,13 @@
   function initAllComponents() {
     ensureIconsLoaded(function () {
       loadComponent('navbar-container', 'navbar.html');
-      loadComponent('sidebar', 'sidebar.html');
       loadComponent('breadcrumb-container', 'breadcrumbs.html');
+
+      // Only load sidebar.html if sidebar does NOT have data-course (let sidebar.js handle course sidebars)
+      var sidebarEl = document.getElementById('sidebar');
+      if (sidebarEl && !sidebarEl.getAttribute('data-course')) {
+        loadComponent('sidebar', 'sidebar.html');
+      }
     });
   }
 
