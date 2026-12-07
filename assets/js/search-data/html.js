@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/01-setup-vs-code.html",
     "snippet": "01 setup vs code - HTML5 Learn Coding Menu Set Up VS Code for HTML \u25cf Beginner Definition Visual Studio Code (commonly called VS Code ) is a free, lightweight, and powerful code editor developed by Microsoft. It is used by web developers to write, format, save, and manage web deve...",
     "topic": "Set Up VS Code for HTML",
-    "keywords": "html, 01 setup vs code, why, ctrl s, mistakes, simple, multilingual, related, remember, topics, boilerplate, my-first-site, usage, example, will, syntax, explanation, lt h1 gt"
+    "keywords": "html, 01 setup vs code, topics, example, yourself, ctrl s, related, 01-setup-vs-code, extensions, will, navigation, tab, explanation, set, lt h1 gt, shift alt f, recommended, use"
   },
   {
     "title": "Introduction to HTML - HTML5 Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/02-introduction.html",
     "snippet": "02 introduction - HTML5 Learn Coding Menu Introduction to HTML \u25cf Beginner Definition HTML stands for HyperText Markup Language . It is the standard markup language used to create, structure, and define the content displayed on web pages across the World Wide Web. \ud83c\udf0d Multilingual S...",
     "topic": "Introduction to HTML",
-    "keywords": "html, 02 introduction, why, lt h2 gt, mistakes, simple, multilingual, related, remember, introduction, topics, restaurant html, usage, elements, 02-introduction, will, tags, explanation"
+    "keywords": "html, 02 introduction, topics, yourself, lt h1 gt title lt h1 gt, introduction, related, will, navigation, attributes, explanation, lt h1 gt, house, use, code, simple, usage, summary"
   },
   {
     "title": "HTML Document Structure & Metadata - HTML5 Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/03-html-document-structure.html",
     "snippet": "03 html document structure - HTML5 Learn Coding Menu HTML Document Structure & Metadata \u25cf Beginner Definition Every standard HTML5 document follows a mandatory structural boilerplate. The document is split into two primary sections: the &lt;head&gt; section (which holds page meta...",
     "topic": "HTML Document Structure & Metadata",
-    "keywords": "html, 03 html document structure, why, breakdown, mistakes, multilingual, related, remember, topics, boilerplate, detailed, usage, elements, example, 03-html-document-structure, will, common, you"
+    "keywords": "html, 03 html document structure, topics, example, yourself, the, related, breakdown, 03-html-document-structure, will, navigation, lt doctype html gt, lt head gt, document, use, usage, summary, elements"
   },
   {
     "title": "Headings (&lt;h1&gt; to &lt;h6&gt;) - HTML5 Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/04-headings.html",
     "snippet": "04 headings - HTML5 Learn Coding Menu Headings ( &lt;h1&gt; to &lt;h6&gt; ) \u25cf Beginner Definition HTML provides six heading elements, &lt;h1&gt; through &lt;h6&gt; , which establish the document hierarchy and structural outline of a webpage. &lt;h1&gt; represents the primary top-...",
     "topic": "Headings (&lt;h1&gt; to &lt;h6&gt;)",
-    "keywords": "html, 04 headings, why, lt h2 gt, visual, mistakes, multilingual, related, remember, hierarchy, topics, structural, them, usage, font-size, example, will, syntax"
+    "keywords": "html, 04 headings, topics, example, yourself, related, visual, size, will, navigation, font-size, hierarchy, lt h1 gt, 04-headings, heading, lt h3 gt, use, code"
   },
   {
     "title": "Paragraphs (&lt;p&gt;) - HTML5 Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/05-paragraphs.html",
     "snippet": "05 paragraphs - HTML5 Learn Coding Menu Paragraphs ( &lt;p&gt; ) \u25cf Beginner Definition The &lt;p&gt; element defines a paragraph of text. Browsers automatically treat paragraphs as block-level elements, adding vertical margin spacing before and after each paragraph to group text ...",
     "topic": "Paragraphs (&lt;p&gt;)",
-    "keywords": "html, 05 paragraphs, why, mistakes, multilingual, related, remember, topics, usage, example, will, syntax, lt p gt, lt h1 gt, line, common, lt br gt, you"
+    "keywords": "html, 05 paragraphs, topics, example, yourself, related, why, will, navigation, 05-paragraphs, lt h1 gt, lt br gt, use, basic, code, paragraphs, usage, lt br gt lt br gt lt br gt"
   },
   {
     "title": "Semantic Text Formatting (&lt;strong&gt;, &lt;em&gt;, &lt;mark&gt;, &lt;ins&gt;, &lt;del&gt;) - HTML5 Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/06-text-formatting/01-semantic-formatting.html",
     "snippet": "01 Semantic Formatting - HTML5 Learn Coding Menu Semantic Text Formatting ( &lt;strong&gt; , &lt;em&gt; , &lt;mark&gt; , &lt;ins&gt; , &lt;del&gt; ) \u25cf Beginner Definition Semantic Text Formatting uses elements like &lt;strong&gt; , &lt;em&gt; , &lt;mark&gt; , &lt;ins&gt; , and &l...",
     "topic": "Semantic Text Formatting (&lt;strong&gt;, &lt;em&gt;, &lt;mark&gt;, &lt;ins&gt;, &lt;del&gt;)",
-    "keywords": "html, 01 semantic formatting, del, strong, multilingual, text, semantic, lt strong gt, mark, example, lt ins gt, definition, 01-semantic-formatting, code, formatting, lt del gt, navigation, ins"
+    "keywords": "html, 01 semantic formatting, example, lt ins gt, 01-semantic-formatting, navigation, lt mark gt, code, formatting, semantic, summary, strong, lt del gt, mark, definition, multilingual, text, lt strong gt"
   },
   {
     "title": "Presentational Text Formatting (&lt;b&gt;, &lt;i&gt;, &lt;u&gt;, &lt;small&gt;, &lt;s&gt;) - HTML5 Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/06-text-formatting/02-presentational-formatting.html",
     "snippet": "02 Presentational Formatting - HTML5 Learn Coding Menu Presentational Text Formatting ( &lt;b&gt; , &lt;i&gt; , &lt;u&gt; , &lt;small&gt; , &lt;s&gt; ) \u25cf Beginner Definition Presentational Text Formatting elements like &lt;b&gt; , &lt;i&gt; , &lt;u&gt; , &lt;small&gt; , and &lt;s...",
     "topic": "Presentational Text Formatting (&lt;b&gt;, &lt;i&gt;, &lt;u&gt;, &lt;small&gt;, &lt;s&gt;)",
-    "keywords": "html, 02 presentational formatting, presentational, definition, small, example, multilingual, lt small gt, lt b gt, lt s gt, code, lt u gt, formatting, navigation, lt i gt, summary, text, 02-presentational-formatting"
+    "keywords": "html, 02 presentational formatting, summary, lt b gt, text, example, lt i gt, 02-presentational-formatting, small, lt s gt, lt small gt, lt u gt, definition, code, presentational, navigation, multilingual, formatting"
   },
   {
     "title": "Subscripts &amp; Superscripts (&lt;sub&gt;, &lt;sup&gt;, &lt;abbr&gt;) - HTML5 Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/06-text-formatting/03-subscripts-superscripts.html",
     "snippet": "03 Subscripts & Superscripts - HTML5 Learn Coding Menu Subscripts &amp; Superscripts ( &lt;sub&gt; , &lt;sup&gt; , &lt;abbr&gt; ) \u25cf Beginner Definition Subscripts and Superscripts ( &lt;sub&gt; , &lt;sup&gt; ) render character text below or above the baseline, ideal for mathemati...",
     "topic": "Subscripts &amp; Superscripts (&lt;sub&gt;, &lt;sup&gt;, &lt;abbr&gt;)",
-    "keywords": "html, 03 subscripts superscripts, lt sub gt, definition, superscripts, multilingual, example, subscripts, code, sup, lt sup gt, navigation, 03-subscripts-superscripts, lt abbr gt, summary, amp, sub, abbr"
+    "keywords": "html, 03 subscripts superscripts, sup, abbr, summary, example, lt abbr gt, subscripts, lt sup gt, lt sub gt, definition, code, multilingual, navigation, amp, sub, superscripts, 03-subscripts-superscripts"
   },
   {
     "title": "01. Anchor Tag Basics (`&lt;a&gt;`), `href` &amp; Protocol Links - HTML5 Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/07-links/01-anchor-basics.html",
     "snippet": "01. Anchor Tag Basics &amp; Hyperlinks - HTML5 Learn Coding Menu 01. Anchor Tag Basics (`&lt;a&gt;`), `href` &amp; Protocol Links \u25cf Difficulty: Beginner | Hyperlinks, Descriptive Link Text &amp; `mailto:` / `tel:` Protocols Definition The anchor element ( &lt;a&gt; ) creates hype...",
     "topic": "01. Anchor Tag Basics (`&lt;a&gt;`), `href` &amp; Protocol Links",
-    "keywords": "html, 01 anchor basics, why, breadcrumbs, href about html, explanation:, mistakes, simple, multilingual, works, roman, tag, tel:, coding, script, protocol, lt a href gt, anchor"
+    "keywords": "html, 01 anchor basics, tel:, example:, explanation:, navigation, challenge, tag, attributes, explanation, pitfalls, marathi, practical, breadcrumbs, mailto:, used, coding, simple"
   },
   {
     "title": "02. Relative vs Absolute URLs &amp; Directory Traversal - HTML5 Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/07-links/02-relative-vs-absolute-urls.html",
     "snippet": "02. Relative vs Absolute URLs - HTML5 Learn Coding Menu 02. Relative vs Absolute URLs &amp; Directory Traversal \u25cf Difficulty: Beginner | Relative Paths, Absolute URLs &amp; Directory Operators (`/`, `./`, `../`) Definition An Absolute URL provides the full web address including p...",
     "topic": "02. Relative vs Absolute URLs &amp; Directory Traversal",
-    "keywords": "html, 02 relative vs absolute urls, why, breadcrumbs, href about html, explanation:, multilingual, roman, https: example com page html, file html, images pic png, href pages contact html, 02-relative-vs-absolute-urls, directory, coding, script, usage, operators"
+    "keywords": "html, 02 relative vs absolute urls, about html, 02-relative-vs-absolute-urls, urls, example:, path, explanation:, challenge, navigation, directory, https:, explanation, marathi, practical, breadcrumbs, link, href index html"
   },
   {
     "title": "03. Link Targets (`target=\"_blank\"`), Security (`rel=\"noopener\"`) &amp; Downloads - HTML5 Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/07-links/03-link-targets-and-download.html",
     "snippet": "03. Link Targets, Security &amp; Downloads - HTML5 Learn Coding Menu 03. Link Targets (`target=\"_blank\"`), Security (`rel=\"noopener\"`) &amp; Downloads \u25cf Difficulty: Beginner | Target Tabs, Security Best Practices, Fragment `#id` Jumps &amp; File Downloads Definition The target at...",
     "topic": "03. Link Targets (`target=",
-    "keywords": "html, 03 link targets and download, why, breadcrumbs, download resume pdf, explanation:, mistakes, multilingual, roman, noopener, coding, script, href section-id, 03-link-targets-and-download, _blank, href faq-heading, reference, fragment"
+    "keywords": "html, 03 link targets and download, noopener, download resume pdf, window opener, href id, targets, example:, fragment, target _blank, rel noopener, explanation:, challenge, navigation, attributes, explanation, pitfalls, marathi"
   },
   {
     "title": "01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions - HTML5 Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/08-images/01-img-tag-and-src.html",
     "snippet": "01. Image Tag, `src` &amp; Dimensions - HTML5 Learn Coding Menu 01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions \u25cf Difficulty: Beginner | Embedded Media, Intrinsic Dimensions &amp; Cumulative Layout Shift (CLS) Definition The &lt;img&gt; element embeds ra...",
     "topic": "01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions",
-    "keywords": "html, 01 img tag and src, why, breadcrumbs, explanation:, essential, works, multilingual, roman, tag, img, image, width, src images hero png, src, intrinsic, coding, embedded"
+    "keywords": "html, 01 img tag and src, intrinsic, width 800, height 450, image, essential, example:, explanation:, challenge, navigation, tag, attributes, explanation, marathi, practical, breadcrumbs, alt developer coding"
   },
   {
     "title": "02. Alt Text Accessibility &amp; Captioned Figures (`&lt;figure&gt;`, `&lt;figcaption&gt;`) - HTML5 Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/08-images/02-alt-text-and-accessibility.html",
     "snippet": "02. Alt Text &amp; Captioned Figures - HTML5 Learn Coding Menu 02. Alt Text Accessibility &amp; Captioned Figures (`&lt;figure&gt;`, `&lt;figcaption&gt;`) \u25cf Difficulty: Beginner | Screen Reader Accessibility, Decorative Images &amp; Captioned Figure Blocks Definition The alt attr...",
     "topic": "02. Alt Text Accessibility &amp; Captioned Figures (`&lt;figure&gt;`, `&lt;figcaption&gt;`)",
-    "keywords": "html, 02 alt text and accessibility, why, breadcrumbs, explanation:, multilingual, roman, text, coding, script, captioned, beginner, alt, figcaption, accessibility, line-by-line, used, explanation"
+    "keywords": "html, 02 alt text and accessibility, lt figcaption gt, lt figure gt, example:, explanation:, challenge, navigation, explanation, marathi, practical, breadcrumbs, figure, used, coding, english, amp, best"
   },
   {
     "title": "03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization - HTML5 Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/08-images/03-image-formats.html",
     "snippet": "03. Web Image Formats &amp; Performance - HTML5 Learn Coding Menu 03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization \u25cf Difficulty: Beginner | Raster vs Vector, Modern WebP Compression &amp; &lt;picture&gt; Responsive Images Definition Web developers choos...",
     "topic": "03. Web Image Formats (WebP, SVG, PNG, JPEG) &amp; Performance Optimization",
-    "keywords": "html, 03 image formats, why, breadcrumbs, jpeg, explanation:, 03-image-formats, multilingual, roman, image, comparison, optimization, coding, script, logo svg, png, webp, inline"
+    "keywords": "html, 03 image formats, web, optimization, image, example:, performance, explanation:, challenge, navigation, inline, explanation, marathi, practical, svg, breadcrumbs, hero webp, used"
   },
   {
     "title": "Unordered Lists (&lt;ul&gt;, &lt;li&gt;) - HTML5 Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/09-lists/01-unordered-lists.html",
     "snippet": "01 Unordered Lists - HTML5 Learn Coding Menu Unordered Lists ( &lt;ul&gt; , &lt;li&gt; ) \u25cf Beginner Definition An Unordered List ( &lt;ul&gt; ) groups items into bulleted list points where sequence order does not matter. \ud83c\udf0d Multilingual Summary English Use &lt;ul&gt; containing &l...",
     "topic": "Unordered Lists (&lt;ul&gt;, &lt;li&gt;)",
-    "keywords": "html, 01 unordered lists, lists, definition, example, multilingual, lt ul gt, code, lt li gt, navigation, summary, 01-unordered-lists, unordered"
+    "keywords": "html, 01 unordered lists, summary, example, unordered, definition, code, 01-unordered-lists, lt ul gt, lists, navigation, multilingual, lt li gt"
   },
   {
     "title": "Ordered Lists (&lt;ol&gt;, &lt;li&gt;, type, start) - HTML5 Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/09-lists/02-ordered-lists.html",
     "snippet": "02 Ordered Lists - HTML5 Learn Coding Menu Ordered Lists ( &lt;ol&gt; , &lt;li&gt; , type , start ) \u25cf Beginner Definition An Ordered List ( &lt;ol&gt; ) groups items into numbered or alphabetical sequences where step order is essential. \ud83c\udf0d Multilingual Summary English Use &lt;ol&g...",
     "topic": "Ordered Lists (&lt;ol&gt;, &lt;li&gt;, type, start)",
-    "keywords": "html, 02 ordered lists, lists, lt ol gt, ordered, type, definition, example, multilingual, code, 02-ordered-lists, lt li gt, reversed, navigation, start, summary"
+    "keywords": "html, 02 ordered lists, summary, example, ordered, type, 02-ordered-lists, reversed, lt ol gt, definition, code, lists, navigation, multilingual, lt li gt, start"
   },
   {
     "title": "Description Lists (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;) - HTML5 Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/09-lists/03-description-lists.html",
     "snippet": "03 Description Lists - HTML5 Learn Coding Menu Description Lists ( &lt;dl&gt; , &lt;dt&gt; , &lt;dd&gt; ) \u25cf Beginner Definition A Description List ( &lt;dl&gt; ) pairs term names ( &lt;dt&gt; ) with term descriptions ( &lt;dd&gt; ), ideal for glossaries, metadata, or key-value pa...",
     "topic": "Description Lists (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;)",
-    "keywords": "html, 03 description lists, lists, lt dd gt, definition, example, multilingual, 03-description-lists, code, description, lt dl gt, navigation, summary, lt dt gt"
+    "keywords": "html, 03 description lists, summary, description, example, lt dd gt, definition, code, lt dl gt, lt dt gt, lists, navigation, multilingual, 03-description-lists"
   },
   {
     "title": "Table Structure (&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;) - HTML5 Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/10-tables/01-table-structure.html",
     "snippet": "01 Table Structure - HTML5 Learn Coding Menu Table Structure ( &lt;table&gt; , &lt;tr&gt; , &lt;td&gt; , &lt;th&gt; ) \u25cf Beginner Definition HTML Tables ( &lt;table&gt; ) organize structured data into grid rows ( &lt;tr&gt; ), header cells ( &lt;th&gt; ), and data cells ( &lt;td&g...",
     "topic": "Table Structure (&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;)",
-    "keywords": "html, 01 table structure, lt table gt, lt td gt, 01-table-structure, definition, example, multilingual, code, lt th gt, lt tr gt, structure, navigation, summary, table"
+    "keywords": "html, 01 table structure, summary, example, 01-table-structure, lt th gt, lt td gt, definition, code, lt tr gt, structure, navigation, multilingual, lt table gt, table"
   },
   {
     "title": "Table Sections (&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;caption&gt;) - HTML5 Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/10-tables/02-table-headers-sections.html",
     "snippet": "02 Table Sections - HTML5 Learn Coding Menu Table Sections ( &lt;thead&gt; , &lt;tbody&gt; , &lt;tfoot&gt; , &lt;caption&gt; ) \u25cf Beginner Definition Semantic table section tags\u2014 &lt;thead&gt; , &lt;tbody&gt; , &lt;tfoot&gt; , and &lt;caption&gt; \u2014structure long data tables for sc...",
     "topic": "Table Sections (&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;caption&gt;)",
-    "keywords": "html, 02 table headers sections, definition, example, multilingual, lt tbody gt, 02-table-headers-sections, tbody, tfoot, code, thead, navigation, lt caption gt, sections, summary, caption, lt thead gt, table"
+    "keywords": "html, 02 table headers sections, summary, example, lt thead gt, 02-table-headers-sections, lt tfoot gt, lt tbody gt, caption, tfoot, definition, code, tbody, lt caption gt, sections, thead, navigation, multilingual"
   },
   {
     "title": "Colspan &amp; Rowspan Attributes (colspan, rowspan) - HTML5 Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/10-tables/03-colspan-and-rowspan.html",
     "snippet": "03 Colspan & Rowspan - HTML5 Learn Coding Menu Colspan &amp; Rowspan Attributes ( colspan , rowspan ) \u25cf Beginner Definition The colspan and rowspan attributes span table cells across multiple columns or rows, enabling complex multi-cell table layouts. \ud83c\udf0d Multilingual Summary Engli...",
     "topic": "Colspan &amp; Rowspan Attributes (colspan, rowspan)",
-    "keywords": "html, 03 colspan and rowspan, colspan n, rowspan, rowspan n, definition, example, multilingual, attributes, code, 03-colspan-and-rowspan, navigation, colspan, summary, amp"
+    "keywords": "html, 03 colspan and rowspan, rowspan, summary, example, rowspan n, colspan n, definition, code, 03-colspan-and-rowspan, multilingual, navigation, colspan, amp, attributes"
   },
   {
     "title": "HTML5 Form Basics & User Input - HTML5 Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/11-forms/form-basics.html",
     "snippet": "Form Basics - HTML5 Learn Coding Menu HTML5 Form Basics & User Input \u25cf Beginner Level | HTML Forms Architecture Definition An HTML Form is defined using the &lt;form&gt; element. It contains interactive controls (such as text fields, buttons, and checkboxes) to collect user data ...",
     "topic": "HTML5 Form Basics & User Input",
-    "keywords": "html, form basics, form-basics, breakdown, mistakes, exercises, multilingual, tiered, user, purpose, cases, action, method, get, basics, usage, lt label for element-id gt, post"
+    "keywords": "html, form basics, variations, flow, input, breakdown, action, form, explanations, execution, practical, lt button type submit gt, edge, lt label for id gt, progressive, code, get, parameters"
   },
   {
     "title": "HTML5 Input Types & Attributes - HTML5 Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/11-forms/input-types.html",
     "snippet": "Input Types - HTML5 Learn Coding Menu HTML5 Input Types & Attributes \u25cf Beginner Level | Form Controls Definition HTML5 provides a variety of specialized &lt;input type=\"...\"&gt; attributes (such as email , password , number , date , checkbox , and radio ) that trigger mobile virt...",
     "topic": "HTML5 Input Types & Attributes",
-    "keywords": "html, input types, breakdown, mistakes, exercises, multilingual, tiered, purpose, cases, usage, syntax, line-by-line, beginner, flow, date, common, html5, examples"
+    "keywords": "html, input types, type password, variations, flow, input, breakdown, email, checkbox, input-types, attributes, explanations, execution, practical, edge, tel, progressive, code"
   },
   {
     "title": "HTML5 Built-in Form Validation - HTML5 Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/11-forms/validation.html",
     "snippet": "Form Validation - HTML5 Learn Coding Menu HTML5 Built-in Form Validation \u25cf Intermediate Level | Client-Side Form Constraints Definition HTML5 Form Validation checks user input data against constraints defined by attributes (such as required , pattern , min , max , minlength , and...",
     "topic": "HTML5 Built-in Form Validation",
-    "keywords": "html, validation, breakdown, mistakes, minlength, exercises, multilingual, pattern a-za-z, tiered, purpose, cases, min, usage, syntax, pattern, line-by-line, beginner, flow"
+    "keywords": "html, validation, variations, flow, min, breakdown, pattern a-za-z, form, explanations, execution, practical, edge, max, progressive, code, parameters, usage, maxlength"
   },
   {
     "title": "Input Types (text, email, password, date, etc.) - HTML5 Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/12-input-types.html",
     "snippet": "12 input types - HTML5 Learn Coding Menu Input Types ( text , email , password , date , etc.) \u25cf Beginner Definition The &lt;input&gt; element is the most versatile form control in HTML. Its behavior, visual presentation, validation rules, and mobile keyboard layout are determined...",
     "topic": "Input Types (text, email, password, date, etc.)",
-    "keywords": "html, 12 input types, why, mistakes, multilingual, essential, related, remember, button, topics, grouping, text, them, usage, example, will, reference, date"
+    "keywords": "html, 12 input types, lt input gt, button, example, yourself, topics, input, related, email, essential, checkbox, will, navigation, tel, use, radio, code"
   },
   {
     "title": "Buttons (&lt;button&gt;, type=\"submit\", type=\"button\") - HTML5 Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/13-buttons.html",
     "snippet": "13 buttons - HTML5 Learn Coding Menu Buttons ( &lt;button&gt; , type=\"submit\" , type=\"button\" ) \u25cf Beginner Definition The &lt;button&gt; element creates clickable interactive buttons used to submit forms, reset form fields, or trigger custom JavaScript actions. \ud83c\udf0d Multilingual Sum...",
     "topic": "Buttons (&lt;button&gt;, type=",
-    "keywords": "html, 13 buttons, why, mistakes, multilingual, related, behaviors, remember, button, topics, lt button gt, lt button type button gt, usage, submit, example, will, lt button type submit gt, href"
+    "keywords": "html, 13 buttons, button, example, yourself, topics, type submit, input, related, will, navigation, 13-buttons, lt button type submit gt, buttons, use, code, which, usage"
   },
   {
     "title": "01. The Block Container `&lt;div&gt;` in HTML5 - HTML5 Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/14-containers/01-div-block-container.html",
     "snippet": "01. Block Container div - HTML5 Learn Coding Menu 01. The Block Container `&lt;div&gt;` in HTML5 \u25cf Beginner Level | Generic Block-level Wrapper &amp; Flexbox/Grid Parent What is `&lt;div&gt;`? The &lt;div&gt; (division) element is a generic block-level container with no intrinsic...",
     "topic": "01. The Block Container `&lt;div&gt;` in HTML5",
-    "keywords": "html, 01 div block container, div, html5, the, example, code, lt div gt, container, 01-div-block-container, block, what"
+    "keywords": "html, 01 div block container, example, block, the, html5, code, what, 01-div-block-container, div, container, lt div gt"
   },
   {
     "title": "02. The Inline Container `&lt;span&gt;` in HTML5 - HTML5 Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/14-containers/02-span-inline-container.html",
     "snippet": "02. Inline Container span - HTML5 Learn Coding Menu 02. The Inline Container `&lt;span&gt;` in HTML5 \u25cf Beginner Level | Generic Inline Wrapper &amp; Text Hooks What is `&lt;span&gt;`? The &lt;span&gt; element is a generic inline container used to group text or inline elements for...",
     "topic": "02. The Inline Container `&lt;span&gt;` in HTML5",
-    "keywords": "html, 02 span inline container, span, html5, the, example, inline, code, 02-span-inline-container, container, lt span gt, what"
+    "keywords": "html, 02 span inline container, example, lt span gt, 02-span-inline-container, the, html5, code, what, container, inline, span"
   },
   {
     "title": "HTML Attributes (id, class, title, Global Attributes) - HTML5 Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/15-html-attributes.html",
     "snippet": "15 html attributes - HTML5 Learn Coding Menu HTML Attributes ( id , class , title , Global Attributes) \u25cf Beginner Definition Attributes provide additional configuration, metadata, properties, or styling instructions to HTML elements. Attributes are always written inside the openi...",
     "topic": "HTML Attributes (id, class, title, Global Attributes)",
-    "keywords": "html, 15 html attributes, why, mistakes, multilingual, difference, related, remember, topics, usage, example, will, reference, id, class, hidden, common, global"
+    "keywords": "html, 15 html attributes, data-, topics, example, yourself, related, will, navigation, attributes, difference, use, hidden, code, lang, usage, summary, mistakes"
   },
   {
     "title": "HTML Comments (&lt;!-- --&gt;) - HTML5 Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/16-html-comments.html",
     "snippet": "16 html comments - HTML5 Learn Coding Menu HTML Comments ( &lt;!-- --&gt; ) \u25cf Beginner Definition HTML comments are developer notes written inside the HTML document. Web browsers completely ignore comments during page rendering, so they are not displayed on the rendered webpage. ...",
     "topic": "HTML Comments (&lt;!-- --&gt;)",
-    "keywords": "html, 16 html comments, why, mistakes, multilingual, related, remember, lt -- -- gt, topics, warning, critical, usage, example, will, syntax, cmd, common, ctrl"
+    "keywords": "html, 16 html comments, topics, example, yourself, cmd, related, will, navigation, ctrl, use, code, security, lt -- note -- gt, usage, todo:, summary, f12"
   },
   {
     "title": "HTML & CSS Colors (HEX, RGB, HSL, Contrast) - HTML5 Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/17-html-colors.html",
     "snippet": "17 html colors - HTML5 Learn Coding Menu HTML & CSS Colors (HEX, RGB, HSL, Contrast) \u25cf Beginner Definition Colors bring visual structure to webpages. While HTML defines structural elements, CSS properties ( color for text color, background-color for background color) apply color ...",
     "topic": "HTML & CSS Colors (HEX, RGB, HSL, Contrast)",
-    "keywords": "html, 17 html colors, why, hsl, mistakes, multilingual, related, remember, red, topics, darkslategray, usage, example, 17-html-colors, will, rgb, reference, color: navy"
+    "keywords": "html, 17 html colors, topics, example, yourself, related, hsl, will, navigation, rgba, css, color: navy, hex, use, code, colors, 17-html-colors, red"
   },
   {
     "title": "HTML Entities (&lt;, &gt;, &amp;, &copy;) - HTML5 Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/18-html-entities.html",
     "snippet": "18 html entities - HTML5 Learn Coding Menu HTML Entities ( &lt; , &gt; , &amp; , &copy; ) \u25cf Beginner Definition HTML Entities are special code sequences used to display reserved HTML syntax characters (like &lt; or &gt; ) that browsers would otherwise interpret as tag markup, or ...",
     "topic": "HTML Entities (&lt;, &gt;, &amp;, &copy;)",
-    "keywords": "html, 18 html entities, why, 18-html-entities, mistakes, entities, multilingual, related, remember, topics, usage, example, will, reference, amp, common, you, definition"
+    "keywords": "html, 18 html entities, topics, example, yourself, 18-html-entities, related, will, navigation, amp copy, use, code, amp amp, amp, usage, amp gt, summary, are"
   },
   {
     "title": "Audio (&lt;audio&gt;) - HTML5 Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/19-audio.html",
     "snippet": "19 audio - HTML5 Learn Coding Menu Audio ( &lt;audio&gt; ) \u25cf Intermediate Definition The &lt;audio&gt; element embeds playable sound files (MP3, OGG, or WAV audio tracks, podcasts, or music) directly into a webpage without requiring external plugins. \ud83c\udf0d Multilingual Summary Englis...",
     "topic": "Audio (&lt;audio&gt;)",
-    "keywords": "html, 19 audio, why, mistakes, multilingual, related, remember, lt source gt, topics, autoplay, multiple, lt audio controls gt, transcripts, usage, will, 19-audio, key, audio"
+    "keywords": "html, 19 audio, topics, yourself, sources, related, why, loop, will, navigation, transcripts, attributes, muted, use, preload auto metadata none, multiple, fallbacks, controls"
   },
   {
     "title": "Video (&lt;video&gt;) - HTML5 Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/20-video.html",
     "snippet": "20 video - HTML5 Learn Coding Menu Video ( &lt;video&gt; ) \u25cf Intermediate Definition The &lt;video&gt; element embeds playable video files (such as MP4 or WebM videos) directly into a webpage with native play, pause, volume, seek timeline, and fullscreen controls. \ud83c\udf0d Multilingual ...",
     "topic": "Video (&lt;video&gt;)",
-    "keywords": "html, 20 video, why, lt video gt, mistakes, multilingual, track, related, remember, topics, captions, video, width, usage, example, will, key, poster"
+    "keywords": "html, 20 video, topics, example, yourself, subtitles, video, related, lt track gt, will, navigation, attributes, 20-video, use, poster, code, controls, usage"
   },
   {
     "title": "Inline Frames (&lt;iframe&gt;) - HTML5 Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/21-iframes.html",
     "snippet": "21 iframes - HTML5 Learn Coding Menu Inline Frames ( &lt;iframe&gt; ) \u25cf Intermediate Definition An Inline Frame ( &lt;iframe&gt; ) embeds an external HTML document, web page, or interactive widget (such as Google Maps, YouTube video players, or external widgets) directly inside t...",
     "topic": "Inline Frames (&lt;iframe&gt;)",
-    "keywords": "html, 21 iframes, why, lt iframe gt, mistakes, multilingual, related, loading lazy, remember, topics, restrictions, framing, width, src, height, usage, example, will"
+    "keywords": "html, 21 iframes, topics, example, yourself, sandbox, related, frames, iframes, will, navigation, inline, attributes, use, code, security, framing, src"
   },
   {
     "title": "01. Core Page Landmarks: `&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;` &amp; `&lt;footer&gt;` - HTML5 Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/22-semantic-html/01-header-nav-main-footer.html",
     "snippet": "01. Header, Nav, Main &amp; Footer Landmarks - HTML5 Learn Coding Menu 01. Core Page Landmarks: `&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;` &amp; `&lt;footer&gt;` \u25cf Difficulty: Intermediate | Page Layout Architecture, Accessibility Landmarks &amp; Structural Roles Definition ...",
     "topic": "01. Core Page Landmarks: `&lt;header&gt;`, `&lt;nav&gt;`, `&lt;main&gt;` &amp; `&lt;footer&gt;`",
-    "keywords": "html, 01 header nav main footer, why, breadcrumbs, explanation:, multilingual, roman, nav, footer, coding, script, macro-layout, page, beginner, line-by-line, explanation, english, used"
+    "keywords": "html, 01 header nav main footer, core, example:, explanation:, challenge, navigation, landmarks:, explanation, nav, marathi, practical, breadcrumbs, page, used, coding, header, english"
   },
   {
     "title": "02. Content Containers: `&lt;article&gt;`, `&lt;section&gt;` &amp; `&lt;aside&gt;` - HTML5 Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/22-semantic-html/02-article-section-aside.html",
     "snippet": "02. Article, Section &amp; Aside Elements - HTML5 Learn Coding Menu 02. Content Containers: `&lt;article&gt;`, `&lt;section&gt;` &amp; `&lt;aside&gt;` \u25cf Difficulty: Intermediate | Self-Contained Units, Thematic Sections &amp; Sidebar Content Definition HTML5 provides specific con...",
     "topic": "02. Content Containers: `&lt;article&gt;`, `&lt;section&gt;` &amp; `&lt;aside&gt;`",
-    "keywords": "html, 02 article section aside, why, breadcrumbs, lt h2 gt, explanation:, aside, content, article, multilingual, roman, coding, script, post, beginner, line-by-line, explanation, english"
+    "keywords": "html, 02 article section aside, lt aside gt, containers:, example:, lt section gt, 02-article-section-aside, explanation:, challenge, navigation, explanation, marathi, practical, breadcrumbs, blog, used, coding, english"
   },
   {
     "title": "03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`) - HTML5 Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/22-semantic-html/03-semantic-document-flow.html",
     "snippet": "03. Semantic Document Flow &amp; Accordion Widget - HTML5 Learn Coding Menu 03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`) \u25cf Difficulty: Intermediate | Machine-Readable Timestamps, Native Interactive Toggles &amp; ...",
     "topic": "03. Machine-Readable Dates (`&lt;time&gt;`) &amp; Native Accordion Widget (`&lt;details&gt;`, `&lt;summary&gt;`)",
-    "keywords": "html, 03 semantic document flow, why, breadcrumbs, lt time gt, explanation:, time, machine, multilingual, roman, lt time datetime gt, 03-semantic-document-flow, faq, datetime 2026-09-24, dates, coding, script, collapsible"
+    "keywords": "html, 03 semantic document flow, widget, time, details, example:, explanation:, challenge, navigation, 03-semantic-document-flow, explanation, marathi, practical, breadcrumbs, lt details gt, lt summary gt, used, lt time gt"
   },
   {
     "title": "Modern HTML Features & Built-in Validation - HTML5 Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/23-html5-features.html",
     "snippet": "23 html5 features - HTML5 Learn Coding Menu Modern HTML Features & Built-in Validation \u25cf Intermediate Definition The term \"HTML5\" refers to the major generation of HTML specifications introduced around the 2010s that brought semantic structural elements, native audio/video elemen...",
     "topic": "Modern HTML Features & Built-in Validation",
-    "keywords": "html, 23 html5 features, features, why, mistakes, multilingual, related, remember, topics, server, lt svg gt, important, validation, usage, example, will, innovations, pattern"
+    "keywords": "html, 23 html5 features, topics, example, yourself, related, server, form, will, navigation, innovations, lt doctype html gt, lt svg gt, use, important, code, security, rule:"
   },
   {
     "title": "Web Accessibility (a11y) & HTML Validation - HTML5 Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/24-accessibility-basics.html",
     "snippet": "24 accessibility basics - HTML5 Learn Coding Menu Web Accessibility (a11y) & HTML Validation \u25cf Intermediate Definition Web Accessibility (a11y) means building webpages so that everyone\u2014including people with visual, auditory, physical, speech, or cognitive disabilities\u2014can access,...",
     "topic": "Web Accessibility (a11y) & HTML Validation",
-    "keywords": "html, 24 accessibility basics, why, ctrl shift i, mistakes, multilingual, related, remember, topics, aria, semantic, validation, role, usage, example, will, lt h1 gt, alt"
+    "keywords": "html, 24 accessibility basics, a11y, topics, example, yourself, web, related, core, will, navigation, tab, ctrl shift i, lt h1 gt, lt label for id gt, use, checking, code"
   },
   {
     "title": "01. Mini Project: Developer Portfolio Resume Page - HTML5 Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/25-mini-projects/01-profile-card-ui.html",
     "snippet": "01. Developer Portfolio Resume Page - HTML5 Project Learn Coding Menu 01. Mini Project: Developer Portfolio Resume Page \u25cf Difficulty: Intermediate | Complete Semantic Resume Page Structure Overview This mini-project combines semantic landmarks ( &lt;header&gt; , &lt;nav&gt; , &lt...",
     "topic": "01. Mini Project: Developer Portfolio Resume Page",
-    "keywords": "html, 01 profile card ui, breadcrumbs, developer, complete, page, mini, lt main gt, amp, project, portfolio, code, lt header gt, 01-profile-card-ui, resume, project:, overview, lt section gt"
+    "keywords": "html, 01 profile card ui, project:, lt section gt, 01-profile-card-ui, navigation, resume, portfolio, breadcrumbs, page, code, amp, lt nav gt, lt header gt, lt article gt, lt footer gt, overview, complete"
   },
   {
     "title": "02. Mini Project: Restaurant Recipe Showcase Page - HTML5 Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/25-mini-projects/02-survey-form.html",
     "snippet": "02. Recipe Showcase Page - HTML5 Project Learn Coding Menu 02. Mini Project: Restaurant Recipe Showcase Page \u25cf Difficulty: Intermediate | &lt;figure&gt;, &lt;figcaption&gt;, Description Lists &amp; Ordered Steps Overview This mini-project demonstrates media and list structuring u...",
     "topic": "02. Mini Project: Restaurant Recipe Showcase Page",
-    "keywords": "html, 02 survey form, breadcrumbs, lt ol gt, page, mini, amp, lt figure gt, restaurant, project, lt figcaption gt, lt ul gt, code, 02-survey-form, lt dl gt, recipe, project:, overview"
+    "keywords": "html, 02 survey form, project:, lt figcaption gt, lt figure gt, recipe, navigation, lt ul gt, breadcrumbs, showcase, page, code, lt dl gt, amp, overview, 02-survey-form, restaurant, complete"
   },
   {
     "title": "03. Mini Project: Workshop Registration Form Page - HTML5 Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/25-mini-projects/03-documentation-page.html",
     "snippet": "03. Registration Form Page - HTML5 Project Learn Coding Menu 03. Mini Project: Workshop Registration Form Page \u25cf Difficulty: Intermediate | Fieldsets, Accessible Form Controls &amp; Input Validation Overview This mini-project combines &lt;fieldset&gt; , &lt;legend&gt; , accessibl...",
     "topic": "03. Mini Project: Workshop Registration Form Page",
-    "keywords": "html, 03 documentation page, breadcrumbs, project, form, workshop, project:, code, lt fieldset gt, page, overview, mini, navigation, lt legend gt, complete, 03-documentation-page, registration, amp"
+    "keywords": "html, 03 documentation page, project, lt fieldset gt, breadcrumbs, overview, project:, complete, lt legend gt, 03-documentation-page, page, workshop, code, form, mini, navigation, amp, registration"
   },
   {
     "title": "History, Evolution & Standards of HTML - HTML5 Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/26-html-history.html",
     "snippet": "26 html history - HTML5 Learn Coding Menu History, Evolution & Standards of HTML \u25cf Intermediate Definition HTML (HyperText Markup Language) was invented by British computer scientist Sir Tim Berners-Lee in 1989\u20131991 at CERN (European Organization for Nuclear Research) to allow gl...",
     "topic": "History, Evolution & Standards of HTML",
-    "keywords": "html, 26 html history, lt dialog gt, historical, capabilities, exercises, multilingual, related, 26-html-history, topics, w3c, detailed, timeline, lt popover gt, lt p gt, evolution, explanation, key"
+    "keywords": "html, 26 html history, localstorage, topics, yourself, whatwg, the, related, history, timeline, lt section gt, navigation, lt popover gt, explanation, lt details gt, historical, revolution, lt dialog gt"
   },
   {
     "title": "Meta Tags & Head Metadata - HTML5 Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/27-meta-tags.html",
     "snippet": "27 meta tags - HTML5 Learn Coding Menu Meta Tags & Head Metadata \u25cf Intermediate Definition Meta tags are &lt;meta&gt; elements placed inside the &lt;head&gt; section of an HTML document. They provide structured machine-readable metadata about the webpage\u2014such as character encodin...",
     "topic": "Meta Tags & Head Metadata",
-    "keywords": "html, 27 meta tags, why, mistakes, og:title, multilingual, essential, related, remember, topics, open, usage, og:description, example, social, will, reference, tags"
+    "keywords": "html, 27 meta tags, topics, example, yourself, related, og:title, og:description, essential, head, will, navigation, lt head gt, graph, twitter:, use, social, media"
   },
   {
     "title": "Advanced Form Controls & HTML Validation - HTML5 Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/28-advanced-form-controls.html",
     "snippet": "28 advanced form controls - HTML5 Learn Coding Menu Advanced Form Controls & HTML Validation \u25cf Intermediate Definition HTML provides advanced form controls\u2014including &lt;fieldset&gt; , &lt;legend&gt; , &lt;select&gt; , &lt;optgroup&gt; , &lt;textarea&gt; , and &lt;datalist&gt; \u2014a...",
     "topic": "Advanced Form Controls & HTML Validation",
-    "keywords": "html, 28 advanced form controls, why, lt select gt, mistakes, minlength, multilingual, related, remember, topics, lt fieldset gt, validation, autofocus, min, usage, elements, example, will"
+    "keywords": "html, 28 advanced form controls, step, topics, example, yourself, min, lt legend gt, lt select gt, related, form, will, navigation, attributes, max, use, code, native"
   },
   {
     "title": "Responsive Images & Art Direction (&lt;picture&gt;, srcset, sizes, loading=\"lazy\") - HTML5 Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/29-responsive-images.html",
     "snippet": "29 responsive images - HTML5 Learn Coding Menu Responsive Images & Art Direction ( &lt;picture&gt; , srcset , sizes , loading=\"lazy\" ) \u25cf Intermediate Definition Responsive Images in HTML enable web browsers to select and download the optimal image file based on a device's screen ...",
     "topic": "Responsive Images & Art Direction (&lt;picture&gt;, srcset, sizes, loading=",
-    "keywords": "html, 29 responsive images, why, mistakes, multilingual, related, loading lazy, responsive, remember, topics, 29-responsive-images, optimization, method, usage, art, example, lazy, will"
+    "keywords": "html, 29 responsive images, topics, example, sizes, yourself, optimization, related, why, 29-responsive-images, performance, loading, will, navigation, responsive, attributes, use, code"
   },
   {
     "title": "Interactive HTML5 Elements (&lt;details&gt;, &lt;summary&gt;, &lt;dialog&gt;, &lt;progress&gt;, &lt;meter&gt;, &lt;template&gt;) - HTML5 Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/30-interactive-elements.html",
     "snippet": "30 interactive elements - HTML5 Learn Coding Menu Interactive HTML5 Elements ( &lt;details&gt; , &lt;summary&gt; , &lt;dialog&gt; , &lt;progress&gt; , &lt;meter&gt; , &lt;template&gt; ) \u25cf Intermediate Definition Modern HTML provides built-in interactive elements\u2014including &lt;det...",
     "topic": "Interactive HTML5 Elements (&lt;details&gt;, &lt;summary&gt;, &lt;dialog&gt;, &lt;progress&gt;, &lt;meter&gt;, &lt;template&gt;)",
-    "keywords": "html, 30 interactive elements, why, lt dialog gt, mistakes, multilingual, related, remember, topics, lt meter gt, lt progress gt, usage, elements, example, 30-interactive-elements, will, reference, lt template gt"
+    "keywords": "html, 30 interactive elements, topics, example, yourself, 30-interactive-elements, related, details, will, navigation, lt details gt, lt summary gt, use, code, meter, lt meter gt, lt dialog gt, usage"
   },
   {
     "title": "Global Attributes & Custom Data Attributes (data-*, tabindex, contenteditable) - HTML5 Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/31-global-and-data-attributes.html",
     "snippet": "31 global and data attributes - HTML5 Learn Coding Menu Global Attributes & Custom Data Attributes ( data-* , tabindex , contenteditable ) \u25cf Intermediate Definition Global Attributes are attributes that can be applied to ANY HTML element. Custom data-* attributes allow developers...",
     "topic": "Global Attributes & Custom Data Attributes (data-*, tabindex, contenteditable)",
-    "keywords": "html, 31 global and data attributes, why, mistakes, custom, multilingual, related, remember, topics, usage, example, will, dir, reference, yourself, key, id, class"
+    "keywords": "html, 31 global and data attributes, data-, topics, example, yourself, spellcheck, related, tabindex, contenteditable, will, navigation, attributes, data, use, hidden, code, 31-global-and-data-attributes"
   },
   {
     "title": "HTML SEO & Open Graph Metadata - HTML5 Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['html']) {
     "url": "HTML/32-html-seo-and-open-graph.html",
     "snippet": "32 html seo and open graph - HTML5 Learn Coding Menu HTML SEO & Open Graph Metadata \u25cf Intermediate Definition HTML SEO (Search Engine Optimization) and Open Graph (OG) metadata involve structuring your HTML markup, head tags, semantic elements, and social card properties so searc...",
     "topic": "HTML SEO & Open Graph Metadata",
-    "keywords": "html, 32 html seo and open graph, why, mistakes, need, what, multilingual, related, og:title, remember, topics, open, seo, usage, example, will, reference, yourself"
+    "keywords": "html, 32 html seo and open graph, topics, technical, example, yourself, related, seo, og:title, lt title gt, 32-html-seo-and-open-graph, will, navigation, graph, need, lt h1 gt, code, usage"
   }
 ]);
 }
