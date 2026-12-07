@@ -607,8 +607,8 @@ tr:hover td {
 
 /* 🚀 Modern Lesson Footer Navigation Bar */
 .content-wrapper .lesson-nav-bar {
-  margin: 3.5rem 0 2rem 0 !important;
-  padding-top: 1.75rem !important;
+  margin: 2rem 0 1.25rem 0 !important;
+  padding-top: 1rem !important;
   border-top: 2px solid #1e293b !important;
 }
 
@@ -616,44 +616,44 @@ tr:hover td {
   display: flex !important;
   align-items: stretch !important;
   justify-content: space-between !important;
-  gap: 1rem !important;
+  gap: 0.6rem !important;
   flex-wrap: wrap !important;
   background: rgba(15, 23, 42, 0.75) !important;
   border: 1px solid #1e293b !important;
-  padding: 1rem 1.25rem !important;
-  border-radius: 1rem !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+  padding: 0.5rem 0.75rem !important;
+  border-radius: 0.6rem !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35) !important;
 }
 
 .content-wrapper a.lesson-nav-btn {
   display: flex !important;
   flex-direction: column !important;
-  padding: 0.9rem 1.25rem !important;
+  padding: 0.45rem 0.85rem !important;
   background-color: #1e293b !important;
   border: 1px solid #334155 !important;
-  border-radius: 0.75rem !important;
+  border-radius: 0.5rem !important;
   text-decoration: none !important;
   color: #f8fafc !important;
-  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
-  min-width: 200px !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  min-width: 160px !important;
   flex: 1 !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
 }
 
 .content-wrapper a.lesson-nav-btn:hover {
   background-color: #2563eb !important;
   border-color: #3b82f6 !important;
-  transform: translateY(-3px) !important;
-  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.5) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4) !important;
 }
 
 .content-wrapper a.lesson-nav-btn .nav-direction {
-  font-size: 0.75rem !important;
+  font-size: 0.7rem !important;
   font-weight: 800 !important;
   text-transform: uppercase !important;
-  letter-spacing: 0.08em !important;
+  letter-spacing: 0.06em !important;
   color: #38bdf8 !important;
-  margin-bottom: 0.35rem !important;
+  margin-bottom: 0.1rem !important;
   display: block !important;
 }
 
@@ -662,7 +662,7 @@ tr:hover td {
 }
 
 .content-wrapper a.lesson-nav-btn .nav-label {
-  font-size: 0.95rem !important;
+  font-size: 0.85rem !important;
   font-weight: 700 !important;
   color: #ffffff !important;
   white-space: nowrap !important;
@@ -689,9 +689,9 @@ tr:hover td {
   flex-direction: row !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 0.5rem !important;
-  padding: 0.9rem 1.25rem !important;
-  font-size: 0.875rem !important;
+  gap: 0.4rem !important;
+  padding: 0.45rem 0.85rem !important;
+  font-size: 0.825rem !important;
   font-weight: 700 !important;
   color: #f1f5f9 !important;
   background-color: #0f172a !important;
@@ -714,7 +714,7 @@ tr:hover td {
 
 .content-wrapper .lesson-nav-placeholder {
   flex: 1 !important;
-  min-width: 200px !important;
+  min-width: 160px !important;
 }
 
 @media (max-width: 640px) {
