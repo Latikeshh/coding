@@ -477,9 +477,9 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    background-color: #1e293b;
-    color: #ffffff;
-    border: 1px solid #334155;
+    background-color: #1e293b !important;
+    color: #ffffff !important;
+    border: 1px solid #334155 !important;
     padding: 0.5rem 0.85rem;
     border-radius: 0.5rem;
     font-size: 0.875rem;

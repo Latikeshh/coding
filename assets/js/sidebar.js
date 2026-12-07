@@ -214,6 +214,46 @@
       lessonsHtml += '    </li>';
     }
 
+    var tracksHtml = '';
+    if (courseTree.tracks && courseTree.tracks.length > 0) {
+      tracksHtml += '<div class="nav-section-label" style="margin-top: 1.5rem; margin-bottom: 0.5rem;">Explore All Tracks</div>';
+      tracksHtml += '<ul class="nav-menu">';
+      for (var t = 0; t < courseTree.tracks.length; t++) {
+        var trk = courseTree.tracks[t];
+        var trkHref = prefix + trk.href;
+        tracksHtml += '  <li class="nav-item">';
+        tracksHtml += '    <a href="' + trkHref + '" class="nav-link">';
+        tracksHtml += '      <span class="nav-bullet" data-icon="' + (trk.icon || 'bullet') + '"></span>';
+        tracksHtml += '      <span class="nav-title">' + escapeHtml(trk.title) + '</span>';
+        if (trk.badge) {
+          tracksHtml += '      <span class="nav-badge">' + escapeHtml(trk.badge) + '</span>';
+        }
+        tracksHtml += '    </a>';
+        tracksHtml += '  </li>';
+      }
+      tracksHtml += '</ul>';
+    }
+
+    var widgetHtml = '';
+    if (courseTree.widget) {
+      var w = courseTree.widget;
+      widgetHtml += '<div class="sidebar-widget-card" style="margin-top: 1.5rem; padding: 0.85rem; background: rgba(30, 41, 59, 0.6); border: 1px solid #334155; border-radius: 0.5rem;">';
+      widgetHtml += '  <div style="font-size: 0.8rem; font-weight: 700; color: #f8fafc; margin-bottom: 0.35rem; display: flex; align-items: center; gap: 0.35rem;">';
+      widgetHtml += '    <span data-icon="' + (w.icon || 'rocket') + '"></span> ' + escapeHtml(w.title);
+      widgetHtml += '  </div>';
+      widgetHtml += '  <p style="font-size: 0.75rem; color: #94a3b8; margin-bottom: 0.6rem; line-height: 1.4;">' + escapeHtml(w.desc) + '</p>';
+      if (w.buttons && w.buttons.length > 0) {
+        widgetHtml += '  <div style="display: flex; gap: 0.35rem; flex-wrap: wrap;">';
+        for (var b = 0; b < w.buttons.length; b++) {
+          var btn = w.buttons[b];
+          var btnStyle = btn.primary ? '' : ' background: #1e293b; color: #cbd5e1; border-color: #334155;';
+          widgetHtml += '    <a href="' + btn.href + '" target="_blank" rel="noopener noreferrer" class="nav-btn btn-sm" style="font-size: 0.7rem; padding: 0.25rem 0.5rem; flex: 1; text-align: center;' + btnStyle + '">' + escapeHtml(btn.text) + '</a>';
+        }
+        widgetHtml += '  </div>';
+      }
+      widgetHtml += '</div>';
+    }
+
     if (lessonsMenu) {
       var titleEl = sidebarEl.querySelector('.course-header-title');
       if (titleEl) titleEl.textContent = courseRegistry.title;
@@ -222,6 +262,26 @@
       if (badgeEl) badgeEl.textContent = courseTree.badge || courseRegistry.badge || 'Modules';
 
       lessonsMenu.innerHTML = lessonsHtml;
+
+      var navParent = lessonsMenu.parentNode;
+      if (navParent) {
+        var oldTracks = navParent.querySelector('.tracks-container');
+        if (oldTracks) oldTracks.remove();
+        var oldWidget = navParent.querySelector('.sidebar-widget-card');
+        if (oldWidget) oldWidget.remove();
+
+        if (tracksHtml) {
+          var trkWrap = document.createElement('div');
+          trkWrap.className = 'tracks-container';
+          trkWrap.innerHTML = tracksHtml;
+          navParent.appendChild(trkWrap);
+        }
+        if (widgetHtml) {
+          var wWrap = document.createElement('div');
+          wWrap.innerHTML = widgetHtml;
+          navParent.appendChild(wWrap.firstElementChild);
+        }
+      }
     } else {
       var html = '';
       html += '<div class="sidebar-header">';
@@ -253,6 +313,8 @@
       html += '    <span class="course-header-badge">' + (courseTree.badge || courseRegistry.badge || 'Modules') + '</span>';
       html += '  </div>';
       html += '  <ul class="nav-menu course-lessons-menu" id="course-lessons-menu">' + lessonsHtml + '</ul>';
+      html += tracksHtml;
+      html += widgetHtml;
       html += '</div>';
 
       html += '<div class="sidebar-footer">';
