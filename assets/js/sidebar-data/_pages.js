@@ -8,6 +8,10 @@ window.SIDEBAR_DATA['_pages'] = {
   "badge": "Hub",
   "lessons": [
     {
+      "title": "Community Hub Overview",
+      "href": "index.html"
+    },
+    {
       "title": "Contributors Hall of Fame",
       "href": "contributors.html"
     },
