@@ -154,6 +154,21 @@
     return html;
   }
 
+  function countCourseModules(treeData) {
+    if (!treeData || !treeData.lessons) return null;
+    var count = 0;
+    for (var i = 0; i < treeData.lessons.length; i++) {
+      var item = treeData.lessons[i];
+      if (item.href === 'index.html' || item.title === 'Curriculum Overview') continue;
+      if (item.subItems && item.subItems.length > 0) {
+        count += item.subItems.length;
+      } else {
+        count += 1;
+      }
+    }
+    return count > 0 ? (count + ' Modules') : null;
+  }
+
   function renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix) {
     var lessonsMenu = sidebarEl.querySelector('#course-lessons-menu') || sidebarEl.querySelector('.course-lessons-menu');
     var lessonsHtml = '';
@@ -221,12 +236,17 @@
       for (var t = 0; t < courseTree.tracks.length; t++) {
         var trk = courseTree.tracks[t];
         var trkHref = prefix + trk.href;
+        var trkMatch = trk.href.match(/\.\.\/([^\/]+)\//);
+        var trkKey = trkMatch ? trkMatch[1] : '';
+        var trkDynamicBadge = (trkKey && window.SIDEBAR_DATA && window.SIDEBAR_DATA[trkKey]) ? countCourseModules(window.SIDEBAR_DATA[trkKey]) : null;
+        var displayBadge = trkDynamicBadge ? trkDynamicBadge.replace(' Modules', '') : trk.badge;
+
         tracksHtml += '  <li class="nav-item">';
         tracksHtml += '    <a href="' + trkHref + '" class="nav-link">';
         tracksHtml += '      <span class="nav-bullet" data-icon="' + (trk.icon || 'bullet') + '"></span>';
         tracksHtml += '      <span class="nav-title">' + escapeHtml(trk.title) + '</span>';
-        if (trk.badge) {
-          tracksHtml += '      <span class="nav-badge">' + escapeHtml(trk.badge) + '</span>';
+        if (displayBadge) {
+          tracksHtml += '      <span class="nav-badge">' + escapeHtml(displayBadge) + '</span>';
         }
         tracksHtml += '    </a>';
         tracksHtml += '  </li>';
@@ -254,12 +274,14 @@
       widgetHtml += '</div>';
     }
 
+    var computedHeaderBadge = countCourseModules(courseTree) || courseTree.badge || courseRegistry.badge || 'Modules';
+
     if (lessonsMenu) {
       var titleEl = sidebarEl.querySelector('.course-header-title');
       if (titleEl) titleEl.textContent = courseRegistry.title;
 
       var badgeEl = sidebarEl.querySelector('.course-header-badge');
-      if (badgeEl) badgeEl.textContent = courseTree.badge || courseRegistry.badge || 'Modules';
+      if (badgeEl) badgeEl.textContent = computedHeaderBadge;
 
       lessonsMenu.innerHTML = lessonsHtml;
 
@@ -310,7 +332,7 @@
       html += '  </div>';
       html += '  <div class="course-nav-header">';
       html += '    <span class="course-header-title">' + courseRegistry.title + '</span>';
-      html += '    <span class="course-header-badge">' + (courseTree.badge || courseRegistry.badge || 'Modules') + '</span>';
+      html += '    <span class="course-header-badge">' + computedHeaderBadge + '</span>';
       html += '  </div>';
       html += '  <ul class="nav-menu course-lessons-menu" id="course-lessons-menu">' + lessonsHtml + '</ul>';
       html += tracksHtml;
