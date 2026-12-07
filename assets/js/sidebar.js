@@ -1,6 +1,7 @@
 /**
  * Universal Dynamic Sidebar Rendering Engine & Mobile Drawer Controller
  * Instant Synchronous Render via sidebar-data.js + Live GitHub API Upgrade
+ * Seamlessly integrates with _components/sidebar.html template structure
  */
 (function () {
   'use strict';
@@ -48,12 +49,14 @@
     if (staticData && staticData.lessons) {
       renderSidebarContent(sidebarEl, courseKey, courseRegistry, staticData, pageRelPath, prefix, rootPrefix);
     } else {
-      sidebarEl.innerHTML = renderSkeleton(rootPrefix, courseRegistry);
-      ensureIconsLoaded(rootPrefix, function () {
-        if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
-          window.Icons.replaceOnDOM(sidebarEl);
-        }
-      });
+      if (!sidebarEl.querySelector('#course-lessons-menu')) {
+        sidebarEl.innerHTML = renderSkeleton(rootPrefix, courseRegistry);
+        ensureIconsLoaded(rootPrefix, function () {
+          if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+            window.Icons.replaceOnDOM(sidebarEl);
+          }
+        });
+      }
       // Attempt loading modular course navigation JS (e.g. assets/js/sidebar-data/python.js)
       loadModularCourseData(courseKey, rootPrefix).then(function (modularData) {
         staticData = modularData;
@@ -152,41 +155,8 @@
   }
 
   function renderSidebarContent(sidebarEl, courseKey, courseRegistry, courseTree, pageRelPath, prefix, rootPrefix) {
-    var html = '';
-
-    // 1. Sidebar Header
-    html += '<div class="sidebar-header">';
-    html += '  <a href="' + rootPrefix + 'index.html" class="site-brand">';
-    html += '    <span class="brand-logo" data-icon="brand"></span>';
-    html += '    <div class="brand-text">';
-    html += '      <span class="brand-name">Coding</span>';
-    html += '      <span class="brand-tagline">Developer Hub</span>';
-    html += '    </div>';
-    html += '  </a>';
-    html += '  <div class="search-container">';
-    html += '    <div class="search-input-wrapper">';
-    html += '      <span class="search-icon" data-icon="search"></span>';
-    html += '      <input type="text" id="search-input" class="search-input" placeholder="Search lessons..." autocomplete="off">';
-    html += '      <span class="search-shortcut">Ctrl K</span>';
-    html += '    </div>';
-    html += '    <div id="search-results" class="search-results"></div>';
-    html += '  </div>';
-    html += '</div>';
-
-    // 2. Sidebar Navigation Body
-    html += '<div class="sidebar-nav">';
-    html += '  <div class="nav-back-container">';
-    html += '    <a href="' + rootPrefix + 'index.html" class="nav-back-btn">';
-    html += '      <span class="back-arrow" data-icon="arrow-left"></span> All Courses';
-    html += '    </a>';
-    html += '  </div>';
-    html += '  <div class="course-nav-header">';
-    html += '    <span class="course-header-title">' + courseRegistry.title + '</span>';
-    html += '    <span class="course-header-badge">' + (courseTree.badge || courseRegistry.badge || 'Modules') + '</span>';
-    html += '  </div>';
-
-    // 3. Dynamic Lessons List
-    html += '  <ul class="nav-menu course-lessons-menu">';
+    var lessonsMenu = sidebarEl.querySelector('#course-lessons-menu') || sidebarEl.querySelector('.course-lessons-menu');
+    var lessonsHtml = '';
     var lessons = courseTree.lessons || [];
 
     for (var i = 0; i < lessons.length; i++) {
@@ -195,7 +165,6 @@
       var isActive = (pageRelPath === item.href);
       var hasSubItems = item.subItems && item.subItems.length > 0;
 
-      // Check if current page is inside subItems
       var isSubActiveParent = false;
       if (hasSubItems) {
         for (var k = 0; k < item.subItems.length; k++) {
@@ -210,24 +179,24 @@
       var linkActiveClass = isActive ? ' active' : '';
       var ariaCurrent = isActive ? ' aria-current="page"' : '';
 
-      html += '    <li class="nav-item' + activeClass + '">';
-      html += '      <div class="nav-item-header">';
-      html += '        <a href="' + itemHref + '" class="nav-link' + linkActiveClass + '"' + ariaCurrent + '>';
-      html += '          <span class="nav-bullet" data-icon="bullet"></span>';
-      html += '          <span class="nav-title">' + escapeHtml(item.title) + '</span>';
-      html += '        </a>';
+      lessonsHtml += '    <li class="nav-item' + activeClass + '">';
+      lessonsHtml += '      <div class="nav-item-header">';
+      lessonsHtml += '        <a href="' + itemHref + '" class="nav-link' + linkActiveClass + '"' + ariaCurrent + '>';
+      lessonsHtml += '          <span class="nav-bullet" data-icon="bullet"></span>';
+      lessonsHtml += '          <span class="nav-title">' + escapeHtml(item.title) + '</span>';
+      lessonsHtml += '        </a>';
 
       if (hasSubItems) {
         var expandedAttr = (isActive || isSubActiveParent) ? ' aria-expanded="true"' : ' aria-expanded="false"';
-        html += '        <button class="nav-folder-toggle" type="button"' + expandedAttr + ' aria-label="Toggle sub-menu for ' + escapeHtml(item.title) + '">';
-        html += '          <span class="toggle-icon" data-icon="chevron-down"></span>';
-        html += '        </button>';
+        lessonsHtml += '        <button class="nav-folder-toggle" type="button"' + expandedAttr + ' aria-label="Toggle sub-menu for ' + escapeHtml(item.title) + '">';
+        lessonsHtml += '          <span class="toggle-icon" data-icon="chevron-down"></span>';
+        lessonsHtml += '        </button>';
       }
-      html += '      </div>';
+      lessonsHtml += '      </div>';
 
       if (hasSubItems) {
         var subMenuDisplay = (isActive || isSubActiveParent) ? ' style="display: flex;"' : ' style="display: none;"';
-        html += '      <ul class="nav-sub-menu"' + subMenuDisplay + '>';
+        lessonsHtml += '      <ul class="nav-sub-menu"' + subMenuDisplay + '>';
         for (var j = 0; j < item.subItems.length; j++) {
           var sub = item.subItems[j];
           var subHref = prefix + sub.href;
@@ -235,27 +204,67 @@
           var subActiveClass = isSubActive ? ' active' : '';
           var subAriaCurrent = isSubActive ? ' aria-current="page"' : '';
 
-          html += '        <li class="nav-sub-item">';
-          html += '          <a href="' + subHref + '" class="nav-sub-link' + subActiveClass + '"' + subAriaCurrent + '>' + escapeHtml(sub.title) + '</a>';
-          html += '        </li>';
+          lessonsHtml += '        <li class="nav-sub-item">';
+          lessonsHtml += '          <a href="' + subHref + '" class="nav-sub-link' + subActiveClass + '"' + subAriaCurrent + '>' + escapeHtml(sub.title) + '</a>';
+          lessonsHtml += '        </li>';
         }
-        html += '      </ul>';
+        lessonsHtml += '      </ul>';
       }
 
-      html += '    </li>';
+      lessonsHtml += '    </li>';
     }
-    html += '  </ul>';
-    html += '</div>';
 
-    // 4. Sidebar Footer
-    html += '<div class="sidebar-footer">';
-    html += '  <a href="https://github.com/Latikeshh/coding" target="_blank" rel="noopener noreferrer" class="github-link">';
-    html += '    <span class="github-icon" data-icon="github"></span>';
-    html += '    <span>View on GitHub</span>';
-    html += '  </a>';
-    html += '</div>';
+    if (lessonsMenu) {
+      var titleEl = sidebarEl.querySelector('.course-header-title');
+      if (titleEl) titleEl.textContent = courseRegistry.title;
 
-    sidebarEl.innerHTML = html;
+      var badgeEl = sidebarEl.querySelector('.course-header-badge');
+      if (badgeEl) badgeEl.textContent = courseTree.badge || courseRegistry.badge || 'Modules';
+
+      lessonsMenu.innerHTML = lessonsHtml;
+    } else {
+      var html = '';
+      html += '<div class="sidebar-header">';
+      html += '  <a href="' + rootPrefix + 'index.html" class="site-brand">';
+      html += '    <span class="brand-logo" data-icon="brand"></span>';
+      html += '    <div class="brand-text">';
+      html += '      <span class="brand-name">Coding</span>';
+      html += '      <span class="brand-tagline">Developer Hub</span>';
+      html += '    </div>';
+      html += '  </a>';
+      html += '  <div class="search-container">';
+      html += '    <div class="search-input-wrapper">';
+      html += '      <span class="search-icon" data-icon="search"></span>';
+      html += '      <input type="text" id="search-input" class="search-input" placeholder="Search lessons..." autocomplete="off">';
+      html += '      <span class="search-shortcut">Ctrl K</span>';
+      html += '    </div>';
+      html += '    <div id="search-results" class="search-results"></div>';
+      html += '  </div>';
+      html += '</div>';
+
+      html += '<div class="sidebar-nav">';
+      html += '  <div class="nav-back-container">';
+      html += '    <a href="' + rootPrefix + 'index.html" class="nav-back-btn">';
+      html += '      <span class="back-arrow" data-icon="arrow-left"></span> All Courses';
+      html += '    </a>';
+      html += '  </div>';
+      html += '  <div class="course-nav-header">';
+      html += '    <span class="course-header-title">' + courseRegistry.title + '</span>';
+      html += '    <span class="course-header-badge">' + (courseTree.badge || courseRegistry.badge || 'Modules') + '</span>';
+      html += '  </div>';
+      html += '  <ul class="nav-menu course-lessons-menu" id="course-lessons-menu">' + lessonsHtml + '</ul>';
+      html += '</div>';
+
+      html += '<div class="sidebar-footer">';
+      html += '  <a href="https://github.com/Latikeshh/coding" target="_blank" rel="noopener noreferrer" class="github-link">';
+      html += '    <span class="github-icon" data-icon="github"></span>';
+      html += '    <span>View on GitHub</span>';
+      html += '  </a>';
+      html += '</div>';
+
+      sidebarEl.innerHTML = html;
+    }
+
     sidebarEl.setAttribute('data-rendered', 'true');
 
     ensureIconsLoaded(rootPrefix, function () {
