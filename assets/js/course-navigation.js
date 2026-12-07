@@ -13,7 +13,7 @@
     }
 
     var path = window.location.pathname.replace(/\\/g, '/');
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
     for (var i = 0; i < courses.length; i++) {
       if (path.lastIndexOf('/' + courses[i] + '/') !== -1) {
         return courses[i];

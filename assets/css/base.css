@@ -125,3 +125,12 @@ header, section, footer, main, aside, nav {
   color: #7dd3fc !important;
   text-decoration: underline;
 }
+
+/* Sleek Horizontal Divider Line */
+hr {
+  border: none !important;
+  height: 1px !important;
+  background: linear-gradient(90deg, rgba(30, 41, 59, 0) 0%, #334155 50%, rgba(30, 41, 59, 0) 100%) !important;
+  margin: 2.25rem 0 !important;
+  opacity: 0.85;
+}

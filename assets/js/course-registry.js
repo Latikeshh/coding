@@ -76,6 +76,13 @@
       get icon() { return getIcon('git-and-github'); },
       accent: "#f97316",
       description: "Distributed Version Control, Branching, Merging, Rebase, Pull Requests & CI/CD."
+    },
+    "_pages": {
+      title: "Community & Guides",
+      badge: "Hub",
+      get icon() { return getIcon('globe'); },
+      accent: "#38bdf8",
+      description: "Contributors Hall of Fame, Step-by-Step Contribution Guides & Open Source Hub."
     }
   };
 })();
