@@ -87,11 +87,13 @@ To make learning accessible, every lesson includes clear explanations written in
 
 ---
 
-## 🤝 Contributing & Community
+## 🤝 Contributing & Community Hub
 
-Contributions from learners, educators, and developers are welcome!
-- Read our **[Contribution Guide (CONTRIBUTING.md)](CONTRIBUTING.md)** to learn how to open Pull Requests.
-- View our **[Contributor Hall of Fame (CONTRIBUTORS.md)](CONTRIBUTORS.md)**.
+Contributions from learners, educators, and developers worldwide are warmly welcome!
+
+- 🌐 **[Community Hub Overview](_pages/index.html):** Overview of our open-source community resources & guides.
+- 📖 **[Step-by-Step Contribution Guide](_pages/contributing.html):** Learn how to edit lessons, fix typos, create new topics, and submit PRs.
+- 👥 **[Contributors Hall of Fame](_pages/contributors.html):** Live interactive GitHub contributor cards & core maintainer profiles.
 
 ---
 
