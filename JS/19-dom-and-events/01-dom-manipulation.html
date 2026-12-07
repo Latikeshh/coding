@@ -43,7 +43,7 @@
 
 <p>The <strong>Document Object Model (DOM)</strong> is an object-oriented representation of an HTML document structured as a logical tree of nodes in memory. JavaScript interacts with the DOM API to dynamically select nodes, update text and HTML content, modify CSS styles, handle attributes, and create or destroy elements in response to user actions.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Multilingual Explanation
 </h2>
@@ -64,7 +64,7 @@
 </h3>
 <p>Dynamic web applications (jaise To-Do apps, shopping carts, live feeds) banane ke liye DOM manipulation sabse important concept hai. Elements ko select karke unme event listeners lagana aur output render karna DOM API se hota hai. <code>innerHTML</code> se bachen kyunki yeh XSS attacks ka khatra paida karta hai.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🌳 The DOM Tree Hierarchy
 </h2>
@@ -80,7 +80,7 @@
 <p>                                  ├── [ &lt;li class=&quot;item&quot;&gt; ] ──► &quot;Item 1&quot;</p>
 <p>                                  └── [ &lt;li class=&quot;item&quot;&gt; ] ──► &quot;Item 2&quot;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Element Selection Methods Compared
 </h2>
@@ -95,7 +95,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>💡 Practical Production Examples
 </h2>
@@ -119,7 +119,7 @@
 <p>cardContainer.classList.remove(&quot;old-theme&quot;);</p>
 <p>cardContainer.classList.toggle(&quot;dark-mode&quot;); // Toggles on/off automatically</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>Example 2: Creating, Appending & Removing Nodes Dynamically
 </h3>
@@ -167,7 +167,7 @@
 <p>&lt;/body&gt;</p>
 <p>&lt;/html&gt;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>Example 3: Optimized Bulk Insertion using DocumentFragment
 </h3>
@@ -189,7 +189,7 @@
 <p>// Perform a single reflow/repaint operation on the live DOM</p>
 <p>listContainer.appendChild(fragment);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Common Mistakes & Security Vulnerabilities
 </h2>
@@ -203,7 +203,7 @@
 <p>  <li><strong>Selecting Before DOM Ready</strong>: Running DOM selection scripts in <code><head></code> before HTML has parsed results in <code>null</code> errors. Solution: Place scripts at bottom of <code><body></code> or use <code>&lt;script defer src="..."&gt;&lt;/script&gt;</code>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Try It Yourself & Practice Exercises
 </h2>
@@ -211,7 +211,7 @@
 <p>1. Use <code>document.querySelector</code> to select an element by class name, then change its background color to <code>#2563eb</code> using <code>.style.backgroundColor</code>.</p>
 <p>2. Write a script that creates a new <code><button></code> element with text <code>"Delete"</code>, adds class <code>"btn-danger"</code>, and appends it to a <code><div></code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -224,7 +224,7 @@
 <p>  <li>A "Reset" button that resets count back to 0.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -235,7 +235,7 @@
 <p>  <li><a href="../21-web-storage/index.html">Web Storage (localStorage & sessionStorage)</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

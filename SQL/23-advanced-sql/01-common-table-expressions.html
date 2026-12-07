@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition & Fundamental Concepts
 </h2>
@@ -80,7 +80,7 @@
 <blockquote><p><strong>Performance & Materialization Insight</strong>: A CTE is primarily an <strong>abstraction and readability tool</strong>. Using a CTE does <strong>not</strong> guarantee that its result is stored physically on disk or computed only once. Depending on the database version, query structure, and optimizer choices, the query engine may inline the CTE (merge it into the main query) or materialize it. Neither a CTE nor a subquery is universally faster; performance depends on indexes, join conditions, and execution plans.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi Explanation
 </h2>
@@ -92,7 +92,7 @@
 <p>  <li><strong>Performance</strong>: CTE hamesha fast nahi hota; yeh mukhya roop se query ko readable aur maintainable banane ke liye use hota hai.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi Explanation
 </h2>
@@ -104,7 +104,7 @@
 <p>  <li><strong>Performance</strong>: CTE mhanje fast query ase nahi; ha pramanat code vachnyayogya (readable) karnyasathi vaparla jato.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Reproducible Sample Setup Data
 </h2>
@@ -183,7 +183,7 @@
 <p>(5005, 101, &#39;2026-02-25&#39;, 100.00, &#39;PAID&#39;),</p>
 <p>(5006, 102, &#39;2026-02-28&#39;, 500.00, &#39;PENDING&#39;);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Basic CTE Syntax & Step-by-Step Breakdown
 </h2>
@@ -207,7 +207,7 @@
 <p>5. <strong>Consuming Main Query</strong>: The primary statement (<code>SELECT</code>, <code>INSERT</code>, <code>UPDATE</code>, or <code>DELETE</code>) that consumes <code>cte_name</code>.</p>
 <p>6. <strong>Final Semicolon <code>;</code></strong>: Placed <strong>ONLY</strong> at the very end of the consuming main statement.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Basic Runnable Example
 </h3>
@@ -241,7 +241,7 @@
 <p>  <li>Once the main query finishes executing, <code>engineering_staff</code> is out of scope and cannot be referenced in a subsequent statement.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>⚖️ Comparing CTEs vs Subqueries
 </h2>
@@ -286,7 +286,7 @@
 <p>JOIN customer_summary AS cs ON c.customer_id = cs.customer_id</p>
 <p>WHERE cs.total_spend &gt; 500.00;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>💡 Practical Examples
 </h2>
@@ -348,7 +348,7 @@
 <blockquote><p><strong>Handling Zero-Order Customers</strong>: The <code>JOIN orders</code> in <code>customer_spending</code> considers ordering customers. If a <code>LEFT JOIN</code> were used on <code>customers</code>, Customer 104 (Emma, $0.00$) would be included, making the overall average $(800 + 1700 + 300 + 0) / 4 = \$700.00$.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h3>Example B: Chaining Multiple CTEs for Sequential Pipelines
 </h3>
@@ -399,7 +399,7 @@
 <p>  <li>Orders with status <code>'UNPAID'</code> or <code>'PENDING'</code> (Orders 5004 and 5006) are filtered out in Stage 1.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h3>Example C: CTEs with Deletion & MySQL Target Table Restrictions
 </h3>
@@ -487,7 +487,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ Performance & Best Practices
 </h2>
@@ -507,7 +507,7 @@
 <p>   ``<code></p>
 <p>4. <strong>Recursive CTEs</strong>: Ordinary CTEs cannot reference themselves. To build recursive tree/hierarchical queries, use </code>WITH RECURSIVE<code> (detailed in Chapter 24).</p>
 
-<p>---</p>
+<hr>
 
 <h2>Common Mistakes &amp; Pitfalls
 </h2>
@@ -547,14 +547,14 @@
 <p>-- Statement 2 (Fails! my_cte is out of scope)</p>
 <p>SELECT * FROM my_cte; -- ERROR: Table 'my_cte' doesn't exist!</p>
 <pre><code class="language-text">
-<p>---</p>
+<hr>
 
 <h2>🧪 Step-by-Step Practice Exercises
 </h2>
 
 <p>Use the sample database script (</code>departments<code>, </code>employees<code>, </code>customers<code>, </code>orders<code>) provided in this chapter.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 1: Filter Recent Orders
 </h3>
@@ -583,7 +583,7 @@
 
 <p>*(Orders: 5001 = $250, 5002 = $450, 5004 = $300, 5005 = $100, 5006 = $500. Total = $1600 / 5 = \$320.00$).*</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 2: Department-Wise Average Salary
 </h3>
@@ -618,7 +618,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 3: Chained CTEs for Department High Earners
 </h3>
@@ -656,7 +656,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 4: Customers Above Average Customer Spending
 </h3>
@@ -691,7 +691,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 5: Departments Exceeding Average Department Payroll
 </h3>
@@ -727,7 +727,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -783,7 +783,7 @@
 <p>  <li>Departments exceeding $\$118,750.00$ are Engineering ($200k) and Marketing ($130k).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -794,7 +794,7 @@
 <p>  <li><a href="../23-advanced-sql/03-window-functions.html">SQL Window Functions</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition
 </h2>
@@ -51,21 +51,21 @@
 <p>  <li><strong>Multi-Row (Aggregate) Functions:</strong> Process values across multiple rows and summarize them into a single result (e.g. <code>COUNT()</code>, <code>SUM()</code>, <code>AVG()</code>).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p>SQL ke <strong>Built-in Functions</strong> database ke andar bane-banaye tools hote hain jo text, numbers, dates, aur missing values (<code>NULL</code>) ko process aur transform karte hain. Primary categories hain: <strong>String Functions</strong> (<code>CONCAT</code>, <code>UPPER</code>, <code>CHAR_LENGTH</code>), <strong>Numeric Functions</strong> (<code>ROUND</code>, <code>CEIL</code>, <code>FLOOR</code>), <strong>Date Functions</strong> (<code>CURRENT_DATE</code>, <code>DATEDIFF</code>, <code>DATE_ADD</code>), aur <strong>NULL Handling Functions</strong> (<code>COALESCE</code>, <code>NULLIF</code>). Scalar functions har input row ke liye alag computed output dete hain aur table ke stored data ko permanent modify nahi karte.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p>SQL <strong>Built-in Functions</strong> mhanje database madhye built-in asli-le tools aahet, je text, numbers, dates, aani <code>NULL</code> values var प्रक्रिया karun result detat. <strong>String Functions</strong> (<code>CONCAT</code>, <code>UPPER</code>, <code>CHAR_LENGTH</code>), <strong>Numeric Functions</strong> (<code>ROUND</code>, <code>CEIL</code>, <code>FLOOR</code>), <strong>Date Functions</strong> (<code>CURRENT_DATE</code>, <code>DATEDIFF</code>, <code>DATE_ADD</code>), aani <strong>NULL Functions</strong> (<code>COALESCE</code>, <code>NULLIF</code>) hi hyanchi mukhya udaharanet aahet. Scalar functions pratyek row sathi swatantra computed result detat.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🧩 Categorization of Built-in Functions
 </h2>
@@ -81,7 +81,7 @@
 <p>  │     │     │     │     │               │     │     │     │     │</p>
 <p>String Num  Date  NULL   Case            COUNT SUM   AVG  MIN   MAX</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔤 1. String Functions (Text Processing)
 </h2>
@@ -111,7 +111,7 @@
 <blockquote><p>- <strong><code>LENGTH(str)</code>:</strong> Counts the number of <strong>bytes</strong> consumed by the string. For standard ASCII text, both return the same value. However, for multi-byte UTF-8 strings (such as non-English characters or emojis like <code>😊</code>), <code>LENGTH()</code> returns the higher byte count while <code>CHAR_LENGTH()</code> returns the human character count.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🔢 2. Numeric Functions (Mathematical Calculations)
 </h2>
@@ -130,7 +130,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>📅 3. Date & Time Functions
 </h2>
@@ -155,7 +155,7 @@
 <blockquote><p>2. Calculating employee age via <code>DATEDIFF(CURRENT_DATE, birth_date) / 365.25</code> is a simplified estimate and does not account for leap years perfectly.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛡️ 4. NULL Handling Functions (<code>COALESCE</code> & <code>NULLIF</code>)
 </h2>
@@ -172,7 +172,7 @@
 <p>    COALESCE(phone_number, &#39;No Phone Available&#39;) AS contact_phone</p>
 <p>FROM customers;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>B. <code>NULLIF(val1, val2)</code> & Preventing Division-by-Zero
 </h3>
@@ -189,7 +189,7 @@
 <p>    ROUND(total_revenue / NULLIF(total_orders, 0), 2) AS avg_order_value</p>
 <p>FROM store_sales;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Complete Runnable Example (<code>product_catalog</code> Table)
 </h2>
@@ -249,7 +249,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Important Clarification:</strong> Displaying <code>'UNASSIGNED'</code> for <code>category_code</code> or <code>0.00</code> for <code>discount_rate</code> using <code>COALESCE()</code> is a query-level display/calculation fallback. It does <strong>not</strong> alter the raw <code>NULL</code> values stored inside the database table on disk.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ Index Performance Warning: Functions in <code>WHERE</code> Clauses
 </h2>
@@ -270,7 +270,7 @@
 <p>   In MySQL 8.0+, you can create an explicit functional index on expressions:</p>
 <p>   </code>CREATE INDEX idx_upper_email ON users ((UPPER(email)));<code></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes &amp; Troubleshooting
 </h2>
@@ -286,7 +286,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -297,7 +297,7 @@
 <p>  <li><strong>Invoice Aging Reports:</strong> Categorizing overdue invoices using </code>DATEDIFF(CURRENT_DATE, due_date)<code>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Structured Practice Exercises
 </h2>
@@ -324,7 +324,7 @@
 </h3>
 <p>Given a </code>store_sales<code> table (</code>total_revenue DECIMAL(10,2)<code>, </code>total_orders INT<code>), write a query calculating average order value while safely preventing division-by-zero errors using </code>NULLIF()<code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -435,7 +435,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -447,7 +447,7 @@
 <p>  <li><a href="23-advanced-sql/03-window-functions.html">SQL Window Functions</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

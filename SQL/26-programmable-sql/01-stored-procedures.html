@@ -50,7 +50,7 @@
 <p>  <li><strong>Stored Function:</strong> A named routine invoked inside standard SQL expressions (<code>SELECT</code>, <code>WHERE</code>). It accepts <code>IN</code> parameters and <strong>must</strong> return a single scalar value using the <strong><code>RETURNS</code></strong> and <strong><code>RETURN</code></strong> statements.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
@@ -62,7 +62,7 @@
 <p>  <li><strong><code>DELIMITER //</code>:</strong> MySQL CLI ya scripts mein stored procedure likhte waqt <code>DELIMITER //</code> ka use kiya jata hai taaki block ke andar ke semicolons <code>;</code> query ko beech mein hi terminate na kar dein.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
@@ -74,7 +74,7 @@
 <p>  <li><strong><code>DELIMITER //</code>:</strong> Routine mhadhil code compile kartana semicolons <code>;</code> mule error yeu naye mhanun <code>DELIMITER //</code> vaparlo jato.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🤔 Why Do We Use It?
 </h2>
@@ -87,7 +87,7 @@
 <p>  <li><strong>Enhanced Security:</strong> DBAs can grant users permission to execute specific procedures (<code>GRANT EXECUTE ON PROCEDURE ...</code>) without giving them direct <code>UPDATE</code> or <code>DELETE</code> table permissions.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧠 Simple Analogy: The Coffee Vending Machine
 </h2>
@@ -99,7 +99,7 @@
 <p>  <li><strong>Stored Procedure:</strong> Pressing the single <strong>"Espresso"</strong> button (<code>CALL MakeEspresso('Double');</code>). The machine automatically executes the pre-programmed brewing routine internally and dispenses the final coffee!</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Stored Procedures vs Stored Functions Matrix
 </h2>
@@ -115,7 +115,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Understanding the MySQL <code>DELIMITER</code> Command
 </h2>
@@ -141,7 +141,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>phpMyAdmin GUI Notice:</strong> When creating routines in <strong>phpMyAdmin</strong>, if you use the web "Routines" GUI editor, phpMyAdmin provides a dedicated <strong>Delimiter</strong> input box below the text editor. You do not need to wrap your code in <code>DELIMITER //</code> when using phpMyAdmin's GUI Routine Form.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🏗️ Reproducible MySQL Setup Dataset (<code>employees</code> & <code>orders</code>)
 </h2>
@@ -181,7 +181,7 @@
 <p>    (1002, &#39;Sneha Kapoor&#39;, 3500.00, &#39;PAID&#39;),</p>
 <p>    (1003, &#39;Rohan Sharma&#39;, 2000.00, &#39;PENDING&#39;);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>1. ⚙️ Basic Stored Procedure (<code>IN</code> Parameter)
 </h2>
@@ -220,7 +220,7 @@
 <p></table></p>
 <p>+--------+------------+-------------+----------+</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>2. 🔄 Parameter Modes: <code>IN</code>, <code>OUT</code>, and <code>INOUT</code>
 </h2>
@@ -231,7 +231,7 @@
 <p>2. <strong><code>OUT</code> (Output Parameter):</strong> Returns a value from the procedure back to the caller session.</p>
 <p>3. <strong><code>INOUT</code> (Input/Output Parameter):</strong> Accepts an initial value from the caller, modifies it inside the procedure, and passes the updated value back to the caller session.</p>
 
-<p>---</p>
+<hr>
 
 <h3>A. Procedure with <code>OUT</code> Parameter
 </h3>
@@ -274,7 +274,7 @@
 <p></table></p>
 <p>+-----------------------+</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>B. Procedure with <code>INOUT</code> Parameter
 </h3>
@@ -318,7 +318,7 @@
 <blockquote><p>💡 <strong>Session Variables vs Local Variables:</strong> Variables prefixed with <code>@</code> (e.g. <code>@my_salary</code>) are <strong>Session Variables</strong> accessible throughout the connection. Variables declared inside a procedure with <code>DECLARE var_name data_type;</code> are <strong>Local Variables</strong> destroyed when the procedure finishes execution.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>3. 🧮 MySQL Stored Functions (<code>CREATE FUNCTION</code>)
 </h2>
@@ -372,7 +372,7 @@
 <blockquote><p>- If binary logging is enabled on your server, creating functions without declaring <code>DETERMINISTIC</code> or setting <code>SET GLOBAL log_bin_trust_function_creators = 1;</code> throws <code>ERROR 1418 (HY000)</code>.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>4. 🏢 Meaningful Business Procedure: Payment Processing Routine
 </h2>
@@ -436,7 +436,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Real-World Payment Architecture Note:</strong> In production enterprise systems, database procedures update database transaction states, but actual credit card payment processing is handled by payment provider APIs (e.g. Stripe, Razorpay) prior to executing database status updates.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🔐 5. Transactions & Error Handling (<code>DECLARE ... HANDLER</code>)
 </h2>
@@ -475,7 +475,7 @@
 
 <p>DELIMITER ;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔒 6. Routine Security & Execution Privileges
 </h2>
@@ -497,7 +497,7 @@
 <blockquote><p>🛡️ <strong>Least Privilege Principle:</strong> Use <code>SQL SECURITY INVOKER</code> whenever possible so queries inside the routine cannot bypass table permissions granted to the calling user.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -513,7 +513,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -524,7 +524,7 @@
 <p>  <li><strong>Database Maintenance:</strong> Scheduling nightly maintenance procedures to clean expired sessions and rebuild analytics caches.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Structured Practice Exercises
 </h2>
@@ -555,7 +555,7 @@
 </h3>
 <p>Explain why <code>DECLARE EXIT HANDLER FOR SQLEXCEPTION</code> must appear at the top of a <code>BEGIN ... END</code> block.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge: Automated Payment Processor Routine
 </h2>
@@ -674,7 +674,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -685,7 +685,7 @@
 <p>  <li><a href="../26-programmable-sql/02-triggers.html">Triggers & Automated Events</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

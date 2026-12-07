@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition
 </h2>
@@ -56,21 +56,21 @@
 <p>  <li><strong>Syntax vs Stored Procedures:</strong> In standard SQL queries, the <code>CASE</code> expression terminates with the <strong><code>END</code></strong> keyword. *(Note: This differs from MySQL stored procedure control-flow <code>CASE</code> statements, which terminate with <code>END CASE;</code>)*.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p>SQL mein conditional logic apply karne ke liye <strong><code>CASE</code> expression</strong> ka use hota hai. Yeh conditions ko top-to-bottom sequence mein evaluate karta hai. Pehli <code>TRUE</code> condition milti hi <code>CASE</code> uska <code>THEN</code> result return karta hai aur baaki conditions ko skip kar deta hai. Agar koi condition match na ho, toh <code>ELSE</code> ka value aata hai. Agar <code>ELSE</code> na likha ho aur koi condition TRUE na ho, toh <code>NULL</code> return hota hai. <code>CASE</code> expression hamesha <strong><code>END</code></strong> keyword se khatam hota hai.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p>SQL madhye conditional logic vaparnyasathi <strong><code>CASE</code> expression</strong> cha wapar kela jato. He conditions varun khali kramane tapasate. Pahili <code>TRUE</code> condition milalyas tyacha <code>THEN</code> result milto aani baaki conditions check kelea jat nahit. Kahi match na jhalyas <code>ELSE</code> cha result deto. Jar <code>ELSE</code> lihile nasael aani condition TRUE nasael tar <strong><code>NULL</code></strong> result milto. <code>CASE</code> expression cha shevat hamesha <strong><code>END</code></strong> keyword ne hoto.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🤔 Why Do We Use It?
 </h2>
@@ -84,7 +84,7 @@
 <p>  <li><strong>Conditional Data Updates:</strong> Calculate variable salary raises or tier discounts dynamically in <code>UPDATE</code> statements.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Simple CASE vs Searched CASE Syntax
 </h2>
@@ -102,7 +102,7 @@
 <p>    ELSE fallback_result</p>
 <p>END</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>2. Simple CASE Expression (Value Comparison)
 </h3>
@@ -114,7 +114,7 @@
 <p>    ELSE fallback_result</p>
 <p>END</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Practical Example A: Categorizing Customer Order Sizes
 </h2>
@@ -173,7 +173,7 @@
 <blockquote><p>💡 <strong>Why Order Matters:</strong> If <code>total_amount >= 2000.00</code> were placed at the top, order #101 ($12,500.00) would match <code>>= 2000</code> first and be assigned <code>'Silver Customer'</code> prematurely! Always list specific/higher thresholds before general ones.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Practical Example B: Conditional Aggregation (Pivoting Metrics)
 </h2>
@@ -221,7 +221,7 @@
 <p></table></p>
 <p>+--------------+---------------------+-------------+-------------+</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Practical Example C: Custom Priority Sorting in <code>ORDER BY</code>
 </h2>
@@ -280,7 +280,7 @@
 <p></table></p>
 <p>+-----------+-----------------------+----------+------------+</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Practical Example D: Conditional Bulk <code>UPDATE</code> Statements
 </h2>
@@ -337,7 +337,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Data Safety Warning for <code>UPDATE</code>:</strong> <code>UPDATE</code> statements permanently modify records stored on disk! Always preview your calculated values with a <code>SELECT</code> query first before running <code>UPDATE</code>, or execute inside a <code>START TRANSACTION</code> block.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -353,7 +353,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -364,7 +364,7 @@
 <p>  <li><strong>Reporting Pivots:</strong> Grouping quarterly revenue into 4 fiscal quarter columns (<code>Q1</code>, <code>Q2</code>, <code>Q3</code>, <code>Q4</code>).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Structured Practice Exercises
 </h2>
@@ -389,7 +389,7 @@
 </h3>
 <p>Write an <code>ORDER BY</code> clause using <code>CASE</code> to sort user roles in priority order: <code>'Admin'</code> (1st), <code>'Moderator'</code> (2nd), <code>'Member'</code> (3rd), <code>'Guest'</code> (4th).</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -529,7 +529,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -540,7 +540,7 @@
 <p>  <li><a href="17-complex-queries/01-subqueries.html">Subqueries & Nested Queries</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

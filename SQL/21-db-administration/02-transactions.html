@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition
 </h2>
@@ -52,7 +52,7 @@
 <blockquote><p><strong>Rollback Limitations</strong>: A <code>ROLLBACK</code> statement can only cancel uncommitted changes in an <strong>active, open transaction</strong>. Once a transaction has been committed with <code>COMMIT</code>, those changes are permanently written to disk and <strong>cannot</strong> be undone using <code>ROLLBACK</code>.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi Explanation
 </h2>
@@ -66,7 +66,7 @@
 <p>  <li>MySQL mein transactions ke liye <strong>InnoDB</strong> storage engine zaroori hota hai (MyISAM engine transactions support nahi karta).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi Explanation
 </h2>
@@ -80,7 +80,7 @@
 <p>  <li>MySQL madhye transactions sathi <strong>InnoDB</strong> engine vaparne bandhankarak aahe.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🏛️ The 4 ACID Properties
 </h2>
@@ -134,7 +134,7 @@
 <blockquote><p><strong>ACID Scope</strong>: While ACID guarantees structural database reliability, it does <strong>not</strong> automatically guarantee that application-level business logic is correct. Applications must still perform proper input validation, check expected row counts, and handle application errors.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>MySQL Autocommit & Storage Engines
 </h2>
@@ -145,7 +145,7 @@
 <p>3. <strong>Storage Engine Requirement</strong>: Transactions require a transactional storage engine like <strong>InnoDB</strong>. Non-transactional engines like MyISAM ignore transaction blocks!</p>
 <p>4. <strong>Implicit Commits via DDL</strong>: Data Definition Language (DDL) statements (e.g. <code>CREATE TABLE</code>, <code>ALTER TABLE</code>, <code>DROP TABLE</code>, <code>TRUNCATE TABLE</code>) cause an <strong>implicit automatic commit</strong> of any open transaction! You cannot undo schema changes with <code>ROLLBACK</code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Reproducible Sample Setup Data
 </h2>
@@ -183,7 +183,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>Separate Demonstrations: COMMIT vs ROLLBACK
 </h2>
@@ -221,7 +221,7 @@
 </h4>
 <p>Both <code>UPDATE</code> statements succeeded, and <code>COMMIT</code> permanently updated the balances. Total money in the system remains conserved ($800.00 + $700.00 = $1500.00$).</p>
 
-<p>---</p>
+<hr>
 
 <h3>Demo B: Rolling Back Uncommitted Changes (<code>ROLLBACK</code>)
 </h3>
@@ -256,7 +256,7 @@
 </h4>
 <p>The uncommitted $300 deduction was completely discarded by <code>ROLLBACK</code>, restoring Account 1 to its pre-transaction state ($800.00).</p>
 
-<p>---</p>
+<hr>
 
 <h2>🛡️ Safe Money Transfer Pattern & Concurrency Control
 </h2>
@@ -292,7 +292,7 @@
 <p>-- Step 4: Finalize transaction</p>
 <p>COMMIT;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔖 Partial Rollback Using <code>SAVEPOINT</code>
 </h2>
@@ -338,7 +338,7 @@
 <p>  <li>Expedited shipping fee ($50.00) occurred after the savepoint and was <strong>rolled back</strong>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔒 Concurrency Anomalies & Isolation Levels
 </h2>
@@ -365,7 +365,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>Common Mistakes & How to Avoid Them
 </h2>
@@ -383,14 +383,14 @@
 <p>6. <strong>Ignoring Affected Row Counts (<code>ROW_COUNT()</code>)</strong>:</p>
 <p>   Executing <code>UPDATE accounts SET balance = balance - 100 WHERE account_id = 999;</code> does not raise a syntax error even if account 999 does not exist! Applications must verify that <code>ROW_COUNT() = 1</code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Step-by-Step Practice Exercises
 </h2>
 
 <p>Run the sample setup script provided in this chapter before attempting these exercises.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 1: Multi-Row Update with <code>COMMIT</code>
 </h3>
@@ -415,7 +415,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 2: Simulating Error Recovery with <code>ROLLBACK</code>
 </h3>
@@ -442,7 +442,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 3: Partial Transaction Rollback with <code>SAVEPOINT</code>
 </h3>
@@ -471,7 +471,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 4: Locking a Row with <code>FOR UPDATE</code>
 </h3>
@@ -494,7 +494,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 5: Concurrency Control Strategy Analysis
 </h3>
@@ -507,7 +507,7 @@
 <p>  <li><strong>Optimistic Concurrency Control</strong>: Reads rows without locking, but includes a version/timestamp column (<code>WHERE account_id = 1 AND version = 5</code>). Upon updating, if the version number changed, the update affects $0$ rows, indicating a concurrent collision, and the application retries. Best for read-heavy, low-contention environments.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -554,7 +554,7 @@
 <p>2. <strong>Missing Target Account</strong>: The second <code>UPDATE</code> affects $0$ rows (<code>ROW_COUNT() = 0</code>). The application detects the failure, issues <code>ROLLBACK;</code>, and restores Account 1's balance.</p>
 <p>3. <strong>Database Error/Timeout</strong>: The exception handler catches the database error and immediately triggers <code>ROLLBACK;</code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -565,7 +565,7 @@
 <p>  <li><a href="../23-advanced-sql/01-common-table-expressions.html">Common Table Expressions (CTEs)</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

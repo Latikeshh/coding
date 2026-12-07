@@ -55,21 +55,21 @@
 <p>  <li><strong>Schema Design:</strong> The process of choosing appropriate column names, data types, and integrity rules before inserting data. Careful schema design prevents data corruption, improves search speed, and saves disk space.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p>Relational database mein <strong>Database</strong> ek main folder (ya container) ki tarah hota hai jiske andar saare <strong>Tables</strong> store hote hain. Single <strong>Table</strong> mein data ko <strong>Columns</strong> (data type aur rules define karne wale fields) aur <strong>Rows</strong> (actual records) ke form mein organize kiya jata hai. Structure banane ke liye <code>CREATE DATABASE</code> aur <code>CREATE TABLE</code> commands ka use hota hai. Structure change karne ke liye <code>ALTER TABLE</code> aur poora table ya database delete karne ke liye <code>DROP</code> command ka use hota hai. Data delete karne ke liye <code>TRUNCATE</code> (saare rows instantly clear karne ke liye) aur <code>DELETE</code> (selective rows delete karne ke liye) ke beech ka fark samajhna zaroori hai.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p>Relational database madhye <strong>Database</strong> ha ek mukhya container asto jyachyat saare <strong>Tables</strong> saathvle jatat. <strong>Table</strong> madhye mahiti <strong>Columns</strong> (data chi attribute niyam) aani <strong>Rows</strong> (actual records) chya swarupat aste. N नवीन Database aani Table tayar karnyasathi <code>CREATE</code>, structure madhye badal karnyasathi <code>ALTER</code>, aani structure delete karnyasathi <code>DROP</code> commands vaparlya jatat. Table poornapane delete karne (<code>DROP</code>), fakta saara data empty karne (<code>TRUNCATE</code>), aani tharavik rows kadhne (<code>DELETE</code>) yanchyat pharak ahe.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🤔 Why Do We Use It?
 </h2>
@@ -82,7 +82,7 @@
 <p>  <li>Evolve your application database over time by adding or modifying table columns safely without recreating the entire database.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧠 Simple Explanation & Analogy
 </h2>
@@ -113,7 +113,7 @@
 <p>  <li><strong>Row:</strong> A completed form for one student filed inside the drawer.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🗄️ Database Management Commands
 </h2>
@@ -160,7 +160,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Critical Risk Warning:</strong> <code>DROP DATABASE</code> permanently destroys all data inside the specified database. Executing this command requires administrative privileges (<code>DROP</code> privilege). Never execute <code>DROP DATABASE</code> on a production database server!
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>📋 Table Creation (<code>CREATE TABLE</code>)
 </h2>
@@ -194,7 +194,7 @@
 <blockquote><p>ℹ️ <strong>Understanding <code>VARCHAR(n)</code>:</strong> <code>VARCHAR(100)</code> means the column can store up to 100 characters. Unlike fixed-length <code>CHAR(100)</code>, <code>VARCHAR</code> allocates only the storage space actually used by the text string plus 1-2 length bytes, making it memory-efficient.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Table Inspection Commands *(MySQL / MariaDB)*
 </h2>
@@ -240,7 +240,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>Other Engines:</strong> In <strong>PostgreSQL</strong>, use <code>\dt</code> to list tables and <code>\d students</code> to inspect table structure. In <strong>SQLite</strong>, use <code>.tables</code> to list tables and <code>.schema students</code> to inspect the creation statement.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Modifying Table Structure (<code>ALTER TABLE</code>)
 </h2>
@@ -284,7 +284,7 @@
 <pre><code class="language-sql">ALTER TABLE students
 <p>DROP COLUMN age;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Removing Tables & Data: <code>DROP</code> vs <code>TRUNCATE</code> vs <code>DELETE</code>
 </h2>
@@ -309,7 +309,7 @@
 <p>-- 3. DELETE: Removes specific rows safely</p>
 <p>DELETE FROM students WHERE hometown = &#39;Pune&#39;;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Complete Practical Workflow (MySQL / MariaDB)
 </h2>
@@ -340,7 +340,7 @@
 <p>-- Step 6: Verify updated structure</p>
 <p>DESCRIBE students;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Adding Sample Data & Viewing Table Results
 </h2>
@@ -378,7 +378,7 @@
 
 <p>*(Note: <code>INSERT</code> statements will be covered in detail in Topic 6).*</p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -395,7 +395,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -407,7 +407,7 @@
 <p>  <li><strong>Microservice Schemas:</strong> E-commerce systems create separate databases (<code>orders_db</code>, <code>users_db</code>, <code>inventory_db</code>) to decouple microservices and optimize table schemas independently.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Learning Exercises & Self-Checks
 </h2>
@@ -438,7 +438,7 @@
 </h3>
 <p>Write an <code>ALTER TABLE</code> statement that adds a <code>department_id</code> column of type <code>INT</code> to the <code>employees</code> table.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -498,7 +498,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -509,7 +509,7 @@
 <p>  <li><a href="06-insert.html"><code>INSERT</code> – Adding Data to Tables</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

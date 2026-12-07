@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition
 </h2>
@@ -55,21 +55,21 @@
 <p>  <li><strong>Flexibility:</strong> Subqueries can return a single scalar value, a single column with multiple rows, multiple columns, or a complete temporary table source.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p><strong>Subquery</strong> ek main SQL query ke andar likhi gayi choti sub-query hoti hai. Pehle andar waali subquery execute hakar result calculate karti hai, aur fir bahar waali outer query us result ko filtering ya calculation ke liye use karti hai. Jaise: *"Un sabhi employees ko dikhao jin ki salary company ki average salary se zyada hai."* Pehle inner subquery overall average salary calculate karegi, fir outer query us average se zyada salary waale employees ko filter karegi.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p><strong>Subquery</strong> mhanje main SQL query chya aat lihileli dusri choti query. Pahile aatli subquery execute houn result tayar karte, aani tya result cha wapar main (outer) query madhye kela jato. Udaharanarth: *"Sarasari (average) pagarapeksha jast pagar aslelya karmcharyanchi naave dakhva."* Pahile subquery average salary kadhel, mag outer query karmchari filter karech.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🧩 Subquery Classification & Categories
 </h2>
@@ -95,7 +95,7 @@
 <p>5. <strong>Derived Table:</strong> A subquery placed in the <code>FROM</code> clause acting as a temporary table source (requires an alias in MySQL).</p>
 <p>6. <strong><code>EXISTS</code> / <code>NOT EXISTS</code> Subquery:</strong> Evaluates boolean existence of matching rows.</p>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ Execution Behavior: Non-Correlated vs Correlated
 </h2>
@@ -108,7 +108,7 @@
 <p>  <li><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL Optimizer Note:</strong> Modern MySQL (5.7+, 8.0+) query optimizers frequently rewrite, flatten, or materialize subqueries into semi-joins or hash tables for high performance, so logical correlation does not imply a slow physical loop.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>1. Scalar Subqueries (Returns 1 Value: 1 Row, 1 Column)
 </h2>
@@ -139,7 +139,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Scalar Subquery Error Warning:</strong> If a subquery placed next to a scalar comparison operator (<code>=</code>, <code>></code>, <code><</code>) returns more than 1 row, MySQL throws <code>ERROR 1242 (21000): Subquery returns more than 1 row</code>. Use <code>IN</code> or <code>LIMIT 1</code> to fix this error.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>📋 2. Multi-Row Subqueries (<code>IN</code>, <code>ALL</code>, <code>ANY</code>/<code>SOME</code>)
 </h2>
@@ -203,7 +203,7 @@
 <p>&gt; SELECT * FROM depts d WHERE NOT EXISTS (SELECT 1 FROM emps e WHERE e.department_id = d.dept_id);</p>
 <p>&gt; ``<code></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔄 3. Correlated Subqueries
 </h2>
@@ -228,7 +228,7 @@
 <p>3. If $e$&#39;s salary is greater than that department average, row $e$ is included in the output.</p>
 <p>4. *(Note: Unassigned employees where </code>department_id IS NULL<code> fail equality </code>NULL = NULL<code> and are excluded).*</p>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ 4. </code>EXISTS<code> &amp; </code>NOT EXISTS<code> Operators
 </h2>
@@ -261,7 +261,7 @@
 <pre><code class="language-text">
 <p>&gt; 💡 <strong>Why </code>SELECT 1<code> is Standard:</strong> Inside an </code>EXISTS<code> subquery, </code>SELECT 1<code> (or </code>SELECT *<code>) is standard convention because the database engine ignores actual column values projected by the inner query—it only checks whether at least one matching row exists!</p>
 
-<p>---</p>
+<hr>
 
 <h2>📦 5. Subqueries in </code>FROM<code> Clause (Derived Tables)
 </h2>
@@ -285,7 +285,7 @@
 <p>) AS dept_summary -- Mandatory alias!</p>
 <p>WHERE dept_summary.total_payroll > 100000.00;</p>
 <pre><code class="language-text">
-<p>---</p>
+<hr>
 
 <h2>🛠️ Complete Runnable Setup &amp; Unified Example
 </h2>
@@ -325,7 +325,7 @@
 <p>    (4, 'Sneha', 20, 70000.00),</p>
 <p>    (5, 'Neha', NULL, 50000.00); -- Unassigned employee</p>
 <pre><code class="language-text">
-<p>---</p>
+<hr>
 
 <h3>Query 1: Scalar Subquery (Earning More Than Company-Wide Average $72,000.00)
 </h3>
@@ -355,7 +355,7 @@
 <pre><code class="language-text">
 <p>*(Company average salary = $360,000 / 5 = $72,000.00. Only Amit [$95k] and Rahul [$85k] earn above $72k).*</p>
 
-<p>---</p>
+<hr>
 
 <h3>Query 2: Correlated Subquery (Earning More Than Department Average)
 </h3>
@@ -388,7 +388,7 @@
 <pre><code class="language-text">
 <p>*(Engineering avg = $90,000 $\rightarrow$ Amit [$95k] &gt; $90k. Marketing avg = $65,000 $\rightarrow$ Sneha [$70k] &gt; $65k).*</p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes &amp; Troubleshooting
 </h2>
@@ -403,7 +403,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -414,7 +414,7 @@
 <p>  <li><strong>Data Cleanup Jobs:</strong> Identifying orphaned customer profiles using </code>NOT EXISTS<code>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Structured Practice Exercises
 </h2>
@@ -439,7 +439,7 @@
 </h3>
 <p>Write a query using a derived table in the </code>FROM<code> clause that calculates the total payroll per department and projects </code>department_id<code> and </code>total_payroll<code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -557,7 +557,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -569,7 +569,7 @@
 <p>  <li><a href="../23-advanced-sql/01-common-table-expressions.html">Common Table Expressions (CTEs)</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

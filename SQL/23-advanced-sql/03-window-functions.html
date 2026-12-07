@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition & Fundamental Concepts
 </h2>
@@ -59,7 +59,7 @@
 <blockquote><p><strong>MySQL Target</strong>: Window functions require <strong>MySQL 8.0 or later</strong> (or MariaDB 10.2+). Verify your server version in phpMyAdmin using <code>SELECT VERSION();</code>. Syntax and optimization details can vary across database engines.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi Explanation
 </h2>
@@ -72,7 +72,7 @@
 <p>  <li><code>PARTITION BY</code> data ko chote groups (windows) mein baant ta hai, aur <code>ORDER BY</code> window ke andar calculation ka sequence decide karta hai.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi Explanation
 </h2>
@@ -85,7 +85,7 @@
 <p>  <li><code>PARTITION BY</code> data cha chota group (window) tayar karto, aani <code>ORDER BY</code> window madhil calculation cha kram (sequence) tharavto.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Reproducible Sample Setup Data
 </h2>
@@ -180,7 +180,7 @@
 <p>(13, &#39;2026-02-04&#39;, 400.00),</p>
 <p>(14, &#39;2026-02-05&#39;, 500.00);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Window Function Syntax Step-by-Step
 </h2>
@@ -206,7 +206,7 @@
 <blockquote><p>The <code>ORDER BY</code> inside <code>OVER(...)</code> controls the <strong>logical sequence of window calculations</strong> (e.g., running total calculation sequence). A top-level <code>ORDER BY</code> at the very end of the statement controls the <strong>final displayed output row order</strong>.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>⚖️ GROUP BY vs Window Function Contrast
 </h2>
@@ -231,7 +231,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Query 2: Window Function (Preserves All 7 Individual Rows!)
 </h3>
@@ -258,7 +258,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🏆 Ranking Functions: <code>ROW_NUMBER</code>, <code>RANK</code>, and <code>DENSE_RANK</code>
 </h2>
@@ -317,7 +317,7 @@
 <p>  <li><code>DENSE_RANK()</code> assigns both rank <code>1</code>, leaving <strong>no gap</strong> so Priya receives rank <code>2</code>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>📈 Value Access Functions: <code>LAG()</code> and <code>LEAD()</code>
 </h2>
@@ -359,7 +359,7 @@
 <p>  <li>If a default value of <code>0.00</code> is supplied (<code>LAG(revenue, 1, 0.00)</code>), the first row reports <code>0.00</code> for previous revenue and <code>+50000.00</code> for change. Returning <code>NULL</code> is mathematically clearer because no prior month exists.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>💰 Running Totals & Moving Averages (Framing)
 </h2>
@@ -394,7 +394,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>2. Three-Row Moving Average
 </h3>
@@ -438,7 +438,7 @@
 <blockquote><p><code>ROWS BETWEEN 2 PRECEDING AND CURRENT ROW</code> evaluates up to <strong>3 physical data rows</strong> (current row + 2 prior rows in sequence), NOT necessarily 3 calendar days. If date gaps exist (e.g. weekend breaks), physical row counting differs from calendar-day range evaluation.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🪟 Window Frames: <code>ROWS</code> vs <code>RANGE</code> & First/Last Values
 </h2>
@@ -484,7 +484,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ Filtering Window Functions (Using CTEs)
 </h2>
@@ -530,7 +530,7 @@
 <p>  <li><strong><code>DENSE_RANK() <= 2</code></strong>: Retains ties at rank 1 AND includes rank 2 (e.g. Priya Patel at $70,000.00$).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Common Mistakes & Pitfalls
 </h2>
@@ -541,14 +541,14 @@
 <p>4. <strong>Default <code>LAST_VALUE()</code> Frame Trap</strong>: Using <code>LAST_VALUE()</code> without specifying <code>ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING</code> causes <code>LAST_VALUE()</code> to return the current row's value because the default frame ends at <code>CURRENT ROW</code>.</p>
 <p>5. <strong>Confusing Window <code>ORDER BY</code> with Main Query <code>ORDER BY</code></strong>: The <code>ORDER BY</code> inside <code>OVER()</code> sets calculation sequence; the final <code>ORDER BY</code> sets displayed row order.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Step-by-Step Practice Exercises
 </h2>
 
 <p>Use the sample database script (<code>employees</code>, <code>products</code>, <code>monthly_sales</code>, <code>bank_transactions</code>, <code>daily_sales</code>) provided in this chapter.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 1: Rank Products by Price within Category (<code>DENSE_RANK</code>)
 </h3>
@@ -578,7 +578,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 2: Rank Employees by Salary within Department (<code>RANK</code>)
 </h3>
@@ -608,7 +608,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 3: Previous Month Revenue Comparison (<code>LAG</code>)
 </h3>
@@ -634,7 +634,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 4: Running Balance for Account <code>ACC-202</code>
 </h3>
@@ -665,7 +665,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 5: Moving Average of Daily Sales
 </h3>
@@ -695,7 +695,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 6: Salary Difference from Department Maximum
 </h3>
@@ -726,7 +726,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -767,7 +767,7 @@
 <p>  <li>In the Sales department, maximum salary is $85,000.00$. Ananya Roy ($60,000.00$) shows a difference of $85000 - 60000 = \$25,000.00$.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ Performance & Indexing Guidance
 </h2>
@@ -782,7 +782,7 @@
 <p>  EXPLAIN SELECT emp_name, RANK() OVER (PARTITION BY dept_name ORDER BY salary DESC) FROM employees;</p>
 <p>  </code>``</p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -793,7 +793,7 @@
 <p>  <li><a href="../17-complex-queries/01-subqueries.html">Subqueries & Nested Queries</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

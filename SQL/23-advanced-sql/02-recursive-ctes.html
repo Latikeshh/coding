@@ -52,21 +52,21 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL Version Requirement:</strong> <code>WITH RECURSIVE</code> syntax requires <strong>MySQL 8.0 or later</strong> (or MariaDB 10.2.2+). Earlier MySQL versions (v5.7 and older) do not support recursive CTEs.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p><strong>Recursive CTE</strong> ek aisi temporary query hoti hai jo apne aap ko baar-baar repeat (call) karti hai jab tak saari hierarchical rows process na ho jaayein. Iska use flexible depth waale parent-child relationship ko traverse karne ke liye kiya jata hai (jaise CEO se lekar junior developer tak ki company org chart). Isme <strong>Anchor Member</strong> (shuruaati root record), <strong><code>UNION ALL</code></strong>, aur <strong>Recursive Member</strong> (jo CTE ko dobara join karke agla level nikalta hai) hote hain. Recursion tab rukta hai jab recursive member ko aage koi nayi child row nahi milti.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p><strong>Recursive CTE</strong> mhanje swatachya result la parat parat call karnari query, ji parent-child hierarchy kiva tree structure traverse karnyasathi vaparli jate. <code>WITH RECURSIVE</code> cha wapar karun <strong>Anchor Member</strong> (suruvaticha root record) aani <strong>Recursive Member</strong> (pudil star shodhnari query) <strong><code>UNION ALL</code></strong> dware ekatra kele jatat. Jevha recursive query la navin child rows milat nahit, tevha recursion apohap thambte.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🤔 Why Do We Use It?
 </h2>
@@ -75,7 +75,7 @@
 
 <p>Recursive CTEs solve this problem by iteratively discovering and building parent-child relationships until the entire tree is traversed.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🧠 Simple Analogy: Family Tree Ancestry Search
 </h2>
@@ -89,7 +89,7 @@
 <p>  <li><strong>Termination:</strong> The search automatically stops when no older ancestor records exist in the family database.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🏗️ Reproducible Employee Hierarchy Dataset
 </h2>
@@ -130,7 +130,7 @@
 <p>            ▼</p>
 <p>  [5] Amit Kumar (Senior Dev)</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Step-by-Step Recursive CTE Query & Walkthrough
 </h2>
@@ -202,7 +202,7 @@
 <p>  <li><strong>Iteration 4 (Termination):</strong> Searches for employees whose <code>manager_id = 5</code> (Amit Kumar). Returns <strong>0 rows</strong>. Recursion halts!</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛑 Maximum Depth Safeguard & System Limits
 </h2>
@@ -229,7 +229,7 @@
 <blockquote><p><code>SET SESSION cte_max_recursion_depth = 5000;</code>
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🔄 Cycle Detection & Safe Path Traversal
 </h2>
@@ -280,7 +280,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Why Delimiters <code>/1/2/</code> are Essential:</strong> Enclosing IDs in slashes (<code>/1/2/10/</code>) ensures exact integer ID matching and avoids partial substring matching errors (e.g. preventing ID <code>2</code> from falsely matching <code>20</code>).
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🔢 Generating Numeric Sequences using Recursive CTEs
 </h2>
@@ -321,7 +321,7 @@
 <p></table></p>
 <p>+-----+</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 <code>UNION</code> vs <code>UNION ALL</code> in Recursive CTEs
 </h2>
@@ -336,7 +336,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -352,7 +352,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -364,7 +364,7 @@
 <p>  <li><strong>Bill-of-Materials (BOM):</strong> Exploding complex manufactured assemblies into raw component parts lists.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Structured Practice Exercises
 </h2>
@@ -391,7 +391,7 @@
 </h3>
 <p>Explain why <code>INSTR(node_path, CONCAT('/', employee_id, '/')) = 0</code> prevents infinite loops when processing circular graph data.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge: E-Commerce Category Breadcrumb Paths
 </h2>
@@ -543,7 +543,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -554,7 +554,7 @@
 <p>  <li><a href="../23-advanced-sql/03-window-functions.html">SQL Window Functions</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

@@ -45,21 +45,21 @@
 
 <p>When you execute an <code>INSERT</code> command, the database engine verifies that the new record satisfies all column data types, string length rules, <code>NOT NULL</code> constraints, <code>UNIQUE</code> restrictions, <code>CHECK</code> conditions, and <code>FOREIGN KEY</code> relationships before writing the row to disk.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p>Database table mein naye records/rows add karne ke liye <strong><code>INSERT INTO</code></strong> command ka use hota hai. Recommended tareeka yeh hai ki aap column names ko explicitly mention karein (<code>INSERT INTO table_name (col1, col2)...</code>). Single row insert karne ke alawa, aap ek hi query mein multiple rows bhi insert kar sakte hain. Text aur date values ko hamesha single quotes (<code>'text'</code>) mein likhna zaroori hai.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p>Table madhye navin data/rows bharnyasathi <strong><code>INSERT INTO</code></strong> command cha wapar kela jato. Columns chi naave spashtha sangun data bharnaychi paddhat sarvat changli ahe. Ekasathi ek kiva anek rows (<code>VALUES (...), (...)</code>) insert karta येतात. Text aani date valuse sathi single quotes (<code>'text'</code>) vaparnya garjeche ahe.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🤔 Why Do We Use It?
 </h2>
@@ -72,7 +72,7 @@
 <p>  <li>Trigger automatic column default values (<code>DEFAULT</code>) and auto-incrementing primary key IDs (<code>AUTO_INCREMENT</code>).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧠 Simple Analogy: Index Cards in a File Drawer
 </h2>
@@ -86,7 +86,7 @@
 <p>  <li><strong>Rules on the Card:</strong> Constraints ensuring you don't leave required fields blank (<code>NOT NULL</code>) or write duplicate Roll Numbers (<code>PRIMARY KEY</code>).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Syntax Variations Explained
 </h2>
@@ -108,7 +108,7 @@
 <p>2. <strong>Column Omission:</strong> Allows you to omit optional columns (columns that allow <code>NULL</code> or have a <code>DEFAULT</code> value).</p>
 <p>3. <strong>Clarity:</strong> Makes queries self-documenting by showing exactly which value corresponds to which column.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Variation 2: Implicit Column Syntax (Without Column Names)
 </h3>
@@ -120,7 +120,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Warning on Implicit Syntax:</strong> This approach is fragile. If the table schema is altered (e.g., adding a new column or reordering existing columns), this query will fail or insert data into wrong columns! Always prefer explicit column syntax in production code.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h3>Variation 3: Inserting Multiple Rows in One Statement (High Performance)
 </h3>
@@ -136,7 +136,7 @@
 <blockquote><p>⚡ <strong>Performance Tip:</strong> Inserting 1,000 rows in a single multi-row <code>INSERT</code> statement executes up to <strong>20x faster</strong> than executing 1,000 individual <code>INSERT</code> statements due to reduced network latency and transaction commit overhead!
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Complete Practical Workflow & Employee Example
 </h2>
@@ -200,7 +200,7 @@
 <blockquote><p>ℹ️ <strong>Understanding Default Dates:</strong> For <code>emp_id 105</code>, <code>hire_date</code> was omitted from the <code>INSERT</code> column list, so the database engine automatically evaluated <code>DEFAULT (CURRENT_DATE)</code> upon query execution. Output <code>2026-10-10</code> represents the execution date when this tutorial was run.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>How SQL Handles Defaults, NULLs, and Required Columns
 </h2>
@@ -221,7 +221,7 @@
 <p></ul></p>
 <p>     <code>ERROR 1364 (HY000): Field 'last_name' doesn't have a default value</code>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Advanced Variation: <code>INSERT INTO ... SELECT ...</code>
 </h2>
@@ -242,7 +242,7 @@
 <p>FROM employees</p>
 <p>WHERE salary &gt;= 80000.00;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -259,7 +259,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -272,7 +272,7 @@
 <p>  <li><strong>Financial Logs:</strong> Inserting audit log events for every bank transaction or transfer.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Learning Exercises & Self-Checks
 </h2>
@@ -292,7 +292,7 @@
 </h3>
 <p>Write a single SQL statement that inserts two new departments (<code>30, 'Finance'</code> and <code>40, 'Human Resources'</code>) into a <code>departments (dept_id, dept_name)</code> table.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -372,7 +372,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -384,7 +384,7 @@
 <p>  <li><a href="07-select/index.html"><code>SELECT</code> – Reading & Querying Data</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

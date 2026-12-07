@@ -48,7 +48,7 @@
 
 <p>Both <code>UPDATE</code> and <code>DELETE</code> modify table contents on disk, making proper condition filtering with <strong><code>WHERE</code></strong> clauses and data safety protocols essential for database administration.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
@@ -58,7 +58,7 @@
 <blockquote><p>🚨 <strong>CRITICAL WARNING:</strong> <code>UPDATE</code> ya <code>DELETE</code> queries chalate waqt <strong><code>WHERE</code></strong> clause hamesha lagana zaroori hai! Agar aap bina <code>WHERE</code> clause ke <code>UPDATE</code> ya <code>DELETE</code> run karenge, toh <strong>poore table ka data ek saath modify ya delete ho jayega</strong>! Hamesha query run karne se pehle <code>SELECT</code> statement se target rows ko test aur verify karein.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
@@ -68,7 +68,7 @@
 <blockquote><p>🚨 <strong>CRITICAL WARNING:</strong> <code>UPDATE</code> kiva <code>DELETE</code> query linitana <strong><code>WHERE</code></strong> condition lihine atyanta garjeche ahe! <code>WHERE</code> condition na lihilyas <strong>poorna table madhil data badlel kiva delete hoil</strong>. Query run karnya purvi hamesha <code>SELECT</code> query dware target rows तपासून (verify karun) ghya.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🤔 Why Do We Use It?
 </h2>
@@ -82,7 +82,7 @@
 <p>  <li>Remove obsolete or closed records (e.g., deleting canceled registrations or purged accounts).</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧠 Simple Analogy: Student Report Cards
 </h2>
@@ -96,7 +96,7 @@
 <p>  <li><strong>Omitting <code>WHERE</code> Clause:</strong> Erasing the grade on <strong>every single student card in the entire university filing cabinet</strong>!</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>1. Modifying Data (<code>UPDATE</code>)
 </h2>
@@ -109,7 +109,7 @@
 <p>SET salary = 62000.00</p>
 <p>WHERE emp_id = 103;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>B. Updating Multiple Columns in One Statement
 </h3>
@@ -120,7 +120,7 @@
 <p>    salary = 58000.00</p>
 <p>WHERE emp_id = 104;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>C. Relative Arithmetic Updates (Fixed vs Percentage Assignment)
 </h3>
@@ -140,7 +140,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> <strong>Compounding Warning:</strong> Executing a relative arithmetic update (<code>salary = salary * 1.10</code>) multiple times continuously compounds the calculation! Running it twice turns an $80,000 salary into $88,000, and then into $96,800.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h3>🛡️ Safe 3-Step <code>UPDATE</code> Workflow:
 </h3>
@@ -162,7 +162,7 @@
 <p>FROM employee_accounts</p>
 <p>WHERE department = &#39;Engineering&#39;;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🗑️ 2. Removing Data (<code>DELETE</code>)
 </h2>
@@ -176,7 +176,7 @@
 <p>DELETE FROM employee_accounts</p>
 <p>WHERE emp_id = 102;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>B. Deleting Multiple Rows Matching a Condition
 </h3>
@@ -185,7 +185,7 @@
 <p>DELETE FROM employee_accounts</p>
 <p>WHERE status = &#39;Resigned&#39;;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>🛡️ Safe 3-Step <code>DELETE</code> Workflow:
 </h3>
@@ -202,7 +202,7 @@
 <p>SELECT * FROM employee_accounts</p>
 <p>WHERE status = &#39;Resigned&#39;;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔐 3. Data Safety & MySQL Transactions (<code>START TRANSACTION</code>)
 </h2>
@@ -235,7 +235,7 @@
 <blockquote><p>- In MySQL, executing DDL commands (<code>TRUNCATE TABLE</code>, <code>DROP TABLE</code>, <code>ALTER TABLE</code>) triggers an <strong>implicit commit</strong>, terminating any active transaction block.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>📊 4. <code>DELETE</code> vs <code>TRUNCATE</code> Comparison
 </h2>
@@ -254,7 +254,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Complete Practical Workflow & Employee Example
 </h2>
@@ -324,7 +324,7 @@
 <p>3. <strong>Kiran Deshmukh (ID 103):</strong> Remained unchanged ($60,000.00, Active).</p>
 <p>4. <strong>Siddharth Verma (ID 104):</strong> Status updated to <code>'Active'</code> and salary updated to <strong>$58,000.00</strong>.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -341,7 +341,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -352,7 +352,7 @@
 <p>  <li><strong>Session Cleanup Services:</strong> Running <code>DELETE FROM active_sessions WHERE last_activity < '2026-10-01';</code> nightly.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Learning Exercises & Self-Checks
 </h2>
@@ -368,7 +368,7 @@
 <p>  <li>*Self-Check:* Explain why running this query against the updated sample table above deletes <strong>0 rows</strong> safely.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -431,7 +431,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -443,7 +443,7 @@
 <p>  <li><a href="12-aggregate-functions/index.html">Aggregate Functions (<code>COUNT</code>, <code>SUM</code>, <code>AVG</code>)</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

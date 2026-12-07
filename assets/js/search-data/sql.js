@@ -414,7 +414,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "15-sql-functions.html",
     "url": "SQL/15-sql-functions.html",
-    "snippet": "15 sql functions - SQL Database Learn Coding Menu SQL Built-in Functions: String, Numeric, Date & NULL Handling \u25cf Intermediate --- Definition An SQL Function is a built-in operation that accepts input values (column data or literals), performs a calculation or transformation, and...",
+    "snippet": "15 sql functions - SQL Database Learn Coding Menu SQL Built-in Functions: String, Numeric, Date & NULL Handling \u25cf Intermediate Definition An SQL Function is a built-in operation that accepts input values (column data or literals), performs a calculation or transformation, and ret...",
     "topic": "SQL Built-in Functions: String, Numeric, Date & NULL Handling",
     "keywords": "sql, 15 sql functions, common, related, categorization, runnable, handling, marathi, navigation, round, mini, warning:, topics, current_date, coalesce, null, product_catalog, upper"
   },
@@ -424,7 +424,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "16-case-expressions.html",
     "url": "SQL/16-case-expressions.html",
-    "snippet": "16 case expressions - SQL Database Learn Coding Menu Conditional Logic with CASE Expressions in SQL \u25cf Intermediate --- Definition The SQL CASE expression is a conditional expression that evaluates a sequence of boolean conditions and returns a scalar value when the first conditio...",
+    "snippet": "16 case expressions - SQL Database Learn Coding Menu Conditional Logic with CASE Expressions in SQL \u25cf Intermediate Definition The SQL CASE expression is a conditional expression that evaluates a sequence of boolean conditions and returns a scalar value when the first condition ev...",
     "topic": "Conditional Logic with CASE Expressions in SQL",
     "keywords": "sql, 16 case expressions, common, categorizing, priority, related, group by, logic, marathi, sorting, sizes, navigation, searched, mini, topics, why, metrics, practical"
   },
@@ -434,7 +434,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "01-subqueries.html",
     "url": "SQL/17-complex-queries/01-subqueries.html",
-    "snippet": "17 subqueries - SQL Database Learn Coding Menu Subqueries & Nested Queries in SQL \u25cf Intermediate --- Definition A Subquery (also called an Inner Query or Nested Query ) is an SQL query embedded inside an Outer Query ( SELECT , INSERT , UPDATE , DELETE , or FROM clause) whose comp...",
+    "snippet": "17 subqueries - SQL Database Learn Coding Menu Subqueries & Nested Queries in SQL \u25cf Intermediate Definition A Subquery (also called an Inner Query or Nested Query ) is an SQL query embedded inside an Outer Query ( SELECT , INSERT , UPDATE , DELETE , or FROM clause) whose computed...",
     "topic": "Subqueries & Nested Queries in SQL",
     "keywords": "sql, 01 subqueries, common, tables, multi-row, value:, related, runnable, marathi, categories, exists, navigation, mini, some, clause, setup, scalar, topics"
   },
@@ -444,7 +444,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "02-set-operations.html",
     "url": "SQL/17-complex-queries/02-set-operations.html",
-    "snippet": "18 set operations - SQL Database Learn Coding Menu Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT \u25cf Intermediate --- Definition & Fundamental Concepts An SQL Set Operation combines the result sets of two or more independent SELECT queries into a single unified ...",
+    "snippet": "18 set operations - SQL Database Learn Coding Menu Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT \u25cf Intermediate Definition & Fundamental Concepts An SQL Set Operation combines the result sets of two or more independent SELECT queries into a single unified resu...",
     "topic": "Chapter 18 \u2014 Set Operations: UNION, UNION ALL, INTERSECT & EXCEPT",
     "keywords": "sql, 02 set operations, common, essential, avoid, explanation, check, data, related, combining, marathi, compatibility, navigation, four, intersect, for, them, mini"
   },
@@ -554,7 +554,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "01-indexes-and-performance.html",
     "url": "SQL/21-db-administration/01-indexes-and-performance.html",
-    "snippet": "21 indexes and performance - SQL Database Learn Coding Menu \u26a1 SQL Indexes & Query Performance Tuning \u25cf Advanced --- Definition An index in a Relational Database Management System (RDBMS) is a persistent data structure (typically a B-Tree ) maintained by the database engine to loc...",
+    "snippet": "21 indexes and performance - SQL Database Learn Coding Menu \u26a1 SQL Indexes & Query Performance Tuning \u25cf Advanced Definition An index in a Relational Database Management System (RDBMS) is a persistent data structure (typically a B-Tree ) maintained by the database engine to locate ...",
     "topic": "\u26a1 SQL Indexes & Query Performance Tuning",
     "keywords": "sql, 01 indexes and performance, common, columns, type: all, indexes, related, drop, indexed, query, types, inspection, guidance, marathi, navigation, spatial, create, full"
   },
@@ -564,7 +564,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "02-transactions.html",
     "url": "SQL/21-db-administration/02-transactions.html",
-    "snippet": "22 transactions - SQL Database Learn Coding Menu Chapter 22 \u2014 Transactions & ACID in SQL \u25cf Advanced --- Definition An SQL Transaction is a single logical unit of database work consisting of one or more SQL execution steps. A transaction ensures that either all statements execute ...",
+    "snippet": "22 transactions - SQL Database Learn Coding Menu Chapter 22 \u2014 Transactions & ACID in SQL \u25cf Advanced Definition An SQL Transaction is a single logical unit of database work consisting of one or more SQL execution steps. A transaction ensures that either all statements execute succ...",
     "topic": "Chapter 22 \u2014 Transactions & ACID in SQL",
     "keywords": "sql, 02 transactions, common, demonstrations:, transfer, using, avoid, explanation, partial, data, related, marathi, navigation, them, mini, properties, setup, acid"
   },
@@ -594,7 +594,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "01-common-table-expressions.html",
     "url": "SQL/23-advanced-sql/01-common-table-expressions.html",
-    "snippet": "23 ctes - SQL Database Learn Coding Menu Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause \u25cf Advanced --- Definition & Fundamental Concepts A Common Table Expression (CTE) is a temporary, named result set defined using the WITH clause that exists exclusively within the e...",
+    "snippet": "23 ctes - SQL Database Learn Coding Menu Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause \u25cf Advanced Definition & Fundamental Concepts A Common Table Expression (CTE) is a temporary, named result set defined using the WITH clause that exists exclusively within the execu...",
     "topic": "Chapter 23 \u2014 Common Table Expressions (CTEs) & WITH Clause",
     "keywords": "sql, 01 common table expressions, common, create view, employees, explanation, data, related, with cte_name as, marathi, navigation, basic, mini, clause, fundamental, setup, topics, insert"
   },
@@ -614,7 +614,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "03-window-functions.html",
     "url": "SQL/23-advanced-sql/03-window-functions.html",
-    "snippet": "25 window functions - SQL Database Learn Coding Menu Chapter 25 \u2014 SQL Window Functions \u25cf Advanced --- Definition & Fundamental Concepts An SQL Window Function performs a calculation across a set of table rows that are related to the current row (called a Window Frame ). Unlike st...",
+    "snippet": "25 window functions - SQL Database Learn Coding Menu Chapter 25 \u2014 SQL Window Functions \u25cf Advanced Definition & Fundamental Concepts An SQL Window Function performs a calculation across a set of table rows that are related to the current row (called a Window Frame ). Unlike standa...",
     "topic": "Chapter 25 \u2014 SQL Window Functions",
     "keywords": "sql, 03 window functions, common, group, using, exercises, explanation, lag, data, related, group by, frames:, first, indexing, guidance, marathi, navigation, mini"
   },
@@ -674,7 +674,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "02-triggers.html",
     "url": "SQL/26-programmable-sql/02-triggers.html",
-    "snippet": "27 triggers - SQL Database Learn Coding Menu Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing \u25cf Advanced --- Definition & Fundamental Concepts A Database Trigger is a named, automated database object associated with a specific table that fires (executes) automatically when ...",
+    "snippet": "27 triggers - SQL Database Learn Coding Menu Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing \u25cf Advanced Definition & Fundamental Concepts A Database Trigger is a named, automated database object associated with a specific table that fires (executes) automatically when a da...",
     "topic": "Chapter 27 \u2014 MySQL Triggers & Automated Event Auditing",
     "keywords": "sql, 02 triggers, common, explanation, trigger, data, related, for each row, old, marathi, navigation, matrix, mini, 02-triggers, fundamental, setup, topics, insert"
   },
@@ -724,7 +724,7 @@ if (!window.SEARCH_INDEX_COURSES['sql']) {
     "course_id": "SQL",
     "file": "29-json-data-in-sql.html",
     "url": "SQL/29-json-data-in-sql.html",
-    "snippet": "29 json data in sql - SQL Database Learn Coding Menu Chapter 29 \u2014 Working with JSON Data in MySQL \u25cf Advanced --- Definition & Fundamental Concepts JSON (JavaScript Object Notation) is a lightweight, human-readable data-interchange format structured as key-value pairs ( {\"key\": \"v...",
+    "snippet": "29 json data in sql - SQL Database Learn Coding Menu Chapter 29 \u2014 Working with JSON Data in MySQL \u25cf Advanced Definition & Fundamental Concepts JSON (JavaScript Object Notation) is a lightweight, human-readable data-interchange format structured as key-value pairs ( {\"key\": \"value...",
     "topic": "Chapter 29 \u2014 Working with JSON Data in MySQL",
     "keywords": "sql, 29 json data in sql, common, columns, explanation, data, related, extraction, indexing, marathi, navigation, int, users, payments, mini, varchar, val1 val2, fundamental"
   },

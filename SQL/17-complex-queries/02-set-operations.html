@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition & Fundamental Concepts
 </h2>
@@ -55,7 +55,7 @@
 <p>            +                                 ---&gt; Combined Stacked Rows</p>
 <p>   [ Query 2 Result Rows ]</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi Explanation
 </h2>
@@ -70,7 +70,7 @@
 <p>  <li><code>EXCEPT</code> pehli query ki wo rows deta hai jo doosri query mein nahi hain.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi Explanation
 </h2>
@@ -85,7 +85,7 @@
 <p>  <li><code>EXCEPT</code> pahilya query madhil asha rows deto ja dusrya query madhye nahit.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>📐 The Four Primary Set Operators
 </h2>
@@ -128,7 +128,7 @@
 <blockquote><p><strong>Whole-Row Duplicate Elimination</strong>: Duplicate evaluation in <code>UNION</code>, <code>INTERSECT</code>, and <code>EXCEPT</code> compares the <strong>entire selected row</strong> (every selected column in combination), NOT just a single column such as <code>name</code> or <code>email</code>.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>📜 Essential Rules for Combining SELECT Statements
 </h2>
@@ -145,7 +145,7 @@
 <p>  <li>Individual <code>SELECT</code> statements cannot have standalone <code>ORDER BY</code> clauses unless enclosed in parentheses with a <code>LIMIT</code> clause (e.g. <code>(SELECT ... ORDER BY col LIMIT n) UNION (SELECT ... ORDER BY col LIMIT n)</code>), or used inside derived tables/subqueries.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>MySQL Version Compatibility & Version Check
 </h2>
@@ -161,7 +161,7 @@
 
 <pre><code class="language-sql">SELECT VERSION();</code></pre>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Reproducible Sample Setup Data
 </h2>
@@ -205,7 +205,7 @@
 <p>(102, &#39;Neha Gupta&#39;, &#39;neha@example.com&#39;, &#39;Pune&#39;),</p>
 <p>(103, &#39;Suresh Kumar&#39;, &#39;suresh@example.com&#39;, &#39;Mumbai&#39;);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>Detailed Operators Breakdown with Examples & Outputs
 </h2>
@@ -243,7 +243,7 @@
 <p>  <li>Output contains <strong>5 distinct rows</strong>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h3>2. <code>UNION ALL</code> (Combines & Retains Duplicate Rows)
 </h3>
@@ -279,7 +279,7 @@
 <p>  <li>Output contains all <strong>6 total rows</strong>.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h3>3. <code>INTERSECT</code> (Returns Common Rows Only)
 </h3>
@@ -335,7 +335,7 @@
 <p>   AND c.city = a.city</p>
 <p>ORDER BY c.name;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>4. <code>EXCEPT</code> (Returns Rows Exclusive to First Query)
 </h3>
@@ -411,7 +411,7 @@
 <blockquote><p>3. Standard <code>=</code> comparisons treat <code>NULL = NULL</code> as <code>UNKNOWN</code>. In this sample dataset, all columns are defined <code>NOT NULL</code>. If columns can contain <code>NULL</code>s, use MySQL's NULL-safe equality operator <code><=></code> in join conditions.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Database Compatibility Reference Table
 </h2>
@@ -427,7 +427,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>Common Mistakes & How to Avoid Them
 </h2>
@@ -487,7 +487,7 @@
 <p>-- ✅ CORRECT: Always add explicit ORDER BY when output order matters</p>
 <p>SELECT name FROM current_clients UNION SELECT name FROM event_attendees ORDER BY name;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Step-by-Step Practice Exercises
 </h2>
@@ -521,7 +521,7 @@
 <p>(20, &#39;Rohan Verma&#39;, &#39;rohan@example.com&#39;, &#39;Bangalore&#39;),</p>
 <p>(30, &#39;Karan Roy&#39;, &#39;karan@example.com&#39;, &#39;Delhi&#39;);        -- Common subscriber</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 1: Combine All Unique Contacts (<code>UNION</code>)
 </h3>
@@ -546,7 +546,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 2: Combine All Registrations Preserving Duplicates (<code>UNION ALL</code>)
 </h3>
@@ -573,7 +573,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 3: Find Common Subscribers (<code>INTERSECT</code>)
 </h3>
@@ -605,7 +605,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 4: Find Online-Only Subscribers (<code>EXCEPT</code>)
 </h3>
@@ -636,7 +636,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 5: Multi-Source City Directory with Sorting
 </h3>
@@ -661,7 +661,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -737,7 +737,7 @@
 <blockquote><p>If a column evaluated inside <code>NOT IN (SELECT col FROM ...)</code> returns a single <code>NULL</code> value, the entire <code>NOT IN</code> expression evaluates to <code>UNKNOWN</code>, returning <strong>0 rows</strong>! Using <code>NOT EXISTS</code> evaluates row existence directly and is completely safe from the NULL trap.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -748,7 +748,7 @@
 <p>  <li><a href="../23-advanced-sql/01-common-table-expressions.html">Common Table Expressions (CTEs)</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition & Fundamental Concepts
 </h2>
@@ -54,7 +54,7 @@
 <p>3. <strong>Transactionally Coupled</strong>: Trigger statements execute inside the same transaction as the invoking SQL operation. If a trigger raises an error, the activating SQL statement (and open transaction) rolls back!</p>
 <p>4. <strong>Pseudo-Row References (<code>OLD</code> & <code>NEW</code>)</strong>: Triggers inspect column values before (<code>OLD</code>) and after (<code>NEW</code>) modification.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi Explanation
 </h2>
@@ -67,7 +67,7 @@
 <p>  <li><strong><code>OLD</code> aur <code>NEW</code></strong>: <code>OLD.salary</code> purani value deta hai, aur <code>NEW.salary</code> nayi value deta hai.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi Explanation
 </h2>
@@ -80,7 +80,7 @@
 <p>  <li><strong><code>OLD</code> aani <code>NEW</code></strong>: <code>OLD.salary</code> junya (old) value sathi aani <code>NEW.salary</code> n नवीन (new) value sathi vaparta yete.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>📐 BEFORE vs AFTER Triggers & <code>OLD</code> / <code>NEW</code> Matrix
 </h2>
@@ -104,7 +104,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>📊 Reproducible Sample Setup Data
 </h2>
@@ -142,7 +142,7 @@
 <p>(3, &#39;Amit&#39;, &#39;Verma&#39;, &#39;amit@example.com&#39;, 2, 60000.00),</p>
 <p>(4, &#39;Neha&#39;, &#39;Gupta&#39;, &#39;neha@example.com&#39;, 2, 70000.00);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>💡 Practical Examples
 </h2>
@@ -182,7 +182,7 @@
 <p>  <li><code>IF OLD.salary <> NEW.salary THEN</code>: Prevents generating unnecessary audit entries when an <code>UPDATE</code> statement sets <code>salary</code> to its existing value.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h3>Demonstrating & Verifying Trigger Executions
 </h3>
@@ -216,7 +216,7 @@
 <p>2. <strong>Test 2</strong>: <code>emp_id 2</code> salary remained $95000.00$. <code>OLD.salary <> NEW.salary</code> evaluated to <code>FALSE</code>, skipping audit creation.</p>
 <p>3. <strong>Test 3</strong>: Multi-row update affected 2 rows in department 2 (<code>emp_id 3</code> and <code>emp_id 4</code>). The <code>FOR EACH ROW</code> trigger executed twice, generating <code>audit_id 2</code> and <code>audit_id 3</code>.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Example A: Data Validation & Normalization (<code>BEFORE INSERT</code>)
 </h3>
@@ -256,7 +256,7 @@
 <p>-- VALUES (&#39;Test&#39;, &#39;User&#39;, &#39;test@example.com&#39;, 1, -5000.00);</p>
 <p>-- Result: ERROR 1644 (45000): Validation Error: Employee salary must be greater than zero.</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>Example B: Order Status Change Auditing (<code>AFTER UPDATE</code>)
 </h3>
@@ -315,7 +315,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔒 Trigger Restrictions & Transaction Behavior in MySQL
 </h2>
@@ -328,7 +328,7 @@
 <p>3. <strong>No Direct Transaction Statements</strong>: Triggers cannot explicitly execute </code>START TRANSACTION<code>, </code>COMMIT<code>, or </code>ROLLBACK<code>.</p>
 <p>4. <strong>Cascading Foreign Keys Do Not Activate Triggers</strong>: In InnoDB, rows updated or deleted via </code>ON DELETE CASCADE<code> or </code>ON UPDATE CASCADE<code> do <strong>not</strong> fire triggers on the child table.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Common Mistakes &amp; Troubleshooting
 </h2>
@@ -347,14 +347,14 @@
 <p>5. <strong>Generating Unnecessary Audit Logs</strong>:</p>
 <p>   Always compare </code>IF OLD.col &lt;&gt; NEW.col THEN<code> to skip recording updates where values didn&#39;t change.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Step-by-Step Practice Exercises
 </h2>
 
 <p>Use the sample database script (</code>employees<code>, </code>salary_audit<code>, </code>orders<code>, </code>order_status_audit<code>) provided in this chapter.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 1: Employee Registration Audit Trigger (</code>AFTER INSERT<code>)
 </h3>
@@ -396,7 +396,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 2: Salary Audit Trigger with Minimum Increase Check
 </h3>
@@ -417,7 +417,7 @@
 
 <p>DELIMITER ;</p>
 <pre><code class="language-text">
-<p>---</p>
+<hr>
 
 <h3>Exercise 3: Order Status Transition Validation (</code>BEFORE UPDATE<code>)
 </h3>
@@ -438,7 +438,7 @@
 
 <p>DELIMITER ;</p>
 <pre><code class="language-text">
-<p>---</p>
+<hr>
 
 <h3>Exercise 4: Predicting Multi-Row Audit Log Counts
 </h3>
@@ -448,7 +448,7 @@
 </h4>
 <p>The trigger executes <strong>2 times</strong> (once for each affected row), generating <strong>2 audit rows</strong> in </code>salary_audit<code> because MySQL triggers operate strictly at the row level.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 5: Transaction Rollback Behavior Analysis
 </h3>
@@ -458,7 +458,7 @@
 </h4>
 <p>Because the trigger executes inside the <strong>same transaction</strong> as the triggering </code>UPDATE<code> statement, the failure in the trigger causes the entire </code>UPDATE<code> statement (and open transaction) to <strong>roll back completely</strong>. The employee salary is restored to its original value.</p>
 
-<p>---</p>
+<hr>
 
 <h3>Exercise 6: Deletion Audit Log (</code>AFTER DELETE<code>)
 </h3>
@@ -485,7 +485,7 @@
 
 <p>DELIMITER ;</p>
 <pre><code class="language-text">
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge
 </h2>
@@ -553,7 +553,7 @@
 </h4>
 <p></code>OLD.status<code> captures </code>'PENDING'<code>, </code>NEW.status<code> captures </code>'DELIVERED'<code>, and </code>OLD.status <> NEW.status<code> evaluates to </code>TRUE`, writing the status transition audit entry.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -564,7 +564,7 @@
 <p>  <li><a href="../28-sql-security/index.html">SQL Security & Permissions</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>

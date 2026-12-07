@@ -38,7 +38,7 @@
 <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Definition
 </h2>
@@ -50,21 +50,21 @@
 <blockquote><p>💡 <strong>Important Reality Check:</strong> Indexes do <strong>not</strong> guarantee a fixed response time for every query. Query performance depends on table size, storage engine caching, hardware disk speed, row selectivity, and the query optimizer's chosen execution plan.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🇮🇳 Hindi (Roman Script)
 </h2>
 
 <p>Database <strong>Index</strong> ek book ke back-page index ki tarah hota hai jo query ko rows jaldi dhoondhne mein madad karta hai. B-Tree index ki wajah se database engine ko lakho rows ek-ek karke scan nahi karne padte (<code>Full Table Scan</code>). Indexing se <code>SELECT</code> queries fast ho jaati hain, lekin zyada indexes banane se <code>INSERT</code>, <code>UPDATE</code>, aur <code>DELETE</code> operations slow ho sakte hain kyunki database ko har write par index tree update karna padta hai.</p>
 
-<p>---</p>
+<hr>
 
 <h2>🚩 Marathi (Roman Script)
 </h2>
 
 <p>Database <strong>Index</strong> mhanje pustakachya shevti aslelya index sarkha asto jo query la rows lavkar shodhayla madat karto. B-Tree index mule database engine la sarva rows ek-ek karun scan karave lagat nahit (<code>Full Table Scan</code>). Indexing mule <code>SELECT</code> queries fast hotat, pan khup jast indexes kelyas <code>INSERT</code>, <code>UPDATE</code>, aani <code>DELETE</code> operations slow hotat karani pratyek write veli index tree update karava lagto.</p>
 
-<p>---</p>
+<hr>
 
 <h2>Understanding Full Table Scans vs Index Lookups
 </h2>
@@ -88,7 +88,7 @@
 <blockquote><p>🧠 <strong>Why Optimizers Sometimes Prefer Table Scans:</strong> If a query requests 80% of all rows in a table, the optimizer may deliberately choose a sequential table scan over an index lookup. Reading consecutive disk pages sequentially is often faster for the operating system than making 800,000 random index-pointer lookups!
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🔑 SQL Index Types & Database Engine Terms
 </h2>
@@ -109,7 +109,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ <code>CREATE INDEX</code>, Inspection (<code>SHOW INDEX</code>) & Removal (<code>DROP INDEX</code>)
 </h2>
@@ -137,7 +137,7 @@
 <pre><code class="language-sql">-- MySQL syntax to drop an index
 <p>DROP INDEX idx_users_lastname ON e_commerce_users;</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧩 Composite Indexes & Leftmost-Prefix Rule
 </h2>
@@ -175,7 +175,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21.41 11.58l-9-9a2 2 0 0 0-2.83 0l-9 9a2 2 0 0 0 0 2.83l9 9a2 2 0 0 0 2.83 0l9-9a2 2 0 0 0 0-2.83z"></path><circle cx="12" cy="12" r="2"></circle></svg> <strong>Guideline on Column Order:</strong> Do not blindly place high-cardinality columns first. Design composite index column order based on actual query filter patterns, putting equality-filtered columns (<code>=</code>) first and range-filtered columns (<code>></code>, <code><</code>) or sort columns (<code>ORDER BY</code>) trailing.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>Reproducible <code>EXPLAIN</code> Walkthrough (MySQL)
 </h2>
@@ -202,7 +202,7 @@
 <p>    (&#39;Amit&#39;, &#39;Kumar&#39;, &#39;amit@example.com&#39;),</p>
 <p>    (&#39;Sneha&#39;, &#39;Patel&#39;, &#39;sneha@example.com&#39;);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>Step 2: Run <code>EXPLAIN</code> BEFORE Creating an Index
 </h3>
@@ -230,7 +230,7 @@
 <p>  <li><strong><code>key: NULL</code></strong>: No index was used.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h3>Step 3: Create Index and Run <code>EXPLAIN</code> AFTER Creating Index
 </h3>
@@ -271,7 +271,7 @@
 <blockquote><p>💡 <strong><code>EXPLAIN ANALYZE</code> in MySQL 8.0.18+:</strong> Executing <code>EXPLAIN ANALYZE SELECT ...</code> actually executes the query and prints tree execution details with exact millisecond timings and actual row counts examined.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>⚡ Function Invalidation on Indexed Columns & Date Range Fixing
 </h2>
@@ -295,7 +295,7 @@
 <blockquote><p><svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> <strong>MySQL 8.0+ Functional Indexes:</strong> In MySQL 8.0+, you can create functional indexes on expressions: <code>CREATE INDEX idx_order_year ON customer_orders ((YEAR(order_date)));</code>.
 </p></blockquote>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Specialized Indexes: Full-Text & Spatial
 </h2>
@@ -323,7 +323,7 @@
 <p>FROM product_reviews</p>
 <p>WHERE MATCH(review_text) AGAINST(&#39;gaming quality&#39; IN NATURAL LANGUAGE MODE);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h3>2. Spatial Index (<code>SPATIAL</code>) for GIS Location Data
 </h3>
@@ -336,7 +336,7 @@
 <p>    SPATIAL INDEX idx_hub_location (location) -- R-Tree Spatial Index</p>
 <p>);</code></pre></p>
 
-<p>---</p>
+<hr>
 
 <h2>⚖️ Balanced Index Selection Guidance
 </h2>
@@ -353,7 +353,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🛠️ Common Mistakes & Troubleshooting
 </h2>
@@ -368,7 +368,7 @@
 <p>  </tbody></p>
 <p></table></p>
 
-<p>---</p>
+<hr>
 
 <h2>🌍 Real-World Usage
 </h2>
@@ -379,7 +379,7 @@
 <p>  <li><strong>Search Platforms:</strong> Using Full-Text indexes (<code>FULLTEXT</code>) for article, documentation, and product search bars.</li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>🧪 Learning Exercises & Self-Checks
 </h2>
@@ -397,7 +397,7 @@
 <p>Rewrite the following inefficient query so it can use a B-Tree index on <code>order_date</code>:</p>
 <p><code>SELECT * FROM orders WHERE YEAR(order_date) = 2026;</code></p>
 
-<p>---</p>
+<hr>
 
 <h2>Mini Challenge: Restaurant Search Query Optimization
 </h2>
@@ -473,7 +473,7 @@
 
 <p></details></p>
 
-<p>---</p>
+<hr>
 
 <h2>🔗 Related Topics
 </h2>
@@ -484,7 +484,7 @@
 <p>  <li><a href="../23-advanced-sql/01-common-table-expressions.html">Common Table Expressions (CTEs)</a></li></p>
 <p></ul></p>
 
-<p>---</p>
+<hr>
 
 <h2>Navigation
 </h2>
