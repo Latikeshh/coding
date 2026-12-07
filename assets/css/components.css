@@ -319,27 +319,73 @@ table {
   margin: 1.5rem 0;
   font-size: 0.95rem;
   background-color: #0f172a;
-  border-radius: 0.5rem;
+  border-radius: 0.75rem;
   overflow: hidden;
   border: 1px solid #1e293b;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
 
 th, td {
-  padding: 0.75rem 1rem;
+  padding: 0.85rem 1.15rem;
   text-align: left;
   border-bottom: 1px solid #1e293b;
   color: #cbd5e1;
+  transition: background-color 0.15s ease;
 }
 
 th {
   background-color: #1e293b;
   font-weight: 700;
   color: #f8fafc !important;
-  border-bottom: 2px solid #334155;
+  border-bottom: 2px solid #3b82f6;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
 }
 
-tr:hover td {
-  background-color: #1e293b;
+tbody tr:nth-child(even) td {
+  background-color: rgba(15, 23, 42, 0.5);
+}
+
+tbody tr:hover td {
+  background-color: #1e293b !important;
+  color: #ffffff !important;
+}
+
+/* 💡 Custom Color-Coded Callout Boxes */
+.callout {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  border: 1px solid #1e293b;
+  border-left-width: 4px;
+  background-color: #0f172a;
+  font-size: 0.975rem;
+  line-height: 1.65;
+}
+
+.callout-note {
+  border-left-color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.08);
+  color: #e0f2fe;
+}
+
+.callout-tip {
+  border-left-color: #10b981;
+  background-color: rgba(16, 185, 129, 0.08);
+  color: #dcfce7;
+}
+
+.callout-warning {
+  border-left-color: #f59e0b;
+  background-color: rgba(245, 158, 11, 0.08);
+  color: #fef3c7;
+}
+
+.callout-danger {
+  border-left-color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.08);
+  color: #fee2e2;
 }
 
 /* Dark Theme Language Cards Grid */
