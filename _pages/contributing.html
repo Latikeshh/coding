@@ -3,303 +3,135 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Comprehensive Contribution Guide - Coding</title>
-  <link rel="stylesheet" href="../assets/css/custom.css">
+  <title>Comprehensive HTML Contribution Guide - Learn Coding</title>
+
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/custom.css">
 </head>
 <body>
   <div class="site-wrapper">
-    <!-- Sticky Mobile Header -->
-    <header class="mobile-header">
-      <a href="../index.html" class="mobile-brand">
-        <span class="brand-logo" data-icon="brand"></span>
-        <span>Learn Coding</span>
-      </a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle">
-        <span class="hamburger-icon" data-icon="menu"></span> Menu
-      </button>
-    </header>
+    <!-- Component Loader Containers -->
+    <div id="navbar-container"></div>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
-
-    <!-- Sidebar Navigation Drawer -->
-    <aside class="sidebar" id="sidebar">
-      <div class="sidebar-header">
-        <a href="../index.html" class="site-brand">
-          <span class="brand-logo" data-icon="brand"></span>
-          <div class="brand-text">
-            <span class="brand-name">Coding</span>
-            <span class="brand-tagline">Developer Hub</span>
-          </div>
-        </a>
-        <div class="search-container">
-          <div class="search-input-wrapper">
-            <span class="search-icon" data-icon="search"></span>
-            <input type="text" id="search-input" class="search-input" placeholder="Search lessons..." autocomplete="off">
-            <span class="search-shortcut">Ctrl K</span>
-          </div>
-          <div id="search-results" class="search-results"></div>
-        </div>
-      </div>
-      <div class="sidebar-nav">
-        <div class="nav-section-label">Programming Languages</div>
-        <ul class="nav-menu">
-          <li class="nav-item"><a href="../C/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2z"></path><path d="M14.5 9a3.5 3.5 0 1 0 0 6"></path></svg></span><span class="nav-title">C Language</span><span class="nav-badge">23 Lessons</span></a></li>
-          <li class="nav-item"><a href="../CPP/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-cpp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2z"></path><path d="M10 9a3 3 0 1 0 0 6"></path><path d="M14 12h2m-1-1v2m3-1h2m-1-1v2"></path></svg></span><span class="nav-title">C++</span><span class="nav-badge">23 Lessons</span></a></li>
-          <li class="nav-item"><a href="../HTML/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-html" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.97 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.625h10.428l.232-2.625H5.438l.696 7.875h8.929l-.366 4.125-2.727.75-2.728-.75-.174-1.875H6.442l.348 3.938 5.18 1.423 5.18-1.423.714-8.063H8.531z"></path></svg></span><span class="nav-title">HTML5</span><span class="nav-badge">32 Lessons</span></a></li>
-          <li class="nav-item"><a href="../CSS/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-css" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.97 24l-8.564-2.438L1.5 0zm14.156 14.625l.482-5.438H5.66l.232 2.625h7.625l-.25 2.813-1.297.352-1.3-.352-.083-.938H7.957l.214 2.408 3.799 1.053 3.799-1.053.886-9.917H5.212L4.748 1.875h14.504l-.232 2.625H7.139l.232 2.625h11.758z"></path></svg></span><span class="nav-title">CSS3</span><span class="nav-badge">43 Lessons</span></a></li>
-          <li class="nav-item"><a href="../JS/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-js" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#F7DF1E"/><path d="M12.75 18.375c.375.625.938.938 1.75.938.813 0 1.313-.375 1.313-1.063 0-.688-.438-.938-1.375-1.313l-.5-.25c-1.438-.563-2.313-1.313-2.313-2.75 0-1.688 1.313-2.875 3.313-2.875 1.313 0 2.375.438 3.063 1.563l-1.375.875c-.375-.625-.875-.875-1.625-.875-.75 0-1.188.375-1.188.875 0 .563.375.813 1.25 1.188l.5.25c1.625.688 2.5 1.375 2.5 2.875 0 1.813-1.438 3.063-3.625 3.063-1.688 0-2.813-.688-3.5-1.938l1.438-.875zM6 18.25c.313.5.75.813 1.375.813.625 0 1.063-.25 1.063-1.25V11.25h1.875v6.563c0 2.063-1.188 3.063-2.938 3.063-1.375 0-2.313-.625-2.813-1.813L6 18.25z" fill="#000"/></svg></span><span class="nav-title">JavaScript</span><span class="nav-badge">25 Lessons</span></a></li>
-          <li class="nav-item"><a href="../Python/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-python" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.91 0c-5.74 0-5.38 2.49-5.38 2.49v2.58h5.48v.83H4.37S0 5.43 0 11.23c0 5.8 3.8 5.6 3.8 5.6h2.27v-3.21s-.12-3.84 3.77-3.84h6.47s3.65.06 3.65-3.53V2.49S20.32 0 11.91 0zm-2.9 1.57a1.04 1.04 0 1 1 0 2.08 1.04 1.04 0 0 1 0-2.08zm3.08 22.43c5.74 0 5.38-2.49 5.38-2.49v-2.58h-5.48v-.83h7.64s4.37.47 4.37-5.33c0-5.8-3.8-5.6-3.8-5.6h-2.27v3.21s.12 3.84-3.77 3.84H7.71s-3.65-.06-3.65 3.53v3.78s-.36 2.49 8.05 2.49zm2.9-1.57a1.04 1.04 0 1 1 0-2.08 1.04 1.04 0 0 1 0 2.08z"></path></svg></span><span class="nav-title">Python</span><span class="nav-badge">32 Lessons</span></a></li>
-          <li class="nav-item"><a href="../Java/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-java" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218"/><path d="M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573"/><path d="M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627"/><path d="M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/></svg></span><span class="nav-title">Java</span><span class="nav-badge">24 Lessons</span></a></li>
-          <li class="nav-item"><a href="../SQL/index.html" class="nav-link"><span class="nav-icon"><svg class="svg-icon icon-tech icon-sql" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg></span><span class="nav-title">SQL</span><span class="nav-badge">30 Lessons</span></a></li>
-          <li class="nav-item"><a href="../Git-and-GitHub/index.html" class="nav-link"><span class="nav-icon">&#128256;</span><span class="nav-title">Git &amp; GitHub</span><span class="nav-badge">30 Lessons</span></a></li>
-        </ul>
-      </div>
-      <div class="sidebar-footer">
-        <a href="https://github.com/Latikeshh/coding" target="_blank" rel="noopener noreferrer" class="github-link">
-          <svg class="github-icon" height="20" width="20" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>
-          <span>View on GitHub</span>
-        </a>
-      </div>
-    </aside>
+    <aside class="sidebar" id="sidebar" data-course="_pages"></aside>
 
     <!-- Main Content Area -->
     <main class="main-content">
       <div class="content-wrapper">
-<h1>How to Contribute & Push Changes to Coding Repository
-</h1>
+        <nav class="breadcrumb-nav" id="breadcrumb-container"></nav>
 
-<p>Thank you for your interest in contributing to <strong>Coding</strong>! 🎉</p>
+        <h1>📖 How to Contribute &amp; Push HTML Lesson Changes</h1>
 
-<p>This repository is a open-source educational resource designed to empower learners across Web Development, Systems Programming, Databases, and Version Control. Contributions from developers, learners, and educators of all skill levels are warmly welcome!</p>
+        <p>Thank you for your interest in contributing to <strong>Coding</strong>! 🎉</p>
 
-<p>---</p>
+        <p>This repository is an open-source educational resource designed to empower learners across Web Development, Systems Programming, Databases, and Version Control. Contributions from developers, learners, and educators of all skill levels are warmly welcome!</p>
 
-<h2>What You Can Contribute
-</h2>
+        <hr>
 
-<p>You can contribute in many impactful ways:</p>
+        <h2>What You Can Contribute</h2>
 
-<ul>
-<p>  <li>✍️ <strong>Add New Lessons or Topics</strong>: Expand existing tracks with new lessons or advanced concepts.</li></p>
-<p>  <li>💡 <strong>Improve Explanations</strong>: Make complex programming concepts easier to understand.</li></p>
-<p>  <li>🌍 <strong>Add Multilingual Translations</strong>: Enhance Hindi (Roman Script), Marathi (Roman Script), or Hinglish sections.</li></p>
-<p>  <li>🐛 <strong>Fix Mistakes or Typos</strong>: Correct code syntax errors, broken links, or grammatical issues.</li></p>
-<p>  <li>🧪 <strong>Add Code Examples & Projects</strong>: Provide practical, runnable code snippets or mini projects.</li></p>
-<p>  <li>🎨 <strong>Documentation & Styling</strong>: Improve markdown formatting, CSS theme, or documentation accessibility.</li></p>
-<p></ul></p>
+        <ul>
+          <li>✍️ <strong>Add New HTML Lessons or Topics</strong>: Expand existing tracks with new HTML lesson pages or advanced concepts.</li>
+          <li>💡 <strong>Improve Explanations</strong>: Make complex programming concepts easier to understand.</li>
+          <li>🌍 <strong>Add Multilingual Translations</strong>: Enhance Hindi (Roman Script), Marathi (Roman Script), or Hinglish sections in lesson pages.</li>
+          <li>🐛 <strong>Fix Mistakes or Typos</strong>: Correct code syntax errors, broken links, or grammatical issues in HTML lesson pages.</li>
+          <li>🧪 <strong>Add Code Examples &amp; Projects</strong>: Provide practical, runnable code snippets or capstone mini projects.</li>
+          <li>🎨 <strong>Documentation &amp; Styling</strong>: Improve HTML document structure, CSS theme, or UI accessibility.</li>
+        </ul>
 
-<p>---</p>
+        <hr>
 
-<h2>Complete Step-by-Step Guide: How to Push Contributions
-</h2>
+        <h2>Complete Step-by-Step Guide: How to Push Contributions</h2>
 
-<p>Follow this detailed Git and GitHub workflow to make your contribution and submit a Pull Request (PR):</p>
+        <p>Follow this step-by-step Git and GitHub workflow to make your contribution and submit a Pull Request (PR):</p>
 
-<h3>Step 1: Fork the Repository
-</h3>
+        <h3>Step 1: Fork the Repository</h3>
+        <ol>
+          <li>Go to the main repository page: <a href="https://github.com/Latikeshh/coding" target="_blank">https://github.com/Latikeshh/coding</a></li>
+          <li>Click the <strong>Fork</strong> button near the top right corner.</li>
+          <li>Select your GitHub account to create a copy of the repository under your profile.</li>
+        </ol>
 
-<p>1. Go to the main repository page: <a href="https://github.com/Latikeshh/coding">https://github.com/Latikeshh/coding</a></p>
-<p>2. Click the <strong>Fork</strong> button near the top right corner.</p>
-<p>3. Select your GitHub account to create a copy of the repository in your profile.</p>
+        <h3>Step 2: Clone Your Fork to Your Local Machine</h3>
+        <p>Open your terminal or command prompt and run:</p>
+        <pre><code class="language-bash"># Clone your forked repository (replace &lt;your-username&gt; with your actual GitHub handle)
+git clone https://github.com/&lt;your-username&gt;/coding.git
 
-<p>---</p>
+# Move into the project directory
+cd coding</code></pre>
 
-<h3>Step 2: Clone Your Fork to Your Local Machine
-</h3>
+        <h3>Step 3: Create a Feature Branch</h3>
+        <p>Create a dedicated branch for your feature or bug fix:</p>
+        <pre><code class="language-bash"># Create and switch to a new branch
+git checkout -b feature/add-new-html-lesson</code></pre>
 
-<p>Open your terminal or command prompt and run:</p>
+        <h3>Step 4: Edit or Add Your HTML Project Files</h3>
+        <p>All lesson pages in this repository are written in standard HTML. Maintain the consistent document structure for all new lesson pages:</p>
 
-<pre><code class="language-bash"># Clone your forked repository (replace &lt;your-username&gt; with your actual GitHub username)
-<p>git clone https://github.com/&lt;your-username&gt;/coding.git</p>
+        <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Lesson Title - Course Name&lt;/title&gt;
 
-<h1>Move into the project directory
-</h1>
-<p>cd coding</code></pre></p>
+  &lt;link rel="stylesheet" href="../assets/css/base.css"&gt;
+  &lt;link rel="stylesheet" href="../assets/css/layout.css"&gt;
+  &lt;link rel="stylesheet" href="../assets/css/components.css"&gt;
+  &lt;link rel="stylesheet" href="../assets/css/custom.css"&gt;
+  &lt;meta name="topic" content="Lesson Topic Name"&gt;
+  &lt;meta name="keywords" content="keywords, separated, by, commas"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="site-wrapper"&gt;
+    &lt;div id="navbar-container"&gt;&lt;/div&gt;
+    &lt;div class="sidebar-overlay" id="sidebar-overlay"&gt;&lt;/div&gt;
+    &lt;aside class="sidebar" id="sidebar" data-course="TrackName"&gt;&lt;/aside&gt;
 
-<p>---</p>
+    &lt;main class="main-content"&gt;
+      &lt;div class="content-wrapper"&gt;
+        &lt;nav class="breadcrumb-nav" id="breadcrumb-container"&gt;&lt;/nav&gt;
 
-<h3>Step 3: Configure Upstream Remote
-</h3>
+        &lt;h1&gt;01. Lesson Title&lt;/h1&gt;
+        &lt;p&gt;Lesson content and code explanations...&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/main&gt;
+  &lt;/div&gt;
 
-<p>Set up a reference to the main original repository (upstream) so you can keep your fork updated:</p>
+  &lt;script src="../assets/js/component-loader.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
 
-<pre><code class="language-bash">git remote add upstream https://github.com/Latikeshh/coding.git
+        <h3>Step 5: Test Your Changes Locally</h3>
+        <p>Open your edited or created `.html` files in your browser or run the Python automation script to verify indexing:</p>
+        <pre><code class="language-bash">python scripts/generate_sidebar_data.py</code></pre>
 
-<h1>Verify remotes
-</h1>
-<p>git remote -v</code></pre></p>
+        <h3>Step 6: Commit and Push Your Changes</h3>
+        <p>Stage, commit, and push your branch to your GitHub fork:</p>
+        <pre><code class="language-bash"># Stage modified HTML files
+git add .
 
-<p>---</p>
+# Commit with a clear message
+git commit -m "docs: add new C++ pointers lesson HTML page"
 
-<h3>Step 4: Create a New Feature Branch
-</h3>
+# Push branch to your GitHub fork
+git push origin feature/add-new-html-lesson</code></pre>
 
-<p>Always create a new branch for your changes rather than working on <code>main</code>:</p>
+        <h3>Step 7: Submit a Pull Request (PR)</h3>
+        <ol>
+          <li>Go to your forked repository on GitHub.</li>
+          <li>Click the <strong>Compare &amp; pull request</strong> button.</li>
+          <li>Add a short description of the changes you made in your HTML files.</li>
+          <li>Click <strong>Create pull request</strong>!</li>
+        </ol>
 
-<pre><code class="language-bash"># Create and switch to a descriptive new branch
-<p>git checkout -b feature/add-c-array-examples</code></pre></p>
-
-<p>---</p>
-
-<h3>Step 5: Make Your Changes & Follow Formatting Standards
-</h3>
-
-<p>Edit or create the files using your preferred code editor (VS Code, Android Studio, CLion, etc.).</p>
-
-<h4>📋 File & Content Formatting Standards:
-</h4>
-
-<ul>
-<p>  <li><strong>YAML Front Matter</strong>: Every Markdown file MUST start with valid YAML front matter:</li></p>
-<p></ul></p>
-<p>  ``<code>markdown</p>
-<p>  ---</p>
-<p>  layout: default</p>
-<p>  title: "Your Lesson or Page Title"</p>
-<p>  ---</p>
-<p>  <pre><code class="language-text">- <strong>Relative Links</strong>: Ensure all internal lesson links point to </code>.html<code> files (e.g., </code>01-setup-c.html<code>) and homepage links point to </code>./<code>.</p>
-<ul>
-<p>  <li><strong>Multilingual Structure</strong>: Include explanations in English, Hindi (Roman Script), Marathi (Roman Script), and Hinglish when creating or updating lessons.</li></p>
-<p>  <li><strong>Code Blocks</strong>: Specify language tags for syntax highlighting (e.g., </code> ``<code>c </code>, <code> </code>`<code>cpp </code>, <code> </code>`<code>python </code>, <code> </code>`<code>js </code>).</li></p>
-<p></ul></p>
-
-<p>---</p>
-
-<h3>Step 6: Stage and Commit Your Changes
-</h3>
-
-<p>Review your modified files and commit them with a clear, descriptive message:</p>
-<p></code></pre>bash</p>
-<h1>Check status of modified files
-</h1>
-<p>git status</p>
-
-<h1>Stage the changed files
-</h1>
-<p>git add .</p>
-
-<h1>Commit with a clear commit message
-</h1>
-<p>git commit -m "docs: add new dynamic memory allocation examples in C track"</p>
-<pre><code class="language-text">
-<p>---</p>
-
-<h3>Step 7: Push Branch to Your GitHub Fork
-</h3>
-
-<p>Push your local branch to your remote fork on GitHub:</p>
-<p></code></pre>bash</p>
-<p>git push origin feature/add-c-array-examples</p>
-<pre><code class="language-text">
-<p>---</p>
-
-<h3>Step 8: Open a Pull Request (PR)
-</h3>
-
-<p>1. Visit your forked repository on GitHub (<code>https://github.com/&lt;your-username&gt;/coding</code>).</p>
-<p>2. You will see a banner with a <strong>Compare &amp; pull request</strong> button. Click it!</p>
-<p>3. Provide a clear <strong>Title</strong> and <strong>Description</strong> explaining what changes you made and why.</p>
-<p>4. Click <strong>Create pull request</strong>.</p>
-
-<p>🎉 <strong>Congratulations!</strong> Your contribution is submitted. The maintainers will review your PR, provide feedback if needed, and merge it into the main repository.</p>
-
-<p>---</p>
-
-<h2>🔄 Keeping Your Local Fork Updated
-</h2>
-
-<p>Before creating a new branch or making new changes, sync your local <code>main</code> branch with the upstream repository:</p>
-<p></code></pre>bash</p>
-<h1>Switch to main branch
-</h1>
-<p>git checkout main</p>
-
-<h1>Fetch latest changes from upstream repository
-</h1>
-<p>git fetch upstream</p>
-
-<h1>Merge upstream main into your local main
-</h1>
-<p>git merge upstream/main</p>
-
-<h1>Push updated main to your GitHub fork
-</h1>
-<p>git push origin main</p>
-<p>```</p>
-
-<p>---</p>
-
-<h2>Contributor Hall of Fame
-</h2>
-
-<p>All accepted contributors will be featured in the <strong>Contributors</strong> section of the main repository README!</p>
-
-<p>Thank you for helping make <strong>Coding</strong> a better resource for learners worldwide! <svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-3.05 11a22.35 22.35 0 0 1-3.95 2z"></path></svg> </p>
-
+        <p>Once your PR is reviewed and merged, your name and avatar will be featured in the <strong><a href="contributors.html">Contributors Hall of Fame (contributors.html)</a></strong>! 🎉</p>
       </div>
     </main>
   </div>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      var toggleBtn = document.getElementById('sidebar-toggle');
-      var sidebar = document.getElementById('sidebar');
-      var overlay = document.getElementById('sidebar-overlay');
-
-      function openSidebar() {
-        sidebar.classList.add('active');
-        overlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeSidebar() {
-        sidebar.classList.remove('active');
-        overlay.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      function toggleSidebar() {
-        if (sidebar.classList.contains('active')) {
-          closeSidebar();
-        } else {
-          openSidebar();
-        }
-      }
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', toggleSidebar);
-      }
-      if (overlay) {
-        overlay.addEventListener('click', closeSidebar);
-      }
-
-      var navLinks = sidebar ? sidebar.querySelectorAll('a') : [];
-      navLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (window.innerWidth <= 868) {
-            closeSidebar();
-          }
-        });
-      });
-
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('active')) {
-          closeSidebar();
-        }
-      });
-    });
-  </script>
-  <script src="../assets/js/icons.js"></script>
-  <script src="../assets/js/repository-scanner.js"></script>
-  <script src="../assets/js/course-registry.js"></script>
-  <script src="../assets/js/navigation-snapshot.js"></script>
-  <script src="../assets/js/sidebar-data.js"></script>
-  <script src="../assets/js/sidebar.js"></script>
-  <script src="../assets/js/course-navigation.js"></script>
-  <script src="../assets/js/search-data.js"></script>
-  <script src="../assets/js/search.js"></script>
-  <script src="../assets/js/contributors.js"></script>
+  <script src="../assets/js/component-loader.js"></script>
 </body>
 </html>
