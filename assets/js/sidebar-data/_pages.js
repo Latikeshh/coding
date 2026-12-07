@@ -9,11 +9,11 @@ window.SIDEBAR_DATA['_pages'] = {
   "lessons": [
     {
       "title": "Contributors Hall of Fame",
-      "href": "_pages/contributors.html"
+      "href": "contributors.html"
     },
     {
       "title": "How to Contribute Guide",
-      "href": "_pages/contributing.html"
+      "href": "contributing.html"
     }
   ]
 };
