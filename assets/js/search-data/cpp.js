@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/01-setup-cpp.html",
     "snippet": "01. Set Up C++ Environment - C++ Standard Curriculum Learn Coding Menu 01. Set Up C++ Environment \u25cf Beginner Definition Setting up the C++ environment involves installing an ISO-compliant C++ compiler (such as GCC g++ , Clang clang++ , or MSVC ) and configuring an IDE or terminal...",
     "topic": "C++ Development Setup",
-    "keywords": "c++, setup, g++, clang++, gnu, cmake, compiler, cpp, related, instructions, mistakes, common, breakdown, operating, safety, flags, example, topics"
+    "keywords": "c++, setup, g++, clang++, gnu, cmake, compiler, cpp, explanation, starter, flags, operating, mistakes, try, environment, set, example, challenge"
   },
   {
     "title": "02. Introduction to C++ Language &amp; ISO Standards - C++ Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/02-introduction-to-cpp.html",
     "snippet": "02. Introduction to C++ Language & ISO Standards - C++ Standard Curriculum Learn Coding Menu 02. Introduction to C++ Language &amp; ISO Standards \u25cf Beginner Definition C++ is a general-purpose, statically typed, compiled, systems-level programming language created by Bjarne Strou...",
     "topic": "Introduction to C++",
-    "keywords": "c++, introduction, bjarne stroustrup, OOP, compiled language, hello world, cpp, 02-introduction-to-cpp, learn, std::optional, expected, evolution, best, standards, mistakes, common, import, return 0"
+    "keywords": "c++, introduction, bjarne stroustrup, OOP, compiled language, hello world, cpp, evolution, std::unordered_map, analogy, explanation, best, mistakes, practices, try, amp, example, std::vector"
   },
   {
     "title": "01. Variable Declarations, Scope &amp; Lifetime in C++ - C++ Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/03-variables-and-data-types/01-variables.html",
     "snippet": "01. Variable Declarations, Scope & Lifetime - C++ Standard Curriculum Learn Coding Menu 01. Variable Declarations, Scope &amp; Lifetime in C++ \u25cf Difficulty: Beginner | Storage Allocation, Initializer Syntax &amp; Scope Rules Definition A variable in C++ is a named memory location...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, syntax, english, initialization, navigation, used, how, line-by-line, advanced, expected, explanation:"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, lifetime, works, explanation, terminal, limitations, state, pitfalls, roman, mistakes, amp"
   },
   {
     "title": "Primitive Data Types in C++ - C++ Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/03-variables-and-data-types/02-data-types.html",
     "snippet": "02. Primitive Data Types - C++ Standard Curriculum Primitive Data Types in C++ \u25cf Beginner Primitive Types Table Type Size (Bytes) Description Example int 4 Signed integers 42 float 4 Single precision floating point 3.14f double 8 Double precision floating point 2.71828 char 1 Sin...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, 02-data-types, float, bool, 42, int, 3 14f, code, double, char, true"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, types, example, 2 71828, output, 02-data-types, primitive, data, int, double, true"
   },
   {
     "title": "Constants &amp; Qualifiers (const &amp; constexpr) - C++ Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/03-variables-and-data-types/03-constants-and-qualifiers.html",
     "snippet": "03. Constants & Qualifiers - C++ Standard Curriculum Constants &amp; Qualifiers (const &amp; constexpr) \u25cf Beginner Definition In C++, const promises that a value will not change after initialization. constexpr enforces compile-time evaluation of constant expressions. \ud83d\udca1 Code Examp...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, constants, amp, constexpr, code, 03-constants-and-qualifiers, output, example, definition"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, 03-constants-and-qualifiers, example, output, constexpr, definition, amp, code, constants"
   },
   {
     "title": "Type Conversions &amp; Casting in C++ - C++ Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/03-variables-and-data-types/04-type-conversion-and-casting.html",
     "snippet": "04. Type Conversion & Casting - C++ Standard Curriculum Type Conversions &amp; Casting in C++ \u25cf Beginner Definition Type casting converts a value from one data type to another. C++ provides compile-time safe explicit casting using static_cast&lt;T&gt;(expr) instead of unsafe C-st...",
     "topic": "Variables & Data Types",
-    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, 04-type-conversion-and-casting, amp, code, conversions, t expr, type, output, example, static_cast lt t gt expr, definition"
+    "keywords": "variable, data types, auto, const, qualifiers, casting, cpp, c++, type, example, 04-type-conversion-and-casting, output, t expr, definition, conversions, amp, code, static_cast lt t gt expr"
   },
   {
     "title": "01. Standard I/O Streams (std::cout &amp; std::cin) in C++ - C++ Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/04-input-output/01-cout-and-cin.html",
     "snippet": "01. Standard I/O Streams (std::cout & std::cin) - C++ Standard Curriculum Learn Coding Menu 01. Standard I/O Streams (std::cout &amp; std::cin) in C++ \u25cf Difficulty: Beginner | Console Input, Output &amp; Stream Operators Definition In C++, console Input and Output operations are ...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, syntax, english, navigation, used, how, line-by-line, expected, explanation:, mistakes"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, works, explanation, std::cin, std::endl, terminal, pitfalls, roman, mistakes, amp"
   },
   {
     "title": "Error &amp; Diagnostic Logging (std::cerr &amp; std::clog) - C++ Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/04-input-output/02-cerr-and-clog.html",
     "snippet": "02. cerr & clog Streams - C++ Standard Curriculum Error &amp; Diagnostic Logging (std::cerr &amp; std::clog) \u25cf Beginner Definition std::cerr is an unbuffered output stream designed for immediate critical error messages. std::clog is a buffered stream designed for diagnostic and a...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, amp, logging, error, std::cerr, code, 02-cerr-and-clog, diagnostic, example, std::clog"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::clog, logging, example, std::cerr, diagnostic, error, definition, 02-cerr-and-clog, amp"
   },
   {
     "title": "Stream Formatting with &lt;iomanip&gt; - C++ Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/04-input-output/03-iomanip-formatting.html",
     "snippet": "03. Stream Formatting - C++ Standard Curriculum Stream Formatting with &lt;iomanip&gt; \u25cf Beginner Definition The &lt;iomanip&gt; header provides manipulators like std::setw , std::setprecision , std::fixed , and std::setfill to format tabular console output cleanly. \ud83d\udca1 Code Exampl...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::setw, formatting, lt iomanip gt, std::setprecision, with, std::fixed, code, 03-iomanip-formatting, std::setfill"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, example, output, with, lt iomanip gt, std::fixed, stream, definition, std::setw, 03-iomanip-formatting"
   },
   {
     "title": "String Input with std::getline() &amp; Buffer Flushing - C++ Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/04-input-output/04-string-input-and-getline.html",
     "snippet": "04. getline & Buffer Flushing - C++ Standard Curriculum String Input with std::getline() &amp; Buffer Flushing \u25cf Beginner Definition While std::cin &gt;&gt; stops reading at whitespace, std::getline(std::cin, str) reads an entire line including spaces up to a newline character. U...",
     "topic": "Input & Output in C++",
-    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::getline std::cin str, string, amp, input, with, std::getline, code, std::cin gt gt, buffer"
+    "keywords": "cout, cin, cerr, clog, iomanip, string input, getline, cpp, c++, std::getline std::cin str, example, with, std::getline, 04-string-input-and-getline, input, buffer, cin ignore, definition"
   },
   {
     "title": "Arithmetic Operators in C++ - C++ Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/01-arithmetic.html",
     "snippet": "01. Arithmetic Operators - C++ Standard Curriculum Arithmetic Operators in C++ \u25cf Beginner Definition C++ provides standard binary arithmetic operators: addition ( + ), subtraction ( - ), multiplication ( * ), division ( / ), and modulus ( % for integer remainder). Note that integ...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, code, 01-arithmetic, example, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, definition, 01-arithmetic, code"
   },
   {
     "title": "Relational &amp; Comparison Operators - C++ Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/02-relational.html",
     "snippet": "02. Relational Operators - C++ Standard Curriculum Relational &amp; Comparison Operators \u25cf Beginner Definition Relational operators compare two operand expressions and return a bool ( true or false ): equal ( == ), not equal ( != ), greater than ( &gt; ), less than ( &lt; ), grea...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, gt, amp, bool, false, code, true, lt, 02-relational, comparison"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, false, definition, lt, 02-relational, comparison, true, bool, amp"
   },
   {
     "title": "Logical Operators &amp; Short-Circuiting - C++ Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/03-logical.html",
     "snippet": "03. Logical Operators - C++ Standard Curriculum Logical Operators &amp; Short-Circuiting \u25cf Beginner Definition Logical operators combine boolean expressions: AND ( &amp;&amp; ), OR ( || ), and NOT ( ! ). C++ evaluates boolean expressions using short-circuit evaluation (skipping r...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, amp amp, amp, code, 03-logical, short-circuiting, example, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, 03-logical, example, definition, amp, code, short-circuiting, amp amp"
   },
   {
     "title": "Bitwise Operators &amp; Bit Manipulation - C++ Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/04-bitwise.html",
     "snippet": "04. Bitwise Operators - C++ Standard Curriculum Bitwise Operators &amp; Bit Manipulation \u25cf Intermediate Definition Bitwise operators manipulate individual binary bits: bitwise AND ( &amp; ), OR ( | ), XOR ( ^ ), NOT ( ~ ), left shift ( &lt;&lt; ), and right shift ( &gt;&gt; ). \ud83d\udca1 ...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, gt gt, amp, manipulation, code, lt lt, 04-bitwise, example, bit, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, manipulation, example, gt gt, definition, lt lt, amp, code, bit, 04-bitwise"
   },
   {
     "title": "Assignment &amp; Compound Assignment Operators - C++ Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/05-assignment.html",
     "snippet": "05. Assignment Operators - C++ Standard Curriculum Assignment &amp; Compound Assignment Operators \u25cf Beginner Definition Simple assignment ( = ) stores a right-hand value into a left-hand variable. Compound assignment operators ( += , -= , *= , /= , %= ) combine arithmetic with as...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, amp, compound, code, 05-assignment, example, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, 05-assignment, definition, amp, code, compound"
   },
   {
     "title": "Increment & Decrement in C++ - C++ Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/06-increment-decrement.html",
     "snippet": "06 Increment & Decrement - C++ Learn Coding Menu Increment & Decrement in C++ \u25cf Beginner Definition Increment ( ++ ) and Decrement ( -- ) Operators increase or decrease an integer variable's value by 1. \ud83c\udf0d Multilingual Summary English Pre-increment ( ++x ) increases first; post-in...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, increment, --, 06-increment-decrement, summary, navigation, ode, decrement, multilingual, example"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, increment, navigation, multilingual, decrement, definition, summary, 06-increment-decrement, ode"
   },
   {
     "title": "Operator Precedence &amp; Order of Evaluation - C++ Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/05-operators/07-operator-precedence.html",
     "snippet": "07. Operator Precedence - C++ Standard Curriculum Operator Precedence &amp; Order of Evaluation \u25cf Intermediate Definition Operator precedence determines the grouping order of operators in complex expressions. When operators share equal precedence, associativity (Left-to-Right or ...",
     "topic": "C++ Operators",
-    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, amp, operator, code, evaluation, 07-operator-precedence, order, example, definition"
+    "keywords": "operators, arithmetic, relational, logical, bitwise, assignment, precedence, cpp, c++, example, operator, definition, code, order, 07-operator-precedence, amp, evaluation"
   },
   {
     "title": "The if Decision Statement - C++ Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/06-conditionals/01-if.html",
     "snippet": "01. if Statement - C++ Standard Curriculum The if Decision Statement \u25cf Beginner Definition The single-branch if statement evaluates a boolean expression. If true, the code block inside { ... } is executed; otherwise it is skipped. \ud83d\udca1 Code Example #include &lt;iostream&gt; int main...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, 01-if, decision, code, if, statement, example, the, definition"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, decision, 01-if, example, statement, the, definition, code, if"
   },
   {
     "title": "The if-else Decision Statement - C++ Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/06-conditionals/02-if-else.html",
     "snippet": "02. if-else Statement - C++ Standard Curriculum The if-else Decision Statement \u25cf Beginner Definition The two-branch if-else statement executes the if block when the condition is true, or the else block when the condition is false. \ud83d\udca1 Code Example #include &lt;iostream&gt; int main...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, decision, 02-if-else, if-else, else, code, if, statement, example, the, definition"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, decision, else, example, 02-if-else, statement, the, definition, code, if-else, if"
   },
   {
     "title": "The else-if Ladder - C++ Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/06-conditionals/03-else-if.html",
     "snippet": "03. else-if Ladder - C++ Standard Curriculum The else-if Ladder \u25cf Beginner Definition An else-if ladder tests multiple conditions sequentially from top to bottom. As soon as a condition evaluates to true, its block is executed and the remainder of the ladder is skipped. \ud83d\udca1 Code Ex...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, ladder, 03-else-if, else-if, code, example, the, definition"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, ladder, example, else-if, the, definition, code, 03-else-if"
   },
   {
     "title": "Nested Conditionals &amp; C++17 Initializers - C++ Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/06-conditionals/04-nested-conditionals.html",
     "snippet": "04. Nested Conditionals - C++ Standard Curriculum Nested Conditionals &amp; C++17 Initializers \u25cf Intermediate Definition Nested conditionals place if statements inside other if blocks for hierarchical decisions. C++17 allows scoped initializers inside if statements ( if (init; co...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, amp, 04-nested-conditionals, nested, code, if, initializers, if init condition, example, definition"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, example, 04-nested-conditionals, nested, initializers, if init condition, definition, amp, code, if"
   },
   {
     "title": "The switch Statement &amp; Fallthrough Control - C++ Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/06-conditionals/05-switch.html",
     "snippet": "05. switch Statement - C++ Standard Curriculum The switch Statement &amp; Fallthrough Control \u25cf Beginner Definition A switch statement compares an integral/enum expression against case values. break statements prevent fallthrough to subsequent case labels. C++17 provides [[fallth...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, amp, fallthrough, code, control, break, statement, example, case, 05-switch, the, definition"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, example, break, statement, 05-switch, the, definition, case, amp, fallthrough, code, control"
   },
   {
     "title": "Ternary Conditional Expression (?:) - C++ Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/06-conditionals/06-ternary.html",
     "snippet": "06. Ternary Operator - C++ Standard Curriculum Ternary Conditional Expression (?:) \u25cf Beginner Definition The ternary operator ( condition ? expr1 : expr2 ) is C++'s only ternary operator, evaluating and returning expr1 if condition is true or expr2 if false. \ud83d\udca1 Code Example #inclu...",
     "topic": "Conditionals in C++",
-    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, conditional, 06-ternary, expr1, code, expr2, ternary, expression, condition expr1 : expr2, example, definition"
+    "keywords": "conditionals, if else, else if, nested conditionals, switch, cpp, c++, expr1, example, condition expr1 : expr2, expression, 06-ternary, ternary, definition, code, expr2, conditional"
   },
   {
     "title": "The C++ for Loop - C++ Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/07-loops/01-for-loop.html",
     "snippet": "01. for Loop - C++ Standard Curriculum The C++ for Loop \u25cf Beginner Definition A for loop provides an entry-controlled loop structure ideal for counter-driven iteration. It consists of three parts: initialization, condition, and increment/decrement expression. \ud83d\udca1 Code Example #incl...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, for, code, 01-for-loop, example, loop, output, the, definition"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, example, output, the, definition, for, loop, 01-for-loop, code"
   },
   {
     "title": "The while Loop in C++ - C++ Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/07-loops/02-while-loop.html",
     "snippet": "The while Loop - C++ Learn Coding Menu The while Loop in C++ \u25cf Beginner Level | Pre-tested Conditional Execution Definition The while loop in C++ evaluates a condition before every iteration. The loop body executes as long as the condition evaluates to true . Code Example #includ...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, while, code, true, 02-while-loop, example, loop, the, definition"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, example, 02-while-loop, the, definition, loop, true, code, while"
   },
   {
     "title": "The do-while Loop in C++ - C++ Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/07-loops/03-do-while-loop.html",
     "snippet": "The do-while Loop - C++ Learn Coding Menu The do-while Loop in C++ \u25cf Beginner Level | Post-tested Exit-controlled Loop Definition The do-while loop in C++ executes the loop block first before evaluating the condition at the end. It guarantees at least one execution pass. Code Exa...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, code, do-while, 03-do-while-loop, example, loop, the, definition"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, example, 03-do-while-loop, the, definition, loop, do-while, code"
   },
   {
     "title": "Range-based for Loop (C++11) - C++ Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/07-loops/04-range-based-for.html",
     "snippet": "04. Range-based for Loop - C++ Standard Curriculum Range-based for Loop (C++11) \u25cf Beginner Definition Introduced in C++11, the range-based for loop ( for (const auto&amp; element : range) ) cleanly iterates over elements of containers like arrays, std::vector , and initializer li...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, for, code, 04-range-based-for, loop, range-based, std::vector, example, definition"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, range-based, example, std::vector, definition, for, loop, code, 04-range-based-for"
   },
   {
     "title": "Nested Loops &amp; Grid Processing - C++ Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/07-loops/05-nested-loops.html",
     "snippet": "05. Nested Loops - C++ Standard Curriculum Nested Loops &amp; Grid Processing \u25cf Beginner Definition A nested loop is a loop placed inside the body of another loop. Outer loop iterations trigger complete runs of inner loops, commonly used for multi-dimensional matrices and grids. ...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, amp, nested, 05-nested-loops, code, grid, processing, example, definition"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, processing, example, nested, 05-nested-loops, definition, amp, grid, code"
   },
   {
     "title": "Loop Control: break &amp; continue - C++ Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/07-loops/06-break-and-continue.html",
     "snippet": "06. break & continue - C++ Standard Curriculum Loop Control: break &amp; continue \u25cf Beginner Definition break immediately terminates the innermost enclosing loop. continue skips remaining statements in the current iteration and jumps directly to the loop condition evaluation. \ud83d\udca1 C...",
     "topic": "Loops in C++",
-    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, amp, code, break, control:, loop, 06-break-and-continue, output, example, continue, definition"
+    "keywords": "loops, for loop, while loop, do while, range-based for loop, cpp, c++, control:, example, break, output, definition, 06-break-and-continue, loop, amp, code, continue"
   },
   {
     "title": "Function Declarations &amp; Definitions - C++ Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/08-functions/01-function-basics.html",
     "snippet": "01. Function Basics - C++ Standard Curriculum Function Declarations &amp; Definitions \u25cf Beginner Definition A function in C++ is a named block of code that executes a specific task. Prototypes declare a function's signature before its usage, while definitions supply the implement...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, amp, declarations, code, function, 01-function-basics, definitions, example, definition"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, 01-function-basics, example, declarations, definitions, definition, function, amp, code"
   },
   {
     "title": "Pass-by-Value vs Pass-by-Reference in C++ - C++ Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/08-functions/02-pass-by-value-ref.html",
     "snippet": "02. Pass-by-Value & Pass-by-Reference - C++ Standard Curriculum Pass-by-Value vs Pass-by-Reference in C++ \u25cf Beginner Definition Pass-by-value creates a local copy of arguments. Pass-by-reference ( &amp; ) passes an alias to the original object, avoiding copy overhead and allowing...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, pass-by-reference, amp, const t amp, code, 02-pass-by-value-ref, pass-by-value, example, definition"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, example, definition, pass-by-value, const t amp, amp, 02-pass-by-value-ref, code, pass-by-reference"
   },
   {
     "title": "Function Overloading in C++ - C++ Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/08-functions/03-function-overloading.html",
     "snippet": "03. Function Overloading - C++ Standard Curriculum Function Overloading in C++ \u25cf Beginner Definition Function overloading allows multiple functions in the same scope to share the exact same name, provided their parameter types or parameter counts differ (compiler mangled signatur...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, 03-function-overloading, code, overloading, function, example, definition"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, 03-function-overloading, example, definition, function, code, overloading"
   },
   {
     "title": "Default Function Arguments - C++ Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/08-functions/04-default-arguments.html",
     "snippet": "04. Default Arguments - C++ Standard Curriculum Default Function Arguments \u25cf Beginner Definition Default parameters allow function callers to omit trailing arguments. Default values must be specified starting from the rightmost parameter in the prototype signature. \ud83d\udca1 Code Example...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, code, arguments, function, 04-default-arguments, default, example, definition"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, example, default, definition, 04-default-arguments, code, function, arguments"
   },
   {
     "title": "inline &amp; constexpr Functions - C++ Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/08-functions/05-inline-constexpr.html",
     "snippet": "05. inline & constexpr Functions - C++ Standard Curriculum inline &amp; constexpr Functions \u25cf Beginner Definition inline hints to the compiler to substitute function calls inline to eliminate call-stack overhead. constexpr specifies that a function can be evaluated at compile tim...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, amp, 05-inline-constexpr, constexpr, code, inline, example, definition"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, example, constexpr, 05-inline-constexpr, definition, inline, amp, code"
   },
   {
     "title": "C++ Lambda Expressions &amp; Closures - C++ Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/08-functions/06-lambda-expressions.html",
     "snippet": "06. Lambda Expressions - C++ Standard Curriculum C++ Lambda Expressions &amp; Closures \u25cf Advanced Definition Introduced in C++11, a lambda expression ( [captures](params) -&gt; return_type { body } ) creates an anonymous inline function object (closure) capable of capturing surro...",
     "topic": "Functions & Overloading",
-    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, amp, lambda, code, expressions, closures, 06-lambda-expressions, output, example, definition"
+    "keywords": "functions, parameters, pass by reference, function overloading, inline functions, cpp, c++, lambda, example, output, expressions, definition, amp, code, 06-lambda-expressions, closures"
   },
   {
     "title": "Fixed-Size C-Style Arrays in C++ - C++ Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/09-arrays-and-vectors/01-arrays.html",
     "snippet": "01. C-Style Fixed Arrays - C++ Standard Curriculum Fixed-Size C-Style Arrays in C++ \u25cf Beginner Definition A C-style array ( T arr[N] ) stores a fixed-length contiguous sequence of elements of the same type in memory. When passed to functions, raw arrays decay into pointers to the...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, t arr n, fixed-size, code, 01-arrays, c-style, example, arrays, definition"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, c-style, example, definition, arrays, fixed-size, 01-arrays, code, t arr n"
   },
   {
     "title": "Modern Fixed-Size std::array (C++11) - C++ Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/09-arrays-and-vectors/02-std-array.html",
     "snippet": "02. std::array (C++11) - C++ Standard Curriculum Modern Fixed-Size std::array (C++11) \u25cf Beginner Definition Provided in &lt;array&gt; , std::array&lt;T, N&gt; wraps C-style fixed arrays into an STL container supporting .size() , bounds-checked .at() , iterator traversal, and zero...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, lt array gt, modern, fixed-size, 02-std-array, code, at, std::array lt t n gt, size, example, definition"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, example, 02-std-array, std::array lt t n gt, at, definition, fixed-size, modern, size, code, lt array gt"
   },
   {
     "title": "Dynamic Arrays with std::vector - C++ Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/09-arrays-and-vectors/03-std-vector-basics.html",
     "snippet": "03. std::vector Basics - C++ Standard Curriculum Dynamic Arrays with std::vector \u25cf Intermediate Definition Provided in &lt;vector&gt; , std::vector&lt;T&gt; is a dynamic array class that automatically manages contiguous heap memory, resizing itself as elements are inserted or era...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, std::vector lt t gt, lt vector gt, dynamic, with, code, 03-std-vector-basics, example, arrays, definition"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, dynamic, example, with, definition, arrays, lt vector gt, 03-std-vector-basics, code, std::vector lt t gt"
   },
   {
     "title": "Vector Capacity, Reallocation &amp; Reserve - C++ Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/09-arrays-and-vectors/04-vector-capacity-memory.html",
     "snippet": "04. Vector Capacity & Memory - C++ Standard Curriculum Vector Capacity, Reallocation &amp; Reserve \u25cf Intermediate Definition A vector's .size() is the number of stored elements, while .capacity() is the size of currently allocated heap storage. When size exceeds capacity, the vec...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, reserve, amp, 04-vector-capacity-memory, vector, capacity, code, size, reallocation, example, definition"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, example, 04-vector-capacity-memory, reallocation, vector, definition, capacity, amp, size, code, reserve"
   },
   {
     "title": "2D Arrays &amp; Matrix Grid Processing - C++ Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/09-arrays-and-vectors/05-multidimensional-arrays.html",
     "snippet": "05. Multidimensional Grids - C++ Standard Curriculum 2D Arrays &amp; Matrix Grid Processing \u25cf Intermediate Definition A 2D array ( T matrix[R][C] or std::vector&lt;std::vector&lt;T&gt;&gt; ) stores elements in row-major contiguous memory order, accessed via double subscript index...",
     "topic": "Arrays & Vectors",
-    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, amp, code, matrix row col, 05-multidimensional-arrays, t matrix r c, processing, example, arrays, definition"
+    "keywords": "array, std::array, std::vector, dynamic array, matrix, grid, cpp, c++, processing, example, t matrix r c, matrix row col, definition, arrays, amp, code, 05-multidimensional-arrays"
   },
   {
     "title": "Pointer Basics &amp; Memory Addresses - C++ Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/10-pointers/01-pointer-basics-addresses.html",
     "snippet": "01. Pointer Basics - C++ Standard Curriculum Pointer Basics &amp; Memory Addresses \u25cf Intermediate Definition A pointer variable ( T* ptr ) holds the hexadecimal RAM address of another object. The address-of operator ( &amp; ) retrieves an object's memory address, while the derefe...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, t ptr, amp, addresses, 01-pointer-basics-addresses, code, ptr, memory, basics, example, definition"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, t ptr, example, memory, definition, 01-pointer-basics-addresses, amp, code, addresses, basics, ptr"
   },
   {
     "title": "Pointer Arithmetic &amp; Array Traversal - C++ Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/10-pointers/02-pointer-arithmetic.html",
     "snippet": "02. Pointer Arithmetic - C++ Standard Curriculum Pointer Arithmetic &amp; Array Traversal \u25cf Intermediate Definition Adding an integer k to a pointer ptr increments the raw memory address by k * sizeof(T) bytes. This forms the foundation of raw array subscript indexing ( arr[i] is...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, arithmetic, amp, code, ptr, traversal, array, 02-pointer-arithmetic, arr i, example, k sizeof t, definition"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, k sizeof t, example, 02-pointer-arithmetic, array, arithmetic, definition, traversal, arr i, amp, code, ptr"
   },
   {
     "title": "const Pointers, Pointers to const &amp; void* - C++ Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/10-pointers/03-const-and-void-pointers.html",
     "snippet": "03. const & void Pointers - C++ Standard Curriculum const Pointers, Pointers to const &amp; void* \u25cf Intermediate Definition A pointer to const ( const T* ) prevents modifying the pointed-to object. A const pointer ( T* const ) prevents reassigning the pointer address. A generic p...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, amp, const, code, 03-const-and-void-pointers, const t, pointers, void, t const, example, definition"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, t const, 03-const-and-void-pointers, example, const, void, definition, pointers, amp, code, const t"
   },
   {
     "title": "Pointers vs References Comparison - C++ Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/10-pointers/04-pointers-and-references.html",
     "snippet": "04. Pointers vs References - C++ Standard Curriculum Pointers vs References Comparison \u25cf Intermediate Definition A reference ( T&amp; ) is an immovable alias bound at initialization that cannot be null. A pointer ( T* ) is an independent variable that can be null, reassigned, or ...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, t amp, code, references, comparison, pointers, 04-pointers-and-references, example, definition"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, example, t amp, references, definition, pointers, comparison, code, 04-pointers-and-references"
   },
   {
     "title": "Dynamic Allocation (new &amp; delete Hazards) - C++ Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/10-pointers/05-dynamic-memory-allocation.html",
     "snippet": "05. Dynamic Memory Allocation - C++ Standard Curriculum Dynamic Allocation (new &amp; delete Hazards) \u25cf Intermediate Definition Raw dynamic allocation uses new to allocate heap storage and delete (or delete[] for arrays) to free it. Forgetting to deallocate results in memory leak...",
     "topic": "Pointers & References",
-    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, 05-dynamic-memory-allocation, amp, dynamic, delete, code, allocation, new, example, hazards, definition"
+    "keywords": "pointer, memory address, reference, pointer arithmetic, void pointer, cpp, c++, allocation, dynamic, hazards, example, new, definition, 05-dynamic-memory-allocation, amp, code, delete"
   },
   {
     "title": "C-Style Char Arrays vs std::string - C++ Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/11-strings/01-c-strings-vs-std-string.html",
     "snippet": "01. C-Strings vs std::string - C++ Standard Curriculum C-Style Char Arrays vs std::string \u25cf Intermediate Definition C-strings are raw null-terminated ( '\\0' ) character arrays ( char str[] = \"hello\"; ). ISO C++ provides std::string , a dynamic container wrapper that eliminates ma...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, char, char str hello, code, 01-c-strings-vs-std-string, c-style, example, arrays, definition"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, c-style, example, 01-c-strings-vs-std-string, arrays, definition, char str hello, char, code"
   },
   {
     "title": "std::string Concatenation &amp; Methods - C++ Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/11-strings/02-std-string-operations.html",
     "snippet": "02. std::string Operations - C++ Standard Curriculum std::string Concatenation &amp; Methods \u25cf Intermediate Definition std::string supports overloaded + and += concatenation operators, length inspection via .length() / .size() , .empty() checks, element addition via .push_back() ...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, std::stoi, 02-std-string-operations, conversions, std::stof, methods, std::to_string, number, definition, append, amp, length, empty"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, std::stof, number, operations, conversions, length, amp, 02-std-string-operations, push_back, methods, std::stoi, code, table"
   },
   {
     "title": "Substring Searching &amp; String Manipulation - C++ Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/11-strings/03-string-search-and-manipulation.html",
     "snippet": "03. Search & Manipulation - C++ Standard Curriculum Substring Searching &amp; String Manipulation \u25cf Intermediate Definition std::string provides .find() and .rfind() to locate substring index offsets (returning std::string::npos on failure), .substr(pos, count) to slice substring...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, 03-string-search-and-manipulation, manipulation, find, find sub pos 0, erase, rfind, insertion, rfind sub pos npos, replacement, substr pos count, definition, amp"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, manipulation, searching, substring, std::string::npos, erase, substr pos count, amp, insert pos str, rfind sub pos npos, erase pos count, size_t, find"
   },
   {
     "title": "Non-Owning std::string_view (C++17) - C++ Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/11-strings/04-std-string-view-cpp17.html",
     "snippet": "04. std::string_view (C++17) - C++ Standard Curriculum Non-Owning std::string_view (C++17) \u25cf Intermediate Definition Introduced in C++17, std::string_view (in &lt;string_view&gt; ) provides a non-owning read-only pointer + length reference to any sequence of characters (C-string,...",
     "topic": "Strings & String Views",
-    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, 04-std-string-view-cpp17, lt string_view gt, code, non-owning, std::string_view, example, definition"
+    "keywords": "std::string, string_view, c-strings, concatenation, cpp, c++, example, definition, 04-std-string-view-cpp17, std::string_view, lt string_view gt, code, non-owning"
   },
   {
     "title": "Classes &amp; Objects in C++ - C++ Curriculum",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/01-classes-and-objects.html",
     "snippet": "01. Classes & Objects - C++ Standard Curriculum Classes &amp; Objects in C++ \u25cf Intermediate Definition A class defines a user-defined blueprint combining data members (state) and member functions (behavior). An object is an instantiated instance of a class occupying memory. \ud83d\udca1 Cod...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, amp, 01-classes-and-objects, objects, code, classes, example, definition"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, example, 01-classes-and-objects, classes, definition, objects, amp, code"
   },
   {
     "title": "Access Specifiers &amp; Encapsulation - C++ Curriculum",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/02-access-specifiers-encapsulation.html",
     "snippet": "02. Access Specifiers & Encapsulation - C++ Standard Curriculum Access Specifiers &amp; Encapsulation \u25cf Intermediate Definition Encapsulation bundles data and methods together while hiding implementation details behind private access specifiers, exposing controlled validation int...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, specifiers, access, private, amp, code, 02-access-specifiers-encapsulation, public, example, definition"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, access, example, public, private, definition, amp, code, 02-access-specifiers-encapsulation, specifiers"
   },
   {
     "title": "Constructors &amp; Member Initializer Lists - C++ Curriculum",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/03-constructors-initializer-lists.html",
     "snippet": "03. Constructors & Initializer Lists - C++ Standard Curriculum Constructors &amp; Member Initializer Lists \u25cf Intermediate Definition A constructor initializes an object upon creation. Member initializer lists ( Class() : member1(val1) {} ) initialize members directly prior to the...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, initializer, amp, class : member1 val1, const, lists, code, member, constructors, 03-constructors-initializer-lists"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, lists, constructors, example, const, class : member1 val1, 03-constructors-initializer-lists, definition, amp, member"
   },
   {
     "title": "Destructors &amp; RAII Lifecycle - C++ Curriculum",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/04-destructors-and-raii.html",
     "snippet": "04. Destructors & RAII - C++ Standard Curriculum Destructors &amp; RAII Lifecycle \u25cf Intermediate Definition A destructor ( ~Class() ) automatically executes when an object leaves scope. Under RAII, resource cleanup (closing files, releasing heap memory) is bound to object destruc...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, amp, destructors, code, 04-destructors-and-raii, lifecycle, example, raii, definition"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, raii, example, destructors, lifecycle, definition, 04-destructors-and-raii, amp, code"
   },
   {
     "title": "Inheritance Basics in C++ - C++ Curriculum",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/05-inheritance-basics.html",
     "snippet": "05. Inheritance Basics - C++ Standard Curriculum Inheritance Basics in C++ \u25cf Intermediate Definition Inheritance ( class Derived : public Base ) enables a derived class to inherit member variables and methods from a base class, promoting code reuse and establishing \"is-a\" relatio...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, class derived : public base, 05-inheritance-basics, code, basics, example, definition"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, example, class derived : public base, definition, 05-inheritance-basics, code, basics"
   },
   {
     "title": "Virtual Functions, Vtables &amp; Dynamic Polymorphism - C++ Curriculum",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/06-virtual-functions-polymorphism.html",
     "snippet": "06. Virtual Functions & Polymorphism - C++ Standard Curriculum Virtual Functions, Vtables &amp; Dynamic Polymorphism \u25cf Advanced Definition Declaring a base class function virtual enables dynamic dispatch at runtime via a virtual method table (vtable). Derived classes override it ...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, amp, dynamic, vtables, virtual, override, code, virtual base default, 06-virtual-functions-polymorphism, functions"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, dynamic, functions, override, example, virtual base default, virtual, 06-virtual-functions-polymorphism, vtables, definition"
   },
   {
     "title": "Abstract Classes &amp; Pure Virtual Interfaces - C++ Curriculum",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/07-abstract-classes-interfaces.html",
     "snippet": "07. Abstract Classes - C++ Standard Curriculum Abstract Classes &amp; Pure Virtual Interfaces \u25cf Advanced Definition A class containing at least one pure virtual function ( virtual void method() = 0; ) is an Abstract Class and cannot be instantiated directly. It defines a pure int...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, virtual void method 0, amp, virtual, 07-abstract-classes-interfaces, code, pure, classes, interfaces, abstract"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, 07-abstract-classes-interfaces, abstract, example, virtual, classes, pure, definition, amp, code"
   },
   {
     "title": "Custom Operator Overloading - C++ Curriculum",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/12-object-oriented-programming/08-operator-overloading.html",
     "snippet": "08. Operator Overloading - C++ Standard Curriculum Custom Operator Overloading \u25cf Advanced Definition Operator overloading allows user-defined classes to redefine standard C++ operators (e.g. + , == , &lt;&lt; , [] ) to provide intuitive syntax for custom domain types. \ud83d\udca1 Code Exam...",
     "topic": "OOP Concepts in C++",
-    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, 08-operator-overloading, code, operator, overloading, custom, lt lt, example, definition"
+    "keywords": "oop, class, object, inheritance, polymorphism, encapsulation, virtual functions, cpp, c++, example, operator, 08-operator-overloading, definition, lt lt, code, custom, overloading"
   },
   {
     "title": "Stack Frame vs Heap Dynamic Memory - C++ Curriculum",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/01-stack-vs-heap-memory.html",
     "snippet": "01. Stack vs Heap Memory - C++ Standard Curriculum Stack Frame vs Heap Dynamic Memory \u25cf Advanced Definition Stack memory manages local function variables automatically using push/pop stack frames with fast CPU register access and limited size. Heap memory provides large dynamic s...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, dynamic, 01-stack-vs-heap-memory, heap, code, memory, stack, frame, example, definition"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, dynamic, example, memory, 01-stack-vs-heap-memory, frame, definition, heap, code, stack"
   },
   {
     "title": "Raw Dynamic Allocation: new &amp; delete - C++ Curriculum",
@@ -596,7 +596,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/02-new-and-delete.html",
     "snippet": "02. new & delete Expressions - C++ Standard Curriculum Raw Dynamic Allocation: new &amp; delete \u25cf Advanced Definition The new operator allocates heap memory and calls the object's constructor. The delete operator calls the object's destructor and frees heap memory. For arrays all...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, amp, dynamic, raw, code, 02-new-and-delete, new t n, allocation:, example, definition"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, raw, dynamic, 02-new-and-delete, example, allocation:, new t n, definition, amp, code"
   },
   {
     "title": "RAII (Resource Acquisition Is Initialization) - C++ Curriculum",
@@ -606,7 +606,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/03-raii-resource-management.html",
     "snippet": "03. RAII Resource Management - C++ Standard Curriculum RAII (Resource Acquisition Is Initialization) \u25cf Advanced Definition RAII is C++'s core memory management idiom: encapsulate resources (heap memory, file handles, mutex locks) inside stack-allocated wrapper objects whose const...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, resource, initialization, acquisition, code, example, 03-raii-resource-management, raii, definition"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, acquisition, raii, example, 03-raii-resource-management, definition, code, resource, initialization"
   },
   {
     "title": "std::unique_ptr Deep Dive (Exclusive Ownership) - C++ Curriculum",
@@ -616,7 +616,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/04-std-unique-ptr.html",
     "snippet": "04. std::unique_ptr Deep Dive - C++ Standard Curriculum std::unique_ptr Deep Dive (Exclusive Ownership) \u25cf Advanced Definition &amp; Core Mechanics std::unique_ptr&lt;T&gt; is a zero-overhead smart pointer that enforces Exclusive Ownership over a heap resource. It deleted its copy...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, std::make_unique lt t gt args, expected, std::move, functions, core, mechanics, dive, example, exclusive"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, functions, uptr reset newptr, mechanics, core, operations, complete, std::unique_ptr lt t gt, amp, example"
   },
   {
     "title": "std::shared_ptr Deep Dive (Shared Reference Counting) - C++ Curriculum",
@@ -626,7 +626,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/05-std-shared-ptr.html",
     "snippet": "05. std::shared_ptr Deep Dive - C++ Standard Curriculum std::shared_ptr Deep Dive (Shared Reference Counting) \u25cf Advanced Definition &amp; Control Block Architecture std::shared_ptr&lt;T&gt; manages shared ownership of a heap resource using a dynamically allocated Control Block . ...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, counting, sptr unique, reference, expected, factory, use_count 1, std::make_shared lt t gt args, 05-std-shared-ptr, mechanics"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, mechanics, sptr use_count, architecture, amp, complete, counting, example, std::make_shared lt t gt args, 05-std-shared-ptr"
   },
   {
     "title": "std::weak_ptr Deep Dive (Non-Owning Observer & Cycle Breaking) - C++ Curriculum",
@@ -636,7 +636,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/06-std-weak-ptr.html",
     "snippet": "06. std::weak_ptr Deep Dive - C++ Standard Curriculum std::weak_ptr Deep Dive (Non-Owning Observer & Cycle Breaking) \u25cf Advanced Definition &amp; Why We Need It std::weak_ptr&lt;T&gt; holds a non-owning reference to an object managed by std::shared_ptr without incrementing the str...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, need, std::weak_ptr, cycle, expected, wptr lock, accessing, breaking, dive, definition"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, target, data, complete, amp, circular, std::weak_ptr, safely, wptr lock, std::weak_ptr lt t gt"
   },
   {
     "title": "Rule of Zero, Three, and Five - C++ Curriculum",
@@ -646,7 +646,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/13-memory-management/07-rule-of-zero-three-five.html",
     "snippet": "07. Rule of Zero, Three, and Five - C++ Standard Curriculum Rule of Zero, Three, and Five \u25cf Advanced Definition The C++ Rule of Control: Rule of 3 (C++98): If a class defines a custom Destructor, Copy Constructor, or Copy Assignment operator, it must explicitly define all three. ...",
     "topic": "Memory Management & Smart Pointers",
-    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, zero, five, code, three, 07-rule-of-zero-three-five, and, example, rule, definition"
+    "keywords": "smart pointers, unique_ptr, shared_ptr, weak_ptr, new, delete, dynamic memory, cpp, c++, rule, zero, example, three, definition, five, 07-rule-of-zero-three-five, code, and"
   },
   {
     "title": "C++ Structures (struct) - C++ Curriculum",
@@ -656,7 +656,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/14-structures-and-enums/01-struct-basics.html",
     "snippet": "01. C++ Structures - C++ Standard Curriculum C++ Structures (struct) \u25cf Intermediate Definition In C++, a struct is identical to a class except that its members default to public access. It is primarily used for Plain Old Data (POD) aggregates. \ud83d\udca1 Code Example #include &lt;iostream...",
     "topic": "C++ Structures (struct)",
-    "keywords": "cpp, 01 struct basics, structures, code, struct, class, 01-struct-basics, public, example, definition"
+    "keywords": "cpp, 01 struct basics, structures, example, public, struct, class, definition, 01-struct-basics, code"
   },
   {
     "title": "Strongly Typed Enums (enum class) - C++ Curriculum",
@@ -666,7 +666,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/14-structures-and-enums/02-enums-and-scoped-enum-class.html",
     "snippet": "02. Enums & enum class - C++ Standard Curriculum Strongly Typed Enums (enum class) \u25cf Intermediate Definition C++11 introduced enum class (strongly typed / scoped enumerations) to prevent scope pollution and accidental implicit conversions to integer types that occur with legacy u...",
     "topic": "Strongly Typed Enums (enum class)",
-    "keywords": "cpp, 02 enums and scoped enum class, enum class, 02-enums-and-scoped-enum-class, enums, code, typed, class, strongly, example, enum, definition"
+    "keywords": "cpp, 02 enums and scoped enum class, example, enums, class, typed, strongly, definition, enum class, 02-enums-and-scoped-enum-class, enum, code"
   },
   {
     "title": "C++ Standard Template Library (STL) Architecture - C++ Curriculum",
@@ -676,7 +676,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/01-stl-overview-containers.html",
     "snippet": "01. STL Overview - C++ Standard Curriculum C++ Standard Template Library (STL) Architecture \u25cf Intermediate Definition The C++ Standard Template Library (STL) is a powerful collection of generic data structures, iterators, and algorithms. Its three pillars\u2014Containers (data storage...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, 01-stl-overview-containers, standard, code, template, architecture, library, example, definition"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, example, definition, 01-stl-overview-containers, architecture, library, code, standard, template"
   },
   {
     "title": "Sequence Containers: vector, deque &amp; list - C++ Curriculum",
@@ -686,7 +686,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/02-sequence-containers-vector-deque-list.html",
     "snippet": "02. Sequence Containers - C++ Standard Curriculum Sequence Containers: vector, deque &amp; list \u25cf Intermediate Definition Sequence containers maintain sequential order: std::vector : Contiguous dynamic array (O(1) random access, fast push_back). std::deque : Double-ended queue (O...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, amp, std::vector, std::list, code, 02-sequence-containers-vector-deque-list, deque, std::deque, definition"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, containers:, example, std::vector, definition, deque, 02-sequence-containers-vector-deque-list, amp, std::list"
   },
   {
     "title": "Associative Ordered Containers: std::map &amp; std::set - C++ Curriculum",
@@ -696,7 +696,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/03-associative-containers-map-set.html",
     "snippet": "03. Associative Containers - C++ Standard Curriculum Associative Ordered Containers: std::map &amp; std::set \u25cf Intermediate Definition std::map&lt;K, V&gt; (key-value dictionary) and std::set&lt;T&gt; (unique value collection) store sorted data structured internally as Red-Black ...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::map lt k v gt, o log n, amp, associative, std::set lt t gt, code, ordered, std::map"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, containers:, associative, example, ordered, std::set, std::map, std::set lt t gt, std::map lt k v gt"
   },
   {
     "title": "Unordered Hash Containers: std::unordered_map &amp; set - C++ Curriculum",
@@ -706,7 +706,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/04-unordered-containers.html",
     "snippet": "04. Unordered Containers - C++ Standard Curriculum Unordered Hash Containers: std::unordered_map &amp; set \u25cf Intermediate Definition Introduced in C++11, std::unordered_map&lt;K, V&gt; and std::unordered_set&lt;T&gt; store unsorted elements in hash tables, delivering average-case...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::unordered_set lt t gt, 04-unordered-containers, amp, hash, code, std::unordered_map, o 1, containers:"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, hash, containers:, std::unordered_map lt k v gt, std::unordered_map, example, 04-unordered-containers, definition, amp"
   },
   {
     "title": "Container Adapters: stack, queue &amp; priority_queue - C++ Curriculum",
@@ -716,7 +716,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/05-container-adapters-stack-queue.html",
     "snippet": "05. Container Adapters - C++ Standard Curriculum Container Adapters: stack, queue &amp; priority_queue \u25cf Intermediate Definition Container adapters wrap underlying sequence containers to restrict access interfaces: std::stack : Last-In First-Out (LIFO) stack interface (push, pop,...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::queue, amp, queue, 05-container-adapters-stack-queue, adapters:, code, priority_queue, std::priority_queue"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::stack, example, priority_queue, std::priority_queue, adapters:, container, definition, std::queue"
   },
   {
     "title": "Iterators &amp; Range Traversal - C++ Curriculum",
@@ -726,7 +726,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/06-iterators.html",
     "snippet": "06. Iterators - C++ Standard Curriculum Iterators &amp; Range Traversal \u25cf Intermediate Definition Iterators are generalized pointer objects that connect STL containers with generic algorithms. Standard iterators include Input, Output, Forward, Bidirectional, and RandomAccess iter...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, range, amp, 06-iterators, cbegin, cend, code, traversal, end"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, range, example, cbegin, 06-iterators, end, definition, traversal, cend"
   },
   {
     "title": "Generic STL Algorithms (&lt;algorithm&gt; &amp; &lt;numeric&gt;) - C++ Curriculum",
@@ -736,7 +736,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/15-stl/07-stl-algorithms.html",
     "snippet": "07. STL Algorithms - C++ Standard Curriculum Generic STL Algorithms (&lt;algorithm&gt; &amp; &lt;numeric&gt;) \u25cf Intermediate Definition The &lt;algorithm&gt; and &lt;numeric&gt; headers supply optimized generic algorithms: std::sort , std::find , std::binary_search , std::lower_b...",
     "topic": "C++ Standard Template Library (STL)",
-    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::sort, std::find, find, adjacent, std::lower_bound beg end val, std::binary_search, numeric, algorithm"
+    "keywords": "stl, containers, vector, list, map, set, iterators, algorithms, cpp, c++, std::upper_bound, range, searching, std::nth_element, quick, adjacent, std::find, std::binary_search"
   },
   {
     "title": "Function Templates &amp; Type Deduction - C++ Curriculum",
@@ -746,7 +746,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/16-templates/01-function-templates.html",
     "snippet": "01. Function Templates - C++ Standard Curriculum Function Templates &amp; Type Deduction \u25cf Advanced Definition A function template ( template&lt;typename T&gt; void foo(T x) ) acts as a pattern from which the compiler generates concrete function instances based on argument types ...",
     "topic": "Function Templates &amp; Type Deduction",
-    "keywords": "cpp, 01 function templates, amp, templates, deduction, 01-function-templates, code, function, type, example, definition"
+    "keywords": "cpp, 01 function templates, type, example, 01-function-templates, deduction, definition, templates, function, amp, code"
   },
   {
     "title": "Class Templates &amp; CTAD - C++ Curriculum",
@@ -756,7 +756,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/16-templates/02-class-templates.html",
     "snippet": "02. Class Templates - C++ Standard Curriculum Class Templates &amp; CTAD \u25cf Advanced Definition A class template ( template&lt;typename T&gt; class Box ) allows building generic classes operating on any data type. C++17 Class Template Argument Deduction (CTAD) allows inferring tem...",
     "topic": "Class Templates &amp; CTAD",
-    "keywords": "cpp, 02 class templates, amp, templates, 02-class-templates, code, class, ctad, example, definition"
+    "keywords": "cpp, 02 class templates, example, ctad, class, definition, 02-class-templates, templates, amp, code"
   },
   {
     "title": "Template Specialization - C++ Curriculum",
@@ -766,7 +766,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/16-templates/03-template-specialization.html",
     "snippet": "03. Specialization - C++ Standard Curriculum Template Specialization \u25cf Advanced Definition Template specialization ( template&lt;&gt; class Box&lt;bool&gt; ) allows customizing a template's implementation specifically for a particular type or combination of types (e.g. std::vecto...",
     "topic": "Template Specialization",
-    "keywords": "cpp, 03 template specialization, specialization, code, template, std::vector lt bool gt, 03-template-specialization, example, definition"
+    "keywords": "cpp, 03 template specialization, example, std::vector lt bool gt, specialization, definition, 03-template-specialization, code, template"
   },
   {
     "title": "Variadic Templates &amp; Fold Expressions (C++17) - C++ Curriculum",
@@ -776,7 +776,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/16-templates/04-variadic-templates.html",
     "snippet": "04. Variadic Templates - C++ Standard Curriculum Variadic Templates &amp; Fold Expressions (C++17) \u25cf Advanced Definition Introduced in C++11, variadic templates accept a variable number of template parameters via parameter packs ( typename... Args ). C++17 fold expressions ( (......",
     "topic": "Variadic Templates &amp; Fold Expressions (C++17)",
-    "keywords": "cpp, 04 variadic templates, amp, templates, args, fold, code, 04-variadic-templates, expressions, variadic, typename args, example, definition"
+    "keywords": "cpp, 04 variadic templates, example, variadic, typename args, args, expressions, 04-variadic-templates, definition, templates, amp, fold, code"
   },
   {
     "title": "try, catch &amp; throw Basics - C++ Curriculum",
@@ -786,7 +786,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/17-exception-handling/01-try-catch-throw-basics.html",
     "snippet": "01. try-catch-throw - C++ Standard Curriculum try, catch &amp; throw Basics \u25cf Intermediate Definition C++ exception handling separates normal execution code inside a try block from error handling logic in a catch handler. An exception object is emitted using the throw keyword whe...",
     "topic": "try, catch &amp; throw Basics",
-    "keywords": "cpp, 01 try catch throw basics, amp, catch, code, throw, basics, 01-try-catch-throw-basics, try, example, definition"
+    "keywords": "cpp, 01 try catch throw basics, 01-try-catch-throw-basics, example, definition, code, try, amp, catch, basics, throw"
   },
   {
     "title": "Standard Exceptions &amp; Custom Exception Classes - C++ Curriculum",
@@ -796,7 +796,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/17-exception-handling/02-standard-exceptions.html",
     "snippet": "02. Standard Exceptions - C++ Standard Curriculum Standard Exceptions &amp; Custom Exception Classes \u25cf Intermediate Definition The &lt;stdexcept&gt; header defines standard exception classes inheriting from std::exception (e.g. std::runtime_error , std::invalid_argument , std::ou...",
     "topic": "Standard Exceptions &amp; Custom Exception Classes",
-    "keywords": "cpp, 02 standard exceptions, 02-standard-exceptions, exception, amp, exceptions, std::exception, std::invalid_argument, standard, code, lt stdexcept gt, custom, std::out_of_range, what, classes, std::runtime_error, example, definition"
+    "keywords": "cpp, 02 standard exceptions, standard, example, std::invalid_argument, exception, std::out_of_range, classes, definition, 02-standard-exceptions, code, lt stdexcept gt, what, amp, std::exception, exceptions, custom, std::runtime_error"
   },
   {
     "title": "Exception Safety Guarantees &amp; noexcept - C++ Curriculum",
@@ -806,7 +806,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/17-exception-handling/03-exception-safety-guarantees.html",
     "snippet": "03. Exception Safety Guarantees - C++ Standard Curriculum Exception Safety Guarantees &amp; noexcept \u25cf Advanced Definition Exception safety guarantees describe program integrity when an exception occurs: Basic Guarantee: No memory leaks occur; invariants are preserved. Strong Gua...",
     "topic": "Exception Safety Guarantees &amp; noexcept",
-    "keywords": "cpp, 03 exception safety guarantees, exception, amp, noexcept, 03-exception-safety-guarantees, code, safety, guarantees, example, definition"
+    "keywords": "cpp, 03 exception safety guarantees, guarantees, noexcept, example, exception, definition, safety, amp, code, 03-exception-safety-guarantees"
   },
   {
     "title": "Text File Streams (ifstream &amp; ofstream) - C++ Curriculum",
@@ -816,7 +816,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/18-file-handling/01-text-file-streams.html",
     "snippet": "01. Text File Streams - C++ Standard Curriculum Text File Streams (ifstream &amp; ofstream) \u25cf Intermediate Definition The &lt;fstream&gt; header provides std::ofstream (file output stream) to write formatted text to disk and std::ifstream (file input stream) to read text files li...",
     "topic": "Text File Streams (ifstream &amp; ofstream)",
-    "keywords": "cpp, 01 text file streams, streams, lt fstream gt, std::ofstream, amp, std::ifstream, 01-text-file-streams, text, code, ifstream, ofstream, file, std::getline, example, definition"
+    "keywords": "cpp, 01 text file streams, example, lt fstream gt, std::ofstream, ifstream, std::getline, streams, definition, 01-text-file-streams, file, ofstream, std::ifstream, amp, code, text"
   },
   {
     "title": "Binary File I/O (read &amp; write) - C++ Curriculum",
@@ -826,7 +826,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/18-file-handling/02-binary-file-io.html",
     "snippet": "02. Binary File I/O - C++ Standard Curriculum Binary File I/O (read &amp; write) \u25cf Intermediate Definition Opening files with std::ios::binary flag enables direct binary transfer of POD struct memory to disk using file.write(reinterpret_cast&lt;char*&gt;(&amp;obj), sizeof(obj)) a...",
     "topic": "Binary File I/O (read &amp; write)",
-    "keywords": "cpp, 02 binary file io, 02-binary-file-io, amp, write, file read, code, file, read, std::ios::binary, binary, example, definition"
+    "keywords": "cpp, 02 binary file io, std::ios::binary, write, example, file read, definition, file, 02-binary-file-io, amp, binary, code, read"
   },
   {
     "title": "File Stream Error Handling &amp; State Flags - C++ Curriculum",
@@ -836,7 +836,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/18-file-handling/03-stream-error-handling.html",
     "snippet": "03. Stream Error Handling - C++ Standard Curriculum File Stream Error Handling &amp; State Flags \u25cf Intermediate Definition C++ stream state flags monitor file I/O operations: file.is_open() : Verifies file opened successfully. file.fail() : Set when formatting or parsing errors o...",
     "topic": "File Stream Error Handling &amp; State Flags",
-    "keywords": "cpp, 03 stream error handling, amp, file eof, error, handling, code, 03-stream-error-handling, file, file fail, state, stream, flags, file bad, file is_open, example, definition"
+    "keywords": "cpp, 03 stream error handling, example, file fail, 03-stream-error-handling, flags, file is_open, state, error, stream, definition, file eof, file, amp, file bad, code, handling"
   },
   {
     "title": "Preprocessor Directives &amp; Macro Hazards - C++ Curriculum",
@@ -846,7 +846,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/19-preprocessor-and-build/01-preprocessor-directives-macros.html",
     "snippet": "01. Preprocessor Directives - C++ Standard Curriculum Preprocessor Directives &amp; Macro Hazards \u25cf Intermediate Definition The preprocessor transforms source code text before actual compilation using directives ( #include , #define , #ifdef ). In modern C++, prefer constexpr con...",
     "topic": "Preprocessor Directives &amp; Macro Hazards",
-    "keywords": "cpp, 01 preprocessor directives macros, amp, constexpr, code, macro, include, 01-preprocessor-directives-macros, preprocessor, directives, inline, ifdef, example, hazards, define, definition"
+    "keywords": "cpp, 01 preprocessor directives macros, hazards, define, 01-preprocessor-directives-macros, example, ifdef, constexpr, preprocessor, directives, include, definition, inline, amp, code, macro"
   },
   {
     "title": "Header Files, Include Guards &amp; #pragma once - C++ Curriculum",
@@ -856,7 +856,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/19-preprocessor-and-build/02-header-files-and-guards.html",
     "snippet": "02. Header Files & Guards - C++ Standard Curriculum Header Files, Include Guards &amp; #pragma once \u25cf Intermediate Definition Header files ( .hpp / .h ) declare class interfaces and function prototypes. Include guards ( #ifndef HEADER_H ... #endif ) or #pragma once prevent multip...",
     "topic": "Header Files, Include Guards &amp; #pragma once",
-    "keywords": "cpp, 02 header files and guards, guards, amp, header, once, pragma, include, code, pragma once, hpp, definition, ifndef header_h endif, 02-header-files-and-guards, example, files"
+    "keywords": "cpp, 02 header files and guards, pragma once, ifndef header_h endif, 02-header-files-and-guards, example, hpp, include, guards, definition, header, code, amp, files, pragma, once"
   },
   {
     "title": "Compilation Pipeline &amp; Linker Errors - C++ Curriculum",
@@ -866,7 +866,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/19-preprocessor-and-build/03-compilation-and-linking.html",
     "snippet": "03. Compilation & Linking - C++ Standard Curriculum Compilation Pipeline &amp; Linker Errors \u25cf Intermediate Definition The C++ build pipeline converts source files ( .cpp ) into preprocessed files, then machine object code ( .o / .obj ), and finally links all object files and lib...",
     "topic": "Compilation Pipeline &amp; Linker Errors",
-    "keywords": "cpp, 03 compilation and linking, amp, linker, code, pipeline, obj, undefined reference to, errors, compilation, example, 03-compilation-and-linking, definition"
+    "keywords": "cpp, 03 compilation and linking, errors, example, obj, undefined reference to, compilation, definition, 03-compilation-and-linking, pipeline, linker, amp, code"
   },
   {
     "title": "CMake Build System (CMakeLists.txt) - C++ Curriculum",
@@ -876,7 +876,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/19-preprocessor-and-build/04-cmake-build-system.html",
     "snippet": "04. CMake Build System - C++ Standard Curriculum CMake Build System (CMakeLists.txt) \u25cf Intermediate Definition CMake is the industry-standard meta-build system for C++ projects. A CMakeLists.txt file specifies target executables, compiler flags, standards requirements, and third-...",
     "topic": "CMake Build System (CMakeLists.txt)",
-    "keywords": "cpp, 04 cmake build system, cmakelists txt, txt, cmakelists, code, cmake, system, 04-cmake-build-system, build, example, definition"
+    "keywords": "cpp, 04 cmake build system, txt, example, cmakelists, 04-cmake-build-system, definition, build, system, cmakelists txt, code, cmake"
   },
   {
     "title": "Automatic Type Deduction (auto &amp; decltype) - C++ Curriculum",
@@ -886,7 +886,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/01-auto-and-decltype.html",
     "snippet": "01. auto & decltype - C++ Standard Curriculum Automatic Type Deduction (auto &amp; decltype) \u25cf Advanced Definition Introduced in C++11, auto deduces variable types at compile time from their initializer expressions. decltype(expr) inspects and yields the exact declared type of an...",
     "topic": "Automatic Type Deduction (auto &amp; decltype)",
-    "keywords": "cpp, 01 auto and decltype, amp, deduction, code, decltype, type, decltype expr, auto, 01-auto-and-decltype, automatic, example, definition"
+    "keywords": "cpp, 01 auto and decltype, type, auto, decltype, example, deduction, definition, amp, code, automatic, 01-auto-and-decltype, decltype expr"
   },
   {
     "title": "Move Semantics, Rvalues &amp; std::move Cast - C++ Curriculum",
@@ -896,7 +896,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/02-move-semantics-and-rvalue-references.html",
     "snippet": "02. Move Semantics - C++ Standard Curriculum Move Semantics, Rvalues &amp; std::move Cast \u25cf Advanced Definition &amp; Technical Accuracy Introduced in C++11, Move Semantics transfers internal heap resources from temporary or expiring objects (rvalues/xvalues) to new owners instea...",
     "topic": "Move Semantics, Rvalues &amp; std::move Cast",
-    "keywords": "cpp, 02 move semantics and rvalue references, amp, semantics, cast, 02-move-semantics-and-rvalue-references, code, technical, std::move x, static_cast lt t amp amp gt x, move, accuracy, t amp amp, std::move, complete, example, rvalues, definition"
+    "keywords": "cpp, 02 move semantics and rvalue references, semantics, cast, static_cast lt t amp amp gt x, example, t amp amp, 02-move-semantics-and-rvalue-references, definition, technical, code, complete, amp, std::move x, accuracy, move, rvalues, std::move"
   },
   {
     "title": "Compile-Time Evaluation (constexpr &amp; C++20 consteval) - C++ Curriculum",
@@ -906,7 +906,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/03-constexpr-and-consteval.html",
     "snippet": "03. constexpr & consteval - C++ Standard Curriculum Compile-Time Evaluation (constexpr &amp; C++20 consteval) \u25cf Advanced Definition constexpr functions can be evaluated at compile time if arguments are constant expressions. C++20 consteval defines an immediate function that MUST ...",
     "topic": "Compile-Time Evaluation (constexpr &amp; C++20 consteval)",
-    "keywords": "cpp, 03 constexpr and consteval, 03-constexpr-and-consteval, amp, constexpr, code, evaluation, example, compile-time, consteval, definition"
+    "keywords": "cpp, 03 constexpr and consteval, example, 03-constexpr-and-consteval, constexpr, consteval, definition, compile-time, amp, code, evaluation"
   },
   {
     "title": "Modern Vocabulary Types: std::optional, std::variant &amp; std::any - C++ Curriculum",
@@ -916,7 +916,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/04-optional-variant-any.html",
     "snippet": "04. Vocabulary Types - C++ Standard Curriculum Modern Vocabulary Types: std::optional, std::variant &amp; std::any \u25cf Advanced Definition Introduced in C++17: std::optional&lt;T&gt; : Represents a value that may or may not exist (eliminating null pointers). std::variant&lt;T1, T2&...",
     "topic": "Modern Vocabulary Types: std::optional, std::variant &amp; std::any",
-    "keywords": "cpp, 04 optional variant any, std::variant lt t1 t2 gt, 04-optional-variant-any, amp, modern, std::optional lt t gt, code, std::optional, example, std::variant, definition, types:, vocabulary, std::any"
+    "keywords": "cpp, 04 optional variant any, 04-optional-variant-any, example, std::variant lt t1 t2 gt, types:, std::optional lt t gt, definition, amp, modern, std::any, std::optional, vocabulary, code, std::variant"
   },
   {
     "title": "Structured Bindings (C++17) - C++ Curriculum",
@@ -926,7 +926,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/05-structured-bindings.html",
     "snippet": "05. Structured Bindings - C++ Standard Curriculum Structured Bindings (C++17) \u25cf Advanced Definition Introduced in C++17, structured bindings ( auto [x, y] = expression; ) unpack tuple-like types, std::pair , C-style arrays, and public data member structs directly into distinct na...",
     "topic": "Structured Bindings (C++17)",
-    "keywords": "cpp, 05 structured bindings, std::pair, bindings, structured, code, auto x y expression, example, 05-structured-bindings, definition"
+    "keywords": "cpp, 05 structured bindings, structured, example, auto x y expression, 05-structured-bindings, std::pair, definition, code, bindings"
   },
   {
     "title": "C++20 Concepts &amp; Type Constraints (requires) - C++ Curriculum",
@@ -936,7 +936,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/06-cpp20-concepts.html",
     "snippet": "06. C++20 Concepts - C++ Standard Curriculum C++20 Concepts &amp; Type Constraints (requires) \u25cf Advanced Definition Introduced in ISO C++20, Concepts (in &lt;concepts&gt; ) constrain template arguments at compile time (e.g. template&lt;std::integral T&gt; ), replacing SFINAE with...",
     "topic": "C++20 Concepts &amp; Type Constraints (requires)",
-    "keywords": "cpp, 06 cpp20 concepts, constraints, amp, concepts, code, requires, type, lt concepts gt, 06-cpp20-concepts, example, definition"
+    "keywords": "cpp, 06 cpp20 concepts, requires, type, 06-cpp20-concepts, concepts, example, definition, code, lt concepts gt, amp, constraints"
   },
   {
     "title": "C++20 Ranges &amp; Composable Views - C++ Curriculum",
@@ -946,7 +946,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/20-modern-cpp/07-cpp20-ranges.html",
     "snippet": "07. C++20 Ranges - C++ Standard Curriculum C++20 Ranges &amp; Composable Views \u25cf Advanced Definition Introduced in ISO C++20, the Ranges library (in &lt;ranges&gt; ) allows composing lazy, zero-allocation algorithms using pipe syntax ( std::views::filter | std::views::transform )...",
     "topic": "C++20 Ranges &amp; Composable Views",
-    "keywords": "cpp, 07 cpp20 ranges, amp, composable, lt ranges gt, code, ranges, views, example, 07-cpp20-ranges, definition"
+    "keywords": "cpp, 07 cpp20 ranges, views, 07-cpp20-ranges, example, definition, amp, lt ranges gt, code, ranges, composable"
   },
   {
     "title": "Compiler Warning Flags (-Wall -Wextra -Wpedantic) - C++ Curriculum",
@@ -956,7 +956,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/21-debugging-and-testing/01-compiler-warnings-and-flags.html",
     "snippet": "01. Compiler Warning Flags - C++ Standard Curriculum Compiler Warning Flags (-Wall -Wextra -Wpedantic) \u25cf Intermediate Definition Compilers catch subtle bugs, uninitialized variables, narrow casts, and type mismatches prior to execution. Enabling strict compiler warning flags ( -W...",
     "topic": "Compiler Warning Flags (-Wall -Wextra -Wpedantic)",
-    "keywords": "cpp, 01 compiler warnings and flags, warning, compiler, -wpedantic, code, -wall, flags, -wextra, example, 01-compiler-warnings-and-flags, definition"
+    "keywords": "cpp, 01 compiler warnings and flags, -wpedantic, example, flags, definition, compiler, warning, -wextra, code, 01-compiler-warnings-and-flags, -wall"
   },
   {
     "title": "Interactive Debugging with GDB &amp; LLDB - C++ Curriculum",
@@ -966,7 +966,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/21-debugging-and-testing/02-gdb-and-lldb-debugging.html",
     "snippet": "02. GDB & LLDB Debuggers - C++ Standard Curriculum Interactive Debugging with GDB &amp; LLDB \u25cf Intermediate Definition Command-line debuggers (GDB/LLDB) allow stepping through C++ code line by line, inspecting variable memory values, setting breakpoints, and examining call-stack ...",
     "topic": "Interactive Debugging with GDB &amp; LLDB",
-    "keywords": "cpp, 02 gdb and lldb debugging, amp, debugging, with, -g, 02-gdb-and-lldb-debugging, interactive, code, bt, lldb, gdb, example, definition"
+    "keywords": "cpp, 02 gdb and lldb debugging, 02-gdb-and-lldb-debugging, bt, debugging, example, with, interactive, definition, lldb, amp, code, -g, gdb"
   },
   {
     "title": "Runtime Sanitizers (ASan &amp; UBSan) - C++ Curriculum",
@@ -976,7 +976,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/21-debugging-and-testing/03-address-and-undefined-sanitizers.html",
     "snippet": "03. ASan & UBSan Sanitizers - C++ Standard Curriculum Runtime Sanitizers (ASan &amp; UBSan) \u25cf Intermediate Definition AddressSanitizer ( -fsanitize=address ) instruments binary code to catch heap/stack buffer overflows, use-after-free, and memory leaks at runtime. UndefinedBehavi...",
     "topic": "Runtime Sanitizers (ASan &amp; UBSan)",
-    "keywords": "cpp, 03 address and undefined sanitizers, asan, amp, sanitizers, code, -fsanitize undefined, 03-address-and-undefined-sanitizers, ubsan, -fsanitize address, runtime, example, definition"
+    "keywords": "cpp, 03 address and undefined sanitizers, runtime, example, -fsanitize address, ubsan, definition, sanitizers, -fsanitize undefined, 03-address-and-undefined-sanitizers, amp, code, asan"
   },
   {
     "title": "C++ Unit Testing Frameworks (GoogleTest) - C++ Curriculum",
@@ -986,7 +986,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/21-debugging-and-testing/04-unit-testing.html",
     "snippet": "04. Unit Testing - C++ Standard Curriculum C++ Unit Testing Frameworks (GoogleTest) \u25cf Intermediate Definition Unit testing frameworks like GoogleTest (gtest) or Catch2 automate verifying function return values and class behavior using assertions ( EXPECT_EQ , ASSERT_TRUE , EXPECT...",
     "topic": "C++ Unit Testing Frameworks (GoogleTest)",
-    "keywords": "cpp, 04 unit testing, frameworks, code, 04-unit-testing, googletest, example, expect_eq, assert_true, expect_throw, unit, testing, definition"
+    "keywords": "cpp, 04 unit testing, frameworks, 04-unit-testing, example, unit, assert_true, googletest, definition, expect_throw, expect_eq, testing, code"
   },
   {
     "title": "Thread Creation &amp; Management (std::thread) - C++ Curriculum",
@@ -996,7 +996,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/22-concurrency/01-std-thread-basics.html",
     "snippet": "01. std::thread Basics - C++ Standard Curriculum Thread Creation &amp; Management (std::thread) \u25cf Advanced Definition Introduced in C++11, std::thread (in &lt;thread&gt; ) manages execution threads. Threads must either be joined ( t.join() ) before destruction to wait for complet...",
     "topic": "Thread Creation &amp; Management (std::thread)",
-    "keywords": "cpp, 01 std thread basics, amp, t detach, std::thread, code, 01-std-thread-basics, t join, std::terminate, thread, example, creation, management, lt thread gt, definition"
+    "keywords": "cpp, 01 std thread basics, t detach, lt thread gt, example, management, t join, std::terminate, definition, 01-std-thread-basics, thread, creation, amp, code, std::thread"
   },
   {
     "title": "Data Races, Mutexes &amp; std::scoped_lock (C++17) - C++ Curriculum",
@@ -1006,7 +1006,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/22-concurrency/02-mutex-and-locks.html",
     "snippet": "02. std::mutex & std::scoped_lock - C++ Standard Curriculum Data Races, Mutexes &amp; std::scoped_lock (C++17) \u25cf Advanced Definition A data race occurs when concurrent threads access shared memory simultaneously without synchronization and at least one access is a write. std::mut...",
     "topic": "Data Races, Mutexes &amp; std::scoped_lock (C++17)",
-    "keywords": "cpp, 02 mutex and locks, amp, mutexes, std::lock_guard, code, std::mutex, 02-mutex-and-locks, data, lt mutex gt, races, std::scoped_lock, example, definition"
+    "keywords": "cpp, 02 mutex and locks, 02-mutex-and-locks, example, data, races, definition, mutexes, std::mutex, std::lock_guard, amp, std::scoped_lock, code, lt mutex gt"
   },
   {
     "title": "Lock-Free Atomic Types (std::atomic) - C++ Curriculum",
@@ -1016,7 +1016,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/22-concurrency/03-atomic-variables.html",
     "snippet": "03. std::atomic Operations - C++ Standard Curriculum Lock-Free Atomic Types (std::atomic) \u25cf Advanced Definition Provided in &lt;atomic&gt; , std::atomic&lt;T&gt; wraps primitive types into lock-free atomic variables that execute read-modify-write operations directly using hardwar...",
     "topic": "Lock-Free Atomic Types (std::atomic)",
-    "keywords": "cpp, 03 atomic variables, lt atomic gt, 03-atomic-variables, code, std::atomic, atomic, types, std::atomic lt t gt, example, lock-free, definition"
+    "keywords": "cpp, 03 atomic variables, types, std::atomic, example, lt atomic gt, std::atomic lt t gt, 03-atomic-variables, definition, code, atomic, lock-free"
   },
   {
     "title": "Asynchronous Tasks (std::async &amp; std::future) - C++ Curriculum",
@@ -1026,7 +1026,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/22-concurrency/04-async-and-futures.html",
     "snippet": "04. std::async & futures - C++ Standard Curriculum Asynchronous Tasks (std::async &amp; std::future) \u25cf Advanced Definition The &lt;future&gt; header provides high-level task-based concurrency: std::async runs a function asynchronously and returns a std::future&lt;T&gt; handle. Ca...",
     "topic": "Asynchronous Tasks (std::async &amp; std::future)",
-    "keywords": "cpp, 04 async and futures, asynchronous, amp, tasks, 04-async-and-futures, code, std::future lt t gt, std::future, future get, example, lt future gt, std::async, definition"
+    "keywords": "cpp, 04 async and futures, asynchronous, std::future lt t gt, lt future gt, std::async, example, future get, std::future, definition, code, amp, tasks, 04-async-and-futures"
   },
   {
     "title": "Bank Account Management System (Capstone Project 01) - C++ Curriculum",
@@ -1036,7 +1036,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/23-mini-projects/01-bank-management-system.html",
     "snippet": "01. Banking System - C++ Standard Curriculum Bank Account Management System (Capstone Project 01) \u25cf Advanced Project Architecture A full object-oriented C++ application demonstrating encapsulation, binary file storage ( std::fstream ), account deposits/withdrawals, and input vali...",
     "topic": "Bank Account Management System (Capstone Project 01)",
-    "keywords": "cpp, 01 bank management system, project, source, code, std::fstream, 01-bank-management-system, system, architecture, bank, complete, capstone, account, management"
+    "keywords": "cpp, 01 bank management system, project, 01-bank-management-system, source, management, std::fstream, account, architecture, system, complete, bank, code, capstone"
   },
   {
     "title": "Student Record Management System (Capstone Project 02) - C++ Curriculum",
@@ -1046,7 +1046,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/23-mini-projects/02-student-record-system.html",
     "snippet": "02. Student Records - C++ Standard Curriculum Student Record Management System (Capstone Project 02) \u25cf Advanced Project Architecture A C++ system combining STL containers ( std::vector , std::unordered_map ), exception handling, and generic algorithms to manage student enrollment...",
     "topic": "Student Record Management System (Capstone Project 02)",
-    "keywords": "cpp, 02 student record system, std::vector, student, project, source, code, std::unordered_map, 02-student-record-system, record, system, architecture, complete, capstone, management"
+    "keywords": "cpp, 02 student record system, student, std::unordered_map, record, project, source, management, std::vector, 02-student-record-system, architecture, system, complete, capstone, code"
   },
   {
     "title": "Inventory &amp; Stock Management System (Capstone Project 03) - C++ Curriculum",
@@ -1056,7 +1056,7 @@ if (!window.SEARCH_INDEX_COURSES['cpp']) {
     "url": "CPP/23-mini-projects/03-inventory-management-system.html",
     "snippet": "03. Inventory System - C++ Standard Curriculum Inventory &amp; Stock Management System (Capstone Project 03) \u25cf Advanced Project Architecture A modern C++ inventory management application demonstrating smart pointer lifetime management ( std::unique_ptr ), polymorphic item categor...",
     "topic": "Inventory &amp; Stock Management System (Capstone Project 03)",
-    "keywords": "cpp, 03 inventory management system, amp, 03-inventory-management-system, project, source, code, inventory, std::unique_ptr, system, architecture, stock, complete, capstone, management"
+    "keywords": "cpp, 03 inventory management system, project, 03-inventory-management-system, std::unique_ptr, source, management, amp, code, inventory, system, stock, capstone, architecture, complete"
   }
 ]);
 }
