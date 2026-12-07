@@ -165,7 +165,7 @@
 
     if (prevLink) {
       html += '<a href="' + prevLink.href + '" class="lesson-nav-btn lesson-nav-prev">';
-      html += '  <span class="nav-direction">← Previous Lesson</span>';
+      html += '  <span class="nav-direction">← PREVIOUS LESSON</span>';
       html += '  <span class="nav-label">' + escapeHtml(prevLink.text) + '</span>';
       html += '</a>';
     } else {
@@ -174,13 +174,13 @@
 
     if (homeLink) {
       html += '<a href="' + homeLink.href + '" class="lesson-nav-btn lesson-nav-home" title="Return to Course Overview">';
-      html += '  <span data-icon="home"></span> <span class="nav-home-text">Overview</span>';
+      html += '  <span class="nav-icon" data-icon="home"></span><span class="nav-home-text">Syllabus Overview</span>';
       html += '</a>';
     }
 
     if (nextLink) {
       html += '<a href="' + nextLink.href + '" class="lesson-nav-btn lesson-nav-next">';
-      html += '  <span class="nav-direction">Next Lesson →</span>';
+      html += '  <span class="nav-direction">NEXT LESSON →</span>';
       html += '  <span class="nav-label">' + escapeHtml(nextLink.text) + '</span>';
       html += '</a>';
     } else {
