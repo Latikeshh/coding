@@ -111,6 +111,98 @@
     }
 
     breadcrumbEl.innerHTML = bHtml;
+
+    // 3. Upgrade legacy bottom navigation into modern card controls
+    upgradeBottomNavigation();
+  }
+
+  function upgradeBottomNavigation() {
+    var headings = document.querySelectorAll('h1, h2, h3, h4');
+    var navHeading = null;
+    for (var i = 0; i < headings.length; i++) {
+      var txt = (headings[i].textContent || '').trim().toLowerCase();
+      if (txt === 'navigation' || txt === 'module navigation' || txt === 'navigation & breadcrumbs') {
+        navHeading = headings[i];
+        break;
+      }
+    }
+
+    var navFooter = document.querySelector('.navigation-footer');
+    if (!navHeading && !navFooter) return;
+
+    var container = navHeading ? navHeading.nextElementSibling : navFooter;
+    if (!container) return;
+
+    var links = container.querySelectorAll('a');
+    if (!links || links.length === 0) return;
+
+    var prevLink = null;
+    var homeLink = null;
+    var nextLink = null;
+
+    for (var l = 0; l < links.length; l++) {
+      var a = links[l];
+      var text = (a.textContent || '').trim();
+      var href = a.getAttribute('href');
+
+      if (/previous/i.test(text) || (/←/i.test(text) && !/home/i.test(text))) {
+        var cleanText = text.replace(/^[←\s]+/, '').replace(/^previous:\s*/i, '').replace(/^[←\s]+/, '');
+        prevLink = { text: cleanText || 'Previous Lesson', href: href };
+      } else if (/next/i.test(text) || /→/i.test(text)) {
+        var cleanText = text.replace(/[→\s]+$/, '').replace(/^next:\s*/i, '').replace(/[→\s]+$/, '');
+        nextLink = { text: cleanText || 'Next Lesson', href: href };
+      } else if (/home/i.test(text) || href === './' || href === '../' || href === 'index.html') {
+        homeLink = { text: 'Course Overview', href: href };
+      }
+    }
+
+    if (!prevLink && !homeLink && !nextLink) return;
+
+    var navBar = document.createElement('div');
+    navBar.className = 'lesson-nav-bar';
+
+    var html = '<div class="lesson-nav-container">';
+
+    if (prevLink) {
+      html += '<a href="' + prevLink.href + '" class="lesson-nav-btn lesson-nav-prev">';
+      html += '  <span class="nav-direction">← Previous Lesson</span>';
+      html += '  <span class="nav-label">' + escapeHtml(prevLink.text) + '</span>';
+      html += '</a>';
+    } else {
+      html += '<div class="lesson-nav-placeholder"></div>';
+    }
+
+    if (homeLink) {
+      html += '<a href="' + homeLink.href + '" class="lesson-nav-btn lesson-nav-home" title="Return to Course Overview">';
+      html += '  <span data-icon="home"></span> <span class="nav-home-text">Overview</span>';
+      html += '</a>';
+    }
+
+    if (nextLink) {
+      html += '<a href="' + nextLink.href + '" class="lesson-nav-btn lesson-nav-next">';
+      html += '  <span class="nav-direction">Next Lesson →</span>';
+      html += '  <span class="nav-label">' + escapeHtml(nextLink.text) + '</span>';
+      html += '</a>';
+    } else {
+      html += '<div class="lesson-nav-placeholder"></div>';
+    }
+
+    html += '</div>';
+    navBar.innerHTML = html;
+
+    if (navHeading && navHeading.parentNode) {
+      var parent = navHeading.parentNode;
+      if (container && container.parentNode === parent) {
+        parent.removeChild(container);
+      }
+      parent.replaceChild(navBar, navHeading);
+    } else if (navFooter && navFooter.parentNode) {
+      navFooter.parentNode.replaceChild(navBar, navFooter);
+    }
+
+    if (window.Icons && typeof window.Icons.replaceOnDOM === 'function') {
+      window.Icons.replaceOnDOM(navBar);
+    }
   }
 
   function escapeHtml(str) {
