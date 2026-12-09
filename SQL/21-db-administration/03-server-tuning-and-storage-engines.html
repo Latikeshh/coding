@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Server Tuning &amp; Storage Engines - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Server Tuning, Storage Engines &amp; Connection Pooling (InnoDB vs MyISAM, Buffer Pools, HikariCP)">
+  <meta name="keywords" content="sql, server tuning, storage engines, innodb, myisam, connection pooling, hikaricp, pgbouncer, buffer pool, dba">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Server Tuning &amp; Storage Engines</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Storage Architecture, Buffer Allocation &amp; Connection Pool Optimization</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Database Server Tuning</strong> optimizes hardware resource allocation (RAM, CPU, disk I/O) and RDBMS engine parameters to maximize query throughput. <strong>Storage Engines</strong> dictate how tables store, index, and retrieve physical data on disk.</p>
+
+        <h2>Storage Engine Comparison (MySQL InnoDB vs MyISAM)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>InnoDB Engine (Default)</th>
+              <th>MyISAM Engine (Legacy)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Transactions (ACID)</strong></td>
+              <td>Full support (`COMMIT`, `ROLLBACK`, Savepoints)</td>
+              <td>No transaction support</td>
+            </tr>
+            <tr>
+              <td><strong>Locking Level</strong></td>
+              <td>Row-level locking (High concurrency)</td>
+              <td>Table-level locking (Concurrently blocks reads/writes)</td>
+            </tr>
+            <tr>
+              <td><strong>Foreign Keys</strong></td>
+              <td>Enforces relational referential integrity</td>
+              <td>Not supported</td>
+            </tr>
+            <tr>
+              <td><strong>Crash Recovery</strong></td>
+              <td>Automatic transaction log redo replay</td>
+              <td>Requires table repair (`CHECK TABLE`)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Key Memory &amp; I/O Tuning Parameters</h2>
+        <ul>
+          <li><strong>Buffer Pool Size (`innodb_buffer_pool_size` / `shared_buffers`):</strong> Allocates 60%–70% of server RAM to cache data pages and indexes in memory to minimize disk reads.</li>
+          <li><strong>Write-Ahead Log (`max_wal_size` / `innodb_log_file_size`):</strong> Controls log volume before flushing modified pages to persistent storage.</li>
+          <li><strong>Connection Pooling (`HikariCP`, `pgBouncer`):</strong> Reuses active TCP database connections to eliminate latency overhead from establishing frequent new connections.</li>
+        </ul>
+
+        <h2>Code Example: Monitoring Active Connections &amp; Buffer Usage</h2>
+        <pre><code class="language-sql">-- Check active database connection count in PostgreSQL
+SELECT count(*), state
+FROM pg_stat_activity
+GROUP BY state;
+
+-- Inspect InnoDB Buffer Pool hit ratio in MySQL
+SHOW GLOBAL STATUS LIKE 'Innodb_buffer_pool_read%';</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Use InnoDB for transactional workloads and configure connection pooling (`HikariCP`/`pgBouncer`) to avoid thread contention and high database connection latency.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>High traffic apps ke liye InnoDB storage engine aur connection pooling (`HikariCP`) configure karein taaki database server memory efficient rahe.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database memory tuning sathi Buffer Pool RAM increase kara ani connection pooling vaparun server throughput vadhva.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Why does Row-Level locking in InnoDB scale significantly better than Table-Level locking in MyISAM for write-heavy applications?</li>
+          <li>How does Connection Pooling improve application responsiveness under heavy user traffic?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 21 Index</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

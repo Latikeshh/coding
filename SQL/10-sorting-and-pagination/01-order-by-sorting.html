@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01. ORDER BY Sorting - SQL Database</title>
+  <title>01. ORDER BY Sorting &amp; Multi-Column Ordering - SQL Curriculum</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="01. ORDER BY Multi-column Sorting in SQL">
-  <meta name="keywords" content="sql, 01 order by sorting, order by, example, multi-column, sorting, 01-order-by-sorting, order, what, desc, code, asc">
+  <meta name="topic" content="01. ORDER BY Multi-column Sorting & NULLS Positioning in SQL">
+  <meta name="keywords" content="sql, order by, asc, desc, multi column sort, nulls first, nulls last, sort performance">
 </head>
 <body>
   <div class="site-wrapper">
@@ -29,16 +29,41 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>01. ORDER BY Multi-column Sorting in SQL</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | Result Ordering &amp; ASC/DESC Direction</p></blockquote>
+        <h1>01. ORDER BY Sorting &amp; Multi-Column Ordering</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | ASC/DESC Directions, Secondary Criteria &amp; Explicit NULL Placement</p></blockquote>
 
-        <h2>What is ORDER BY?</h2>
-        <p>The <strong><code>ORDER BY</code></strong> clause sorts query results by one or more columns in ascending (<code>ASC</code>, default) or descending (<code>DESC</code>) order.</p>
+        <h2>Definition</h2>
+        <p>The <code>ORDER BY</code> clause sorts result rows in ascending (<code>ASC</code>, default) or descending (<code>DESC</code>) sequence based on one or more column criteria. Explicit <code>NULLS FIRST</code> or <code>NULLS LAST</code> positioning controls where unknown values appear in the sorted output.</p>
 
-        <h2>Code Example</h2>
-        <pre><code class="language-sql">SELECT employee_name, department, salary
+        <h2>Syntax &amp; Code Example</h2>
+        <pre><code class="language-sql">-- Multi-Column Sort with Explicit NULL Handling
+SELECT
+    employee_id,
+    department_id,
+    commission_pct,
+    salary
 FROM employees
-ORDER BY department ASC, salary DESC;</code></pre>
+ORDER BY
+    department_id ASC,
+    salary DESC,
+    commission_pct DESC NULLS LAST;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Sorting unindexed datasets forces the database optimizer to execute an $O(N \log N)$ disk/memory Sort operation. Indexing sorted query columns eliminates this performance overhead.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Multiple columns par sorting karne ke liye comma se order define karein, aur `NULLS LAST` se missing values ko bottom par shift karein.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database queries madhe `ORDER BY` wapara and explicit sorting criteria define kara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Where do `NULL` values appear by default in PostgreSQL vs MySQL during `ASC` sorting?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 10 Index</a> | <a href="02-limit-offset-pagination.html">Next: 02. LIMIT &amp; OFFSET Pagination &rarr;</a></p>
       </div>
     </main>
   </div>

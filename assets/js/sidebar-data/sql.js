@@ -85,7 +85,21 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "06. Insert",
-      "href": "06-insert.html"
+      "href": "06-insert/index.html",
+      "subItems": [
+        {
+          "title": "01. Basic And Multi Row Insert",
+          "href": "06-insert/01-basic-and-multi-row-insert.html"
+        },
+        {
+          "title": "02. Insert From Select",
+          "href": "06-insert/02-insert-from-select.html"
+        },
+        {
+          "title": "03. Upsert On Conflict",
+          "href": "06-insert/03-upsert-on-conflict.html"
+        }
+      ]
     },
     {
       "title": "07. Select",
@@ -165,7 +179,21 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "11. Update And Delete",
-      "href": "11-update-and-delete.html"
+      "href": "11-update-and-delete/index.html",
+      "subItems": [
+        {
+          "title": "01. Update Statement And Joins",
+          "href": "11-update-and-delete/01-update-statement-and-joins.html"
+        },
+        {
+          "title": "02. Delete Statement",
+          "href": "11-update-and-delete/02-delete-statement.html"
+        },
+        {
+          "title": "03. Truncate Vs Delete Vs Drop",
+          "href": "11-update-and-delete/03-truncate-vs-delete-vs-drop.html"
+        }
+      ]
     },
     {
       "title": "12. Aggregate Functions",
@@ -227,11 +255,39 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "15. Sql Functions",
-      "href": "15-sql-functions.html"
+      "href": "15-sql-functions/index.html",
+      "subItems": [
+        {
+          "title": "01. String Functions",
+          "href": "15-sql-functions/01-string-functions.html"
+        },
+        {
+          "title": "02. Numeric Math Functions",
+          "href": "15-sql-functions/02-numeric-math-functions.html"
+        },
+        {
+          "title": "03. Datetime Functions",
+          "href": "15-sql-functions/03-datetime-functions.html"
+        },
+        {
+          "title": "04. Type Conversion Cast",
+          "href": "15-sql-functions/04-type-conversion-cast.html"
+        }
+      ]
     },
     {
       "title": "16. Case Expressions",
-      "href": "16-case-expressions.html"
+      "href": "16-case-expressions/index.html",
+      "subItems": [
+        {
+          "title": "01. Simple Searched Case",
+          "href": "16-case-expressions/01-simple-searched-case.html"
+        },
+        {
+          "title": "02. Case In Order By And Aggregates",
+          "href": "16-case-expressions/02-case-in-order-by-and-aggregates.html"
+        }
+      ]
     },
     {
       "title": "17. Complex Queries",
@@ -310,12 +366,16 @@ window.SIDEBAR_DATA['SQL'] = {
       "href": "21-db-administration/index.html",
       "subItems": [
         {
-          "title": "01. Indexes And Performance",
-          "href": "21-db-administration/01-indexes-and-performance.html"
+          "title": "01. Backup Restore And Dumps",
+          "href": "21-db-administration/01-backup-restore-and-dumps.html"
         },
         {
-          "title": "02. Transactions",
-          "href": "21-db-administration/02-transactions.html"
+          "title": "02. User Management And Roles",
+          "href": "21-db-administration/02-user-management-and-roles.html"
+        },
+        {
+          "title": "03. Server Tuning And Storage Engines",
+          "href": "21-db-administration/03-server-tuning-and-storage-engines.html"
         }
       ]
     },
@@ -423,7 +483,21 @@ window.SIDEBAR_DATA['SQL'] = {
     },
     {
       "title": "29. Json Data In Sql",
-      "href": "29-json-data-in-sql.html"
+      "href": "29-json-data-in-sql/index.html",
+      "subItems": [
+        {
+          "title": "01. Json Data Types",
+          "href": "29-json-data-in-sql/01-json-data-types.html"
+        },
+        {
+          "title": "02. Json Query Operators",
+          "href": "29-json-data-in-sql/02-json-query-operators.html"
+        },
+        {
+          "title": "03. Json Indexing Gin",
+          "href": "29-json-data-in-sql/03-json-indexing-gin.html"
+        }
+      ]
     },
     {
       "title": "30. Sql Projects",

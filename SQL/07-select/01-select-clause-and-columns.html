@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01. SELECT Clause &amp; Column Projection - SQL</title>
+  <title>01. SELECT Clause &amp; Column Projection - SQL Curriculum</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="01. The `SELECT` Clause &amp; Column Projection in SQL">
-  <meta name="keywords" content="sql, 01 select clause and columns, explanation, salary 12, roman, salary, select first_name last_name, amp, price 1 18 as price_with_tax, 01-select-clause-and-columns, questions, challenge, line-by-line, columns, column, beginner, clause, coding">
+  <meta name="topic" content="01. Projection &amp; Expression Columns with SELECT in SQL">
+  <meta name="keywords" content="sql, select clause, projection, computed columns, select star performance">
 </head>
 <body>
   <div class="site-wrapper">
@@ -29,43 +29,35 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>01. The `SELECT` Clause &amp; Column Projection in SQL</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Querying Tables, Column Selection &amp; Calculated Fields</p></blockquote>
+        <h1>01. SELECT Clause &amp; Column Projection</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Column Selection, Arithmetic Expressions &amp; Projection Performance</p></blockquote>
 
         <h2>Definition</h2>
-        <p>The <strong><code>SELECT</code> statement</strong> retrieves data rows from database tables. Column projection specifies which specific columns or calculated expressions should be returned in the result set.</p>
+        <p>The <code>SELECT</code> clause specifies which columns or calculated expressions the query execution engine retrieves from target database tables (known as <strong>Column Projection</strong>).</p>
 
-        <h2>Beginner Example: Selecting Columns</h2>
-        <pre><code class="language-sql">-- Querying specific columns
-SELECT first_name, last_name, salary
-FROM employees;
-
--- Calculated expression column
-SELECT product_name, price * 1.18 AS price_with_tax
-FROM products;</code></pre>
-
-        <h2>Line-by-Line Explanation</h2>
-        <ul>
-          <li><code>SELECT first_name, last_name</code>: Specifies exact columns to return rather than fetching all table data with <code>*</code>.</li>
-          <li><code>price * 1.18 AS price_with_tax</code>: Computes a calculated expression column.</li>
-        </ul>
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">-- Explicit column selection & arithmetic calculated expression
+SELECT
+    employee_id,
+    first_name,
+    salary,
+    salary * 0.15 AS estimated_bonus,
+    salary + (salary * 0.15) AS total_compensation
+FROM employees;</code></pre>
 
         <h2>Multilingual Explanation: English</h2>
-        <p>Use <code>SELECT column1, column2 FROM table</code> to project specific table columns.</p>
+        <p>Avoid using `SELECT *` in production application queries. Explicitly naming required columns minimizes network bandwidth usage and allows the database query optimizer to utilize covering indexes.</p>
 
         <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
-        <p>Table se specific columns query karne ke liye <code>SELECT column_name FROM table_name;</code> syntax use karein.</p>
+        <p>Production code mein `SELECT *` ki jagah sirf required columns select karein taaki network overhead kam ho.</p>
 
         <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
-        <p>Table madhye specifics columns ghenyasathi <code>SELECT</code> clause vaparatat.</p>
+        <p>Query performance saathi `SELECT *` no vaparta phakta garjeche columns explicitly select kara.</p>
 
         <h2>Practice Questions</h2>
         <ol>
-          <li>Why is selecting explicit columns preferred over <code>SELECT *</code> in production SQL queries?</li>
+          <li>Why does `SELECT *` degrade query performance compared to explicit column projection?</li>
         </ol>
-
-        <h2>Practical Coding Challenge</h2>
-        <p>Write a SQL query selecting <code>employee_id</code>, <code>salary</code>, and monthly salary (<code>salary / 12</code>) from <code>employees</code>.</p>
 
         <h2>Navigation &amp; Breadcrumbs</h2>
         <p><a href="index.html">&larr; Module 07 Index</a> | <a href="02-distinct-and-aliases.html">Next: 02. DISTINCT &amp; Aliases &rarr;</a></p>

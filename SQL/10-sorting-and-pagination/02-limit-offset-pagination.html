@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02. LIMIT & OFFSET Pagination - SQL Database</title>
+  <title>02. LIMIT, OFFSET &amp; Keyset Pagination - SQL Curriculum</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="02. LIMIT &amp; OFFSET Pagination in SQL">
-  <meta name="keywords" content="sql, 02 limit offset pagination, per, offset, items, 02-limit-offset-pagination, page, fetching, limit, example:, what, amp, code, pagination, are">
+  <meta name="topic" content="02. LIMIT, OFFSET &amp; Keyset (Cursor) Pagination in SQL">
+  <meta name="keywords" content="sql, limit, offset, pagination, keyset pagination, cursor pagination, fetch first">
 </head>
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
-      <a href="../index.html" class="mobile-brand">
+      <a href="../../index.html" class="mobile-brand">
         <span class="brand-logo" data-icon="brand"></span>
         <span>Learn Coding</span>
       </a>
@@ -29,17 +29,45 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>02. LIMIT &amp; OFFSET Pagination in SQL</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner Level | Query Result Capping &amp; UI Pagination</p></blockquote>
+        <h1>02. LIMIT, OFFSET &amp; Keyset Pagination</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Page Result Chunking, OFFSET Overhead &amp; Keyset Cursor Optimization</p></blockquote>
 
-        <h2>What are LIMIT &amp; OFFSET?</h2>
-        <p>The <strong><code>LIMIT</code></strong> clause bounds the maximum number of rows returned by a query. The optional <strong><code>OFFSET</code></strong> clause skips a specified number of initial rows before returning the result batch.</p>
+        <h2>Definition</h2>
+        <p>The <code>LIMIT</code> clause restricts the total number of rows returned, while <code>OFFSET</code> skips a specified number of initial rows for UI pagination. <strong>Keyset (Cursor-based) Pagination</strong> avoids the performance penalty of high `OFFSET` values on large tables.</p>
 
-        <h2>Code Example: Fetching Page 3 (10 items per page)</h2>
-        <pre><code class="language-sql">SELECT product_id, product_name, price
+        <h2>Syntax &amp; Code Examples</h2>
+
+        <h3>1. Traditional LIMIT &amp; OFFSET (Page 3 with Page Size 10)</h3>
+        <pre><code class="language-sql">-- Skips first 20 rows, fetches next 10
+SELECT product_id, product_name, price
 FROM products
 ORDER BY product_id ASC
-LIMIT 10 OFFSET 20; -- Skips first 20 rows, returns next 10</code></pre>
+LIMIT 10 OFFSET 20;</code></pre>
+
+        <h3>2. High-Performance Keyset (Seek/Cursor) Pagination</h3>
+        <pre><code class="language-sql">-- Efficient pagination for large datasets using last seen ID
+SELECT product_id, product_name, price
+FROM products
+WHERE product_id > 200  -- Cursor value from previous page
+ORDER BY product_id ASC
+LIMIT 10;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>High `OFFSET` values (e.g., `OFFSET 100000`) degrade performance because the database engine must still scan and discard 100,000 rows before returning the requested page. Keyset pagination solves this issue.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>`OFFSET` se UI pages paginate kar sakte hain. Badi tables par performance fast rakhne ke liye Keyset Cursor (`WHERE id > last_id`) use karein.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Pagination sathi `LIMIT` and `OFFSET` vapara, ani large scale production madhe Keyset Pagination pattern ghyava.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Why does `OFFSET 100000` consume significant CPU and disk I/O even if `LIMIT` is only 10?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 10 Index</a></p>
       </div>
     </main>
   </div>

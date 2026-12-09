@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Date &amp; Time Functions - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Date &amp; Time Functions (NOW, CURRENT_DATE, DATE_ADD, EXTRACT, DATEDIFF) in SQL">
+  <meta name="keywords" content="sql, date functions, now, current_date, extract, date_add, datediff, timestamp">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Date &amp; Time Functions</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Timestamps, Date Arithmetic &amp; Part Extraction</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>SQL Date and Time Functions</strong> perform date arithmetic, extract specific date parts (year, month, day), and retrieve system clocks.</p>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">SELECT
+    order_id,
+    order_date,
+    CURRENT_TIMESTAMP AS query_executed_at,
+    EXTRACT(YEAR FROM order_date) AS order_year,
+    EXTRACT(MONTH FROM order_date) AS order_month,
+    -- PostgreSQL interval addition
+    order_date + INTERVAL '7 days' AS estimated_delivery
+FROM orders;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Always store timestamps in UTC format in the database engine and convert to local user timezones in application UI code.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Date fields se year ya month filter karne ke liye `EXTRACT(YEAR FROM date_col)` ya `DATE_FORMAT` use karein.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database query madhe timestamp arithmetic sathi `EXTRACT` ani `INTERVAL` keywords vapara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>How do you calculate the difference in days between two timestamp columns?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 15 Index</a> | <a href="04-type-conversion-cast.html">Next: 04. Data Type Conversion &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

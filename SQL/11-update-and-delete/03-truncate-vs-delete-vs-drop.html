@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. TRUNCATE vs DELETE vs DROP Architecture - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Comparing TRUNCATE, DELETE, and DROP Statements in SQL">
+  <meta name="keywords" content="sql, truncate, delete, drop, ddl vs dml, table deallocation, reset auto increment">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. TRUNCATE vs DELETE vs DROP Architecture</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Storage Allocation, High-Water Mark &amp; Performance Comparison</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Database administrators and developers choose between <code>DELETE</code>, <code>TRUNCATE</code>, and <code>DROP</code> depending on whether they need row-filtered removal, instant table wiping with storage deallocation, or complete schema destruction.</p>
+
+        <h2>Architectural Comparison Matrix</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th><code>DELETE</code></th>
+              <th><code>TRUNCATE</code></th>
+              <th><code>DROP</code></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SQL Category</strong></td>
+              <td>DML (Data Manipulation)</td>
+              <td>DDL (Data Definition)</td>
+              <td>DDL (Data Definition)</td>
+            </tr>
+            <tr>
+              <td><strong>WHERE Filtering</strong></td>
+              <td>Supported (removes selected rows)</td>
+              <td>Not supported (wipes all rows)</td>
+              <td>Not supported</td>
+            </tr>
+            <tr>
+              <td><strong>Execution Speed</strong></td>
+              <td>Slow (logs each row deletion)</td>
+              <td>Extremely Fast (deallocates data pages)</td>
+              <td>Instant (removes structure &amp; file)</td>
+            </tr>
+            <tr>
+              <td><strong>Identity / Auto-Increment</strong></td>
+              <td>Preserves current sequence counter</td>
+              <td>Resets sequence back to 1</td>
+              <td>Completely destroys sequence &amp; table</td>
+            </tr>
+            <tr>
+              <td><strong>Table Structure</strong></td>
+              <td>Retained</td>
+              <td>Retained</td>
+              <td>Deleted permanently from database</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">-- TRUNCATE empties all rows and resets identity counter instantly
+TRUNCATE TABLE staging_logs;
+
+-- DROP permanently deletes table schema and data file
+DROP TABLE staging_logs;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Use `TRUNCATE` when you need to quickly clear millions of rows from staging tables. `TRUNCATE` is significantly faster than `DELETE` because it deallocates data pages directly rather than logging individual row deletions.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>`TRUNCATE` DDL command hai jo fast tarike se puri table clear karke memory release karta hai aur auto-increment counter reset karta hai.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>`TRUNCATE` ha DDL Command ahe mhanun sarv rows lagech delete hotaani storage memory free hote.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Why does `TRUNCATE` execute dramatically faster than `DELETE FROM table_name` without a `WHERE` clause on large tables?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 11 Index</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

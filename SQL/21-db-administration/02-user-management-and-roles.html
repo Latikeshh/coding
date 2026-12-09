@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. User Management, Privileges &amp; Roles - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. User Management, Privileges &amp; Roles (`CREATE ROLE`, `GRANT`, `REVOKE`)">
+  <meta name="keywords" content="sql, user management, grant, revoke, privileges, roles, rbac, dba, database security">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. User Management, Privileges &amp; Roles</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Role-Based Access Control (RBAC), Least Privilege &amp; Permission Administration</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Database User Administration</strong> controls authentication (who can log in) and authorization (what operations users are permitted to perform). Implementing <strong>Role-Based Access Control (RBAC)</strong> using <code>CREATE ROLE</code>, <code>GRANT</code>, and <code>REVOKE</code> enforces the Principle of Least Privilege.</p>
+
+        <h2>Privilege Levels &amp; Scope</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Scope</th>
+              <th>Example Command</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Database Level</strong></td>
+              <td><code>GRANT CONNECT ON DATABASE sales TO read_only_role;</code></td>
+              <td>Controls overall access to connect to specific databases</td>
+            </tr>
+            <tr>
+              <td><strong>Schema Level</strong></td>
+              <td><code>GRANT USAGE ON SCHEMA public TO analyst_role;</code></td>
+              <td>Allows accessing objects inside database schemas</td>
+            </tr>
+            <tr>
+              <td><strong>Table / Object Level</strong></td>
+              <td><code>GRANT SELECT, INSERT ON employees TO app_user;</code></td>
+              <td>Permits specific DML actions on designated database tables</td>
+            </tr>
+            <tr>
+              <td><strong>Column Level</strong></td>
+              <td><code>GRANT UPDATE(email, phone) ON users TO support_agent;</code></td>
+              <td>Restricts modifications to specified table columns only</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Code Example: Role Creation &amp; RBAC Granting</h2>
+        <pre><code class="language-sql">-- Step 1: Create a group role for data analysts
+CREATE ROLE analyst_role;
+
+-- Step 2: Grant read-only SELECT permissions on tables to the role
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO analyst_role;
+
+-- Step 3: Create individual user logins and assign them the role
+CREATE USER john_doe WITH PASSWORD 'SecurePass123!';
+GRANT analyst_role TO john_doe;
+
+-- Step 4: Revoke modification privileges if accidentally granted
+REVOKE INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public FROM analyst_role;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Assign privileges to group roles rather than individual users to simplify permissions management and enforce security compliance.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Direct user per permissions set karne ke bajaye Group Roles banayein aur users ko un roles mein add karein (`GRANT role TO user`).</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database permissions manage kartana `CREATE ROLE` ani `GRANT` ne Least Privilege Principle padhat vapara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Why is assigning privileges to Roles superior to granting permissions directly to individual Users?</li>
+          <li>How do you restrict a user from accessing sensitive columns like `salary` or `password_hash`?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 21 Index</a> | <a href="03-server-tuning-and-storage-engines.html">Next: 03. Server Tuning &amp; Storage Engines &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

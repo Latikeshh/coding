@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02. DISTINCT Keyword &amp; Aliases - SQL</title>
+  <title>02. DISTINCT &amp; Column/Table Aliases - SQL Curriculum</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`)">
-  <meta name="keywords" content="sql, 02 distinct and aliases, deduplication, explanation, city, distinct, roman, amp, unique, questions, select distinct city state, challenge, line-by-line, with, as annual income, column, beginner, coding">
+  <meta name="topic" content="02. Deduplication with SELECT DISTINCT &amp; AS Aliases in SQL">
+  <meta name="keywords" content="sql, distinct, column aliases, table aliases, deduplication, as keyword">
 </head>
 <body>
   <div class="site-wrapper">
@@ -29,49 +29,41 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>02. Deduplication with `DISTINCT` &amp; Column Aliases (`AS`)</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Removing Duplicate Rows &amp; Readable Column Headers</p></blockquote>
+        <h1>02. DISTINCT &amp; Column/Table Aliases</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Removing Duplicate Rows, AS Keyword &amp; Table Namespaces</p></blockquote>
 
         <h2>Definition</h2>
-        <p>The <strong><code>DISTINCT</code> keyword</strong> suppresses duplicate values in the result set, returning unique rows. The <strong><code>AS</code> keyword</strong> assigns temporary, readable alias names to query result columns.</p>
+        <p>The <code>DISTINCT</code> keyword eliminates duplicate rows from query results. <strong>Aliases</strong> (assigned via the <code>AS</code> keyword) assign temporary descriptive names to projected columns or table identifiers.</p>
 
-        <h2>Beginner Example: Unique City List &amp; Aliased Totals</h2>
-        <pre><code class="language-sql">-- Deduplicating list of customer cities
-SELECT DISTINCT city
-FROM customers;
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">-- Deduplicating unique combination of city and country
+SELECT DISTINCT city, country
+FROM customer_addresses;
 
--- Using column aliases for readable report headers
+-- Column and Table Aliases in multi-table queries
 SELECT
-  first_name AS "First Name",
-  last_name AS "Last Name",
-  salary * 12 AS "Annual Income"
-FROM employees;</code></pre>
-
-        <h2>Line-by-Line Explanation</h2>
-        <ul>
-          <li><code>SELECT DISTINCT city</code>: Removes duplicate city names, returning unique values only.</li>
-          <li><code>AS "Annual Income"</code>: Renames result header to <code>Annual Income</code> for reporting.</li>
-        </ul>
+    e.first_name AS emp_first_name,
+    e.salary AS annual_salary,
+    d.department_name AS dept_name
+FROM employees AS e
+JOIN departments AS d ON e.department_id = d.department_id;</code></pre>
 
         <h2>Multilingual Explanation: English</h2>
-        <p>Remove duplicate result rows with <code>DISTINCT</code> and rename result headers using <code>AS "Alias Name"</code>.</p>
+        <p>`SELECT DISTINCT` evaluates uniqueness across the combination of all specified projection columns in the query.</p>
 
         <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
-        <p>Duplicates hatane ke liye <code>DISTINCT</code> aur column names readable banane ke liye <code>AS "Alias"</code> use karein.</p>
+        <p>`DISTINCT` se duplicates remove hote hain aur `AS` keyword se columns aur tables ko short nickname de sakte hain.</p>
 
         <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
-        <p>Duplicate values kadhnyansathi <code>DISTINCT</code> ani column name badalnyasathi <code>AS</code> vaparatat.</p>
+        <p>Duplicate rows kadhnya sathi `DISTINCT` ani short readable query sathi `AS` aliases vapara.</p>
 
         <h2>Practice Questions</h2>
         <ol>
-          <li>What happens when <code>DISTINCT</code> is applied across multiple columns (e.g. <code>SELECT DISTINCT city, state</code>)?</li>
+          <li>Can a column alias defined in the `SELECT` clause be referenced inside a `WHERE` clause in the same query?</li>
         </ol>
 
-        <h2>Practical Coding Challenge</h2>
-        <p>Write a SQL query selecting distinct department IDs from <code>employees</code> and aliasing the column as <code>"Active Department"</code>.</p>
-
         <h2>Navigation &amp; Breadcrumbs</h2>
-        <p><a href="01-select-clause-and-columns.html">&larr; Previous: 01. SELECT Clause</a> | <a href="index.html">Module 07 Index</a> | <a href="../08-where/index.html">Next: Module 08 WHERE Filtering &rarr;</a></p>
+        <p><a href="index.html">&larr; Module 07 Index</a></p>
       </div>
     </main>
   </div>

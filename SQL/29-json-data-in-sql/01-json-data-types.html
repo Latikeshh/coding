@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. JSON Data Types &amp; Storage Architecture - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. JSON vs JSONB Data Types in Relational SQL Databases">
+  <meta name="keywords" content="sql, json, jsonb, semi-structured data, postgresql json, mysql json">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. JSON Data Types &amp; Storage Architecture</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Semi-Structured Relational Columns, JSON vs JSONB &amp; Validation</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Modern relational RDBMS (PostgreSQL, MySQL, SQLite) support storing semi-structured JSON documents in table columns. In PostgreSQL, <strong>`JSON`</strong> stores exact plain text, whereas <strong>`JSONB`</strong> parses JSON into a decomposed binary format for high-speed indexing and query lookup.</p>
+
+        <h2>JSON vs JSONB Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>`JSON` Format</th>
+              <th>`JSONB` Binary Format</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Storage Format</strong></td>
+              <td>Exact raw text representation</td>
+              <td>Decomposed binary format</td>
+            </tr>
+            <tr>
+              <td><strong>Insert Speed</strong></td>
+              <td>Fast (no binary parsing overhead)</td>
+              <td>Slightly slower (converts input to binary)</td>
+            </tr>
+            <tr>
+              <td><strong>Query Processing Speed</strong></td>
+              <td>Slow (must re-parse text on every read)</td>
+              <td>Extremely Fast (direct binary index lookup)</td>
+            </tr>
+            <tr>
+              <td><strong>Indexing Support</strong></td>
+              <td>Expression indexes only</td>
+              <td>Supports GIN (Generalized Inverted Index)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">CREATE TABLE user_settings (
+    user_id INT PRIMARY KEY,
+    preferences JSONB NOT NULL
+);
+
+INSERT INTO user_settings (user_id, preferences)
+VALUES (101, '{"theme": "dark", "notifications": {"email": true, "sms": false}}');</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Always default to `JSONB` in PostgreSQL for production tables to enable GIN indexing and fast querying operators.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>High-speed query lookup aur indexing ke liye raw `JSON` ke bajaye binary `JSONB` data type prefer karein.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Relational tables madhe semi-structured JSON document store kartana binary `JSONB` format ghyava.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Why does `JSONB` strip duplicate keys and whitespace from JSON strings during insertion?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 29 Index</a> | <a href="02-json-query-operators.html">Next: 02. JSON Query Operators &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

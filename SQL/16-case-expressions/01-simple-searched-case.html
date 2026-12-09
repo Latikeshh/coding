@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Simple &amp; Searched CASE Expressions - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Simple vs Searched CASE Expressions in SQL">
+  <meta name="keywords" content="sql, case expression, simple case, searched case, when then else">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Simple &amp; Searched CASE Expressions</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | IF-THEN-ELSE Branching, Categorization &amp; Fallback Rules</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>A <strong>CASE Expression</strong> provides conditional IF-THEN-ELSE decision logic inside SQL statements. <strong>Simple CASE</strong> evaluates equality against a single expression, whereas <strong>Searched CASE</strong> evaluates complex boolean expressions.</p>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">-- 1. Simple CASE (Value Equality Comparison)
+SELECT
+    order_id,
+    order_status,
+    CASE order_status
+        WHEN 'P' THEN 'Pending'
+        WHEN 'S' THEN 'Shipped'
+        WHEN 'D' THEN 'Delivered'
+        ELSE 'Unknown Status'
+    END AS status_label
+FROM orders;
+
+-- 2. Searched CASE (Complex Boolean Ranges)
+SELECT
+    employee_name,
+    salary,
+    CASE
+        WHEN salary >= 100000 THEN 'Executive Tier'
+        WHEN salary >= 70000  THEN 'Senior Tier'
+        WHEN salary >= 40000  THEN 'Mid Tier'
+        ELSE 'Junior Tier'
+    END AS salary_bracket
+FROM employees;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>CASE statements evaluate conditions sequentially and stop at the first matching `WHEN` clause. Always include an `ELSE` clause to prevent unhandled conditions from evaluating to `NULL`.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>SQL queries mein branch logic ke liye `CASE WHEN ... THEN ... ELSE ... END` use hota hai.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database results madhe conditional formatting sathi `CASE` expression cha vapar kara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>What value does a `CASE` expression return if no `WHEN` clause evaluates to true and no `ELSE` clause is specified?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 16 Index</a> | <a href="02-case-in-order-by-and-aggregates.html">Next: 02. CASE in ORDER BY &amp; Aggregates &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

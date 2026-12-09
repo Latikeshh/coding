@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Database Backups, Restore &amp; Dumps - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Database Backups, Restore &amp; Dumps (`pg_dump`, `mysqldump`, PITR)">
+  <meta name="keywords" content="sql, backup, restore, pg_dump, mysqldump, pitr, database administration, dba, logical backup, physical backup">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Database Backups, Restore &amp; Dumps</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Logical vs Physical Backups, CLI Utilities &amp; Point-In-Time Recovery (PITR)</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>A <strong>Database Backup</strong> is a copy of database operational data, schema definitions, and transaction logs stored separately to protect against hardware failures, data corruption, or accidental deletions. <strong>Logical Backups</strong> export SQL statements (`CREATE TABLE`, `INSERT`), while <strong>Physical Backups</strong> copy raw data files directly from disk.</p>
+
+        <h2>Backup Strategies Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Backup Type</th>
+              <th>Tools / Commands</th>
+              <th>Pros</th>
+              <th>Cons</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Logical Backup</strong></td>
+              <td><code>pg_dump</code>, <code>mysqldump</code></td>
+              <td>Human-readable, portable across OS/versions, selectively backs up tables</td>
+              <td>Slower for large multi-TB databases, higher CPU/disk I/O overhead during export</td>
+            </tr>
+            <tr>
+              <td><strong>Physical Backup</strong></td>
+              <td><code>pg_basebackup</code>, <code>Percona XtraBackup</code>, file system snapshots</td>
+              <td>Very fast backup and restore times for multi-TB databases</td>
+              <td>Must restore to identical RDBMS version/platform; requires matching disk topology</td>
+            </tr>
+            <tr>
+              <td><strong>Point-in-Time Recovery (PITR)</strong></td>
+              <td>WAL Archiving (PostgreSQL), Binary Logs (MySQL)</td>
+              <td>Allows restoring database to the exact second prior to accidental data deletion</td>
+              <td>Requires Continuous Archiving of Write-Ahead Logs (WAL) / Binlogs</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>CLI Examples: Exporting &amp; Restoring Database Dumps</h2>
+
+        <h3>1. PostgreSQL Dump &amp; Restore (`pg_dump`)</h3>
+        <pre><code class="language-bash"># Export database schema and data to SQL file (Logical Backup)
+pg_dump -U postgres -h localhost -d production_db > prod_backup.sql
+
+# Export in custom compressed binary format (faster parallel restore)
+pg_dump -U postgres -Fc production_db > prod_backup.dump
+
+# Restore compressed dump into target database
+pg_restore -U postgres -d target_db prod_backup.dump</code></pre>
+
+        <h3>2. MySQL Dump &amp; Restore (`mysqldump`)</h3>
+        <pre><code class="language-bash"># Export single database with routines and triggers
+mysqldump -u root -p --routines --triggers company_db > company_backup.sql
+
+# Restore SQL backup into database
+mysql -u root -p company_db < company_backup.sql</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Database backups safeguard data integrity. Use logical dumps (`pg_dump` / `mysqldump`) for small to medium databases and physical WAL/binlog snapshots for Point-in-Time Recovery in enterprise production.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Database security aur recovery ke liye regular backups zaroori hain. `pg_dump` aur `mysqldump` se logical backups bante hain jabki continuous WAL logs se Point-in-Time Recovery possible hoti hai.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Database server disaster recovery sathi `pg_dump` kimva `mysqldump` ne logical backups ghyave. High-volume data sathi Physical Backups vaparale jatat.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>What is the fundamental difference between a Logical Backup and a Physical Backup?</li>
+          <li>How does Write-Ahead Logging (WAL) enable Point-in-Time Recovery (PITR)?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 21 Index</a> | <a href="02-user-management-and-roles.html">Next: 02. User Privileges &amp; Roles &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>03. Library Management System Project - SQL</title>
+  <title>03. Capstone Project: Library Management System - SQL</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="03. Capstone Project: Library Book Loan Management System">
-  <meta name="keywords" content="sql, 03 library management, query, loan, system, project, 03-library-management, management, overview, breadcrumbs, code, amp, library, capstone, project:, navigation, book">
+  <meta name="topic" content="03. Capstone Project: Library Management &amp; Overdue Fines Database">
+  <meta name="keywords" content="sql, library management, overdue fines, book checkout, schema design">
 </head>
 <body>
   <div class="site-wrapper">
@@ -29,33 +29,53 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>03. Capstone Project: Library Book Loan Management System</h1>
-        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Relational Foreign Keys, Overdue Tracking CTEs &amp; Views</p></blockquote>
+        <h1>03. Capstone Project: Library Management System</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Book Cataloging, Borrower Circulation &amp; Overdue Fine Aggregations</p></blockquote>
 
         <h2>Project Overview</h2>
-        <p>This project designs a relational library management system tracking books, members, active loans, and overdue fines using Common Table Expressions (CTEs).</p>
+        <p>This project creates a database for managing library books, member checkouts, due date tracking, and overdue fine calculations.</p>
 
-        <h2>Project Query Code</h2>
-        <pre><code class="language-sql">-- Querying overdue loans with fine calculation using a CTE
-WITH OverdueLoans AS (
-  SELECT
-    loan_id, member_id, book_id, due_date,
-    JULIANDAY('now') - JULIANDAY(due_date) AS days_overdue
-  FROM book_loans
-  WHERE return_date IS NULL AND due_date < CURRENT_DATE
-)
+        <h2>1. DDL Schema Definition</h2>
+        <pre><code class="language-sql">CREATE TABLE books (
+    book_id SERIAL PRIMARY KEY,
+    title VARCHAR(150) NOT NULL,
+    author VARCHAR(100) NOT NULL,
+    isbn VARCHAR(20) UNIQUE NOT NULL,
+    available_copies INT DEFAULT 1 CHECK (available_copies >= 0)
+);
+
+CREATE TABLE members (
+    member_id SERIAL PRIMARY KEY,
+    member_name VARCHAR(100) NOT NULL,
+    joined_date DATE DEFAULT CURRENT_DATE
+);
+
+CREATE TABLE loans (
+    loan_id SERIAL PRIMARY KEY,
+    book_id INT REFERENCES books(book_id),
+    member_id INT REFERENCES members(member_id),
+    checkout_date DATE DEFAULT CURRENT_DATE,
+    due_date DATE NOT NULL,
+    returned_date DATE
+);</code></pre>
+
+        <h2>2. Analytical Circulation Queries</h2>
+        <pre><code class="language-sql">-- Identify overdue unreturned books and calculate estimated fines ($0.50/day)
 SELECT
-  ol.loan_id,
-  m.full_name,
-  b.title,
-  ol.days_overdue,
-  ROUND(ol.days_overdue * 5.0, 2) AS fine_amount
-FROM OverdueLoans ol
-JOIN members m ON ol.member_id = m.member_id
-JOIN books b ON ol.book_id = b.book_id;</code></pre>
+    l.loan_id,
+    m.member_name,
+    b.title,
+    l.due_date,
+    CURRENT_DATE - l.due_date AS days_overdue,
+    (CURRENT_DATE - l.due_date) * 0.50 AS overdue_fine_usd
+FROM loans l
+JOIN members m ON l.member_id = m.member_id
+JOIN books b ON l.book_id = b.book_id
+WHERE l.returned_date IS NULL
+  AND l.due_date < CURRENT_DATE;</code></pre>
 
         <h2>Navigation &amp; Breadcrumbs</h2>
-        <p><a href="02-banking-transaction-audit.html">&larr; Previous: 02. Banking System</a> | <a href="index.html">Module 30 Index</a> | <a href="../index.html">SQL Syllabus Overview &rarr;</a></p>
+        <p><a href="index.html">&larr; Module 30 Index</a></p>
       </div>
     </main>
   </div>

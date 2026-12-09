@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. String Manipulation Functions - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. String Functions (CONCAT, SUBSTRING, LENGTH, UPPER, LOWER, TRIM) in SQL">
+  <meta name="keywords" content="sql, string functions, concat, substring, length, upper, lower, trim, replace">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. String Manipulation Functions</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Text Processing, Concatenation &amp; Substring Extraction</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>SQL String Functions</strong> process textual data stored in `VARCHAR`, `CHAR`, or `TEXT` database columns, performing case normalization, string joining, whitespace trimming, and substring extraction.</p>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">SELECT
+    CONCAT(first_name, ' ', last_name) AS full_name,
+    UPPER(email) AS upper_email,
+    LENGTH(username) AS username_length,
+    SUBSTRING(phone_number FROM 1 FOR 3) AS area_code,
+    TRIM(address) AS clean_address
+FROM customers;</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>String functions operate row-by-row on text values. Note that SQL substring indexing starts at position 1, not 0.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>SQL mein `CONCAT` se strings combine karein aur `SUBSTRING` se specific text parts extract karein. Note: Indexing 1 se start hoti hai.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Text data format ani clean karnya sathi `UPPER`, `LOWER`, `TRIM`, `CONCAT` built-in string functions vapara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>How does `CONCAT_WS()` differ from `CONCAT()` when handling `NULL` column values?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 15 Index</a> | <a href="02-numeric-math-functions.html">Next: 02. Numeric Functions &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>02. Banking Transaction Audit Project - SQL</title>
+  <title>02. Capstone Project: Banking Transaction Audit - SQL</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="02. Capstone Project: Banking Transaction &amp; Audit Logging">
-  <meta name="keywords" content="sql, 02 banking transaction audit, transaction, query, logging, project, 02-banking-transaction-audit, overview, breadcrumbs, audit, code, banking, amp, capstone, project:, navigation">
+  <meta name="topic" content="02. Capstone Project: Banking System &amp; Audit Trail Database">
+  <meta name="keywords" content="sql, banking project, audit trail, financial transactions, ledger analytics">
 </head>
 <body>
   <div class="site-wrapper">
@@ -29,26 +29,42 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>02. Capstone Project: Banking Transaction &amp; Audit Logging</h1>
-        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | ACID Transactions, Balance Triggers &amp; Audit Trail</p></blockquote>
+        <h1>02. Capstone Project: Banking Transaction Audit</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Transaction Ledgers, Fraud Anomaly Detection &amp; Audit Logging</p></blockquote>
 
         <h2>Project Overview</h2>
-        <p>This project implements atomic ACID fund transfers between banking accounts with automated audit logging.</p>
+        <p>This project builds a financial banking ledger database with accounts, money transfers, and immutable transaction audit tables.</p>
 
-        <h2>Project Query Code</h2>
-        <pre><code class="language-sql">-- Atomic Fund Transfer Transaction Procedure
-BEGIN TRANSACTION;
+        <h2>1. DDL Schema Definition</h2>
+        <pre><code class="language-sql">CREATE TABLE accounts (
+    account_id SERIAL PRIMARY KEY,
+    account_holder VARCHAR(100) NOT NULL,
+    account_type VARCHAR(20) DEFAULT 'CHECKING',
+    balance NUMERIC(12, 2) NOT NULL CHECK (balance >= 0)
+);
 
-UPDATE accounts SET balance = balance - 5000 WHERE account_id = 101;
-UPDATE accounts SET balance = balance + 5000 WHERE account_id = 202;
+CREATE TABLE transactions (
+    transaction_id SERIAL PRIMARY KEY,
+    from_account_id INT REFERENCES accounts(account_id),
+    to_account_id INT REFERENCES accounts(account_id),
+    amount NUMERIC(12, 2) NOT NULL,
+    transaction_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);</code></pre>
 
-INSERT INTO transaction_audit (from_acc, to_acc, amount, created_at)
-VALUES (101, 202, 5000, CURRENT_TIMESTAMP);
-
-COMMIT;</code></pre>
+        <h2>2. Audit &amp; High-Value Fraud Detection Queries</h2>
+        <pre><code class="language-sql">-- Detect accounts executing >3 transactions within 24 hours exceeding $10,000
+SELECT
+    from_account_id,
+    COUNT(transaction_id) AS transfer_count,
+    SUM(amount) AS total_transferred
+FROM transactions
+WHERE amount > 10000.00
+  AND transaction_date >= NOW() - INTERVAL '24 hours'
+GROUP BY from_account_id
+HAVING COUNT(transaction_id) >= 3;</code></pre>
 
         <h2>Navigation &amp; Breadcrumbs</h2>
-        <p><a href="01-ecommerce-analytics.html">&larr; Previous: 01. E-Commerce Analytics</a> | <a href="index.html">Module 30 Index</a> | <a href="03-library-management.html">Next: 03. Library System &rarr;</a></p>
+        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="03-library-management.html">Next: 03. Library Management Project &rarr;</a></p>
       </div>
     </main>
   </div>

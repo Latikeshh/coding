@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. UPDATE Statement &amp; Multi-Table JOINs - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. UPDATE Operations &amp; Update with JOINs in SQL">
+  <meta name="keywords" content="sql, update, set, update join, where clause, database modification">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. UPDATE Statement &amp; Multi-Table JOINs</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Modifying Existing Rows, SET Clause &amp; JOIN Updates</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>The <code>UPDATE</code> statement modifies existing column values in one or more table rows matching specified filtering conditions.</p>
+
+        <h2>Syntax &amp; Code Examples</h2>
+
+        <h3>1. Standard UPDATE with WHERE Clause</h3>
+        <pre><code class="language-sql">-- Update employee salary and title
+UPDATE employees
+SET salary = salary * 1.10,
+    job_title = 'Senior Developer'
+WHERE employee_id = 101;</code></pre>
+
+        <h3>2. UPDATE using FROM / JOIN (PostgreSQL &amp; MySQL)</h3>
+        <pre><code class="language-sql">-- PostgreSQL UPDATE using FROM clause
+UPDATE employees e
+SET salary = salary + 5000
+FROM departments d
+WHERE e.department_id = d.department_id
+  AND d.department_name = 'Engineering';</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Always test your `WHERE` condition with a `SELECT` statement first before executing destructive `UPDATE` or `DELETE` statements.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>`UPDATE` bina `WHERE` clause ke chalane se table ki saari rows modify ho sakti hain, isliye hamesha condition cross-check karein.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>`UPDATE` statement vapartana `WHERE` clause cha yogya vapar kara taaki accidently sarv rows update honar nahit.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>What happens if you execute an `UPDATE` statement without a `WHERE` clause?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 11 Index</a> | <a href="02-delete-statement.html">Next: 02. DELETE Statement &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. JSON Querying Operators &amp; Extraction Functions - SQL Curriculum</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. JSON Field Extraction Operators (`->`, `->>`, `@>`) in SQL">
+  <meta name="keywords" content="sql, json operators, arrow operator, json extraction, json_extract, json containment">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="SQL"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. JSON Querying Operators &amp; Extraction Functions</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Arrow Operators, Text Unquoting &amp; JSON Containment</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>SQL JSON operators extract nested keys and values. In PostgreSQL, <code>-&gt;</code> returns JSON elements as JSON objects, whereas <code>-&gt;&gt;</code> extracts values as plain text. The <code>@&gt;</code> containment operator checks if a JSON document contains a key-value pair.</p>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-sql">-- Extract nested JSON attributes
+SELECT
+    user_id,
+    preferences->'theme' AS theme_json,        -- Returns "dark" (JSON string)
+    preferences->>'theme' AS theme_text,      -- Returns dark (plain text)
+    preferences->'notifications'->>'email' AS email_notif
+FROM user_settings
+WHERE preferences @> '{"theme": "dark"}';</code></pre>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Use `->>` when filtering in `WHERE` clauses against text strings to ensure clean string comparison.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>JSON element ko string text ke roop mein extract karne ke liye `->>` operator ka use hota hai.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>JSON keys access karnya sathi `->` (object) ani `->>` (plain text) operators vapara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>What is the key functional difference between `->` and `->>` in PostgreSQL JSON queries?</li>
+        </ol>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 29 Index</a> | <a href="03-json-indexing-gin.html">Next: 03. JSON GIN Indexing &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

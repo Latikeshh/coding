@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>01. E-Commerce Analytics Project - SQL</title>
+  <title>01. Capstone Project: E-Commerce Analytics Database - SQL</title>
   
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <meta name="topic" content="01. Capstone Project: E-Commerce Analytics Database">
-  <meta name="keywords" content="sql, 01 ecommerce analytics, query, project, 01-ecommerce-analytics, database, e-commerce, overview, breadcrumbs, code, amp, analytics, capstone, project:, navigation">
+  <meta name="keywords" content="sql, ecommerce analytics, capstone project, schema ddl, sales kpi, customer ltv">
 </head>
 <body>
   <div class="site-wrapper">
@@ -30,14 +30,47 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. Capstone Project: E-Commerce Analytics Database</h1>
-        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Multi-Table Analytics, Sales KPIs &amp; Revenue Aggregations</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Multi-Table Schema Design, Seed Datasets &amp; Sales KPI Reporting</p></blockquote>
 
         <h2>Project Overview</h2>
-        <p>This project builds an e-commerce sales analytics database schema and queries key business KPIs including customer lifetime value (LTV), top-selling products, and revenue trends.</p>
+        <p>This capstone project implements a relational e-commerce database schema for tracking customers, products, orders, and order line items. It includes analytical queries to calculate Customer Lifetime Value (LTV), monthly revenue trends, and top-selling product categories.</p>
 
-        <h2>Project Query Code</h2>
-        <pre><code class="language-sql">-- Top 5 customers by revenue (Lifetime Value LTV)
-SELECT
+        <h2>1. DDL Schema Definition</h2>
+        <pre><code class="language-sql">CREATE TABLE customers (
+    customer_id SERIAL PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE products (
+    product_id SERIAL PRIMARY KEY,
+    product_name VARCHAR(100) NOT NULL,
+    category VARCHAR(50) NOT NULL,
+    price NUMERIC(10, 2) NOT NULL
+);
+
+CREATE TABLE orders (
+    order_id SERIAL PRIMARY KEY,
+    customer_id INT REFERENCES customers(customer_id) ON DELETE CASCADE,
+    order_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    status VARCHAR(20) DEFAULT 'COMPLETED',
+    total_amount NUMERIC(10, 2) NOT NULL
+);
+
+CREATE TABLE order_items (
+    order_id INT REFERENCES orders(order_id) ON DELETE CASCADE,
+    product_id INT REFERENCES products(product_id),
+    quantity INT NOT NULL,
+    unit_price NUMERIC(10, 2) NOT NULL,
+    PRIMARY KEY (order_id, product_id)
+);</code></pre>
+
+        <h2>2. Analytical Business Queries</h2>
+
+        <h3>Query 1: Customer Lifetime Value (LTV) Top 5</h3>
+        <pre><code class="language-sql">SELECT
   c.customer_id,
   c.first_name,
   c.last_name,
@@ -50,8 +83,19 @@ GROUP BY c.customer_id, c.first_name, c.last_name
 ORDER BY lifetime_value DESC
 LIMIT 5;</code></pre>
 
+        <h3>Query 2: Monthly Revenue Trends</h3>
+        <pre><code class="language-sql">SELECT
+    EXTRACT(YEAR FROM order_date) AS sales_year,
+    EXTRACT(MONTH FROM order_date) AS sales_month,
+    COUNT(order_id) AS total_orders,
+    SUM(total_amount) AS monthly_revenue
+FROM orders
+WHERE status = 'COMPLETED'
+GROUP BY EXTRACT(YEAR FROM order_date), EXTRACT(MONTH FROM order_date)
+ORDER BY sales_year DESC, sales_month DESC;</code></pre>
+
         <h2>Navigation &amp; Breadcrumbs</h2>
-        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="02-banking-transaction-audit.html">Next: 02. Banking System &rarr;</a></p>
+        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="02-banking-transaction-audit.html">Next: 02. Banking Audit Project &rarr;</a></p>
       </div>
     </main>
   </div>
