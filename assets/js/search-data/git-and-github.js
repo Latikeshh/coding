@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/01-introduction-to-version-control.html",
     "snippet": "01 introduction to version control - Git and GitHub Learn Coding Menu Introduction to Version Control & Git \u25cf Beginner Definition A Version Control System (VCS) is software that tracks and records changes made to files over time, allowing developers to recall specific historical ...",
     "topic": "Version Control Fundamentals",
-    "keywords": "git, version control, VCS, distributed, history tracking, explanation, state, project_final, mistakes, core, project_final_updated2, try, final_v2_final zip, example, challenge, version, safety, important"
+    "keywords": "git, version control, VCS, distributed, history tracking, key, final_v2_final zip, diff, mini, topics, important, safety, related, challenge, definition, output, real-world, project_final"
   },
   {
     "title": "Git Installation & Environment Setup - Git & GitHub Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/02-installation-and-setup.html",
     "snippet": "02 installation and setup - Git and GitHub Learn Coding Menu Git Installation & Environment Setup \u25cf Beginner Definition Setting up Git involves installing the Git Command Line Interface (CLI) binary tools on your operating system (Windows, Linux, or macOS) and verifying that the ...",
     "topic": "Git Installation & Setup",
-    "keywords": "git, setup, installation, git bash, terminal, explanation, operating, mistakes, try, environment, verifying, challenge, pwd, safety, systems, important, 02-installation-and-setup, navigation"
+    "keywords": "git, setup, installation, git bash, terminal, pwd, command, mini, topics, systems, important, safety, related, core autocrlf true, challenge, definition, output, real-world"
   },
   {
     "title": "Git Configuration (git config) - Git & GitHub Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/03-git-configuration.html",
     "snippet": "03 git configuration - Git and GitHub Learn Coding Menu Git Configuration ( git config ) \u25cf Beginner Definition git config is the command used to customize Git's behavior, user identity settings, default editor preferences, line-ending conversions, and branch naming conventions ac...",
     "topic": "Git Configuration",
-    "keywords": "git, git config, user.name, user.email, global settings, explanation, terminal, mistakes, levels, try, challenge, user email, safety, important, navigation, 03-git-configuration, output, yourself"
+    "keywords": "git, git config, user.name, user.email, global settings, essential, command, mini, topics, --global, 03-git-configuration, important, safety, related, challenge, definition, levels, output"
   },
   {
     "title": "Initializing a Repository (git init) - Git & GitHub Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/04-initializing-a-repository.html",
     "snippet": "04 initializing a repository - Git and GitHub Learn Coding Menu Initializing a Repository ( git init ) \u25cf Beginner Definition git init is the command used to initialize a brand-new Git repository. Executing git init creates a hidden .git directory inside your project folder, turni...",
     "topic": "Initializing Repositories",
-    "keywords": "git, git init, repository, .git directory, directory, explanation, terminal, initializing, mistakes, try, example, challenge, the, safety, important, init, navigation, hood:"
+    "keywords": "git, git init, repository, .git directory, 04-initializing-a-repository, mini, init, topics, hood:, safety, important, related, challenge, definition, output, real-world, syntax, notes"
   },
   {
     "title": "Git File States & The 3 Trees - Git & GitHub Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/05-git-file-states-and-lifecycle.html",
     "snippet": "05 git file states and lifecycle - Git and GitHub Learn Coding Menu Git File States & The 3 Trees \u25cf Beginner Definition Git manages files through Three Architectural Areas (The Working Directory, The Staging Area, and The Commit Repository) and categorizes files into Four Distinc...",
     "topic": "Git File States & Lifecycle",
-    "keywords": "git, untracked, modified, staged, committed, git status, echo text file, explanation, states, terminal, lifecycle, mistakes, try, trees, example, challenge, the, file"
+    "keywords": "git, untracked, modified, staged, committed, git status, command, mini, topics, architectural, important, safety, related, challenge, definition, output, real-world, git add"
   },
   {
     "title": "01. The Staging Area Index &amp; `git add` Command - Git & GitHub Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/06-staging-and-committing/01-git-add-staging-index.html",
     "snippet": "01. git add &amp; Staging Index - Git &amp; GitHub Learn Coding Menu 01. The Staging Area Index &amp; `git add` Command \u25cf Difficulty: Beginner | Staging Index, Atomic File Selection &amp; `git add .` Definition The Staging Area (Index) is a middle holding ground between your work...",
     "topic": "Git Staging & Commits",
-    "keywords": "git, git add, git commit, staging area, version control, explanation, area, roman, git add index html, amp, questions, challenge, line-by-line, beginner, selective, coding, the, hindi"
+    "keywords": "git, git add, git commit, staging area, version control, add, english, index, command, git add index html, script, challenge, definition, files, staging, the, practical, area"
   },
   {
     "title": "02. Commit History Snapshots (`git commit`) &amp; Conventional Commit Messages - Git & GitHub Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/06-staging-and-committing/02-git-commit-and-messages.html",
     "snippet": "02. git commit &amp; Messages - Git &amp; GitHub Learn Coding Menu 02. Commit History Snapshots (`git commit`) &amp; Conventional Commit Messages \u25cf Difficulty: Beginner | Repository Commit Snapshots, SHA-1 Hashes &amp; Message Best Practices Definition The git commit command reco...",
     "topic": "Git Staging & Commits",
-    "keywords": "git, git add, git commit, staging area, version control, commits, explanation, messages, roman, amp, questions, conventional, challenge, line-by-line, beginner, coding, hindi, navigation"
+    "keywords": "git, git add, git commit, staging area, version control, git commit -m, english, commits, script, challenge, definition, 02-git-commit-and-messages, conventional, messages, practical, explanation:, snapshots, example:"
   },
   {
     "title": "01. Viewing Commit Logs (`git log`) &amp; One-Line Graph Formatting - Git & GitHub Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/07-viewing-history-and-git-log/01-git-log-formatting.html",
     "snippet": "01. git log Formatting - Git &amp; GitHub Learn Coding Menu 01. Viewing Commit Logs (`git log`) &amp; One-Line Graph Formatting \u25cf Difficulty: Beginner | Log Inspection, One-Line Summaries &amp; ASCII Commit Graphs Definition The git log command displays the chronological history ...",
     "topic": "01. Viewing Commit Logs (`git log`) &amp; One-Line Graph Formatting",
-    "keywords": "git-and-github, 01 git log formatting, explanation, logs, git log --oneline, roman, amp, viewing, 01-git-log-formatting, questions, challenge, line-by-line, beginner, coding, hindi, log, navigation, --graph --all"
+    "keywords": "git-and-github, 01 git log formatting, english, script, challenge, definition, commands, git log -n 3 --oneline, practical, formatting, explanation:, example:, coding, git log --oneline --graph, 01-git-log-formatting, git log, logs, viewing"
   },
   {
     "title": "02. Filtering Commit Logs by Author, Date &amp; File Paths - Git & GitHub Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/07-viewing-history-and-git-log/02-filtering-history-by-author-date.html",
     "snippet": "02. Filtering History by Author &amp; Date - Git &amp; GitHub Learn Coding Menu 02. Filtering Commit Logs by Author, Date &amp; File Paths \u25cf Difficulty: Beginner | History Search Filters, Author Scoping &amp; Date Ranges Definition Git allows filtering historical commit logs usin...",
     "topic": "02. Filtering Commit Logs by Author, Date &amp; File Paths",
-    "keywords": "git-and-github, 02 filtering history by author date, options, explanation, logs, --since, roman, author, amp, filtering, questions, challenge, line-by-line, date, beginner, coding, --author, file"
+    "keywords": "git-and-github, 02 filtering history by author date, --since 1 week ago, english, filtering, script, --author, challenge, definition, git log -- filename, options, --author alex, practical, --since, paths, git log -- path to file, explanation:, example:"
   },
   {
     "title": "Ignoring Files (.gitignore) - Git & GitHub Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/08-ignoring-files-with-gitignore.html",
     "snippet": "08 ignoring files with gitignore - Git and GitHub Learn Coding Menu Ignoring Files ( .gitignore ) \u25cf Beginner Definition A .gitignore file is a plain text configuration file placed in your repository root directory that tells Git which specific files, directories, temporary build ...",
     "topic": "Ignoring Files (.gitignore)",
-    "keywords": "git, gitignore, pattern matching, exclusion rules, explanation, terminal, mistakes, try, ignoring, node_modules, 08-ignoring-files-with-gitignore, example, challenge, git rm --cached, safety, important, files, navigation"
+    "keywords": "git, gitignore, pattern matching, exclusion rules, pattern, command, mini, topics, important, safety, related, challenge, definition, output, real-world, ds_store, syntax, notes"
   },
   {
     "title": "Inspecting Changes (git diff) - Git & GitHub Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/09-git-diff-and-inspecting-changes.html",
     "snippet": "09 git diff and inspecting changes - Git and GitHub Learn Coding Menu Inspecting Changes ( git diff ) \u25cf Beginner Definition git diff is the command used to inspect line-by-line changes made to files across your Working Directory, Staging Area, previous commits, or different branc...",
     "topic": "Inspecting Changes (git diff)",
-    "keywords": "git, git diff, unstaged changes, staged diff, explanation, terminal, 09-git-diff-and-inspecting-changes, mistakes, try, head, understanding, format, example, challenge, unified, git diff --staged, safety, changes"
+    "keywords": "git, git diff, unstaged changes, staged diff, inspecting, key, diff, mini, topics, important, safety, related, challenge, definition, output, real-world, --cached, commands"
   },
   {
     "title": "Undoing Local Changes (git restore) - Git & GitHub Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/10-undoing-changes-and-git-restore.html",
     "snippet": "10 undoing changes and git restore - Git and GitHub Learn Coding Menu Undoing Local Changes ( git restore ) \u25cf Beginner Definition git restore is a modern Git command (introduced in Git 2.23) designed specifically to discard uncommitted modifications in your Working Directory or u...",
     "topic": "Undoing Changes (git restore)",
-    "keywords": "git, git restore, discard changes, unstage, git restore filename, explanation, terminal, mistakes, try, undoing, example, challenge, 10-undoing-changes-and-git-restore, danger, safety, changes, important, navigation"
+    "keywords": "git, git restore, discard changes, unstage, git restore filename, key, command, mini, topics, git restore --staged filename, important, safety, related, challenge, definition, output, real-world, git add"
   },
   {
     "title": "01. Local History Rewriting: `git reset` (`--soft`, `--mixed`, `--hard`) - Git & GitHub Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/11-git-reset-and-git-revert/01-git-reset-soft-mixed-hard.html",
     "snippet": "01. git reset Modes - Git &amp; GitHub Learn Coding Menu 01. Local History Rewriting: `git reset` (`--soft`, `--mixed`, `--hard`) \u25cf Difficulty: Intermediate | HEAD Pointer Movement, Staging Index Manipulation &amp; Destructive Resets Definition The git reset command moves the cur...",
     "topic": "Git History Rewriting",
-    "keywords": "git, git reset, git revert, head pointer, version control, --hard, rewriting:, --soft, explanation, roman, comparing, amp, --hard head 1, head, questions, challenge, line-by-line, beginner"
+    "keywords": "git, git reset, git revert, head pointer, version control, english, 01-git-reset-soft-mixed-hard, script, challenge, definition, rewriting:, reset, --mixed, practical, --hard, git reset --soft, --soft, --hard head 1"
   },
   {
     "title": "02. Non-Destructive Shared History Undos (`git revert`) - Git & GitHub Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/11-git-reset-and-git-revert/02-git-revert-safe-undo.html",
     "snippet": "02. git revert Safe Undos - Git &amp; GitHub Learn Coding Menu 02. Non-Destructive Shared History Undos (`git revert`) \u25cf Difficulty: Intermediate | Inverse Commits, Shared Team History &amp; Non-Destructive Inversion Definition The git revert command safely undoes changes introdu...",
     "topic": "Git History Rewriting",
-    "keywords": "git, git reset, git revert, head pointer, version control, explanation, public, git log --oneline, roman, 02-git-revert-safe-undo, amp, questions, a1b2c3d, challenge, line-by-line, git revert a1b2c3d, beginner, coding"
+    "keywords": "git, git reset, git revert, head pointer, version control, non-destructive, a1b2c3d, english, git revert lt hash gt, undos, script, challenge, definition, 02-git-revert-safe-undo, practical, explanation:, git revert a1b2c3d, example:"
   },
   {
     "title": "Branching Basics (git branch, git switch) - Git & GitHub Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/12-branching-basics.html",
     "snippet": "12 branching basics - Git and GitHub Learn Coding Menu Branching Basics ( git branch , git switch ) \u25cf Beginner Definition A Branch in Git is a lightweight, moveable pointer to a specific commit. Branching enables developers to diverge from the main line of development to work on ...",
     "topic": "Git Branching",
-    "keywords": "git, git branch, git switch, git checkout, feature branches, explanation, terminal, 12-branching-basics, mistakes, try, git switch -c feature-login, git switch -c, example, challenge, safety, important, main, navigation"
+    "keywords": "git, git branch, git switch, git checkout, feature branches, git switch -c feature-login, key, command, mini, topics, important, safety, related, challenge, definition, output, real-world, commands"
   },
   {
     "title": "Merging Branches (git merge) - Git & GitHub Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/13-merging-branches.html",
     "snippet": "13 merging branches - Git and GitHub Learn Coding Menu Merging Branches ( git merge ) \u25cf Intermediate Definition git merge is the command used to integrate independent commit histories from a source branch (e.g. feature-login ) into a target branch (e.g. main ), combining code mod...",
     "topic": "Merging Branches",
-    "keywords": "git, git merge, fast-forward merge, 3-way merge, types, explanation, terminal, branches, mistakes, try, example, challenge, the, git merge feature, safety, primary, important, merge"
+    "keywords": "git, git merge, fast-forward merge, 3-way merge, command, mini, topics, merging, important, safety, related, challenge, definition, output, real-world, types, 13-merging-branches, notes"
   },
   {
     "title": "Understanding Git Conflict Markers - Git & GitHub Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/14-merge-conflicts/conflict-markers.html",
     "snippet": "Understanding Conflict Markers - Git & GitHub Learn Coding Menu Understanding Git Conflict Markers \u25cf Intermediate Level | Version Control Anatomy Definition Conflict Markers are textual boundaries inserted into source files by Git when an automatic merge fails. They delimit compe...",
     "topic": "Git Merge Conflicts",
-    "keywords": "git, git merge, merge conflicts, resolution, version control, edge, parameters, conflict-markers, mistakes, gt gt gt gt gt gt gt, cases, exercises, head, variations, progressive, understanding, line-by-line, lt lt lt lt lt lt lt head"
+    "keywords": "git, git merge, merge conflicts, resolution, version control, explanations, tiered, definition, output, real-world, cases, exercises, parameters, syntax, lt lt lt lt lt lt lt head, code, practical, understanding"
   },
   {
     "title": "Git Merge Conflict Resolution Workflow - Git & GitHub Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/14-merge-conflicts/resolution-workflow.html",
     "snippet": "Resolution Workflow - Git & GitHub Learn Coding Menu Git Merge Conflict Resolution Workflow \u25cf Intermediate Level | Version Control DevOps Definition A Git Merge Conflict Resolution Workflow is the systematic process of identifying conflicting file blocks marked by Git ( &lt;&lt;&...",
     "topic": "Git Merge Conflicts",
-    "keywords": "git, git merge, merge conflicts, resolution, version control, edge, parameters, lt lt lt lt lt lt lt, mistakes, gt gt gt gt gt gt gt, cases, exercises, variations, progressive, line-by-line, beginner, expected, git commit"
+    "keywords": "git, git merge, merge conflicts, resolution, version control, explanations, tiered, definition, output, real-world, git add, cases, exercises, parameters, syntax, merge, code, git status"
   },
   {
     "title": "Git Rebase (git rebase) - Git & GitHub Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/15-git-rebase.html",
     "snippet": "15 git rebase - Git and GitHub Learn Coding Menu Git Rebase ( git rebase ) \u25cf Advanced Definition git rebase is an advanced Git command that takes all commits from a feature branch and re-applies them one by one on top of another base branch's latest commit, creating a clean, comp...",
     "topic": "Git Rebase",
-    "keywords": "git, git rebase, linear history, interactive rebase, rule, 15-git-rebase, explanation, terminal, comparison, try, challenge, rebasing, golden, the, safety, important, merge, main"
+    "keywords": "git, git rebase, linear history, interactive rebase, key, rule, command, mini, topics, rebase, safety, important, related, challenge, definition, output, real-world, commands"
   },
   {
     "title": "Git Stash (git stash) - Git & GitHub Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/16-git-stash.html",
     "snippet": "16 git stash - Git and GitHub Learn Coding Menu Git Stash ( git stash ) \u25cf Intermediate Definition git stash is a command used to temporarily shelve (save aside) uncommitted local modifications in your Working Directory and Staging Area into a temporary clipboard stack, clearing y...",
     "topic": "Git Stash",
-    "keywords": "git, git stash, stash pop, temporary save, explanation, terminal, stash, mistakes, try, head, git stash apply, example, challenge, safety, important, git stash pop, navigation, 16-git-stash"
+    "keywords": "git, git stash, stash pop, temporary save, stash, git stash apply, key, command, mini, topics, important, safety, related, challenge, definition, output, real-world, commands"
   },
   {
     "title": "Remote Repositories (git remote) - Git & GitHub Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/17-remote-repositories-and-remotes.html",
     "snippet": "17 remote repositories and remotes - Git and GitHub Learn Coding Menu Remote Repositories ( git remote ) \u25cf Beginner Definition A Remote Repository is a version of your Git repository hosted on the internet, a private network server, or a cloud platform (such as GitHub , GitLab , ...",
     "topic": "Remote Repositories",
-    "keywords": "git, git remote, origin, github remotes, explanation, terminal, git remote add origin, mistakes, try, example, challenge, 17-remote-repositories-and-remotes, safety, important, git remote -v, navigation, practical, output"
+    "keywords": "git, git remote, origin, github remotes, key, command, mini, topics, important, safety, related, git remote add origin, challenge, definition, output, real-world, 17-remote-repositories-and-remotes, commands"
   },
   {
     "title": "Syncing Remotes (git push, git pull) - Git & GitHub Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/18-git-push-and-git-pull.html",
     "snippet": "18 git push and git pull - Git and GitHub Learn Coding Menu Syncing Remotes ( git push , git pull ) \u25cf Beginner Definition git push uploads local repository commits to a remote server (like GitHub). git pull fetches latest commits from a remote server and automatically merges them...",
     "topic": "Git Push & Git Pull",
-    "keywords": "git, git push, git pull, remote sync, origin main, explanation, terminal, they, mistakes, try, syncing, example, challenge, safety, important, navigation, git pull git fetch git merge, practical"
+    "keywords": "git, git push, git pull, remote sync, origin main, command, mini, topics, syncing, important, safety, related, --set-upstream, challenge, definition, output, real-world, they"
   },
   {
     "title": "Remote Tracking & Fetching (git fetch) - Git & GitHub Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/19-git-fetch-and-remote-branches.html",
     "snippet": "19 git fetch and remote branches - Git and GitHub Learn Coding Menu Remote Tracking & Fetching ( git fetch ) \u25cf Intermediate Definition git fetch is a safe inspection command that downloads new commits, files, and branch references from a remote server into your local Git database...",
     "topic": "Git Fetch & Tracking Branches",
-    "keywords": "git, git fetch, tracking branches, upstream, explanation, origin, terminal, branches, mistakes, try, 19-git-fetch-and-remote-branches, understanding, example, challenge, origin main, fetch, safety, important"
+    "keywords": "git, git fetch, tracking branches, upstream, tracking, key, mini, topics, important, safety, related, 19-git-fetch-and-remote-branches, challenge, definition, output, real-world, git diff main origin main, commands"
   },
   {
     "title": "Introduction to GitHub Platform - Git & GitHub Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/20-introduction-to-github.html",
     "snippet": "20 introduction to github - Git and GitHub Learn Coding Menu Introduction to GitHub Platform \u25cf Beginner Definition GitHub is a cloud-based web hosting platform for Git repositories that provides a graphical interface, collaboration tools, access controls, code review workflows, i...",
     "topic": "Introduction to GitHub",
-    "keywords": "github, cloud repository, web interface, developer profile, web, explanation, origin, git remote add origin, mistakes, steps, try, failed to push some refs, my-web-portfolio, challenge, setup, the, tabs, safety"
+    "keywords": "github, cloud repository, web interface, developer profile, command, platform, mini, topics, important, safety, related, git remote add origin, challenge, definition, real-world, web, notes, the"
   },
   {
     "title": "01. Repository Forking &amp; Configuring `upstream` Remotes - Git & GitHub Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/21-forking-and-pull-requests/01-forking-and-upstream-remotes.html",
     "snippet": "01. Forking &amp; Upstream Remotes - Git &amp; GitHub Learn Coding Menu 01. Repository Forking &amp; Configuring `upstream` Remotes \u25cf Difficulty: Intermediate | GitHub Forking, Upstream Synchronization &amp; Open Source Workflows Definition A Fork creates a personal copy of an op...",
     "topic": "01. Repository Forking &amp; Configuring `upstream` Remotes",
-    "keywords": "git-and-github, 01 forking and upstream remotes, git remote add upstream, explanation, configuring, roman, amp, syncing, questions, challenge, git merge upstream main, line-by-line, setting, beginner, coding, 01-forking-and-upstream-remotes, hindi, git remote -v"
+    "keywords": "git-and-github, 01 forking and upstream remotes, english, and, syncing, script, challenge, definition, git remote add upstream, 01-forking-and-upstream-remotes, forking, configuring, practical, explanation:, example:, coding, git merge upstream main, upstream"
   },
   {
     "title": "02. Creating Pull Requests (PRs), Code Reviews &amp; Merging - Git & GitHub Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/21-forking-and-pull-requests/02-pull-requests-and-code-reviews.html",
     "snippet": "02. Pull Requests &amp; Code Reviews - Git &amp; GitHub Learn Coding Menu 02. Creating Pull Requests (PRs), Code Reviews &amp; Merging \u25cf Difficulty: Intermediate | GitHub PR Creation, Code Review Discussion &amp; Squash Merges Definition A Pull Request (PR) proposes merging featu...",
     "topic": "02. Creating Pull Requests (PRs), Code Reviews &amp; Merging",
-    "keywords": "git-and-github, 02 pull requests and code reviews, explanation, roman, amp, requests, questions, challenge, line-by-line, beginner, coding, creating, code, hindi, navigation, prs, 02-pull-requests-and-code-reviews, practical"
+    "keywords": "git-and-github, 02 pull requests and code reviews, english, prs, merging, script, creating, challenge, definition, requests, code, 02-pull-requests-and-code-reviews, practical, explanation:, example:, coding, feature, pull"
   },
   {
     "title": "SSH Keys & GitHub Authentication - Git & GitHub Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/22-ssh-keys-and-github-authentication.html",
     "snippet": "22 ssh keys and github authentication - Git and GitHub Learn Coding Menu SSH Keys & GitHub Authentication \u25cf Intermediate Definition SSH (Secure Shell) authentication uses an asymmetric cryptographic key pair \u2014 a Private Key kept secure on your local computer and a Public Key uplo...",
     "topic": "SSH Keys & GitHub Auth",
-    "keywords": "github, ssh keys, authentication, security, id_rsa, pub, work laptop, explanation, terminal, git push, mistakes, try, ssh-keygen, 22-ssh-keys-and-github-authentication, challenge, setup, warnings, safety"
+    "keywords": "github, ssh keys, authentication, security, id_rsa, pub, command, mini, topics, guide, important, safety, related, challenge, definition, output, real-world, warnings"
   },
   {
     "title": "GitHub Issues, Projects & Discussions - Git & GitHub Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/23-github-issues-and-project-boards.html",
     "snippet": "23 github issues and project boards - Git and GitHub Learn Coding Menu GitHub Issues, Projects & Discussions \u25cf Intermediate Definition GitHub Issues is an integrated bug tracking and feature request system built directly into GitHub repositories. GitHub Projects provides interact...",
     "topic": "GitHub Issues & Projects",
-    "keywords": "github, issues, project boards, kanban, tracking, labels, discussions, explanation, messages, closed, mistakes, try, keywords, amp, interface, bug, fixes 12, close"
+    "keywords": "github, issues, project boards, kanban, tracking, projects, closed, fix, mini, topics, important, safety, related, documentation, challenge, definition, real-world, keywords"
   },
   {
     "title": "Free Hosting with GitHub Pages - Git & GitHub Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/24-github-pages-and-hosting.html",
     "snippet": "24 github pages and hosting - Git and GitHub Learn Coding Menu Free Hosting with GitHub Pages \u25cf Beginner Definition GitHub Pages is a free static web hosting service provided directly by GitHub that takes HTML, CSS, JavaScript, and asset files from a repository and publishes them...",
     "topic": "GitHub Pages Hosting",
-    "keywords": "github pages, hosting, static deployment, web hosting, gh-pages, explanation, limitations, github, configuring, free, mistakes, cname, try, custom, www myportfolio com, 24-github-pages-and-hosting, format, url"
+    "keywords": "github pages, hosting, static deployment, web hosting, gh-pages, mini, topics, guide, important, safety, custom, publishing, challenge, related, definition, real-world, www myportfolio com, github"
   },
   {
     "title": "Git Tags & GitHub Releases - Git & GitHub Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/25-git-tags-and-releases.html",
     "snippet": "25 git tags and releases - Git and GitHub Learn Coding Menu Git Tags & GitHub Releases \u25cf Intermediate Definition A Git Tag is a reference pointer that marks a specific commit in history with a human-readable release version label (such as v1.0.0 ). A GitHub Release packages a Git...",
     "topic": "Git Tags & GitHub Releases",
-    "keywords": "git, git tag, releases, versioning, semver, explanation, release, github, mistakes, try, 25-git-tags-and-releases, v2 0 0, publishing, challenge, v1 0 0, safety, tags, important"
+    "keywords": "git, git tag, releases, versioning, semver, vmajor minor patch, key, tags, mini, topics, important, safety, related, publishing, challenge, definition, real-world, git push origin v1 0 0"
   },
   {
     "title": "01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`) - Git & GitHub Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/26-github-actions-and-ci-cd/01-workflow-yaml-syntax.html",
     "snippet": "01. Workflow YAML Syntax - Git &amp; GitHub Learn Coding Menu 01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`) \u25cf Difficulty: Advanced | Workflow Declarations, Job Steps &amp; Action Market Place Tools Definition GitHub Actions is a built-in CI/CD platform...",
     "topic": "01. GitHub Actions YAML Workflow Architecture (`.github/workflows/*.yml`)",
-    "keywords": "git-and-github, 01 workflow yaml syntax, explanation, main yml, github workflows ci yml, github, roman, on: push pull_request, architecture, amp, test, questions, challenge, line-by-line, beginner, coding, uses: actions checkout v4, github workflows"
+    "keywords": "git-and-github, 01 workflow yaml syntax, github workflows yml, english, github workflows, script, challenge, test, definition, on: push pull_request, github, yaml, workflows, yml, node, practical, main yml, actions checkout v4"
   },
   {
     "title": "02. Event Triggers, Matrix Builds &amp; Repository Secrets - Git & GitHub Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/26-github-actions-and-ci-cd/02-action-triggers-and-jobs.html",
     "snippet": "02. Action Triggers &amp; Jobs - Git &amp; GitHub Learn Coding Menu 02. Event Triggers, Matrix Builds &amp; Repository Secrets \u25cf Difficulty: Advanced | Workflow Events, Matrix Cross-Platform Testing &amp; Encrypted Secrets Definition Workflows trigger on specific GitHub events ( ...",
     "topic": "02. Event Triggers, Matrix Builds &amp; Repository Secrets",
-    "keywords": "git-and-github, 02 action triggers and jobs, event, matrix, pull_request, explanation, secrets prod_api_key, roman, amp, on: workflow_dispatch, questions, challenge, secrets key, line-by-line, with, beginner, coding, build"
+    "keywords": "git-and-github, 02 action triggers and jobs, english, script, challenge, definition, secrets api_token, builds, practical, workflow_dispatch, triggers, explanation:, example:, coding, build, on: workflow_dispatch, secrets, event"
   },
   {
     "title": "Terminal Productivity & Git Aliases - Git & GitHub Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/27-git-aliases-and-shortcuts.html",
     "snippet": "27 git aliases and shortcuts - Git and GitHub Learn Coding Menu Terminal Productivity & Git Aliases \u25cf Intermediate Definition Git Aliases are custom keyboard shortcuts and command abbreviations configured inside your Git configuration ( git config ) that replace long, complex, or...",
     "topic": "Git Aliases & Productivity Shortcuts",
-    "keywords": "git, aliases, shortcuts, terminal workflow, developer, explanation, terminal, git st, mistakes, try, example, challenge, the, top, file, safety, important, recommended"
+    "keywords": "git, aliases, shortcuts, terminal workflow, gitconfig, git checkout, git ci, mini, productivity, topics, hood:, safety, important, related, challenge, definition, output, real-world"
   },
   {
     "title": "Industry Workflows (GitFlow & Trunk-Based) - Git & GitHub Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/28-git-workflows-gitflow-and-trunk-based.html",
     "snippet": "28 git workflows gitflow and trunk based - Git and GitHub Learn Coding Menu Industry Workflows (GitFlow & Trunk-Based) \u25cf Advanced Definition A Git Workflow (or Branching Strategy) is a standardized set of team conventions and rules defining how branches are created, named, merged...",
     "topic": "Git Workflows (GitFlow & Trunk-Based)",
-    "keywords": "git, gitflow, trunk-based development, branching strategies, matrix, explanation, release, feature login, mistakes, trunk, industry, comparison, try, summary, hotfix, challenge, 28-git-workflows-gitflow-and-trunk-based, safety"
+    "keywords": "git, gitflow, trunk-based development, branching strategies, mini, topics, important, safety, summary, related, challenge, hotfix, definition, real-world, architectures, workflows, industry, them"
   },
   {
     "title": "Security Best Practices & Secret Protection - Git & GitHub Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/29-git-best-practices-and-security.html",
     "snippet": "29 git best practices and security - Git and GitHub Learn Coding Menu Security Best Practices & Secret Protection \u25cf Advanced Definition Git Security & Best Practices encompass engineering standards, credential protection, repository hygiene, atomic commit conventions, and access ...",
     "topic": "Git Best Practices & Security",
-    "keywords": "git, security, commit messages, secret scanning, best practices, git rm, explanation, best, practices, try, challenge, emergency, top, safety, important, git commit, navigation, leak"
+    "keywords": "git, security, commit messages, secret scanning, best practices, mini, topics, gitignore, practices, safety, important, related, challenge, response, definition, real-world, git-filter-repo, notes"
   },
   {
     "title": "01. Hands-on Project: Team Feature Branch Workflow - Git & GitHub Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/30-practical-projects/01-feature-branch-workflow.html",
     "snippet": "01. Feature Branch Workflow Project - Git &amp; GitHub Learn Coding Menu 01. Hands-on Project: Team Feature Branch Workflow \u25cf Difficulty: Advanced | Branch Isolation, Pull Requests &amp; Team Collaboration Project Overview This project walks through isolating a new feature inside...",
     "topic": "01. Hands-on Project: Team Feature Branch Workflow",
-    "keywords": "git-and-github, 01 feature branch workflow, command, branch, team, project:, navigation, hands-on, overview, 01-feature-branch-workflow, breadcrumbs, complete, amp, project, feature, workflow, sequence"
+    "keywords": "git-and-github, 01 feature branch workflow, workflow, project:, team, complete, sequence, command, feature, navigation, 01-feature-branch-workflow, overview, breadcrumbs, hands-on, amp, branch, project"
   },
   {
     "title": "02. Hands-on Project: Open Source Forking &amp; PR Workflow - Git & GitHub Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['git-and-github']) {
     "url": "Git-and-GitHub/30-practical-projects/02-open-source-contribution-workflow.html",
     "snippet": "02. Open Source Contribution Workflow Project - Git &amp; GitHub Learn Coding Menu 02. Hands-on Project: Open Source Forking &amp; PR Workflow \u25cf Difficulty: Advanced | GitHub Forking, Upstream Remotes &amp; Cross-Repo PRs Project Overview This project guides you through contribut...",
     "topic": "02. Hands-on Project: Open Source Forking &amp; PR Workflow",
-    "keywords": "git-and-github, 02 open source contribution workflow, command, 02-open-source-contribution-workflow, forking, source, hands-on, overview, navigation, breadcrumbs, complete, amp, project, project:, workflow, open, sequence"
+    "keywords": "git-and-github, 02 open source contribution workflow, workflow, open, project:, complete, sequence, forking, command, navigation, source, overview, 02-open-source-contribution-workflow, breadcrumbs, hands-on, amp, project"
   }
 ]);
 }
