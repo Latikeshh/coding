@@ -206,7 +206,51 @@ def scan_course_search_entries(course_dir):
     search_entries.sort(key=lambda x: natural_sort_key(x["url"]))
     return search_entries
 
-def generate_sidebar_data_js():
+def auto_detect_modified_courses():
+    """
+    Uses git status to auto-detect which course directories contain modified or untracked HTML files.
+    Returns a set of target course keys (e.g. {'Java'}) or None if all courses should be scanned.
+    """
+    try:
+        import subprocess
+        result = subprocess.run(
+            ["git", "status", "--porcelain"],
+            cwd=ROOT_DIR,
+            capture_output=True,
+            text=True,
+            check=True
+        )
+        lines = result.stdout.splitlines()
+        if not lines:
+            return None
+
+        detected_courses = set()
+        requires_full_build = False
+
+        for line in lines:
+            if len(line) < 4:
+                continue
+            path = line[3:].strip()
+            parts = path.replace('\\', '/').split('/')
+            first_part = parts[0]
+
+            for course_key in COURSES:
+                if first_part.lower() == course_key.lower():
+                    detected_courses.add(course_key)
+                    break
+            else:
+                if first_part in ('_components', 'scripts', 'assets'):
+                    requires_full_build = True
+
+        if requires_full_build or not detected_courses:
+            return None
+
+        return detected_courses
+
+    except Exception:
+        return None
+
+def generate_sidebar_data_js(target_courses=None):
     validate_components()
     sidebar_dir = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data")
     search_dir = os.path.join(ROOT_DIR, "assets", "js", "search-data")
@@ -217,8 +261,18 @@ def generate_sidebar_data_js():
     search_modified = 0
     total_lessons_indexed = 0
 
-    # 1. Process Modular Sidebar & Search Data for Each Course
-    for course_dir, meta in COURSES.items():
+    courses_to_process = {
+        k: v for k, v in COURSES.items()
+        if target_courses is None or k in target_courses
+    }
+
+    if target_courses:
+        print(f"[Auto-Detect] Target course scan for: {', '.join(sorted(target_courses))}")
+    else:
+        print(f"[Full Scan] Processing all {len(COURSES)} course directories...")
+
+    # 1. Process Modular Sidebar & Search Data for Selected Courses
+    for course_dir, meta in courses_to_process.items():
         lessons = scan_course_directory(course_dir)
         top_level_modules = len(lessons) - 1 if len(lessons) > 1 else 0
         badge = f"{top_level_modules} Modules" if top_level_modules > 0 else meta["badge"]
@@ -389,7 +443,26 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
     if write_if_changed(search_router_path, search_router_js):
         search_modified += 1
 
-    print(f"Data Scan Complete! Total Indexed Lessons: {total_lessons_indexed}. Sidebar files updated: {sidebar_modified}. Search files updated: {search_modified}.")
+    print(f"Data Scan Complete! Sidebar files updated: {sidebar_modified}. Search files updated: {search_modified}.")
 
 if __name__ == "__main__":
-    generate_sidebar_data_js()
+    import argparse
+    parser = argparse.ArgumentParser(description="Generate sidebar and search data for courses.")
+    parser.add_argument("--course", "-c", type=str, help="Specific course directory to target (e.g. Java, Python)")
+    parser.add_argument("--all", "-a", action="store_true", help="Force a full scan of all courses")
+    args = parser.parse_args()
+
+    target = None
+    if args.course:
+        matched = [c for c in COURSES if c.lower() == args.course.lower()]
+        if matched:
+            target = set(matched)
+        else:
+            print(f"Warning: Course '{args.course}' not recognized. Valid options: {list(COURSES.keys())}")
+            sys.exit(1)
+    elif not args.all:
+        detected = auto_detect_modified_courses()
+        if detected:
+            target = detected
+
+    generate_sidebar_data_js(target_courses=target)
