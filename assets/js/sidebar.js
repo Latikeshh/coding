@@ -194,16 +194,17 @@
       var linkActiveClass = isActive ? ' active' : '';
       var ariaCurrent = isActive ? ' aria-current="page"' : '';
 
+      var escapedTitle = escapeHtml(item.title);
       lessonsHtml += '    <li class="nav-item' + activeClass + '">';
       lessonsHtml += '      <div class="nav-item-header">';
-      lessonsHtml += '        <a href="' + itemHref + '" class="nav-link' + linkActiveClass + '"' + ariaCurrent + '>';
+      lessonsHtml += '        <a href="' + itemHref + '" class="nav-link' + linkActiveClass + '"' + ariaCurrent + ' title="' + escapedTitle + '">';
       lessonsHtml += '          <span class="nav-bullet" data-icon="bullet"></span>';
-      lessonsHtml += '          <span class="nav-title">' + escapeHtml(item.title) + '</span>';
+      lessonsHtml += '          <span class="nav-title" title="' + escapedTitle + '">' + escapedTitle + '</span>';
       lessonsHtml += '        </a>';
 
       if (hasSubItems) {
         var expandedAttr = (isActive || isSubActiveParent) ? ' aria-expanded="true"' : ' aria-expanded="false"';
-        lessonsHtml += '        <button class="nav-folder-toggle" type="button"' + expandedAttr + ' aria-label="Toggle sub-menu for ' + escapeHtml(item.title) + '">';
+        lessonsHtml += '        <button class="nav-folder-toggle" type="button"' + expandedAttr + ' aria-label="Toggle sub-menu for ' + escapedTitle + '">';
         lessonsHtml += '          <span class="toggle-icon" data-icon="chevron-down"></span>';
         lessonsHtml += '        </button>';
       }
@@ -218,9 +219,10 @@
           var isSubActive = (pageRelPath === sub.href);
           var subActiveClass = isSubActive ? ' active' : '';
           var subAriaCurrent = isSubActive ? ' aria-current="page"' : '';
+          var escapedSubTitle = escapeHtml(sub.title);
 
           lessonsHtml += '        <li class="nav-sub-item">';
-          lessonsHtml += '          <a href="' + subHref + '" class="nav-sub-link' + subActiveClass + '"' + subAriaCurrent + '>' + escapeHtml(sub.title) + '</a>';
+          lessonsHtml += '          <a href="' + subHref + '" class="nav-sub-link' + subActiveClass + '"' + subAriaCurrent + ' title="' + escapedSubTitle + '">' + escapedSubTitle + '</a>';
           lessonsHtml += '        </li>';
         }
         lessonsHtml += '      </ul>';

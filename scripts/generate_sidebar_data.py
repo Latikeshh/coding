@@ -12,7 +12,7 @@ COURSES = {
     "HTML": { "title": "HTML5 Curriculum", "badge": "32 Modules" },
     "JS": { "title": "JavaScript Curriculum", "badge": "25 Modules" },
     "Python": { "title": "Python 3 Curriculum", "badge": "32 Modules" },
-    "Java": { "title": "Java SE Curriculum", "badge": "24 Modules" },
+    "Java": { "title": "Java SE Curriculum", "badge": "26 Modules" },
     "SQL": { "title": "SQL Database Curriculum", "badge": "30 Modules" },
     "Git-and-GitHub": { "title": "Git & GitHub Curriculum", "badge": "30 Modules" }
 }

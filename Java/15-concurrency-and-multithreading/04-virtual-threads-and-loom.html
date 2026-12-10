@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Virtual Threads & Project Loom - Java</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="Virtual Threads & Project Loom in Java">
+  <meta name="keywords" content="java, virtual threads, loom, jdk21, concurrency, platform threads, executor">
+</head>
+<body>
+  <div class="site-wrapper">
+    <!-- Sticky Mobile Header -->
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>Virtual Threads &amp; Project Loom (Java 21+)</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced Level | High-Throughput Concurrency</p></blockquote>
+
+        <h2>Definition &amp; Purpose</h2>
+        <p>Introduced in JDK 21 (Project Loom), <strong>Virtual Threads</strong> are lightweight user-mode threads managed directly by the JVM runtime rather than 1:1 OS platform threads. They dramatically reduce the cost of concurrent task execution, allowing applications to spawn millions of virtual threads simultaneously without running out of OS memory or thread handles.</p>
+
+        <h2>Platform Threads vs Virtual Threads</h2>
+        <table>
+          <thead>
+            <tr><th>Feature</th><th>Platform Threads (OS)</th><th>Virtual Threads (JVM)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Management</strong></td><td>Operating System Kernel</td><td>Java Virtual Machine Runtime</td></tr>
+            <tr><td><strong>Stack Memory</strong></td><td>Fixed allocation (~1MB per thread)</td><td>Dynamic, heap-allocated frame stack</td></tr>
+            <tr><td><strong>Creation Cost</strong></td><td>Expensive (1:1 OS thread mapping)</td><td>Extremely cheap (Millions of threads)</td></tr>
+            <tr><td><strong>Blocking I/O</strong></td><td>Blocks OS carrier thread</td><td>Unmounts virtual thread automatically</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: Spawning Virtual Threads</h2>
+        <pre><code class="language-java">import java.util.concurrent.*;
+
+public class VirtualThreadDemo {
+    public static void main(String[] args) throws InterruptedException {
+        // Method 1: Thread.ofVirtual() builder
+        Thread vThread = Thread.ofVirtual().start(() -> {
+            System.out.println("Running inside Virtual Thread: " + Thread.currentThread());
+        });
+        vThread.join();
+
+        // Method 2: ExecutorService with VirtualThreadPerTaskExecutor
+        try (ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor()) {
+            for (int i = 0; i < 1000; i++) {
+                final int taskId = i;
+                executor.submit(() -> {
+                    Thread.sleep(100);
+                    return taskId;
+                });
+            }
+        } // Auto-closes and waits for all 1,000 tasks to finish!
+        System.out.println("Successfully executed 1,000 tasks on Virtual Threads.");
+    }
+}</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="03-executors-and-futures.html" class="nav-btn">&larr; 03. Executors & Futures</a>
+          <a href="index.html" class="nav-btn">Module Hub &rarr;</a>
+        </div>
+        <p><a href="03-executors-and-futures.html">&larr; 03. Executors & Futures</a> | <a href="index.html">Module Hub &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

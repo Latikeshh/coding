@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>06 Queue & Deque Interface - Java</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="Queue & Deque Interfaces in Java">
+  <meta name="keywords" content="java, queue, deque, arraydeque, priorityqueue, fifo, lifo, collections">
+</head>
+<body>
+  <div class="site-wrapper">
+    <!-- Sticky Mobile Header -->
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>Queue & Deque Interfaces in Java</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Java Collections Framework</p></blockquote>
+
+        <h2>Definition &amp; Purpose</h2>
+        <p>The <strong><code>Queue</code></strong> interface represents a FIFO (First-In, First-Out) collection designed for holding elements prior to processing. The <strong><code>Deque</code></strong> (Double-Ended Queue) interface supports element insertion and removal at both ends, serving as both a Queue and a LIFO Stack.</p>
+
+        <h2>Queue &amp; Deque Implementations</h2>
+        <table>
+          <thead>
+            <tr><th>Class</th><th>Data Structure</th><th>Key Characteristics</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong><code>ArrayDeque</code></strong></td><td>Resizable Array</td><td>Faster than <code>Stack</code> and <code>LinkedList</code>; non-thread-safe double-ended queue.</td></tr>
+            <tr><td><strong><code>PriorityQueue</code></strong></td><td>Min-Heap</td><td>Elements ordered according to natural ordering or custom <code>Comparator</code>.</td></tr>
+            <tr><td><strong><code>LinkedList</code></strong></td><td>Doubly-Linked List</td><td>Implements both <code>List</code> and <code>Deque</code> interfaces.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: ArrayDeque & PriorityQueue</h2>
+        <pre><code class="language-java">import java.util.*;
+
+public class QueueDemo {
+    public static void main(String[] args) {
+        // ArrayDeque as a FIFO Queue
+        Deque&lt;String&gt; stackOrQueue = new ArrayDeque&lt;&gt;();
+        stackOrQueue.offer("First");
+        stackOrQueue.offer("Second");
+        System.out.println("Polled from Queue: " + stackOrQueue.poll()); // First
+
+        // PriorityQueue with Min-Heap
+        Queue&lt;Integer&gt; pQueue = new PriorityQueue&lt;&gt;();
+        pQueue.add(30);
+        pQueue.add(10);
+        pQueue.add(20);
+        System.out.println("Highest Priority Element: " + pQueue.poll()); // 10
+    }
+}</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="05-comparable-and-comparator.html" class="nav-btn">&larr; 05. Comparable & Comparator</a>
+          <a href="index.html" class="nav-btn">Module Hub &rarr;</a>
+        </div>
+        <p><a href="05-comparable-and-comparator.html">&larr; 05. Comparable & Comparator</a> | <a href="index.html">Module Hub &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

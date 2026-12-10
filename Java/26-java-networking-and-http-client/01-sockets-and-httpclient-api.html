@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Sockets & HttpClient API - Java</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="Java Networking & HttpClient API">
+  <meta name="keywords" content="java, socket, serversocket, httpclient, httprequest, httpresponse, networking, async">
+</head>
+<body>
+  <div class="site-wrapper">
+    <!-- Sticky Mobile Header -->
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>Sockets &amp; HttpClient API in Java</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced Level | Network Programming (JDK 11+)</p></blockquote>
+
+        <h2>Definition &amp; Purpose</h2>
+        <p>Java supports network communications through classic TCP/UDP <strong>Sockets</strong> (<code>java.net.Socket</code> and <code>java.net.ServerSocket</code>) as well as the modern, high-performance <strong>HttpClient API</strong> (<code>java.net.http.HttpClient</code>) introduced in JDK 11, supporting HTTP/1.1, HTTP/2, synchronous/asynchronous requests, and WebSocket streaming.</p>
+
+        <h2>Classic Sockets vs Modern HttpClient API</h2>
+        <table>
+          <thead>
+            <tr><th>Feature</th><th>TCP Sockets (<code>java.net</code>)</th><th>HttpClient API (<code>java.net.http</code>)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Protocol</strong></td><td>Raw TCP / UDP streams</td><td>HTTP/1.1, HTTP/2, WebSocket</td></tr>
+            <tr><td><strong>Abstraction</strong></td><td>Low-level byte stream sockets</td><td>High-level Request/Response objects</td></tr>
+            <tr><td><strong>Execution Model</strong></td><td>Synchronous blocking I/O</td><td>Sync (<code>send</code>) or Async (<code>sendAsync</code>)</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: Modern HttpClient API</h2>
+        <pre><code class="language-java">import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.time.Duration;
+
+public class HttpClientDemo {
+    public static void main(String[] args) throws Exception {
+        HttpClient client = HttpClient.newBuilder()
+                .version(HttpClient.Version.HTTP_2)
+                .connectTimeout(Duration.ofSeconds(10))
+                .build();
+
+        HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create("https://api.github.com"))
+                .header("Accept", "application/json")
+                .GET()
+                .build();
+
+        // Synchronous Response Handling
+        HttpResponse&lt;String&gt; response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        System.out.println("Status Code: " + response.statusCode());
+        System.out.println("Response Body: " + response.body().substring(0, 100) + "...");
+    }
+}</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="../25-java-module-system-jpms/index.html" class="nav-btn">&larr; 25. JPMS Module System</a>
+          <a href="../index.html" class="nav-btn">Java Course Index &rarr;</a>
+        </div>
+        <p><a href="../25-java-module-system-jpms/index.html">&larr; 25. JPMS Module System</a> | <a href="index.html">Module Hub</a> | <a href="../index.html">Java Course Index &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

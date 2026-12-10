@@ -5,7 +5,7 @@
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {};
 window.SIDEBAR_DATA['Java'] = {
   "title": "Java SE Curriculum",
-  "badge": "24 Modules",
+  "badge": "26 Modules",
   "lessons": [
     {
       "title": "Curriculum Overview",
@@ -13,11 +13,23 @@ window.SIDEBAR_DATA['Java'] = {
     },
     {
       "title": "01. Setup Java",
-      "href": "01-setup-java.html"
+      "href": "01-setup-java/index.html",
+      "subItems": [
+        {
+          "title": "01. Jdk Installation And Environment Variables",
+          "href": "01-setup-java/01-jdk-installation-and-environment-variables.html"
+        }
+      ]
     },
     {
       "title": "02. Java Program Structure",
-      "href": "02-java-program-structure.html"
+      "href": "02-java-program-structure/index.html",
+      "subItems": [
+        {
+          "title": "01. Main Method And Compilation Flow",
+          "href": "02-java-program-structure/01-main-method-and-compilation-flow.html"
+        }
+      ]
     },
     {
       "title": "03. Variables And Data Types",
@@ -218,6 +230,10 @@ window.SIDEBAR_DATA['Java'] = {
         {
           "title": "05. Comparable And Comparator",
           "href": "11-collections-framework/05-comparable-and-comparator.html"
+        },
+        {
+          "title": "06. Queue And Deque Interface",
+          "href": "11-collections-framework/06-queue-and-deque-interface.html"
         }
       ]
     },
@@ -280,6 +296,10 @@ window.SIDEBAR_DATA['Java'] = {
         {
           "title": "07. Abstract Classes",
           "href": "14-oop-concepts/07-abstract-classes.html"
+        },
+        {
+          "title": "08. Sealed Classes And Interfaces",
+          "href": "14-oop-concepts/08-sealed-classes-and-interfaces.html"
         }
       ]
     },
@@ -298,6 +318,10 @@ window.SIDEBAR_DATA['Java'] = {
         {
           "title": "03. Executors And Futures",
           "href": "15-concurrency-and-multithreading/03-executors-and-futures.html"
+        },
+        {
+          "title": "04. Virtual Threads And Loom",
+          "href": "15-concurrency-and-multithreading/04-virtual-threads-and-loom.html"
         }
       ]
     },
@@ -448,6 +472,26 @@ window.SIDEBAR_DATA['Java'] = {
         {
           "title": "03. Java Mini Projects",
           "href": "24-build-tools/03-java-mini-projects.html"
+        }
+      ]
+    },
+    {
+      "title": "25. Java Module System Jpms",
+      "href": "25-java-module-system-jpms/index.html",
+      "subItems": [
+        {
+          "title": "01. Jpms Architecture And Module Info",
+          "href": "25-java-module-system-jpms/01-jpms-architecture-and-module-info.html"
+        }
+      ]
+    },
+    {
+      "title": "26. Java Networking And Http Client",
+      "href": "26-java-networking-and-http-client/index.html",
+      "subItems": [
+        {
+          "title": "01. Sockets And Httpclient Api",
+          "href": "26-java-networking-and-http-client/01-sockets-and-httpclient-api.html"
         }
       ]
     }

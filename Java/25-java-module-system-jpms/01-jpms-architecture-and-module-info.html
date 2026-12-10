@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 JPMS Architecture & Descriptor - Java</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="Java Platform Module System (JPMS)">
+  <meta name="keywords" content="java, jpms, module-info, exports, requires, opens, jigsaw, jdk9">
+</head>
+<body>
+  <div class="site-wrapper">
+    <!-- Sticky Mobile Header -->
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar" data-course="Java"></aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>Java Platform Module System (JPMS)</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced Level | Java Architecture (JDK 9+)</p></blockquote>
+
+        <h2>Definition &amp; Purpose</h2>
+        <p>Introduced in Java 9 (Project Jigsaw), the <strong>Java Platform Module System (JPMS)</strong> introduces high-level modular boundaries above packages. Modules encapsulate packages, declare explicit dependencies on other modules, and enforce strict accessibility and reflection rules via a <code>module-info.java</code> descriptor file.</p>
+
+        <h2>Module Directives</h2>
+        <table>
+          <thead>
+            <tr><th>Directive</th><th>Function</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>requires</code></td><td>Specifies another module that this module depends on at compile-time and runtime.</td></tr>
+            <tr><td><code>exports</code></td><td>Exposes a public package to other modules. Unexported packages remain strictly private.</td></tr>
+            <tr><td><code>requires transitive</code></td><td>Passes module dependencies forward to any module that depends on this module.</td></tr>
+            <tr><td><code>opens</code></td><td>Allows runtime deep reflection access to private members of a package for frameworks like Spring or Hibernate.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>⚡ Code Example: module-info.java</h2>
+        <pre><code class="language-java">// File: src/com.example.app/module-info.java
+module com.example.app {
+    requires java.sql;
+    requires java.net.http;
+
+    exports com.example.app.api;
+    opens com.example.app.model to org.hibernate.orm.core;
+}</code></pre>
+
+        <h2>Compiling and Running Modular Java Applications</h2>
+        <pre><code class="language-text">$ javac -d out --module-source-path src $(find src -name "*.java")
+$ java --module-path out --module com.example.app/com.example.app.Main</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="../24-build-tools/03-java-mini-projects.html" class="nav-btn">&larr; 24. Build Tools</a>
+          <a href="../26-java-networking-and-http-client/index.html" class="nav-btn">26. Networking & HttpClient &rarr;</a>
+        </div>
+        <p><a href="index.html">&larr; Module Hub</a> | <a href="../26-java-networking-and-http-client/index.html">26. Networking & HttpClient &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
