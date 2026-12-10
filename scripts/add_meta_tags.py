@@ -606,13 +606,61 @@ def process_html_file(html_path):
         return True
     return False
 
+def auto_detect_modified_courses():
+    try:
+        import subprocess
+        result = subprocess.run(
+            ["git", "status", "--porcelain"],
+            cwd=ROOT_DIR,
+            capture_output=True,
+            text=True,
+            check=True
+        )
+        lines = result.stdout.splitlines()
+        if not lines:
+            return None
+
+        courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+        detected = set()
+
+        for line in lines:
+            if len(line) < 4:
+                continue
+            path = line[3:].strip()
+            parts = path.replace('\\', '/').split('/')
+            first_part = parts[0]
+
+            for c in courses:
+                if first_part.lower() == c.lower():
+                    detected.add(c)
+                    break
+
+        return detected if detected else None
+    except Exception:
+        return None
+
 def main():
-    print("=== STARTING AUTOMATED STANDALONE & MODULE META TAG INJECTION ===")
-    courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+    import argparse
+    parser = argparse.ArgumentParser(description="Add meta tags to HTML files.")
+    parser.add_argument("--course", "-c", type=str, help="Specific course directory to target")
+    parser.add_argument("--all", "-a", action="store_true", help="Force scan all courses")
+    args = parser.parse_args()
+
+    all_courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+    target_courses = all_courses
+
+    if args.course:
+        target_courses = [c for c in all_courses if c.lower() == args.course.lower()]
+    elif not args.all:
+        detected = auto_detect_modified_courses()
+        if detected:
+            target_courses = list(detected)
+
+    print(f"=== STARTING AUTOMATED META TAG INJECTION FOR: {', '.join(target_courses)} ===")
     updated_count = 0
     total_files = 0
 
-    for c in courses:
+    for c in target_courses:
         c_path = os.path.join(ROOT_DIR, c)
         if not os.path.exists(c_path): continue
 
@@ -625,7 +673,7 @@ def main():
                     if process_html_file(full_p):
                         updated_count += 1
 
-    print(f"Meta Tag Injection Complete! Processed {total_files} HTML files across standalone files and sub-folders. Updated {updated_count} files.")
+    print(f"Meta Tag Injection Complete! Processed {total_files} HTML files in [{', '.join(target_courses)}]. Updated {updated_count} files.")
 
 if __name__ == '__main__':
     main()

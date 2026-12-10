@@ -225,7 +225,6 @@ def auto_detect_modified_courses():
             return None
 
         detected_courses = set()
-        requires_full_build = False
 
         for line in lines:
             if len(line) < 4:
@@ -238,17 +237,49 @@ def auto_detect_modified_courses():
                 if first_part.lower() == course_key.lower():
                     detected_courses.add(course_key)
                     break
-            else:
-                if first_part in ('_components', 'scripts', 'assets'):
-                    requires_full_build = True
 
-        if requires_full_build or not detected_courses:
-            return None
-
-        return detected_courses
+        return detected_courses if detected_courses else None
 
     except Exception:
         return None
+
+def get_modified_courses_by_mtime():
+    """
+    Fallback timestamp check: compares modification time of .html files in course folders
+    against the generated sidebar-data/<course>.js file.
+    Returns set of course keys whose HTML files are newer than their JS output.
+    """
+    sidebar_dir = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data")
+    modified_courses = set()
+
+    for course_key in COURSES:
+        course_path = os.path.join(ROOT_DIR, course_key)
+        if not os.path.exists(course_path):
+            continue
+
+        js_file = os.path.join(sidebar_dir, f"{course_key.lower()}.js")
+        if not os.path.exists(js_file):
+            modified_courses.add(course_key)
+            continue
+
+        js_mtime = os.path.getmtime(js_file)
+        has_newer_html = False
+
+        for root, dirs, files in os.walk(course_path):
+            dirs[:] = [d for d in dirs if is_valid_item(d)]
+            for file in files:
+                if file.endswith('.html') and is_valid_item(file):
+                    html_path = os.path.join(root, file)
+                    if os.path.getmtime(html_path) > js_mtime:
+                        has_newer_html = True
+                        break
+            if has_newer_html:
+                break
+
+        if has_newer_html:
+            modified_courses.add(course_key)
+
+    return modified_courses if modified_courses else None
 
 def generate_sidebar_data_js(target_courses=None):
     validate_components()
@@ -462,6 +493,8 @@ if __name__ == "__main__":
             sys.exit(1)
     elif not args.all:
         detected = auto_detect_modified_courses()
+        if not detected:
+            detected = get_modified_courses_by_mtime()
         if detected:
             target = detected
 

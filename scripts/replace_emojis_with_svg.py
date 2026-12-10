@@ -38,20 +38,73 @@ def clean_html_file(file_path):
         return True
     return False
 
+def auto_detect_modified_courses():
+    try:
+        import subprocess
+        result = subprocess.run(
+            ["git", "status", "--porcelain"],
+            cwd=ROOT_DIR,
+            capture_output=True,
+            text=True,
+            check=True
+        )
+        lines = result.stdout.splitlines()
+        if not lines:
+            return None
+
+        courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+        detected = set()
+
+        for line in lines:
+            if len(line) < 4:
+                continue
+            path = line[3:].strip()
+            parts = path.replace('\\', '/').split('/')
+            first_part = parts[0]
+
+            for c in courses:
+                if first_part.lower() == c.lower():
+                    detected.add(c)
+                    break
+
+        return detected if detected else None
+    except Exception:
+        return None
+
 def main():
+    import argparse
+    parser = argparse.ArgumentParser(description="Clean emojis and inline SVGs in HTML files.")
+    parser.add_argument("--course", "-c", type=str, help="Specific course directory to target")
+    parser.add_argument("--all", "-a", action="store_true", help="Force scan all courses")
+    args = parser.parse_args()
+
+    all_courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+    target_courses = all_courses
+
+    if args.course:
+        target_courses = [c for c in all_courses if c.lower() == args.course.lower()]
+    elif not args.all:
+        detected = auto_detect_modified_courses()
+        if detected:
+            target_courses = list(detected)
+
     total_processed = 0
     total_cleaned = 0
 
-    for root, dirs, files in os.walk(ROOT_DIR):
-        dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['node_modules', '_components']]
-        for file in files:
-            full_p = os.path.join(root, file)
-            if file.endswith('.html') and not file.startswith('.'):
-                total_processed += 1
-                if clean_html_file(full_p):
-                    total_cleaned += 1
+    for c in target_courses:
+        c_path = os.path.join(ROOT_DIR, c)
+        if not os.path.exists(c_path): continue
 
-    print(f"HTML SVG Cleaner Complete! Processed: {total_processed} HTML files. Updated: {total_cleaned} HTML files.")
+        for root, dirs, files in os.walk(c_path):
+            dirs[:] = [d for d in dirs if not d.startswith('.') and d not in ['node_modules', '_components', 'assets']]
+            for file in files:
+                if file.endswith('.html') and not file.startswith('.'):
+                    total_processed += 1
+                    full_p = os.path.join(root, file)
+                    if clean_html_file(full_p):
+                        total_cleaned += 1
+
+    print(f"HTML SVG Cleaner Complete! Processed: {total_processed} HTML files in [{', '.join(target_courses)}]. Updated: {total_cleaned} HTML files.")
 
 if __name__ == '__main__':
     main()
