@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Web Components, Templates & Slots - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. HTML Templates, Slots &amp; Web Components">
+  <meta name="keywords" content="html, 03 templates slots custom elements, definition, slots, template, templates, navigation, 03-templates-slots-custom-elements, multilingual, breadcrumbs, lt slot gt, amp, summary, components, code, slot, web, lt template gt">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. HTML Templates, Slots &amp; Web Components</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Component Templating Standard</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>The <strong><code>&lt;template&gt;</code></strong> element holds client-side HTML content that is parsed by the browser but NOT rendered upon initial page load. Combined with <strong><code>&lt;slot&gt;</code></strong> elements and Custom Elements, it forms the foundation of modern Web Components.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+        <h3>English</h3>
+        <p>Use <code>&lt;template&gt;</code> to define reusable HTML markup fragments. Use <code>&lt;slot&gt;</code> inside Shadow DOM to inject custom user content.</p>
+
+        <h3>Hindi</h3>
+        <p>Reusable HTML layout fragments define karne ke liye <code>&lt;template&gt;</code> tag aur custom components ke andar dynamic text inject karne ke liye <code>&lt;slot&gt;</code> use hota hai.</p>
+
+        <h2>Code Example: HTML Template &amp; Slot</h2>
+
+        <pre><code class="language-html">&lt;!-- Reusable User Card Template Fragment --&gt;
+&lt;template id="user-card-template"&gt;
+  &lt;div class="user-card"&gt;
+    &lt;h3&gt;&lt;slot name="username"&gt;Default User&lt;/slot&gt;&lt;/h3&gt;
+    &lt;p&gt;&lt;slot name="role"&gt;Member&lt;/slot&gt;&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+
+&lt;!-- Instantiated via Custom Element or JavaScript DOM Cloning --&gt;
+&lt;script&gt;
+  const template = document.getElementById('user-card-template');
+  const clone = template.content.cloneNode(true);
+  document.body.appendChild(clone);
+&lt;/script&gt;</code></pre>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+
+        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="02-popover-api-and-top-layer.html">&larr; Previous: 02. Popover API</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

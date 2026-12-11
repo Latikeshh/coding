@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Image Tag, `src` &amp; Dimensions - HTML5</title>
+  
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions">
+  <meta name="keywords" content="html, 01 img tag and src, definition, how, english, script, why, 01-img-tag-and-src, intrinsic, questions, coding, standard, image, attribute, alt, tag, beginner, multilingual">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Image Tag (`&lt;img&gt;`), `src` Attribute &amp; Intrinsic Dimensions</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Embedded Media, Intrinsic Dimensions &amp; Cumulative Layout Shift (CLS)</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>The <strong><code>&lt;img&gt;</code> element</strong> embeds raster or vector image media into an HTML document. As an empty void element (requiring no closing tag), it uses the <strong><code>src</code> attribute</strong> to define the image source path and <strong><code>width</code>/<code>height</code> attributes</strong> to define intrinsic aspect ratio dimensions.</p>
+
+        <h2>Why It Is Used</h2>
+        <ul>
+          <li><strong>Prevent Layout Shifts (CLS):</strong> Providing explicit <code>width</code> and <code>height</code> attributes allows browsers to reserve layout aspect-ratio boxes before image files finish downloading.</li>
+          <li><strong>Inline Visual Engagement:</strong> Enrich text content with logos, photos, icons, and diagrams.</li>
+        </ul>
+
+        <h2>How It Works</h2>
+        <p>When the browser encounters <code>&lt;img src="..."&gt;</code>, it sends an asynchronous HTTP GET request to download the image binary file and renders it in the document flow.</p>
+
+        <h2>Essential `&lt;img&gt;` Attributes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Attribute</th>
+              <th>Example</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>src</code></td><td><code>src="images/hero.png"</code></td><td>Path or URL to image file</td></tr>
+            <tr><td><code>alt</code></td><td><code>alt="Developer coding"</code></td><td>Accessible text for screen readers or failed loads</td></tr>
+            <tr><td><code>width</code></td><td><code>width="800"</code></td><td>Intrinsic pixel width</td></tr>
+            <tr><td><code>height</code></td><td><code>height="450"</code></td><td>Intrinsic pixel height</td></tr>
+            <tr><td><code>loading</code></td><td><code>loading="lazy"</code></td><td>Defers off-screen image loading until scrolled into view</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Beginner Example: Standard Embedded Image</h2>
+        <pre><code class="language-html">&lt;!-- Embedded Image with Intrinsic Aspect Ratio Dimensions --&gt;
+&lt;img
+  src="images/banner.jpg"
+  alt="Sunset view over snow-capped mountain peaks"
+  width="800"
+  height="450"
+  loading="lazy"&gt;</code></pre>
+
+        <h2>Line-by-Line Explanation</h2>
+        <ul>
+          <li><code>src="images/banner.jpg"</code>: Relative path pointing to image file inside <code>images/</code> folder.</li>
+          <li><code>width="800" height="450"</code>: Establishes a 16:9 aspect ratio box, preventing Cumulative Layout Shift during loading.</li>
+          <li><code>loading="lazy"</code>: Native browser lazy loading optimization.</li>
+        </ul>
+
+        <h2>Multilingual Explanation: English</h2>
+        <p>Embed images with <code>&lt;img src="..." alt="..." width="..." height="..."&gt;</code>. Providing dimensions prevents layout shifting.</p>
+
+        <h2>Multilingual Explanation: Hindi (Roman Script)</h2>
+        <p>Webpage par image add karne ke liye <code>&lt;img src="..." alt="..."&gt;</code> tag use karein. <code>width</code> aur <code>height</code> dene se page jump nahi karta.</p>
+
+        <h2>Multilingual Explanation: Marathi (Roman Script)</h2>
+        <p>Image dakhavnyasathi <code>&lt;img&gt;</code> tag vapara.</p>
+
+        <h2>Practice Questions</h2>
+        <ol>
+          <li>Why does providing explicit <code>width</code> and <code>height</code> attributes prevent Cumulative Layout Shift (CLS)?</li>
+          <li>What is the function of <code>loading="lazy"</code> on image tags?</li>
+        </ol>
+
+        <h2>Practical Coding Challenge</h2>
+        <p>Create an HTML card section containing a product image with <code>width</code>, <code>height</code>, <code>alt</code> text, and <code>loading="lazy"</code>.</p>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 08 Index</a> | <a href="02-alt-text-and-accessibility.html">Next: 02. Alt Text &amp; Accessibility &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

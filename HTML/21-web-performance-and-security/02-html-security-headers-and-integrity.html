@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. HTML Security & Subresource Integrity - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. HTML Security Attributes &amp; Subresource Integrity (SRI)">
+  <meta name="keywords" content="html, 02 html security headers and integrity, definition, rel noopener noreferrer, import, summary, code, target _blank, cdn, integrity sha384-, multilingual, breadcrumbs, security, amp, 02-html-security-headers-and-integrity, crossorigin anonymous, integrity, navigation">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. HTML Security Attributes &amp; Subresource Integrity (SRI)</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Web Application Security</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>HTML security attributes restrict malicious script execution and data tampering. <strong>Subresource Integrity (SRI)</strong> uses cryptographic hashes (<code>integrity="sha384-..."</code>) to ensure CDN scripts or stylesheets have not been altered.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+
+        <h3>English</h3>
+        <p>Secure third-party resources using <code>integrity</code> SRI hash checks and configure <code>rel="noopener noreferrer"</code> on external link targets.</p>
+
+        <h3>Hindi</h3>
+        <p>Third-party libraries aur CDN scripts safe load karne ke liye <code>integrity</code> (SRI) aur <code>crossorigin</code> attributes use karein.</p>
+
+        <h2>Key Security Attributes</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Attribute / Tag</th>
+              <th>Purpose</th>
+              <th>Security Standard</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>integrity="sha384-..."</code></td><td>Verifies cryptographic hash match of fetched files</td><td>Subresource Integrity (SRI)</td></tr>
+            <tr><td><code>crossorigin="anonymous"</code></td><td>Requests CORS credentials for cross-origin resources</td><td>Cross-Origin Resource Sharing</td></tr>
+            <tr><td><code>rel="noopener noreferrer"</code></td><td>Prevents reverse tab-nabbing vulnerabilities on <code>target="_blank"</code> links</td><td>Window Context Isolation</td></tr>
+            <tr><td><code>referrerpolicy="no-referrer"</code></td><td>Controls HTTP Referer URL transmission</td><td>Privacy &amp; Data Leak Prevention</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Code Example: Subresource Integrity (SRI) CDN Import</h2>
+
+        <pre><code class="language-html">&lt;!-- Verified Secure Third-Party Script Import --&gt;
+&lt;script
+  src="https://cdn.example.com/library.min.js"
+  integrity="sha384-oqVuAfXRKap7FDgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC"
+  crossorigin="anonymous"&gt;
+&lt;/script&gt;
+
+&lt;!-- Secure External Link Target --&gt;
+&lt;a href="https://example.com" target="_blank" rel="noopener noreferrer"&gt;Visit External Partner Site&lt;/a&gt;</code></pre>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+
+        <p><a href="index.html">&larr; Module 23 Index</a> | <a href="01-resource-hints-and-script-loading.html">&larr; Previous: 01. Resource Hints</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

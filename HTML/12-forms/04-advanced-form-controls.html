@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Advanced Form Controls - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Advanced Form Controls &amp; Grouping">
+  <meta name="keywords" content="html, 04 advanced form controls, definition, lt fieldset gt, elements, controls, why, summary, code, 04-advanced-form-controls, example, use, reference, multilingual, breadcrumbs, amp, navigation, lt legend gt">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Advanced Form Controls &amp; Grouping</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Complex Form Controls</p></blockquote>
+
+        <h2>Definition</h2>
+
+        <p>HTML provides advanced form controls—including <strong><code>&lt;fieldset&gt;</code></strong>, <strong><code>&lt;legend&gt;</code></strong>, <strong><code>&lt;select&gt;</code></strong>, <strong><code>&lt;optgroup&gt;</code></strong>, <strong><code>&lt;textarea&gt;</code></strong>, and <strong><code>&lt;datalist&gt;</code></strong>—alongside native client-side validation attributes to collect and validate complex user input without requiring initial JavaScript.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+
+        <h3>English</h3>
+        <p>Advanced form elements like <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, <code>&lt;optgroup&gt;</code>, <code>&lt;textarea&gt;</code>, and <code>&lt;datalist&gt;</code> structure complex inputs natively.</p>
+
+        <h3>Hindi</h3>
+        <p>Advanced form elements (<code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, <code>&lt;optgroup&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;datalist&gt;</code>) complex forms ko organize karte hain.</p>
+
+        <h3>Marathi</h3>
+        <p>Advanced form controls (<code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, <code>&lt;optgroup&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;datalist&gt;</code>) complex form structure tayar kartat.</p>
+
+        <h2>🤔 Why Do We Use Advanced Form Controls?</h2>
+
+        <p>Organizing long forms with <code>&lt;fieldset&gt;</code> and grouping dropdown options with <code>&lt;optgroup&gt;</code> improves usability and accessibility. <code>&lt;datalist&gt;</code> provides auto-complete suggestions while still allowing custom text entry.</p>
+
+        <h2>🧱 Advanced Form Elements Reference</h2>
+
+        <table>
+          <thead><tr><th>Element</th><th>Description &amp; Purpose</th><th>Code Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong><code>&lt;fieldset&gt;</code></strong></td><td>Visually and semantically groups related form fields together with a border wrapper.</td><td><code>&lt;fieldset&gt;...&lt;/fieldset&gt;</code></td></tr>
+            <tr><td><strong><code>&lt;legend&gt;</code></strong></td><td>Provides a caption title for its parent <code>&lt;fieldset&gt;</code>.</td><td><code>&lt;legend&gt;Personal Info&lt;/legend&gt;</code></td></tr>
+            <tr><td><strong><code>&lt;select&gt;</code></strong></td><td>Dropdown selection menu.</td><td><code>&lt;select name="country"&gt;</code></td></tr>
+            <tr><td><strong><code>&lt;optgroup&gt;</code></strong></td><td>Groups related <code>&lt;option&gt;</code> items inside a <code>&lt;select&gt;</code> dropdown menu.</td><td><code>&lt;optgroup label="Asia"&gt;</code></td></tr>
+            <tr><td><strong><code>&lt;textarea&gt;</code></strong></td><td>Multi-line text field with customizable <code>rows</code> and <code>cols</code>.</td><td><code>&lt;textarea rows="4" cols="50"&gt;</code></td></tr>
+            <tr><td><strong><code>&lt;datalist&gt;</code></strong></td><td>Provides a predefined list of auto-complete options for an <code>&lt;input&gt;</code>.</td><td><code>&lt;input list="browsers"&gt;</code></td></tr>
+          </tbody>
+        </table>
+
+        <h2>Code Example</h2>
+
+        <pre><code class="language-html">&lt;form action="/apply" method="POST"&gt;
+  &lt;fieldset&gt;
+    &lt;legend&gt;Applicant Information&lt;/legend&gt;
+
+    &lt;p&gt;
+      &lt;label for="applicant-name"&gt;Full Name:&lt;/label&gt;&lt;br&gt;
+      &lt;input id="applicant-name" type="text" name="name" required minlength="3" autofocus autocomplete="name"&gt;
+    &lt;/p&gt;
+
+    &lt;p&gt;
+      &lt;label for="city-input"&gt;Preferred Work City (Auto-suggest):&lt;/label&gt;&lt;br&gt;
+      &lt;input id="city-input" type="text" name="city" list="city-suggestions" placeholder="Type or select a city"&gt;
+      &lt;datalist id="city-suggestions"&gt;
+        &lt;option value="Mumbai"&gt;
+        &lt;option value="Delhi"&gt;
+        &lt;option value="Bengaluru"&gt;
+        &lt;option value="Pune"&gt;
+      &lt;/datalist&gt;
+    &lt;/p&gt;
+
+    &lt;p&gt;
+      &lt;label for="country-select"&gt;Country &amp; Region:&lt;/label&gt;&lt;br&gt;
+      &lt;select id="country-select" name="country" required&gt;
+        &lt;option value=""&gt;-- Select Country --&lt;/option&gt;
+        &lt;optgroup label="Asia"&gt;
+          &lt;option value="IN"&gt;India&lt;/option&gt;
+          &lt;option value="JP"&gt;Japan&lt;/option&gt;
+        &lt;/optgroup&gt;
+        &lt;optgroup label="Europe"&gt;
+          &lt;option value="UK"&gt;United Kingdom&lt;/option&gt;
+          &lt;option value="DE"&gt;Germany&lt;/option&gt;
+        &lt;/optgroup&gt;
+      &lt;/select&gt;
+    &lt;/p&gt;
+  &lt;/fieldset&gt;
+
+  &lt;fieldset&gt;
+    &lt;legend&gt;Experience Summary&lt;/legend&gt;
+    &lt;p&gt;
+      &lt;label for="bio"&gt;Short Cover Letter:&lt;/label&gt;&lt;br&gt;
+      &lt;textarea id="bio" name="coverLetter" rows="4" cols="50" placeholder="Summarize your relevant experience..."&gt;&lt;/textarea&gt;
+    &lt;/p&gt;
+  &lt;/fieldset&gt;
+
+  &lt;p&gt;
+    &lt;button type="submit"&gt;Submit Application&lt;/button&gt;
+  &lt;/p&gt;
+&lt;/form&gt;</code></pre>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+
+        <p><a href="index.html">&larr; Module 11 Index</a> | <a href="03-validation.html">&larr; Previous: 03. Form Validation</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

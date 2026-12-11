@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Accordions & Dialogs - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Native Accordions (`&lt;details&gt;`) &amp; Modal Dialogs (`&lt;dialog&gt;`)">
+  <meta name="keywords" content="html, 01 details summary dialog, definition, dialog, modal, lt dialog gt, summary, code, example:, details, multilingual, breadcrumbs, amp, 01-details-summary-dialog, native, navigation, accordions, lt details gt">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Native Accordions (`&lt;details&gt;`) &amp; Modal Dialogs (`&lt;dialog&gt;`)</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Interactive Native UI Controls</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>The <strong><code>&lt;details&gt;</code></strong> and <strong><code>&lt;summary&gt;</code></strong> elements create native disclosure widgets (accordions). The <strong><code>&lt;dialog&gt;</code></strong> element creates native modal and non-modal popups with built-in backdrop focus management.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+        <h3>English</h3>
+        <p>Use <code>&lt;details&gt;&lt;summary&gt;Title&lt;/summary&gt;Content&lt;/details&gt;</code> for collapsible accordions. Use <code>dialogElement.showModal()</code> to open native accessible modals.</p>
+
+        <h3>Hindi</h3>
+        <p>Collapsible FAQ accordion ke liye <code>&lt;details&gt;</code> aur native popup window ke liye <code>&lt;dialog&gt;</code> element use hota hai.</p>
+
+        <h2>Code Example: Accordion &amp; Dialog</h2>
+
+        <pre><code class="language-html">&lt;!-- Native FAQ Accordion Widget --&gt;
+&lt;details&gt;
+  &lt;summary&gt;What is the return policy?&lt;/summary&gt;
+  &lt;p&gt;Items can be returned within 30 days of purchase with original receipt.&lt;/p&gt;
+&lt;/details&gt;
+
+&lt;!-- Native Modal Dialog --&gt;
+&lt;button onclick="document.getElementById('myDialog').showModal()"&gt;Open Modal&lt;/button&gt;
+
+&lt;dialog id="myDialog"&gt;
+  &lt;h3&gt;Terms &amp; Conditions&lt;/h3&gt;
+  &lt;p&gt;Please read and accept our privacy guidelines.&lt;/p&gt;
+  &lt;form method="dialog"&gt;
+    &lt;button&gt;Close Modal&lt;/button&gt;
+  &lt;/form&gt;
+&lt;/dialog&gt;</code></pre>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 30 Index</a> | <a href="02-popover-api-and-top-layer.html">Next: 02. Popover API &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

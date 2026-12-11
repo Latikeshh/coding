@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 introduction - HTML5</title>
+  
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/custom.css">
+  <meta name="topic" content="Introduction to HTML">
+  <meta name="keywords" content="html, 02 introduction to html, definition, examples, introduction, 02-introduction-to-html, elements, why, simple, what, summary, code, will, concepts:, lt p gt, see, mistakes, use">
+</head>
+<body>
+  <div class="site-wrapper">
+    <!-- Sticky Mobile Header -->
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation Drawer -->
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+<h1>Introduction to HTML</h1>
+
+<blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+
+<h2>Definition</h2>
+
+<p><strong>HTML</strong> stands for <strong>HyperText Markup Language</strong>. It is the standard markup language used to create, structure, and define the content displayed on web pages across the World Wide Web.</p>
+
+<h2>🌍 Multilingual Summary</h2>
+
+<h3>English</h3>
+<p>HTML provides web pages with structure and content. Web browsers read HTML tags like <code>&lt;h1&gt;</code> and <code>&lt;p&gt;</code> to render headings, body text, links, images, and forms on screen.</p>
+
+<h3>Hindi</h3>
+<p>HTML webpage ko content aur structure deta hai. Web browser <code>&lt;h1&gt;</code> aur <code>&lt;p&gt;</code> jaise tags ko padhkar screen par headings, text, links, aur images display karte hain.</p>
+
+<h3>Marathi</h3>
+<p>HTML webpage la content ani structure dete. Web browser <code>&lt;h1&gt;</code> ani <code>&lt;p&gt;</code> sarakhe tags vachun screen var headings, text, links, ani images dakhavtat.</p>
+
+<h2>🤔 Why Do We Use It?</h2>
+
+<p>Every website on the internet—from simple blogs to platforms like Google, YouTube, and Wikipedia—uses HTML as its foundation. Web browsers (Chrome, Firefox, Safari, Edge) receive HTML files from servers and parse them to display structured information to users. Without HTML, browsers would not know what content to display or how it should be organized.</p>
+
+<h2>🧠 Simple Explanation & House Analogy</h2>
+
+<p>Think of constructing a website like building a house:</p>
+<ul>
+<li><strong>HTML</strong> is the wooden or concrete structural framework (walls, rooms, doors, windows).</li>
+<li><strong>CSS</strong> is the interior design and paint (colors, fonts, layout spacing, visual styling).</li>
+<li><strong>JavaScript</strong> is the electrical and plumbing functionality (interactive features, buttons that trigger actions).</li>
+</ul>
+
+<h2>🧱 Key Concepts: Tags, Elements, and Attributes</h2>
+
+<p>Understanding the distinction between tags, elements, and attributes is fundamental to learning web development:</p>
+
+<p>1. <strong>Tag:</strong> A keyword enclosed in angle brackets, such as <code>&lt;p&gt;</code> (opening tag) or <code>&lt;/p&gt;</code> (closing tag).</p>
+<p>2. <strong>Element:</strong> The complete structure comprising the opening tag, the content inside, and the closing tag:</p>
+<pre><code class="language-html">&lt;h1&gt;Welcome to My Web Site&lt;/h1&gt;</code></pre>
+
+<p>3. <strong>Attribute:</strong> Additional settings or properties written inside the opening tag as <code>name="value"</code> pairs to configure the element:</p>
+<pre><code class="language-html">&lt;a href="https://example.com"&gt;Visit Example Web Site&lt;/a&gt;</code></pre>
+
+<p>4. <strong>Void Elements (Self-closing tags):</strong> Elements that do not contain content or closing tags:</p>
+<pre><code class="language-html">&lt;br&gt;
+&lt;hr&gt;
+&lt;img src="photo.jpg" alt="A sunny beach"&gt;</code></pre>
+
+<h2>Code Examples</h2>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Fresh Daily Bakery&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;h1&gt;Fresh Daily Bakery&lt;/h1&gt;
+  &lt;p&gt;We bake fresh sourdough bread, artisan pastries, and custom cakes every morning.&lt;/p&gt;
+
+  &lt;h2&gt;Our Specialities&lt;/h2&gt;
+  &lt;p&gt;Visit our bakery or order online for home delivery.&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+<h2>👀 Output / What You Will See</h2>
+
+<p><strong>Fresh Daily Bakery</strong> (Large main heading)</p>
+<p>We bake fresh sourdough bread, artisan pastries, and custom cakes every morning. (Paragraph text)</p>
+<p><strong>Our Specialities</strong> (Medium section heading)</p>
+<p>Visit our bakery or order online for home delivery. (Paragraph text)</p>
+
+<h2>🧪 Try It Yourself</h2>
+
+<p>1. Open VS Code and create a file named <code>restaurant.html</code>.</p>
+<p>2. Write an HTML page containing:</p>
+<ul>
+<li>One main heading (<code>&lt;h1&gt;</code>) with your favorite restaurant's name.</li>
+<li>One section heading (<code>&lt;h2&gt;</code>) titled "Popular Menu Items".</li>
+<li>Two paragraphs (<code>&lt;p&gt;</code>) describing their best dishes.</li>
+</ul>
+<p>3. Save and open the file in your browser.</p>
+
+<h2>Common Mistakes</h2>
+
+<ul>
+<li><strong>Forgetting the closing slash:</strong> Writing <code>&lt;h1&gt;Title&lt;h1&gt;</code> instead of <code>&lt;h1&gt;Title&lt;/h1&gt;</code>.</li>
+<li><strong>Mismatched nesting:</strong> Writing <code>&lt;p&gt;&lt;strong&gt;Text&lt;/p&gt;&lt;/strong&gt;</code> instead of <code>&lt;p&gt;&lt;strong&gt;Text&lt;/strong&gt;&lt;/p&gt;</code>.</li>
+<li><strong>Confusing HTML with programming languages:</strong> HTML is a markup language for structuring content, not a programming language with logic or loops.</li>
+</ul>
+
+<h2>Real-World Usage</h2>
+
+<p>HTML forms the core content layer of every single web application, mobile web view, email newsletter, and web platform on the internet.</p>
+
+<h2>🔗 Related Topics</h2>
+
+<ul>
+<li><a href="01-setup-vs-code.html">Set Up VS Code for HTML</a></li>
+<li><a href="03-html-document-structure.html">HTML Document Structure & Metadata</a></li>
+<li><a href="04-headings.html">Headings</a></li>
+</ul>
+
+<h2>💡 Remember</h2>
+
+<ul>
+<li>HTML tags use angle brackets <code>&lt;tagname&gt;</code>.</li>
+<li>Always close element tags properly (<code>&lt;/tagname&gt;</code>).</li>
+<li>HTML handles structure, CSS handles styling, and JavaScript handles behavior.</li>
+</ul>
+
+<h2>Navigation</h2>
+
+<p><a href="01-setup-vs-code.html">← Previous: VS Code Setup</a> | <a href="./">HTML Home</a> | <a href="03-html-document-structure.html">Next: Document Structure →</a></p>
+
+
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Mobile Sidebar & Search Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var toggleBtn = document.getElementById('sidebar-toggle');
+      var sidebar = document.getElementById('sidebar');
+      var overlay = document.getElementById('sidebar-overlay');
+
+      function openSidebar() {
+        sidebar.classList.add('active');
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeSidebar() {
+        sidebar.classList.remove('active');
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      function toggleSidebar() {
+        if (sidebar.classList.contains('active')) {
+          closeSidebar();
+        } else {
+          openSidebar();
+        }
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', toggleSidebar);
+      }
+      if (overlay) {
+        overlay.addEventListener('click', closeSidebar);
+      }
+
+      var navLinks = sidebar ? sidebar.querySelectorAll('a') : [];
+      navLinks.forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (window.innerWidth <= 868) {
+            closeSidebar();
+          }
+        });
+      });
+
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && sidebar && sidebar.classList.contains('active')) {
+          closeSidebar();
+        }
+      });
+    });
+  </script>
+  <script src="../assets/js/icons.js"></script>
+  <script src="../assets/js/repository-scanner.js"></script>
+  <script src="../assets/js/course-registry.js"></script>
+  <script src="../assets/js/navigation-snapshot.js"></script>
+  <script src="../assets/js/sidebar-data.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/course-navigation.js"></script>
+  <script src="../assets/js/search-data.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contributors.js"></script>
+</body>
+</html>

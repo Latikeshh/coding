@@ -5,7 +5,7 @@
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {};
 window.SIDEBAR_DATA['HTML'] = {
   "title": "HTML5 Curriculum",
-  "badge": "32 Modules",
+  "badge": "27 Modules",
   "lessons": [
     {
       "title": "Curriculum Overview",
@@ -16,132 +16,140 @@ window.SIDEBAR_DATA['HTML'] = {
       "href": "01-setup-vs-code.html"
     },
     {
-      "title": "02. Introduction",
-      "href": "02-introduction.html"
+      "title": "02. Introduction To Html",
+      "href": "02-introduction-to-html.html"
     },
     {
-      "title": "03. Html Document Structure",
-      "href": "03-html-document-structure.html"
+      "title": "03. Html History And Standards",
+      "href": "03-html-history-and-standards.html"
     },
     {
-      "title": "04. Headings",
-      "href": "04-headings.html"
+      "title": "04. Html Document Structure",
+      "href": "04-html-document-structure.html"
     },
     {
-      "title": "05. Paragraphs",
-      "href": "05-paragraphs.html"
+      "title": "05. Headings",
+      "href": "05-headings.html"
     },
     {
-      "title": "06. Text Formatting",
-      "href": "06-text-formatting/index.html",
+      "title": "06. Paragraphs",
+      "href": "06-paragraphs.html"
+    },
+    {
+      "title": "07. Text Formatting",
+      "href": "07-text-formatting/index.html",
       "subItems": [
         {
           "title": "01. Semantic Formatting",
-          "href": "06-text-formatting/01-semantic-formatting.html"
+          "href": "07-text-formatting/01-semantic-formatting.html"
         },
         {
           "title": "02. Presentational Formatting",
-          "href": "06-text-formatting/02-presentational-formatting.html"
+          "href": "07-text-formatting/02-presentational-formatting.html"
         },
         {
           "title": "03. Subscripts Superscripts",
-          "href": "06-text-formatting/03-subscripts-superscripts.html"
+          "href": "07-text-formatting/03-subscripts-superscripts.html"
         }
       ]
     },
     {
-      "title": "07. Links",
-      "href": "07-links/index.html",
+      "title": "08. Links",
+      "href": "08-links/index.html",
       "subItems": [
         {
           "title": "01. Anchor Basics",
-          "href": "07-links/01-anchor-basics.html"
+          "href": "08-links/01-anchor-basics.html"
         },
         {
           "title": "02. Relative Vs Absolute Urls",
-          "href": "07-links/02-relative-vs-absolute-urls.html"
+          "href": "08-links/02-relative-vs-absolute-urls.html"
         },
         {
           "title": "03. Link Targets And Download",
-          "href": "07-links/03-link-targets-and-download.html"
+          "href": "08-links/03-link-targets-and-download.html"
         }
       ]
     },
     {
-      "title": "08. Images",
-      "href": "08-images/index.html",
+      "title": "09. Images",
+      "href": "09-images/index.html",
       "subItems": [
         {
           "title": "01. Img Tag And Src",
-          "href": "08-images/01-img-tag-and-src.html"
+          "href": "09-images/01-img-tag-and-src.html"
         },
         {
           "title": "02. Alt Text And Accessibility",
-          "href": "08-images/02-alt-text-and-accessibility.html"
+          "href": "09-images/02-alt-text-and-accessibility.html"
         },
         {
           "title": "03. Image Formats",
-          "href": "08-images/03-image-formats.html"
+          "href": "09-images/03-image-formats.html"
+        },
+        {
+          "title": "04. Responsive Images",
+          "href": "09-images/04-responsive-images.html"
         }
       ]
     },
     {
-      "title": "09. Lists",
-      "href": "09-lists/index.html",
+      "title": "10. Lists",
+      "href": "10-lists/index.html",
       "subItems": [
         {
           "title": "01. Unordered Lists",
-          "href": "09-lists/01-unordered-lists.html"
+          "href": "10-lists/01-unordered-lists.html"
         },
         {
           "title": "02. Ordered Lists",
-          "href": "09-lists/02-ordered-lists.html"
+          "href": "10-lists/02-ordered-lists.html"
         },
         {
           "title": "03. Description Lists",
-          "href": "09-lists/03-description-lists.html"
+          "href": "10-lists/03-description-lists.html"
         }
       ]
     },
     {
-      "title": "10. Tables",
-      "href": "10-tables/index.html",
+      "title": "11. Tables",
+      "href": "11-tables/index.html",
       "subItems": [
         {
           "title": "01. Table Structure",
-          "href": "10-tables/01-table-structure.html"
+          "href": "11-tables/01-table-structure.html"
         },
         {
           "title": "02. Table Headers Sections",
-          "href": "10-tables/02-table-headers-sections.html"
+          "href": "11-tables/02-table-headers-sections.html"
         },
         {
           "title": "03. Colspan And Rowspan",
-          "href": "10-tables/03-colspan-and-rowspan.html"
+          "href": "11-tables/03-colspan-and-rowspan.html"
         }
       ]
     },
     {
-      "title": "11. Forms",
-      "href": "11-forms/index.html",
+      "title": "12. Forms",
+      "href": "12-forms/index.html",
       "subItems": [
         {
-          "title": "Form Basics",
-          "href": "11-forms/form-basics.html"
+          "title": "01. Form Basics",
+          "href": "12-forms/01-form-basics.html"
         },
         {
-          "title": "Input Types",
-          "href": "11-forms/input-types.html"
+          "title": "02. Input Types",
+          "href": "12-forms/02-input-types.html"
         },
         {
-          "title": "Validation",
-          "href": "11-forms/validation.html"
+          "title": "03. Validation",
+          "href": "12-forms/03-validation.html"
+        },
+        {
+          "title": "04. Advanced Form Controls",
+          "href": "12-forms/04-advanced-form-controls.html"
         }
       ]
-    },
-    {
-      "title": "12. Input Types",
-      "href": "12-input-types.html"
     },
     {
       "title": "13. Buttons",
@@ -178,88 +186,106 @@ window.SIDEBAR_DATA['HTML'] = {
       "href": "18-html-entities.html"
     },
     {
-      "title": "19. Audio",
-      "href": "19-audio.html"
+      "title": "19. Media And Embeds",
+      "href": "19-media-and-embeds/index.html",
+      "subItems": [
+        {
+          "title": "01. Audio And Video",
+          "href": "19-media-and-embeds/01-audio-and-video.html"
+        },
+        {
+          "title": "02. Iframes And Embeds",
+          "href": "19-media-and-embeds/02-iframes-and-embeds.html"
+        },
+        {
+          "title": "03. Svg And Canvas Graphics",
+          "href": "19-media-and-embeds/03-svg-and-canvas-graphics.html"
+        }
+      ]
     },
     {
-      "title": "20. Video",
-      "href": "20-video.html"
-    },
-    {
-      "title": "21. Iframes",
-      "href": "21-iframes.html"
-    },
-    {
-      "title": "22. Semantic Html",
-      "href": "22-semantic-html/index.html",
+      "title": "20. Semantic Html",
+      "href": "20-semantic-html/index.html",
       "subItems": [
         {
           "title": "01. Header Nav Main Footer",
-          "href": "22-semantic-html/01-header-nav-main-footer.html"
+          "href": "20-semantic-html/01-header-nav-main-footer.html"
         },
         {
           "title": "02. Article Section Aside",
-          "href": "22-semantic-html/02-article-section-aside.html"
+          "href": "20-semantic-html/02-article-section-aside.html"
         },
         {
           "title": "03. Semantic Document Flow",
-          "href": "22-semantic-html/03-semantic-document-flow.html"
+          "href": "20-semantic-html/03-semantic-document-flow.html"
         }
       ]
     },
     {
-      "title": "23. Html5 Features",
-      "href": "23-html5-features.html"
+      "title": "21. Web Performance And Security",
+      "href": "21-web-performance-and-security/index.html",
+      "subItems": [
+        {
+          "title": "01. Resource Hints And Script Loading",
+          "href": "21-web-performance-and-security/01-resource-hints-and-script-loading.html"
+        },
+        {
+          "title": "02. Html Security Headers And Integrity",
+          "href": "21-web-performance-and-security/02-html-security-headers-and-integrity.html"
+        }
+      ]
     },
     {
-      "title": "24. Accessibility Basics",
-      "href": "24-accessibility-basics.html"
+      "title": "22. Accessibility Basics",
+      "href": "22-accessibility-basics.html"
     },
     {
-      "title": "25. Mini Projects",
-      "href": "25-mini-projects/index.html",
+      "title": "23. Mini Projects",
+      "href": "23-mini-projects/index.html",
       "subItems": [
         {
           "title": "01. Profile Card Ui",
-          "href": "25-mini-projects/01-profile-card-ui.html"
+          "href": "23-mini-projects/01-profile-card-ui.html"
         },
         {
           "title": "02. Survey Form",
-          "href": "25-mini-projects/02-survey-form.html"
+          "href": "23-mini-projects/02-survey-form.html"
         },
         {
           "title": "03. Documentation Page",
-          "href": "25-mini-projects/03-documentation-page.html"
+          "href": "23-mini-projects/03-documentation-page.html"
         }
       ]
     },
     {
-      "title": "26. Html History",
-      "href": "26-html-history.html"
+      "title": "24. Meta Tags",
+      "href": "24-meta-tags.html"
     },
     {
-      "title": "27. Meta Tags",
-      "href": "27-meta-tags.html"
+      "title": "25. Web Components And Popovers",
+      "href": "25-web-components-and-popovers/index.html",
+      "subItems": [
+        {
+          "title": "01. Details Summary Dialog",
+          "href": "25-web-components-and-popovers/01-details-summary-dialog.html"
+        },
+        {
+          "title": "02. Popover Api And Top Layer",
+          "href": "25-web-components-and-popovers/02-popover-api-and-top-layer.html"
+        },
+        {
+          "title": "03. Templates Slots Custom Elements",
+          "href": "25-web-components-and-popovers/03-templates-slots-custom-elements.html"
+        }
+      ]
     },
     {
-      "title": "28. Advanced Form Controls",
-      "href": "28-advanced-form-controls.html"
+      "title": "26. Global And Data Attributes",
+      "href": "26-global-and-data-attributes.html"
     },
     {
-      "title": "29. Responsive Images",
-      "href": "29-responsive-images.html"
-    },
-    {
-      "title": "30. Interactive Elements",
-      "href": "30-interactive-elements.html"
-    },
-    {
-      "title": "31. Global And Data Attributes",
-      "href": "31-global-and-data-attributes.html"
-    },
-    {
-      "title": "32. Html Seo And Open Graph",
-      "href": "32-html-seo-and-open-graph.html"
+      "title": "27. Html Seo And Open Graph",
+      "href": "27-html-seo-and-open-graph.html"
     }
   ]
 };

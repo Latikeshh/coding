@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. HTML5 Audio, Video & Captions - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. HTML5 Audio, Video &amp; Subtitle Tracks">
+  <meta name="keywords" content="html, 01 audio and video, definition, tracks, navigation, lt track gt, lt video gt, 01-audio-and-video, audio, multilingual, breadcrumbs, lt audio gt, video, amp, lt track kind subtitles gt, summary, subtitle, code">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. HTML5 Audio, Video &amp; Subtitle Tracks</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Native Media Playback</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>HTML5 introduces native multimedia support using the <strong><code>&lt;audio&gt;</code></strong> and <strong><code>&lt;video&gt;</code></strong> elements alongside the <strong><code>&lt;track&gt;</code></strong> element for WebVTT subtitles, captions, and descriptions.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+        <h3>English</h3>
+        <p>Embed native audio/video with controls, poster images, and WebVTT subtitles via <code>&lt;track kind="subtitles"&gt;</code>.</p>
+        <h3>Hindi</h3>
+        <p>Native audio aur video play karne ke liye <code>&lt;audio&gt;</code> aur <code>&lt;video&gt;</code> tags use karein, aur subtitles ke liye <code>&lt;track&gt;</code> tag.</p>
+        <h3>Marathi</h3>
+        <p>Audio ani video saathi <code>&lt;audio&gt;</code> va <code>&lt;video&gt;</code> tags vapara. Subtitles saathi <code>&lt;track&gt;</code> tag vaparatat.</p>
+
+        <h2>Code Example</h2>
+        <pre><code class="language-html">&lt;video controls poster="media/poster.jpg" width="640" height="360" preload="metadata"&gt;
+  &lt;source src="media/intro.mp4" type="video/mp4"&gt;
+  &lt;source src="media/intro.webm" type="video/webm"&gt;
+  &lt;track kind="subtitles" src="media/subtitles-en.vtt" srclang="en" label="English" default&gt;
+  Your browser does not support the video tag.
+&lt;/video&gt;</code></pre>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+        <p><a href="index.html">&larr; Module 19 Index</a> | <a href="02-iframes-and-embeds.html">Next: 02. Iframes &amp; Embeds &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

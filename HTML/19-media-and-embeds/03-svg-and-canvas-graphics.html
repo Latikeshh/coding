@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. HTML5 SVG & Canvas Graphics - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. HTML5 SVG &amp; Canvas Graphics">
+  <meta name="keywords" content="html, 03 svg and canvas graphics, definition, lt path gt, summary, code, example, multilingual, breadcrumbs, amp, html5, svg, canvas, navigation, vector, lt circle gt, lt svg gt, inline">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. HTML5 SVG &amp; Canvas Graphics</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Modern HTML Graphics API</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>HTML5 supports graphics rendering using two native approaches: <strong>Inline SVG (Scalable Vector Graphics)</strong> using XML markup elements like <code>&lt;svg&gt;</code>, <code>&lt;path&gt;</code>, and <code>&lt;circle&gt;</code>, and procedural <strong>2D Canvas Graphics</strong> using the <code>&lt;canvas&gt;</code> element and JavaScript drawing context.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+
+        <h3>English</h3>
+        <p>Use <code>&lt;svg&gt;</code> for XML resolution-independent vector shapes and icons. Use <code>&lt;canvas&gt;</code> for high-performance pixel drawing and games.</p>
+
+        <h3>Hindi</h3>
+        <p>Scalable vector icons ke liye <code>&lt;svg&gt;</code> tag aur procedural pixel graphics/games ke liye <code>&lt;canvas&gt;</code> tag use hota hai.</p>
+
+        <h2>SVG vs Canvas Comparison</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Inline SVG (<code>&lt;svg&gt;</code>)</th>
+              <th>HTML5 Canvas (<code>&lt;canvas&gt;</code>)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Type</strong></td><td>Vector graphics (DOM nodes)</td><td>Raster graphics (Pixel grid buffer)</td></tr>
+            <tr><td><strong>Scalability</strong></td><td>Infinitely scalable without blur</td><td>Scales like a bitmap (can blur if resized)</td></tr>
+            <tr><td><strong>Event Handlers</strong></td><td>Supports CSS &amp; DOM click event listeners per element</td><td>No individual DOM element events; requires coordinate tracking</td></tr>
+            <tr><td><strong>Best Used For</strong></td><td>Logos, icons, charts, UI diagrams</td><td>HTML5 games, real-time video manipulation, particle effects</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Code Example 1: Inline Vector Graphic (`&lt;svg&gt;`)</h2>
+
+        <pre><code class="language-html">&lt;!-- Accessible Inline SVG Checkmark Icon --&gt;
+&lt;svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-label="Success checkmark icon" role="img"&gt;
+  &lt;circle cx="12" cy="12" r="10" stroke="green"/&gt;
+  &lt;path d="M8 12l3 3 5-5" stroke="green" stroke-linecap="round"/&gt;
+&lt;/svg&gt;</code></pre>
+
+        <h2>Code Example 2: HTML5 Canvas (`&lt;canvas&gt;`)</h2>
+
+        <pre><code class="language-html">&lt;canvas id="myCanvas" width="400" height="200" style="border: 1px solid #ccc;"&gt;
+  Your browser does not support the HTML5 canvas tag.
+&lt;/canvas&gt;
+
+&lt;script&gt;
+  const canvas = document.getElementById('myCanvas');
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#007bff';
+  ctx.fillRect(20, 20, 150, 100);
+&lt;/script&gt;</code></pre>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+
+        <p><a href="index.html">&larr; Module 19 Index</a> | <a href="02-iframes-and-embeds.html">&larr; Previous: 02. Iframes &amp; Embeds</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

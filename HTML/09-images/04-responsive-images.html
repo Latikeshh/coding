@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Responsive Images & Art Direction - HTML5</title>
+
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Responsive Images & Art Direction (<picture>, srcset, sizes, loading='lazy')">
+  <meta name="keywords" content="html, 04 responsive images, definition, srcset, optimization, why, switching, art, direction, summary, with, 04-responsive-images, use, sizes, multilingual, breadcrumbs, amp, source">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../../index.html" class="mobile-brand">
+        <span class="brand-logo" data-icon="brand"></span>
+        <span>Learn Coding</span>
+      </a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-icon" data-icon="menu"></span> Menu
+      </button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar" data-course="HTML"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Responsive Images &amp; Art Direction</h1>
+
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate Level | Image Performance &amp; Art Direction</p></blockquote>
+
+        <h2>Definition</h2>
+
+        <p><strong>Responsive Images</strong> in HTML enable web browsers to select and download the optimal image file based on a device's screen size, display resolution (pixel density), and layout width. This is achieved using the <strong><code>srcset</code></strong> and <strong><code>sizes</code></strong> attributes on <code>&lt;img&gt;</code> elements, the <strong><code>&lt;picture&gt;</code></strong> element for art direction, and performance attributes like <strong><code>loading="lazy"</code></strong>.</p>
+
+        <h2>🌍 Multilingual Summary</h2>
+
+        <h3>English</h3>
+        <p>Responsive images serve optimal image files using <code>srcset</code> and <code>sizes</code> for resolution density, <code>&lt;picture&gt;</code> for media query art direction, and <code>loading="lazy"</code> for performance optimization.</p>
+
+        <h3>Hindi</h3>
+        <p>Responsive images device screen size aur pixel density ke according standard image choose karte hain using <code>srcset</code>, <code>sizes</code>, <code>&lt;picture&gt;</code> tag, aur <code>loading="lazy"</code> for fast page loading.</p>
+
+        <h3>Marathi</h3>
+        <p>Responsive images screen size ani pixel density nusar yogy photo download kartat. Yasathi <code>srcset</code>, <code>sizes</code>, <code>&lt;picture&gt;</code> tag, ani <code>loading="lazy"</code> vapartat.</p>
+
+        <h2>🤔 Why Do We Use Responsive Images?</h2>
+
+        <p>Serving a huge 4000px desktop banner to a mobile smartphone wastes mobile cellular data and slows down page load speed. Conversely, serving a small mobile thumbnail to a 4K desktop monitor results in blurry images. Responsive images deliver fast page loading, saved bandwidth, and sharp visual quality across all devices.</p>
+
+        <h2>📐 Method 1: Resolution Switching with <code>srcset</code> &amp; <code>sizes</code></h2>
+
+        <p>The <code>srcset</code> attribute provides a list of image file sources paired with their intrinsic pixel widths (<code>w</code>), while <code>sizes</code> tells the browser how wide the image will render at different viewport breakpoints:</p>
+
+        <pre><code class="language-html">&lt;img
+  src="images/banner-medium.jpg"
+  srcset="images/banner-small.jpg 480w,
+          images/banner-medium.jpg 800w,
+          images/banner-large.jpg 1200w"
+  sizes="(max-width: 600px) 480px,
+         (max-width: 1000px) 800px,
+         1200px"
+  alt="Developer working at a laptop workstation"
+  width="1200"
+  height="600"
+  loading="lazy"&gt;</code></pre>
+
+        <h2>🖼️ Method 2: Art Direction with <code>&lt;picture&gt;</code> &amp; <code>&lt;source&gt;</code></h2>
+
+        <p>Use <code>&lt;picture&gt;</code> when you want to serve <strong>completely different cropped images or file formats</strong> (e.g. WebP/AVIF vs JPG) depending on screen width media queries:</p>
+
+        <pre><code class="language-html">&lt;picture&gt;
+  &lt;!-- Modern AVIF format for supporting modern browsers --&gt;
+  &lt;source type="image/avif" srcset="images/hero.avif"&gt;
+
+  &lt;!-- Media query: Desktop wide banner --&gt;
+  &lt;source media="(min-width: 900px)" srcset="images/hero-desktop-wide.jpg"&gt;
+
+  &lt;!-- Media query: Tablet medium cropped image --&gt;
+  &lt;source media="(min-width: 600px)" srcset="images/hero-tablet.jpg"&gt;
+
+  &lt;!-- Mobile default fallback img tag --&gt;
+  &lt;img src="images/hero-mobile-portrait.jpg" alt="Team meeting around a conference table" width="400" height="500" loading="lazy"&gt;
+&lt;/picture&gt;</code></pre>
+
+        <h2>⚡ Performance Optimization Attributes</h2>
+
+        <ul>
+          <li><strong><code>loading="lazy"</code>:</strong> Defers downloading images located off-screen until the user scrolls near them, reducing initial page load time and saving bandwidth.</li>
+          <li><strong><code>decoding="async"</code>:</strong> Allows browsers to decode image bytes asynchronously off the main thread, preventing UI stuttering.</li>
+        </ul>
+
+        <h2>Navigation &amp; Breadcrumbs</h2>
+
+        <p><a href="index.html">&larr; Module 08 Index</a> | <a href="03-image-formats.html">&larr; Previous: 03. Image Formats</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
