@@ -32,9 +32,9 @@ Welcome to **Coding**! This repository is a beginner-first, self-paced programmi
 
 | Order | Technology | Level | Description | Quick Link |
 | :---: | :--- | :---: | :--- | :--- |
-| **Step 1** | 🌐 **HTML5** | Beginner | Web page structure, semantic tags, forms, media &amp; accessibility | [Explore HTML Path](HTML/) |
-| **Step 2** | 🎨 **CSS3** | Beginner $\rightarrow$ Intermediate | Styling, Box Model, Flexbox, CSS Grid, animations &amp; responsiveness | [Explore CSS Path](CSS/) |
-| **Step 3** | ⚡ **JavaScript (ES6+)** | Beginner $\rightarrow$ Advanced | Dynamic DOM manipulation, ES6+, promises, async/await &amp; Web APIs | [Explore JS Path](JS/) |
+| **Step 1** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Beginner | Web page structure, semantic tags, forms, media &amp; accessibility | [Explore HTML Path](HTML/) |
+| **Step 2** | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Beginner $\rightarrow$ Intermediate | Styling, Box Model, Flexbox, CSS Grid, animations &amp; responsiveness | [Explore CSS Path](CSS/) |
+| **Step 3** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Beginner $\rightarrow$ Advanced | Dynamic DOM manipulation, ES6+, promises, async/await &amp; Web APIs | [Explore JS Path](JS/) |
 | **Step 4** | 🛠️ **Mini-Projects** | Practical | Hands-on capstone web projects integrating HTML, CSS, and JS | [Explore Mini-Projects](JS/24-mini-projects.html) |
 
 ---
@@ -44,8 +44,8 @@ Welcome to **Coding**! This repository is a beginner-first, self-paced programmi
 
 | Order | Technology | Level | Description | Quick Link |
 | :---: | :--- | :---: | :--- | :--- |
-| **Step 1** | ⚙️ **C Language** | Beginner $\rightarrow$ Systems | Procedural programming, memory addresses, pointer arithmetic &amp; dynamic memory (`malloc`/`free`) | [Explore C Path](C/) |
-| **Step 2** | 🚀 **C++ (ISO C++20)** | Beginner $\rightarrow$ Advanced Systems | Object-Oriented Programming (OOP), RAII, smart pointers, STL containers, &amp; templates | [Explore C++ Path](CPP/) |
+| **Step 1** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) | Beginner $\rightarrow$ Systems | Procedural programming, memory addresses, pointer arithmetic &amp; dynamic memory (`malloc`/`free`) | [Explore C Path](C/) |
+| **Step 2** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) | Beginner $\rightarrow$ Advanced Systems | Object-Oriented Programming (OOP), RAII, smart pointers, STL containers, &amp; templates | [Explore C++ Path](CPP/) |
 
 ---
 
@@ -54,15 +54,15 @@ Welcome to **Coding**! This repository is a beginner-first, self-paced programmi
 
 | Order | Technology | Level | Description | Quick Link |
 | :---: | :--- | :---: | :--- | :--- |
-| **Step 1** | 🗄️ **SQL Databases** | Beginner $\rightarrow$ Databases | Relational design, 3NF normalization, CRUD queries, JOINS, CTEs, Window Functions &amp; B-Tree indexes | [Explore SQL Path](SQL/) |
-| **Step 2** | 🍃 **MongoDB NoSQL** | Beginner $\rightarrow$ Cloud / AI | Document model, BSON Primitives, 10-Lesson Operators Module, WiredTiger engine, Aggregation, Replica Sets, Sharding, CSFLE &amp; Vector Search AI | [Explore MongoDB Path](MongoDB/) |
+| **Step 1** | ![SQL](https://img.shields.io/badge/SQL_Database-00758F?style=flat-square&logo=postgresql&logoColor=white) | Beginner $\rightarrow$ Databases | Relational design, 3NF normalization, CRUD queries, JOINS, CTEs, Window Functions &amp; B-Tree indexes | [Explore SQL Path](SQL/) |
+| **Step 2** | ![MongoDB](https://img.shields.io/badge/MongoDB_NoSQL-00ED64?style=flat-square&logo=mongodb&logoColor=white) | Beginner $\rightarrow$ Cloud / AI | Document model, BSON Primitives, 10-Lesson Operators Module, WiredTiger engine, Aggregation, Replica Sets, Sharding, CSFLE &amp; Vector Search AI | [Explore MongoDB Path](MongoDB/) |
 
 ---
 
 ### 🚀 Additional Programming & Tool Tracks:
-- 🐍 **[Python 3](Python/):** High-level data structures, decorators, generators, type hints, &amp; asyncio (40 Modules).
-- ☕ **[Java (SE JDK 25)](Java/):** Strongly-typed OOP, Collections Framework, Streams API, JPMS &amp; multithreading (24 Modules).
-- 🔀 **[Git &amp; GitHub](Git-and-GitHub/):** Version control CLI, branching, merging, pull requests, &amp; CI/CD workflows (30 Modules).
+- ![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white) **[Python 3](Python/):** High-level data structures, decorators, generators, type hints, &amp; asyncio (40 Modules).
+- ![Java](https://img.shields.io/badge/Java_SE-ED8B00?style=flat-square&logo=openjdk&logoColor=white) **[Java (SE JDK 25)](Java/):** Strongly-typed OOP, Collections Framework, Streams API, JPMS &amp; multithreading (24 Modules).
+- ![Git](https://img.shields.io/badge/Git_%26_GitHub-F05032?style=flat-square&logo=git&logoColor=white) **[Git &amp; GitHub](Git-and-GitHub/):** Version control CLI, branching, merging, pull requests, &amp; CI/CD workflows (30 Modules).
 
 ---
 
