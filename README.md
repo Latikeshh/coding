@@ -39,7 +39,7 @@ Welcome to **Coding**! This repository is a beginner-first, self-paced programmi
 
 ---
 
-### ⚙️ Track 2: Core Programming (`C` ➔ `C++`)
+### ⚙️ Track 2: Core Systems Programming (`C` ➔ `C++`)
 *Build a rock-solid foundation in computer science, low-level memory management, pointers, and Object-Oriented Programming (OOP).*
 
 | Order | Technology | Level | Description | Quick Link |
@@ -47,12 +47,22 @@ Welcome to **Coding**! This repository is a beginner-first, self-paced programmi
 | **Step 1** | ⚙️ **C Language** | Beginner $\rightarrow$ Systems | Procedural programming, memory addresses, pointer arithmetic &amp; dynamic memory (`malloc`/`free`) | [Explore C Path](C/) |
 | **Step 2** | 🚀 **C++ (ISO C++20)** | Beginner $\rightarrow$ Advanced Systems | Object-Oriented Programming (OOP), RAII, smart pointers, STL containers, &amp; templates | [Explore C++ Path](CPP/) |
 
-#### 🚀 Additional Programming &amp; Tool Tracks:
-- 🐍 **[Python 3](Python/):** High-level data structures, decorators, generators, &amp; asynchronous programming.
-- ☕ **[Java (JDK 25)](Java/):** Strongly-typed OOP, Collections Framework, Streams API, &amp; multithreading.
-- 🗄️ **[SQL Database](SQL/):** Relational database design, CRUD queries, JOINS, transactions, &amp; indexing.
-- 🍃 **[MongoDB NoSQL](MongoDB/):** Document database design, BSON, CRUD, indexing, aggregation framework, transactions, &amp; Mongoose.
-- 🔀 **[Git &amp; GitHub](Git-and-GitHub/):** Version control CLI, branching, merging, pull requests, &amp; CI/CD workflows.
+---
+
+### 🗄️ Track 3: Databases & Data Persistence (`SQL` ➔ `MongoDB NoSQL`)
+*Master relational and non-relational database design, query optimization, indexing, ACID transactions, and horizontal scaling.*
+
+| Order | Technology | Level | Description | Quick Link |
+| :---: | :--- | :---: | :--- | :--- |
+| **Step 1** | 🗄️ **SQL Databases** | Beginner $\rightarrow$ Databases | Relational design, 3NF normalization, CRUD queries, JOINS, CTEs, Window Functions &amp; B-Tree indexes | [Explore SQL Path](SQL/) |
+| **Step 2** | 🍃 **MongoDB NoSQL** | Beginner $\rightarrow$ Cloud / AI | Document model, BSON Primitives, 10-Lesson Operators Module, WiredTiger engine, Aggregation, Replica Sets, Sharding, CSFLE &amp; Vector Search AI | [Explore MongoDB Path](MongoDB/) |
+
+---
+
+### 🚀 Additional Programming & Tool Tracks:
+- 🐍 **[Python 3](Python/):** High-level data structures, decorators, generators, type hints, &amp; asyncio (40 Modules).
+- ☕ **[Java (SE JDK 25)](Java/):** Strongly-typed OOP, Collections Framework, Streams API, JPMS &amp; multithreading (24 Modules).
+- 🔀 **[Git &amp; GitHub](Git-and-GitHub/):** Version control CLI, branching, merging, pull requests, &amp; CI/CD workflows (30 Modules).
 
 ---
 
