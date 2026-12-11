@@ -51,6 +51,7 @@ Welcome to **Coding**! This repository is a beginner-first, self-paced programmi
 - 🐍 **[Python 3](Python/):** High-level data structures, decorators, generators, &amp; asynchronous programming.
 - ☕ **[Java (JDK 25)](Java/):** Strongly-typed OOP, Collections Framework, Streams API, &amp; multithreading.
 - 🗄️ **[SQL Database](SQL/):** Relational database design, CRUD queries, JOINS, transactions, &amp; indexing.
+- 🍃 **[MongoDB NoSQL](MongoDB/):** Document database design, BSON, CRUD, indexing, aggregation framework, transactions, &amp; Mongoose.
 - 🔀 **[Git &amp; GitHub](Git-and-GitHub/):** Version control CLI, branching, merging, pull requests, &amp; CI/CD workflows.
 
 ---

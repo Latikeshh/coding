@@ -243,9 +243,11 @@
         var trkDynamicBadge = (trkKey && window.SIDEBAR_DATA && window.SIDEBAR_DATA[trkKey]) ? countCourseModules(window.SIDEBAR_DATA[trkKey]) : null;
         var displayBadge = trkDynamicBadge ? trkDynamicBadge.replace(' Modules', '') : trk.badge;
 
+        var trkIcon = trkKey ? trkKey.toLowerCase() : (trk.icon || 'bullet');
+
         tracksHtml += '  <li class="nav-item">';
         tracksHtml += '    <a href="' + trkHref + '" class="nav-link">';
-        tracksHtml += '      <span class="nav-bullet" data-icon="' + (trk.icon || 'bullet') + '"></span>';
+        tracksHtml += '      <span class="nav-icon" data-icon="' + trkIcon + '"></span>';
         tracksHtml += '      <span class="nav-title">' + escapeHtml(trk.title) + '</span>';
         if (displayBadge) {
           tracksHtml += '      <span class="nav-badge">' + escapeHtml(displayBadge) + '</span>';

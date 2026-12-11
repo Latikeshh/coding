@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 CSFLE, Queryable Encryption & Auditing - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. CSFLE, Queryable Encryption &amp; Audit Logging">
+  <meta name="keywords" content="mongodb, security, csfle, queryable encryption, kms, aws kms, vault, auditlog, dek, cmk, key vault">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. CSFLE, Queryable Encryption &amp; Audit Logging</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Enterprise data security requires zero-trust encryption models. <strong>Client-Side Field Level Encryption (CSFLE)</strong> and <strong>Queryable Encryption (QE)</strong> encrypt sensitive document fields (e.g., SSN, PII, financial accounts) directly in application memory before sending data across the wire. Database administrators, compromised server processes, and raw storage dumps cannot view plaintext values. In addition, <strong>Audit Logging (<code>auditLog</code>)</strong> records all authentication, authorization, and administrative events for security compliance (HIPAA, PCI-DSS, SOC 2).</p>
+
+        <h2>⚡ Enterprise Encryption & Audit Concepts</h2>
+        <ul>
+          <li><strong>CSFLE vs. Queryable Encryption (QE):</strong> CSFLE supports deterministic and randomized encryption for equality matching. Queryable Encryption (MongoDB 6.0/7.0+) allows querying encrypted data using equality and range queries without decrypting the dataset on the database server.</li>
+          <li><strong>Envelope Encryption Architecture:</strong> Data Encryption Keys (DEKs) encrypt sensitive fields. Master Customer Key (CMK) stored in an external Key Management Service (KMS—AWS KMS, Azure Key Vault, GCP KMS, or HashiCorp Vault) encrypts the DEKs inside a specialized Key Vault collection (<code>encryption.__keyVault</code>).</li>
+          <li><strong>System Audit Logging:</strong> Captures database events in JSON or BSON format. Configured with audit filters to record actions like failed authentication attempts, privilege escalation, drop collection operations, and schema changes.</li>
+        </ul>
+
+        <h2>💻 Code & Configuration Examples</h2>
+        <pre><code class="language-javascript">// 1. Configuring Client-Side Field Level Encryption (CSFLE) in Node.js Driver
+const { MongoClient, ClientEncryption } = require('mongodb');
+
+const kmsProviders = {
+  aws: {
+    accessKeyId: process.env.AWS_ACCESS_KEY_ID,
+    secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY
+  }
+};
+
+const keyVaultNamespace = "encryption.__keyVault";
+
+const schemaMap = {
+  "medical_db.patients": {
+    bsonType: "object",
+    properties: {
+      ssn: {
+        encrypt: {
+          keyId: [new UUID("12345678-1234-1234-1234-123456789abc")],
+          algorithm: "AEAD_AES_256_CBC_HMAC_SHA_512-Deterministic",
+          bsonType: "string"
+        }
+      }
+    }
+  }
+};
+
+const secureClient = new MongoClient("mongodb://127.0.0.1:27017", {
+  autoEncryption: {
+    keyVaultNamespace,
+    kmsProviders,
+    schemaMap
+  }
+});</code></pre>
+
+        <pre><code class="language-yaml"># 2. Enabling System Audit Logging in mongod.conf
+auditLog:
+  destination: file
+  format: JSON
+  path: /var/log/mongodb/audit.json
+  filter: '{ filter: { atype: { $in: [ "authenticate", "authCheck", "dropCollection" ] } } }'</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-encryption-and-security-compliance.html" class="nav-btn">&larr; Previous: Encryption & Compliance</a>
+          <a href="../13-drivers/index.html" class="nav-btn">Next Module: Drivers & ODMs &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -620,7 +620,7 @@ def auto_detect_modified_courses():
         if not lines:
             return None
 
-        courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+        courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'MongoDB', 'Git-and-GitHub']
         detected = set()
 
         for line in lines:
@@ -646,7 +646,7 @@ def main():
     parser.add_argument("--all", "-a", action="store_true", help="Force scan all courses")
     args = parser.parse_args()
 
-    all_courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'Git-and-GitHub']
+    all_courses = ['C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'Python', 'SQL', 'MongoDB', 'Git-and-GitHub']
     target_courses = all_courses
 
     if args.course:

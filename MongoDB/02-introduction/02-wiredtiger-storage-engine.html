@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <meta name="topic" content="02. WiredTiger Storage Engine Mechanics">
-  <meta name="keywords" content="mongodb, wiredtiger, storage engine, concurrency, document level locking, cache, snappy compression, checkpoints">
+  <meta name="keywords" content="mongodb, wiredtiger, storage engine, concurrency, document level locking, cache, snappy compression, checkpoints, eviction, tickets, journal">
 </head>
 <body>
   <div class="site-wrapper">
@@ -23,18 +23,43 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>02. WiredTiger Storage Engine Mechanics</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
 
         <h2>Definition</h2>
-        <p><strong>WiredTiger</strong> is the default high-performance storage engine for MongoDB. It manages disk I/O, in-memory page caching, document-level concurrency, block compression (Snappy/zlib), and crash recovery using Write-Ahead Logging (Journaling) and periodic Checkpoints.</p>
+        <p><strong>WiredTiger</strong> is the default, high-throughput storage engine for MongoDB. It manages disk I/O, in-memory page caching, ticket-based document-level concurrency, block compression (Snappy, Zlib, Zstd), and crash durability using Write-Ahead Logging (Journaling) and periodic 60-second Checkpoints.</p>
 
         <h2>⚡ Key Engine Architectural Pillars</h2>
         <ul>
-          <li><strong>Document-Level Concurrency:</strong> Uses Optimistic Concurrency Control (OCC) and document-level locking, enabling high write throughput across multiple threads simultaneously.</li>
-          <li><strong>WiredTiger In-Memory Cache:</strong> Caches raw uncompressed BSON pages in RAM (defaults to `50% of (RAM - 1GB)` or 256MB) for fast query processing.</li>
-          <li><strong>Block Compression:</strong> Automatically compresses data and index structures on disk using Snappy or zlib, reducing storage disk footprint by up to 70%.</li>
-          <li><strong>Journaling & Checkpoints:</strong> Writes operation logs to the journal file on disk for crash durability and creates consistent disk checkpoints every 60 seconds.</li>
+          <li><strong>Document-Level Concurrency & Tickets:</strong> Uses Optimistic Concurrency Control (OCC) and ticket-based execution (default 128 read/write tickets). Mutating one document does not lock adjacent documents in the collection.</li>
+          <li><strong>In-Memory Page Cache:</strong> Allocates RAM based on <code>50% of (Total RAM - 1GB)</code> (minimum 256MB). Stores uncompressed BSON pages in memory for ultra-fast query execution.</li>
+          <li><strong>Eviction Thresholds (Clean vs. Dirty Pages):</strong> When dirty page cache usage exceeds 5% (<code>eviction_trigger</code>) or clean cache usage exceeds 80% (<code>eviction_target</code>), WiredTiger background threads begin evicting pages to disk.</li>
+          <li><strong>Block & Index Compression:</strong> Compresses collection data blocks using <code>snappy</code> (default) or <code>zlib</code>/<code>zstd</code> and compresses index prefix data, reducing disk storage requirements by up to 70%.</li>
+          <li><strong>Journaling & Checkpoints:</strong> Writes operation transactions to an on-disk journal file every 100ms for crash durability and creates consistent, point-in-time snapshots to disk every 60 seconds (or 2GB of journal data).</li>
         </ul>
+
+        <h2>💻 Configuration & Diagnostic Snippets</h2>
+        <pre><code class="language-yaml"># 1. Custom WiredTiger Cache & Compression Settings in mongod.conf
+storage:
+  dbPath: /var/lib/mongodb
+  journal:
+    enabled: true
+  wiredTiger:
+    engineConfig:
+      cacheSizeGB: 8
+      journalCompressor: zlib
+    collectionConfig:
+      blockCompressor: zstd
+    indexConfig:
+      prefixCompression: true</code></pre>
+
+        <pre><code class="language-javascript">// 2. Inspecting WiredTiger Cache & Eviction Metrics in mongosh
+const wtStats = db.serverStatus().wiredTiger;
+
+print("Cache Size Max (bytes):", wtStats.cache["maximum bytes configured"]);
+print("Dirty Bytes in Cache:", wtStats.cache["tracked dirty bytes in the cache"]);
+print("Pages Evicted by App Threads:", wtStats.cache["pages evicted by application threads"]);
+print("Read Tickets Available:", db.serverStatus().concurrentTransactions.read.available);
+print("Write Tickets Available:", db.serverStatus().concurrentTransactions.write.available);</code></pre>
 
         <h2>Navigation</h2>
         <div class="navigation-footer">

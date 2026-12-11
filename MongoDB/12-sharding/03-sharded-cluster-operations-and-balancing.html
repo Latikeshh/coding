@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Sharded Cluster Operations, Zone Sharding & Resharding - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Sharded Cluster Operations, Zone Sharding &amp; Resharding">
+  <meta name="keywords" content="mongodb, sharding, balancer, zone sharding, reshardCollection, jumbo chunks, mongos routing, scatter gather, GDPR">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Sharded Cluster Operations, Zone Sharding &amp; Resharding</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Managing production Sharded Clusters involves orchestrating automated background data balancing, configuring <strong>Zone Sharding (Tag-Aware Sharding)</strong> for multi-region data sovereignty (GDPR), handling <strong>Jumbo Chunks</strong>, and performing live zero-downtime <strong>Collection Resharding (<code>reshardCollection</code>)</strong> in MongoDB 5.0+.</p>
+
+        <h2>⚡ Advanced Sharding Operations</h2>
+        <ul>
+          <li><strong>Zone Sharding (Tag-Aware Sharding):</strong> Associates specific shard key ranges with specific physical shards (e.g., <code>country: "EU"</code> mapped to European datacenter shards). Guarantees local low latency and data residency compliance.</li>
+          <li><strong>Live Collection Resharding (<code>sh.reshardCollection()</code>):</strong> Allows changing an existing collection's shard key in MongoDB 5.0+ while applications continue executing live read/write traffic.</li>
+          <li><strong>Cluster Balancer Window:</strong> Controls background chunk migration schedules via <code>settings.balancerWindow</code> to prevent migration I/O from saturating peak operational traffic.</li>
+          <li><strong>Jumbo Chunk Remediation:</strong> When a chunk exceeds 64MB and cannot be automatically split because all documents share identical shard key values, add a suffix field to refine shard key cardinality.</li>
+        </ul>
+
+        <h2>💻 Administrative Commands & Snippets</h2>
+        <pre><code class="language-javascript">// 1. Configuring Zone Sharding for EU Data Residency
+sh.addShardTag("shard-eu-01", "EU_ZONE");
+sh.updateZoneKeyRange(
+  "global_app.users",
+  { country: "EU", user_id: MinKey },
+  { country: "EU", user_id: MaxKey },
+  "EU_ZONE"
+);
+
+// 2. Performing Live Collection Resharding (MongoDB 5.0+)
+sh.reshardCollection("ecommerce.orders", { country: 1, customer_id: 1 });
+
+// 3. Scheduling Balancer Window (Active between 02:00 AM and 06:00 AM)
+use config;
+db.settings.updateOne(
+  { _id: "balancer" },
+  { $set: { activeWindow: { start: "02:00", stop: "06:00" } } },
+  { upsert: true }
+);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-shard-key-selection-and-strategies.html" class="nav-btn">&larr; Previous: Shard Key Selection</a>
+          <a href="../12-security/index.html" class="nav-btn">Next Module: Security &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

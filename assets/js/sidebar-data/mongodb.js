@@ -5,7 +5,7 @@
 window.SIDEBAR_DATA = window.SIDEBAR_DATA || {};
 window.SIDEBAR_DATA['MongoDB'] = {
   "title": "MongoDB Curriculum",
-  "badge": "19 Modules",
+  "badge": "20 Modules",
   "lessons": [
     {
       "title": "Curriculum Overview",
@@ -48,8 +48,8 @@ window.SIDEBAR_DATA['MongoDB'] = {
       "href": "03-data-types/index.html",
       "subItems": [
         {
-          "title": "01. Bson Types Deep Dive",
-          "href": "03-data-types/01-bson-types-deep-dive.html"
+          "title": "01. Bson Primitives And Variables",
+          "href": "03-data-types/01-bson-primitives-and-variables.html"
         },
         {
           "title": "02. Objectid Internals",
@@ -70,318 +70,356 @@ window.SIDEBAR_DATA['MongoDB'] = {
       "href": "04-crud/index.html",
       "subItems": [
         {
-          "title": "01. Insert And Read Basics",
-          "href": "04-crud/01-insert-and-read-basics.html"
+          "title": "01. Insert Operations",
+          "href": "04-crud/01-insert-operations.html"
         },
         {
-          "title": "02. Comparison And Logical Operators",
-          "href": "04-crud/02-comparison-and-logical-operators.html"
+          "title": "02. Read Operations",
+          "href": "04-crud/02-read-operations.html"
         },
         {
-          "title": "03. Element And Evaluation Operators",
-          "href": "04-crud/03-element-and-evaluation-operators.html"
+          "title": "03. Projections And Field Selection",
+          "href": "04-crud/03-projections-and-field-selection.html"
         },
         {
-          "title": "04. Array Query Operators",
-          "href": "04-crud/04-array-query-operators.html"
-        },
-        {
-          "title": "05. Projections And Field Selection",
-          "href": "04-crud/05-projections-and-field-selection.html"
-        },
-        {
-          "title": "06. Cursor Mechanics Batching And Timeouts",
-          "href": "04-crud/06-cursor-mechanics-batching-and-timeouts.html"
+          "title": "04. Cursor Mechanics Batching And Timeouts",
+          "href": "04-crud/04-cursor-mechanics-batching-and-timeouts.html"
         }
       ]
     },
     {
-      "title": "05. Updates",
-      "href": "05-updates/index.html",
+      "title": "05. Operators",
+      "href": "05-operators/index.html",
+      "subItems": [
+        {
+          "title": "01. Comparison Operators",
+          "href": "05-operators/01-comparison-operators.html"
+        },
+        {
+          "title": "02. Logical Operators",
+          "href": "05-operators/02-logical-operators.html"
+        },
+        {
+          "title": "03. Element And Type Operators",
+          "href": "05-operators/03-element-and-type-operators.html"
+        },
+        {
+          "title": "04. Evaluation Operators",
+          "href": "05-operators/04-evaluation-operators.html"
+        },
+        {
+          "title": "05. Array Query Operators",
+          "href": "05-operators/05-array-query-operators.html"
+        },
+        {
+          "title": "06. Field Update Operators",
+          "href": "05-operators/06-field-update-operators.html"
+        },
+        {
+          "title": "07. Array Update Operators",
+          "href": "05-operators/07-array-update-operators.html"
+        },
+        {
+          "title": "08. Positional And Filtered Array Operators",
+          "href": "05-operators/08-positional-and-filtered-array-operators.html"
+        },
+        {
+          "title": "09. Aggregation Pipeline Operators",
+          "href": "05-operators/09-aggregation-pipeline-operators.html"
+        },
+        {
+          "title": "10. Window Accumulator And Bitwise Operators",
+          "href": "05-operators/10-window-accumulator-and-bitwise-operators.html"
+        }
+      ]
+    },
+    {
+      "title": "06. Updates",
+      "href": "06-updates/index.html",
       "subItems": [
         {
           "title": "01. Update Operators",
-          "href": "05-updates/01-update-operators.html"
+          "href": "06-updates/01-update-operators.html"
         },
         {
           "title": "02. Delete And Bulk Write",
-          "href": "05-updates/02-delete-and-bulk-write.html"
+          "href": "06-updates/02-delete-and-bulk-write.html"
         },
         {
           "title": "03. Array Positional And Filtered Updates",
-          "href": "05-updates/03-array-positional-and-filtered-updates.html"
+          "href": "06-updates/03-array-positional-and-filtered-updates.html"
         },
         {
           "title": "04. Atomic Findandmodify And Upserts",
-          "href": "05-updates/04-atomic-findandmodify-and-upserts.html"
+          "href": "06-updates/04-atomic-findandmodify-and-upserts.html"
         },
         {
           "title": "05. Update With Aggregation Pipeline",
-          "href": "05-updates/05-update-with-aggregation-pipeline.html"
+          "href": "06-updates/05-update-with-aggregation-pipeline.html"
         }
       ]
     },
     {
-      "title": "06. Schemas",
-      "href": "06-schemas/index.html",
+      "title": "07. Schemas",
+      "href": "07-schemas/index.html",
       "subItems": [
         {
           "title": "01. Embedding Vs Referencing",
-          "href": "06-schemas/01-embedding-vs-referencing.html"
+          "href": "07-schemas/01-embedding-vs-referencing.html"
         },
         {
           "title": "02. Schema Validation And Patterns",
-          "href": "06-schemas/02-schema-validation-and-patterns.html"
+          "href": "07-schemas/02-schema-validation-and-patterns.html"
         },
         {
           "title": "03. Advanced Schema Design Patterns",
-          "href": "06-schemas/03-advanced-schema-design-patterns.html"
+          "href": "07-schemas/03-advanced-schema-design-patterns.html"
         },
         {
           "title": "04. Schema Migrations And Versioning",
-          "href": "06-schemas/04-schema-migrations-and-versioning.html"
+          "href": "07-schemas/04-schema-migrations-and-versioning.html"
         }
       ]
     },
     {
-      "title": "07. Indexing",
-      "href": "07-indexing/index.html",
+      "title": "08. Indexing",
+      "href": "08-indexing/index.html",
       "subItems": [
         {
           "title": "01. Index Types And Strategies",
-          "href": "07-indexing/01-index-types-and-strategies.html"
+          "href": "08-indexing/01-index-types-and-strategies.html"
         },
         {
           "title": "02. Explain Plans And Tuning",
-          "href": "07-indexing/02-explain-plans-and-tuning.html"
+          "href": "08-indexing/02-explain-plans-and-tuning.html"
         },
         {
           "title": "03. Specialized Indexes Text Ttl Geospatial",
-          "href": "07-indexing/03-specialized-indexes-text-ttl-geospatial.html"
+          "href": "08-indexing/03-specialized-indexes-text-ttl-geospatial.html"
         },
         {
           "title": "04. Covered Queries And Partial Indexes",
-          "href": "07-indexing/04-covered-queries-and-partial-indexes.html"
+          "href": "08-indexing/04-covered-queries-and-partial-indexes.html"
         },
         {
           "title": "05. Wildcard Indexes And Collation",
-          "href": "07-indexing/05-wildcard-indexes-and-collation.html"
+          "href": "08-indexing/05-wildcard-indexes-and-collation.html"
         }
       ]
     },
     {
-      "title": "08. Aggregation",
-      "href": "08-aggregation/index.html",
+      "title": "09. Aggregation",
+      "href": "09-aggregation/index.html",
       "subItems": [
         {
           "title": "01. Pipeline Stages And Operators",
-          "href": "08-aggregation/01-pipeline-stages-and-operators.html"
+          "href": "09-aggregation/01-pipeline-stages-and-operators.html"
         },
         {
           "title": "02. Advanced Aggregation Joins And Facets",
-          "href": "08-aggregation/02-advanced-aggregation-joins-and-facets.html"
+          "href": "09-aggregation/02-advanced-aggregation-joins-and-facets.html"
         },
         {
           "title": "03. Window Operators And Accumulators",
-          "href": "08-aggregation/03-window-operators-and-accumulators.html"
+          "href": "09-aggregation/03-window-operators-and-accumulators.html"
         },
         {
           "title": "04. Pipeline Optimization And Merge",
-          "href": "08-aggregation/04-pipeline-optimization-and-merge.html"
+          "href": "09-aggregation/04-pipeline-optimization-and-merge.html"
         },
         {
           "title": "05. Custom Aggregation And Graphlookup",
-          "href": "08-aggregation/05-custom-aggregation-and-graphlookup.html"
+          "href": "09-aggregation/05-custom-aggregation-and-graphlookup.html"
         }
       ]
     },
     {
-      "title": "09. Transactions",
-      "href": "09-transactions/index.html",
+      "title": "10. Transactions",
+      "href": "10-transactions/index.html",
       "subItems": [
         {
           "title": "01. Acid Transactions And Isolation",
-          "href": "09-transactions/01-acid-transactions-and-isolation.html"
+          "href": "10-transactions/01-acid-transactions-and-isolation.html"
         },
         {
           "title": "02. Read Write Concerns And Preferences",
-          "href": "09-transactions/02-read-write-concerns-and-preferences.html"
+          "href": "10-transactions/02-read-write-concerns-and-preferences.html"
         },
         {
           "title": "03. Distributed Transactions And Retryable Writes",
-          "href": "09-transactions/03-distributed-transactions-and-retryable-writes.html"
+          "href": "10-transactions/03-distributed-transactions-and-retryable-writes.html"
         }
       ]
     },
     {
-      "title": "10. Replication",
-      "href": "10-replication/index.html",
+      "title": "11. Replication",
+      "href": "11-replication/index.html",
       "subItems": [
         {
           "title": "01. Replica Set Architecture",
-          "href": "10-replication/01-replica-set-architecture.html"
+          "href": "11-replication/01-replica-set-architecture.html"
         },
         {
           "title": "02. Oplog Write Concern And Failover",
-          "href": "10-replication/02-oplog-write-concern-and-failover.html"
+          "href": "11-replication/02-oplog-write-concern-and-failover.html"
         },
         {
           "title": "03. Replica Set Maintenance And Deployment",
-          "href": "10-replication/03-replica-set-maintenance-and-deployment.html"
+          "href": "11-replication/03-replica-set-maintenance-and-deployment.html"
         }
       ]
     },
     {
-      "title": "11. Sharding",
-      "href": "11-sharding/index.html",
+      "title": "12. Sharding",
+      "href": "12-sharding/index.html",
       "subItems": [
         {
           "title": "01. Sharded Cluster Architecture",
-          "href": "11-sharding/01-sharded-cluster-architecture.html"
+          "href": "12-sharding/01-sharded-cluster-architecture.html"
         },
         {
           "title": "02. Shard Key Selection And Strategies",
-          "href": "11-sharding/02-shard-key-selection-and-strategies.html"
+          "href": "12-sharding/02-shard-key-selection-and-strategies.html"
         },
         {
           "title": "03. Sharded Cluster Operations And Balancing",
-          "href": "11-sharding/03-sharded-cluster-operations-and-balancing.html"
+          "href": "12-sharding/03-sharded-cluster-operations-and-balancing.html"
         }
       ]
     },
     {
-      "title": "12. Security",
-      "href": "12-security/index.html",
+      "title": "13. Security",
+      "href": "13-security/index.html",
       "subItems": [
         {
           "title": "01. Authentication And Rbac",
-          "href": "12-security/01-authentication-and-rbac.html"
+          "href": "13-security/01-authentication-and-rbac.html"
         },
         {
           "title": "02. Encryption And Security Compliance",
-          "href": "12-security/02-encryption-and-security-compliance.html"
+          "href": "13-security/02-encryption-and-security-compliance.html"
         },
         {
-          "title": "03. Backups Restoration And Administration",
-          "href": "12-security/03-backups-restoration-and-administration.html"
+          "title": "03. Csfle Queryable Encryption And Auditing",
+          "href": "13-security/03-csfle-queryable-encryption-and-auditing.html"
         }
       ]
     },
     {
-      "title": "13. Drivers",
-      "href": "13-drivers/index.html",
+      "title": "14. Drivers",
+      "href": "14-drivers/index.html",
       "subItems": [
         {
           "title": "01. Node Driver And Mongoose",
-          "href": "13-drivers/01-node-driver-and-mongoose.html"
+          "href": "14-drivers/01-node-driver-and-mongoose.html"
         },
         {
           "title": "02. Pymongo And Motor",
-          "href": "13-drivers/02-pymongo-and-motor.html"
+          "href": "14-drivers/02-pymongo-and-motor.html"
         },
         {
           "title": "03. Mongoose Middleware And Virtuals",
-          "href": "13-drivers/03-mongoose-middleware-and-virtuals.html"
+          "href": "14-drivers/03-mongoose-middleware-and-virtuals.html"
         },
         {
           "title": "04. Java Go And Connection Pooling",
-          "href": "13-drivers/04-java-go-and-connection-pooling.html"
+          "href": "14-drivers/04-java-go-and-connection-pooling.html"
         }
       ]
     },
     {
-      "title": "14. Mini Projects",
-      "href": "14-mini-projects/index.html",
+      "title": "15. Mini Projects",
+      "href": "15-mini-projects/index.html",
       "subItems": [
         {
           "title": "01. Ecommerce Catalog Project",
-          "href": "14-mini-projects/01-ecommerce-catalog-project.html"
+          "href": "15-mini-projects/01-ecommerce-catalog-project.html"
         },
         {
           "title": "02. Social Feed And Analytics Project",
-          "href": "14-mini-projects/02-social-feed-and-analytics-project.html"
+          "href": "15-mini-projects/02-social-feed-and-analytics-project.html"
         },
         {
           "title": "03. Iot Sensor Timeseries And Realtime Dashboard",
-          "href": "14-mini-projects/03-iot-sensor-timeseries-and-realtime-dashboard.html"
+          "href": "15-mini-projects/03-iot-sensor-timeseries-and-realtime-dashboard.html"
         }
       ]
     },
     {
-      "title": "15. Vector Search And Streams",
-      "href": "15-vector-search-and-streams/index.html",
+      "title": "16. Vector Search And Streams",
+      "href": "16-vector-search-and-streams/index.html",
       "subItems": [
         {
           "title": "01. Change Streams And Triggers",
-          "href": "15-vector-search-and-streams/01-change-streams-and-triggers.html"
+          "href": "16-vector-search-and-streams/01-change-streams-and-triggers.html"
         },
         {
           "title": "02. Atlas Search And Vector Search",
-          "href": "15-vector-search-and-streams/02-atlas-search-and-vector-search.html"
+          "href": "16-vector-search-and-streams/02-atlas-search-and-vector-search.html"
         },
         {
           "title": "03. Hybrid Search And Rrf For Ai",
-          "href": "15-vector-search-and-streams/03-hybrid-search-and-rrf-for-ai.html"
+          "href": "16-vector-search-and-streams/03-hybrid-search-and-rrf-for-ai.html"
         },
         {
           "title": "04. Rag Integration With Langchain And Mongodb",
-          "href": "15-vector-search-and-streams/04-rag-integration-with-langchain-and-mongodb.html"
+          "href": "16-vector-search-and-streams/04-rag-integration-with-langchain-and-mongodb.html"
         }
       ]
     },
     {
-      "title": "16. Gridfs File Storage",
-      "href": "16-gridfs-file-storage/index.html",
+      "title": "17. Gridfs File Storage",
+      "href": "17-gridfs-file-storage/index.html",
       "subItems": [
         {
           "title": "01. Gridfs Architecture And Chunks",
-          "href": "16-gridfs-file-storage/01-gridfs-architecture-and-chunks.html"
+          "href": "17-gridfs-file-storage/01-gridfs-architecture-and-chunks.html"
         },
         {
           "title": "02. Gridfs Streaming And Drivers",
-          "href": "16-gridfs-file-storage/02-gridfs-streaming-and-drivers.html"
+          "href": "17-gridfs-file-storage/02-gridfs-streaming-and-drivers.html"
         }
       ]
     },
     {
-      "title": "17. Profiling And Monitoring",
-      "href": "17-profiling-and-monitoring/index.html",
+      "title": "18. Profiling And Monitoring",
+      "href": "18-profiling-and-monitoring/index.html",
       "subItems": [
         {
           "title": "01. Database Profiler And System Profile",
-          "href": "17-profiling-and-monitoring/01-database-profiler-and-system-profile.html"
+          "href": "18-profiling-and-monitoring/01-database-profiler-and-system-profile.html"
         },
         {
           "title": "02. Mongostat Mongotop And Wiredtiger Metrics",
-          "href": "17-profiling-and-monitoring/02-mongostat-mongotop-and-wiredtiger-metrics.html"
+          "href": "18-profiling-and-monitoring/02-mongostat-mongotop-and-wiredtiger-metrics.html"
         }
       ]
     },
     {
-      "title": "18. Backup Restore And Migration",
-      "href": "18-backup-restore-and-migration/index.html",
+      "title": "19. Backup Restore And Migration",
+      "href": "19-backup-restore-and-migration/index.html",
       "subItems": [
         {
           "title": "01. Mongodump Mongorestore And Pbm",
-          "href": "18-backup-restore-and-migration/01-mongodump-mongorestore-and-pbm.html"
+          "href": "19-backup-restore-and-migration/01-mongodump-mongorestore-and-pbm.html"
         },
         {
           "title": "02. Oplog Tailing Pitr And Zero Downtime Migration",
-          "href": "18-backup-restore-and-migration/02-oplog-tailing-pitr-and-zero-downtime-migration.html"
+          "href": "19-backup-restore-and-migration/02-oplog-tailing-pitr-and-zero-downtime-migration.html"
         }
       ]
     },
     {
-      "title": "19. Atlas Cloud App Services And Edge Sync",
-      "href": "19-atlas-cloud-app-services-and-edge-sync/index.html",
+      "title": "20. Atlas Cloud App Services And Edge Sync",
+      "href": "20-atlas-cloud-app-services-and-edge-sync/index.html",
       "subItems": [
         {
           "title": "01. Atlas App Services Triggers And Data Api",
-          "href": "19-atlas-cloud-app-services-and-edge-sync/01-atlas-app-services-triggers-and-data-api.html"
+          "href": "20-atlas-cloud-app-services-and-edge-sync/01-atlas-app-services-triggers-and-data-api.html"
         },
         {
           "title": "02. Realm And Atlas Device Sync",
-          "href": "19-atlas-cloud-app-services-and-edge-sync/02-realm-and-atlas-device-sync.html"
+          "href": "20-atlas-cloud-app-services-and-edge-sync/02-realm-and-atlas-device-sync.html"
         }
       ]
     }

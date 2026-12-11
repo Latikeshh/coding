@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <meta name="topic" content="04. CRUD Operations">
-  <meta name="keywords" content="mongodb, index, insertone, navigation, find, insertmany, operations, sub-topics, crud, projections">
+  <meta name="keywords" content="mongodb, index, insertOne, insertMany, find, findOne, projections, cursors, keyset pagination">
 </head>
 <body>
   <div class="site-wrapper">
@@ -23,34 +23,30 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>04. CRUD Operations</h1>
-        <p>Master document creation, comparison/logical selectors, element/evaluation criteria, array queries, projections, and cursor modifiers.</p>
+        <p>Master document creation, queries, projections, cursor batching, and high-performance keyset pagination.</p>
         <hr>
         <h2>🍃 Sub-Topics</h2>
         <div class="subtopics-grid">
-          <a href="01-insert-and-read-basics.html" class="card">
-            <h3>01. Insert &amp; Read Basics</h3>
-            <p>Master insertOne(), insertMany(), ordered writes, basic find() queries, and cursor iteration.</p>
+          <a href="01-insert-operations.html" class="card">
+            <h3>01. Insert Document Operations</h3>
+            <p>Master insertOne(), insertMany(), ordered vs. unordered batch writes.</p>
           </a>
-          <a href="02-comparison-and-logical-operators.html" class="card">
-            <h3>02. Comparison &amp; Logical Condition Operators</h3>
-            <p>Master $gt, $gte, $lt, $lte, $in, $nin, $and, $or, $nor, and $not query expressions.</p>
+          <a href="02-read-operations.html" class="card">
+            <h3>02. Read Document Operations</h3>
+            <p>Master find(), findOne(), and exact document field matching predicates.</p>
           </a>
-          <a href="03-element-and-evaluation-operators.html" class="card">
-            <h3>03. Element &amp; Evaluation Operators</h3>
-            <p>Master $exists, $type, regex pattern matching ($regex), modulo ($mod), and field comparisons ($expr).</p>
+          <a href="03-projections-and-field-selection.html" class="card">
+            <h3>03. Projections &amp; Field Selection</h3>
+            <p>Master inclusion/exclusion rules, _id suppression, $slice, and covered queries.</p>
           </a>
-          <a href="04-array-query-operators.html" class="card">
-            <h3>04. Array Query Operators</h3>
-            <p>Query array sub-documents using $elemMatch, exact sequence subsets ($all), and array lengths ($size).</p>
-          </a>
-          <a href="05-projections-and-field-selection.html" class="card">
-            <h3>05. Projections &amp; Field Selection</h3>
-            <p>Master inclusion/exclusion rules, _id suppression, positional array $, $elemMatch, $slice, and covered queries.</p>
+          <a href="04-cursor-mechanics-batching-and-timeouts.html" class="card">
+            <h3>04. Cursor Mechanics, Batching &amp; Keyset Pagination</h3>
+            <p>Master cursor iteration, batchSize tuning, and O(1) constant-time Keyset Pagination.</p>
           </a>
         </div>
         <hr>
         <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-insert-and-read-basics.html">Start Lesson 01: Insert &amp; Read &rarr;</a></p>
+        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-insert-operations.html">Start Lesson 01: Insert Operations &rarr;</a></p>
       </div>
     </main>
   </div>

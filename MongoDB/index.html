@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../assets/css/components.css">
   <link rel="stylesheet" href="../assets/css/custom.css">
   <meta name="topic" content="🍃 Learn MongoDB &amp; NoSQL Document Databases">
-  <meta name="keywords" content="mongodb, index, addtoset, find, pull, inc, document, insertone, nosql, you, navigation, set, complete, learn, amp, flow, identifier, mul">
+  <meta name="keywords" content="mongodb, index, addtoset, find, pull, inc, document, insertone, nosql, navigation, operators, aggregation, sharding">
 </head>
 <body>
   <div class="site-wrapper">
@@ -36,7 +36,7 @@
 
 <p>MongoDB is the world's leading document-based NoSQL database engine. Designed for high developer productivity, dynamic schema flexibility, horizontal scalability, and high performance, MongoDB powers modern web applications, real-time analytics platforms, e-commerce systems, and microservices architectures worldwide.</p>
 
-<blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Beginner to Advanced:</strong> Start with MongoDB installation and NoSQL fundamentals, master document CRUD operations, BSON data types, and schema design patterns, explore indexing and query optimization, build analytical pipelines with the Aggregation Framework, and deploy production-grade Replica Sets, Sharded Clusters, and Mongoose/PyMongo integrations.</p></blockquote>
+<blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Beginner to Advanced:</strong> Start with MongoDB installation and NoSQL fundamentals, master document CRUD operations, BSON data types, variables, and dedicated query/update operators, explore indexing and query optimization, build analytical pipelines with the Aggregation Framework, and deploy production-grade Replica Sets, Sharded Clusters, and Mongoose/PyMongo integrations.</p></blockquote>
 
 <hr>
 
@@ -45,10 +45,10 @@
 <ul>
   <li>NoSQL vs SQL paradigm comparison and understanding when to use Document Databases</li>
   <li>Installing MongoDB Community Edition, MongoDB Atlas Cloud, <code>mongosh</code> shell v2+, and MongoDB Compass GUI</li>
-  <li>BSON (Binary JSON) data specifications, ObjectIDs internals, and 16MB document size mechanics</li>
-  <li>Inserting, reading, filtering, and projecting documents using <code>insertOne()</code>, <code>insertMany()</code>, <code>find()</code>, and query operators</li>
-  <li>Updating and deleting documents with field operators (<code>$set</code>, <code>$inc</code>, <code>$mul</code>) and array operators (<code>$push</code>, <code>$pull</code>, <code>$addToSet</code>)</li>
-  <li>Array positional update operators (<code>$</code>, <code>$[]</code>, <code>$[identifier]</code>) and high-throughput <code>bulkWrite()</code> execution</li>
+  <li>BSON (Binary JSON) data specifications, primitives, Variables, ObjectIDs internals, and 16MB document mechanics</li>
+  <li>Inserting, reading, and projecting documents using <code>insertOne()</code>, <code>insertMany()</code>, and <code>find()</code></li>
+  <li>Comprehensive Query, Update &amp; Aggregation Operators across 10 dedicated sub-topics (Comparison, Logical, Element, Evaluation, Array Query, Field Update, Array Update, Positional, Aggregation, and Window/Bitwise)</li>
+  <li>Updating and deleting documents with field operators (<code>$set</code>, <code>$inc</code>, <code>$mul</code>) and high-throughput <code>bulkWrite()</code> execution</li>
   <li>Schema design strategies: Embedding vs Referencing (1:1, 1:N, N:M) and <code>$jsonSchema</code> validation rules</li>
   <li>Production schema design patterns: Bucket Pattern, Attribute Pattern, Subset Pattern, Extended Reference, and Outlier Patterns</li>
   <li>Single Field, Compound, Multikey, Text, TTL, and Geospatial <code>2dsphere</code> Indexes</li>
@@ -56,10 +56,11 @@
   <li>Analytical stream processing using the MongoDB Aggregation Framework (<code>$match</code>, <code>$project</code>, <code>$group</code>, <code>$unwind</code>, <code>$lookup</code>, <code>$facet</code>)</li>
   <li>Multi-document ACID transactions, Session management, Read Concerns (<code>majority</code>, <code>snapshot</code>), and Write Concerns</li>
   <li>High availability using Replica Sets: Primary/Secondary topologies, Raft consensus, Oplog, and failover</li>
-  <li>Horizontal scaling with Sharded Clusters: <code>mongos</code> query routers, Config servers, and Shard Key strategies</li>
-  <li>Security &amp; Administration: SCRAM-SHA-256 auth, Role-Based Access Control (RBAC), TLS, Capped Collections, Change Streams, and GridFS</li>
+  <li>Horizontal scaling with Sharded Clusters: <code>mongos</code> query routers, Config servers, Zone Sharding, and Resharding</li>
+  <li>Security &amp; Administration: SCRAM-SHA-256 auth, Role-Based Access Control (RBAC), TLS, CSFLE, Queryable Encryption, and Audit Logging</li>
   <li>Application integration: Native Node.js Driver, Mongoose ODM (Schemas, Models, Middleware/Hooks, Population), PyMongo, and Motor async driver</li>
-  <li>Real-world capstone projects: E-Commerce Product Catalog with dynamic search and Social Media Activity Feed Engine</li>
+  <li>Real-world capstone projects: E-Commerce Product Catalog, Social Media Activity Feed Engine, and IoT Sensor Dashboard</li>
+  <li>Generative AI Stack: Change Streams, Atlas Search (Lucene), Atlas Vector Search (HNSW), Hybrid Search (RRF), and LangChain RAG integration</li>
 </ul>
 
 <hr>
@@ -71,23 +72,24 @@
   <tbody>
     <tr><td>01</td><td>Setup &amp; Environment Module (Community Server, Atlas, Docker, <code>mongosh</code> &amp; Compass)</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="01-setup/index.html">Open module</a></td></tr>
     <tr><td>02</td><td>Introduction to NoSQL &amp; MongoDB Architecture (JSON/BSON &amp; WiredTiger Engine)</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="02-introduction/index.html">Open module</a></td></tr>
-    <tr><td>03</td><td>BSON Data Types &amp; <code>ObjectId</code> Internals Module</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="03-data-types/index.html">Open module</a></td></tr>
-    <tr><td>04</td><td>CRUD Module: Insert, Query Selectors &amp; Array Operators (<code>find()</code>, Projections &amp; <code>$elemMatch</code>)</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="04-crud/index.html">Open module</a></td></tr>
-    <tr><td>05</td><td>CRUD Module: Update, Delete, Positional Arrays &amp; Bulk Write (<code>$set</code>, <code>$[elem]</code> &amp; <code>bulkWrite</code>)</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="05-updates/index.html">Open module</a></td></tr>
-    <tr><td>06</td><td>Data Modeling &amp; Schema Design Patterns (Embedding vs Referencing &amp; <code>$jsonSchema</code>)</td><td><span class="badge-dot badge-intermediate">●</span> Intermediate</td><td><a href="06-schemas/index.html">Open module</a></td></tr>
-    <tr><td>07</td><td>Indexes &amp; Performance Optimization (Compound, Multikey, Geospatial, TTL &amp; <code>explain</code>)</td><td><span class="badge-dot badge-intermediate">●</span> Intermediate</td><td><a href="07-indexing/index.html">Open module</a></td></tr>
-    <tr><td>08</td><td>Aggregation Framework Pipeline (<code>$match</code>, <code>$group</code>, <code>$lookup</code> Joins, <code>$facet</code> &amp; <code>$setWindowFields</code>)</td><td><span class="badge-dot badge-intermediate">●</span> Intermediate</td><td><a href="08-aggregation/index.html">Open module</a></td></tr>
-    <tr><td>09</td><td>Multi-Document ACID Transactions &amp; Concurrency Control</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="09-transactions/index.html">Open module</a></td></tr>
-    <tr><td>10</td><td>Replication &amp; High Availability (Replica Sets, Oplog, Write Concern &amp; Failover)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="10-replication/index.html">Open module</a></td></tr>
-    <tr><td>11</td><td>Sharding &amp; Horizontal Scaling (Shard Clusters, <code>mongos</code>, Shard Keys &amp; Balancer)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="11-sharding/index.html">Open module</a></td></tr>
-    <tr><td>12</td><td>Security, RBAC, Encryption &amp; Database Administration (TLS, SCRAM &amp; CSFLE)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="12-security/index.html">Open module</a></td></tr>
-    <tr><td>13</td><td>Application Integration Module (Node.js, Mongoose ODM, PyMongo, Java &amp; Go)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="13-drivers/index.html">Open module</a></td></tr>
-    <tr><td>14</td><td>Practical Mini-Projects (E-Commerce Catalog, Social Feed &amp; IoT Sensor Dashboard)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="14-mini-projects/index.html">Open module</a></td></tr>
-    <tr><td>15</td><td>Real-Time Change Streams &amp; Vector Search for AI (Oplog Watch, Lucene &amp; LangChain RAG)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="15-vector-search-and-streams/index.html">Open module</a></td></tr>
-    <tr><td>16</td><td>GridFS &amp; Large Binary File Storage (`fs.files`, `fs.chunks` &amp; Streaming)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="16-gridfs-file-storage/index.html">Open module</a></td></tr>
-    <tr><td>17</td><td>Database Profiling &amp; Performance Diagnostics (`system.profile`, `mongostat` &amp; WiredTiger Cache)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="17-profiling-and-monitoring/index.html">Open module</a></td></tr>
-    <tr><td>18</td><td>Backup, Restore, Data Migration &amp; Disaster Recovery (`mongodump`, PBM, PITR &amp; `mongosync`)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="18-backup-restore-and-migration/index.html">Open module</a></td></tr>
-    <tr><td>19</td><td>Atlas Cloud App Services &amp; Edge Sync (Database Triggers, Data API &amp; Realm Device Sync)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="19-atlas-cloud-app-services-and-edge-sync/index.html">Open module</a></td></tr>
+    <tr><td>03</td><td>BSON Data Types, Primitives, Variables &amp; <code>ObjectId</code> Internals Module</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="03-data-types/index.html">Open module</a></td></tr>
+    <tr><td>04</td><td>CRUD Module: Insert &amp; Read Operations, Projections &amp; Keyset Pagination</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="04-crud/index.html">Open module</a></td></tr>
+    <tr><td>05</td><td>Dedicated Operators Module: Query, Update, Positional, Aggregation &amp; Bitwise Operators</td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="05-operators/index.html">Open module</a></td></tr>
+    <tr><td>06</td><td>Update &amp; Delete Module: Atomic Mutations, Upserts &amp; <code>bulkWrite()</code></td><td><span class="badge-dot badge-beginner">●</span> Beginner</td><td><a href="06-updates/index.html">Open module</a></td></tr>
+    <tr><td>07</td><td>Data Modeling &amp; Schema Design Patterns (Embedding vs Referencing &amp; <code>$jsonSchema</code>)</td><td><span class="badge-dot badge-intermediate">●</span> Intermediate</td><td><a href="07-schemas/index.html">Open module</a></td></tr>
+    <tr><td>08</td><td>Indexes &amp; Performance Optimization (Compound, Multikey, Geospatial, TTL &amp; <code>explain</code>)</td><td><span class="badge-dot badge-intermediate">●</span> Intermediate</td><td><a href="08-indexing/index.html">Open module</a></td></tr>
+    <tr><td>09</td><td>Aggregation Framework Pipeline (<code>$match</code>, <code>$group</code>, <code>$lookup</code> Joins, <code>$facet</code> &amp; <code>$setWindowFields</code>)</td><td><span class="badge-dot badge-intermediate">●</span> Intermediate</td><td><a href="09-aggregation/index.html">Open module</a></td></tr>
+    <tr><td>10</td><td>Multi-Document ACID Transactions &amp; Concurrency Control</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="10-transactions/index.html">Open module</a></td></tr>
+    <tr><td>11</td><td>Replication &amp; High Availability (Replica Sets, Oplog, Write Concern &amp; Failover)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="11-replication/index.html">Open module</a></td></tr>
+    <tr><td>12</td><td>Sharding &amp; Horizontal Scaling (Shard Clusters, <code>mongos</code>, Zone Sharding &amp; Resharding)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="12-sharding/index.html">Open module</a></td></tr>
+    <tr><td>13</td><td>Security, RBAC, Encryption &amp; Audit Logging (TLS, SCRAM, CSFLE, Queryable Encryption &amp; AuditLog)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="13-security/index.html">Open module</a></td></tr>
+    <tr><td>14</td><td>Application Integration Module (Node.js, Mongoose ODM, PyMongo, Java &amp; Go)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="14-drivers/index.html">Open module</a></td></tr>
+    <tr><td>15</td><td>Practical Mini-Projects (E-Commerce Catalog, Social Feed &amp; IoT Sensor Dashboard)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="15-mini-projects/index.html">Open module</a></td></tr>
+    <tr><td>16</td><td>Real-Time Change Streams &amp; Vector Search for AI (Oplog Watch, Lucene &amp; LangChain RAG)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="16-vector-search-and-streams/index.html">Open module</a></td></tr>
+    <tr><td>17</td><td>GridFS &amp; Large Binary File Storage (`fs.files`, `fs.chunks` &amp; Streaming)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="17-gridfs-file-storage/index.html">Open module</a></td></tr>
+    <tr><td>18</td><td>Database Profiling &amp; Performance Diagnostics (`system.profile`, `mongostat` &amp; WiredTiger Cache)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="18-profiling-and-monitoring/index.html">Open module</a></td></tr>
+    <tr><td>19</td><td>Backup, Restore, Data Migration &amp; Disaster Recovery (`mongodump`, PBM, PITR &amp; `mongosync`)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="19-backup-restore-and-migration/index.html">Open module</a></td></tr>
+    <tr><td>20</td><td>Atlas Cloud App Services &amp; Edge Sync (Database Triggers, Data API &amp; Realm Device Sync)</td><td><span class="badge-dot badge-advanced">●</span> Advanced</td><td><a href="20-atlas-cloud-app-services-and-edge-sync/index.html">Open module</a></td></tr>
   </tbody>
 </table>
 
@@ -95,7 +97,7 @@
 
 <h2>Suggested Learning Flow</h2>
 
-<p><code>01–03 Setup, NoSQL Architecture &amp; BSON Data Types</code> → <code>04–05 CRUD Operations &amp; Array Manipulation</code> → <code>06 Schema Design &amp; Validation</code> → <code>07–08 Indexing &amp; Aggregation Pipeline</code> → <code>09–11 Transactions, Replication &amp; Sharding</code> → <code>12–13 Security, Mongoose ODM &amp; Drivers</code> → <code>14 Mini-Projects</code> → <code>15–19 AI Vector Search, GridFS, Profiling, Backups &amp; Atlas Cloud App Services</code></p>
+<p><code>01–03 Setup, Architecture, BSON Data Types &amp; Variables</code> → <code>04–06 CRUD Operations, Operators &amp; Update Mutations</code> → <code>07 Schema Design &amp; Validation</code> → <code>08–09 Indexing &amp; Aggregation Pipeline</code> → <code>10–12 Transactions, Replication &amp; Sharding</code> → <code>13–14 Security, Mongoose ODM &amp; Drivers</code> → <code>15 Mini-Projects</code> → <code>16–20 AI Vector Search, GridFS, Profiling, Backups &amp; Atlas Cloud App Services</code></p>
 
 <hr>
 

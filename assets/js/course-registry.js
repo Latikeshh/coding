@@ -70,6 +70,13 @@
       accent: "#a855f7",
       description: "Relational Databases, Queries, Joins, Aggregations, CTEs & Window Functions."
     },
+    MongoDB: {
+      title: "MongoDB Curriculum",
+      badge: "20 Modules",
+      get icon() { return getIcon('mongodb'); },
+      accent: "#10b981",
+      description: "NoSQL & Document Databases, WiredTiger, CRUD, Schemas, Aggregation, Replica Sets & Sharding."
+    },
     "Git-and-GitHub": {
       title: "Git & GitHub Curriculum",
       badge: "30 Modules",

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Production Schema Design Patterns & Anti-Patterns - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Production Schema Design Patterns &amp; Anti-Patterns">
+  <meta name="keywords" content="mongodb, schema patterns, bucket pattern, attribute pattern, subset pattern, extended reference, outlier pattern, anti-patterns, RDBMS migration">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Production Schema Design Patterns &amp; Anti-Patterns</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Production MongoDB applications rely on battle-tested <strong>Schema Design Patterns</strong> to optimize RAM usage, eliminate unnecessary <code>$lookup</code> joins, and maintain low latency. Conversely, recognizing <strong>Schema Anti-Patterns</strong> prevents severe performance bottlenecks such as memory fragmentation and document size limit breaches.</p>
+
+        <h2>⚡ Core Production Design Patterns</h2>
+        <ul>
+          <li><strong>Bucket Pattern:</strong> Groups time-series or streaming data into time-bounded document buckets (e.g., 1 hour per document) to compress index sizes.</li>
+          <li><strong>Attribute Pattern:</strong> Standardizes key-value arrays (e.g., <code>attributes: [{ k: "color", v: "red" }]</code>) when documents have hundreds of sparse fields.</li>
+          <li><strong>Subset Pattern:</strong> Embeds only the most frequently accessed subset of data (e.g., top 10 recent reviews) in the main document.</li>
+          <li><strong>Extended Reference Pattern:</strong> Duplicates immutable fields (e.g., customer name and shipping address) directly inside order documents to eliminate cross-collection joins.</li>
+          <li><strong>Outlier Pattern:</strong> Flags rare high-volume entities (e.g., a celebrity with 10M followers) with <code>has_extra_followers: true</code> pointing to overflow collections.</li>
+        </ul>
+
+        <h2>⚠️ Common Schema Anti-Patterns to Avoid</h2>
+        <ul>
+          <li><strong>Unbounded Array Growth:</strong> Embedding arrays that grow indefinitely (e.g., user activities or comments). Leads to frequent WiredTiger page re-allocations and 16MB document limit exceptions.</li>
+          <li><strong>Bloated Documents:</strong> Storing binary blobs or large historical logs directly in primary documents, overwhelming working set RAM. Use GridFS or Subset Pattern instead.</li>
+          <li><strong>Case-Insensitive Regex Query Reliance:</strong> Relying on <code>{ name: { $regex: /query/i } }</code> instead of setting up proper BSON Collation or Atlas Full-Text Search.</li>
+        </ul>
+
+        <h2>🏛️ Relational (SQL 3NF) to NoSQL Migration Decision Framework</h2>
+        <table>
+          <thead><tr><th>SQL Relational (3NF)</th><th>MongoDB Document Equivalent</th><th>Decision Rule</th></tr></thead>
+          <tbody>
+            <tr><td>1:1 Foreign Key Relation</td><td>Embedded Subdocument</td><td>Embed if queried together 90%+ of the time.</td></tr>
+            <tr><td>1:N Parent-Child Table</td><td>Embedded Array or Reference IDs</td><td>Embed if N is bounded (&lt; 100 items). Reference if N grows infinitely.</td></tr>
+            <tr><td>N:M Join Table</td><td>Array of ObjectIDs in parent document</td><td>Store array of referenced ObjectIDs on the primary query side.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>💻 Code Example: Bucket Pattern for IoT Telemetry</h2>
+        <pre><code class="language-javascript">// Bucket Pattern: Grouping 1 hour of sensor readings into a single document
+db.sensor_buckets.updateOne(
+  {
+    sensor_id: "SENSOR_881",
+    day: new ISODate("2025-01-01T00:00:00Z"),
+    count: { $lt: 60 } // Max 60 readings per hourly bucket document
+  },
+  {
+    $push: { readings: { timestamp: new Date(), temp: 22.4, humidity: 55 } },
+    $inc: { count: 1, sum_temp: 22.4 }
+  },
+  { upsert: true }
+);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-schema-validation-and-patterns.html" class="nav-btn">&larr; Previous: Schema Validation</a>
+          <a href="04-schema-migrations-and-versioning.html" class="nav-btn">Next: Schema Migrations &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

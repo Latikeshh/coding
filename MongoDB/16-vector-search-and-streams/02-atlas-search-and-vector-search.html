@@ -26,14 +26,14 @@
         <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
 
         <h2>Definition</h2>
-        <p><strong>Atlas Search</strong> integrates Apache Lucene directly into MongoDB for full-text search capabilities (fuzzy search, autocomplete, custom analyzers). <strong>Atlas Vector Search (<code>$vectorSearch</code>)</strong> stores high-dimensional vector embeddings (from OpenAI, HuggingFace, Cohere) alongside document data to perform K-Nearest Neighbor (KNN) semantic search for Generative AI and Retrieval-Augmented Generation (RAG) architectures.</p>
+        <p><strong>Atlas Search</strong> integrates Apache Lucene directly into MongoDB for full-text search (fuzzy search, autocomplete, custom analyzers, synonyms). <strong>Atlas Vector Search (<code>$vectorSearch</code>)</strong> stores high-dimensional vector embeddings (from OpenAI, HuggingFace, Cohere) alongside document data to perform K-Nearest Neighbor (KNN) semantic search for Generative AI and Retrieval-Augmented Generation (RAG) architectures.</p>
 
-        <h2>⚡ Vector Search Architectural Pillars</h2>
+        <h2>⚡ Vector & Full-Text Search Mechanics</h2>
         <ul>
-          <li><strong>HNSW Index Algorithm:</strong> Uses Hierarchical Navigable Small World (HNSW) graph indexing algorithms for fast, scalable high-dimensional vector similarity lookups.</li>
-          <li><strong>Unified Data Store:</strong> Eliminates the need to export data out to external vector databases (Pinecone, Milvus) by keeping operational data and vector embeddings in the exact same MongoDB collection.</li>
-          <li><strong>Cosine & Euclidean Distance Metrics:</strong> Supports `dotProduct`, `euclidean`, and `cosine` distance metrics.</li>
-          <li><strong>Hybrid Search ($search + $vectorSearch):</strong> Combines BM25 keyword matching with dense vector semantic search for optimal relevance scoring.</li>
+          <li><strong>Lucene Index Definitions:</strong> Configures custom tokenizers (n-gram, edgeGram, standard), analyzers (English, keyword), and search field mappings (autocomplete, text, string).</li>
+          <li><strong>Vector Index Specs (<code>knnVector</code>):</strong> Defines `dimensions` (e.g., 1536 for OpenAI `text-embedding-3-small`), `similarity` metrics (`cosine`, `euclidean`, `dotProduct`), and indexing type (`hnsw` for Hierarchical Navigable Small World graphs vs `filter` fields).</li>
+          <li><strong>Unified Data Store:</strong> Eliminates third-party vector DB sprawl (Pinecone, Milvus) by storing operational data and vector embeddings within the same collection.</li>
+          <li><strong>Aggregated Vector Queries:</strong> Uses <code>$vectorSearch</code> with <code>numCandidates</code> and <code>limit</code> parameters to retrieve K-Nearest semantic documents with relevancy scoring (<code>$meta: "vectorSearchScore"</code>).</li>
         </ul>
 
         <h2>💻 Production Vector Search Pipeline Example</h2>
@@ -63,7 +63,7 @@ db.knowledge_base.aggregate([
         <h2>Navigation</h2>
         <div class="navigation-footer">
           <a href="01-change-streams-and-triggers.html" class="nav-btn">&larr; Previous: Change Streams</a>
-          <a href="../index.html" class="nav-btn">Back to MongoDB Index &rarr;</a>
+          <a href="03-hybrid-search-and-rrf-for-ai.html" class="nav-btn">Next: Hybrid Search & RRF &rarr;</a>
         </div>
       </div>
     </main>

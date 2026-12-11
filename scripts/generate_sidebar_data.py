@@ -14,6 +14,7 @@ COURSES = {
     "Python": { "title": "Python 3 Curriculum", "badge": "32 Modules" },
     "Java": { "title": "Java SE Curriculum", "badge": "26 Modules" },
     "SQL": { "title": "SQL Database Curriculum", "badge": "30 Modules" },
+    "MongoDB": { "title": "MongoDB Curriculum", "badge": "20 Modules" },
     "Git-and-GitHub": { "title": "Git & GitHub Curriculum", "badge": "30 Modules" }
 }
 

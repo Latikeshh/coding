@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Window, Accumulator & Bitwise Operators - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="10. Window, Accumulator &amp; Bitwise Operators">
+  <meta name="keywords" content="mongodb, window operators, accumulators, setWindowFields, sum, avg, bitAnd, bitOr, bitXor, bitNot">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>10. Window, Accumulator &amp; Bitwise Operators</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Window &amp; Accumulator Operators</strong> execute analytical calculations across defined document windows or groups, while <strong>Bitwise Operators</strong> perform low-level binary bitwise evaluations directly within database queries.</p>
+
+        <h2>⚡ Window & Bitwise Operators Breakdown</h2>
+        <ul>
+          <li><strong><code>$setWindowFields</code>:</strong> Performs calculations over spans of documents in a partition (e.g. cumulative sums, moving averages, lead/lag values).</li>
+          <li><strong>Accumulators (<code>$sum</code>, <code>$avg</code>, <code>$first</code>, <code>$last</code>, <code>$push</code>, <code>$addToSet</code>):</strong> Calculate summary metrics across grouped documents.</li>
+          <li><strong>Bitwise Aggregation Operators (<code>$bitAnd</code>, <code>$bitOr</code>, <code>$bitXor</code>, <code>$bitNot</code>):</strong> Perform bitwise operations on integer values in MongoDB 6.0/7.0+.</li>
+        </ul>
+
+        <h2>💻 Practical Code Examples</h2>
+        <pre><code class="language-javascript">// Moving Average Calculation using $setWindowFields
+db.stock_prices.aggregate([
+  {
+    $setWindowFields: {
+      partitionBy: "$symbol",
+      sortBy: { timestamp: 1 },
+      output: {
+        movingAvgPrice: {
+          $avg: "$price",
+          window: { documents: [-2, 0] } // 3-day moving average
+        }
+      }
+    }
+  }
+]);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="09-aggregation-pipeline-operators.html" class="nav-btn">&larr; Previous: Aggregation Operators</a>
+          <a href="../06-updates/index.html" class="nav-btn">Next Module: Update & Delete &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

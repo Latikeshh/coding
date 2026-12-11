@@ -22,16 +22,17 @@
     'github': '<svg class="svg-icon icon-github" height="20" width="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>',
 
     // 2. Technology Curriculum Badge Icons
-    'c': '<svg class="svg-icon icon-tech icon-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2z"></path><path d="M14.5 9a3.5 3.5 0 1 0 0 6"></path></svg>',
-    'cpp': '<svg class="svg-icon icon-tech icon-cpp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2z"></path><path d="M10 9a3 3 0 1 0 0 6"></path><path d="M14 12h2m-1-1v2m3-1h2m-1-1v2"></path></svg>',
-    'html': '<svg class="svg-icon icon-tech icon-html" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.97 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.625h10.428l.232-2.625H5.438l.696 7.875h8.929l-.366 4.125-2.727.75-2.728-.75-.174-1.875H6.442l.348 3.938 5.18 1.423 5.18-1.423.714-8.063H8.531z"></path></svg>',
-    'css': '<svg class="svg-icon icon-tech icon-css" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.97 24l-8.564-2.438L1.5 0zm14.156 14.625l.482-5.438H5.66l.232 2.625h7.625l-.25 2.813-1.297.352-1.3-.352-.083-.938H7.957l.214 2.408 3.799 1.053 3.799-1.053.886-9.917H5.212L4.748 1.875h14.504l-.232 2.625H7.139l.232 2.625h11.758z"></path></svg>',
-    'js': '<svg class="svg-icon icon-tech icon-js" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#F7DF1E"/><path d="M12.75 18.375c.375.625.938.938 1.75.938.813 0 1.313-.375 1.313-1.063 0-.688-.438-.938-1.375-1.313l-.5-.25c-1.438-.563-2.313-1.313-2.313-2.75 0-1.688 1.313-2.875 3.313-2.875 1.313 0 2.375.438 3.063 1.563l-1.375.875c-.375-.625-.875-.875-1.625-.875-.75 0-1.188.375-1.188.875 0 .563.375.813 1.25 1.188l.5.25c1.625.688 2.5 1.375 2.5 2.875 0 1.813-1.438 3.063-3.625 3.063-1.688 0-2.813-.688-3.5-1.938l1.438-.875zM6 18.25c.313.5.75.813 1.375.813.625 0 1.063-.25 1.063-1.25V11.25h1.875v6.563c0 2.063-1.188 3.063-2.938 3.063-1.375 0-2.313-.625-2.813-1.813L6 18.25z" fill="#000"/></svg>',
-    'python': '<svg class="svg-icon icon-tech icon-python" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.91 0c-5.74 0-5.38 2.49-5.38 2.49v2.58h5.48v.83H4.37S0 5.43 0 11.23c0 5.8 3.8 5.6 3.8 5.6h2.27v-3.21s-.12-3.84 3.77-3.84h6.47s3.65.06 3.65-3.53V2.49S20.32 0 11.91 0zm-2.9 1.57a1.04 1.04 0 1 1 0 2.08 1.04 1.04 0 0 1 0-2.08zm3.08 22.43c5.74 0 5.38-2.49 5.38-2.49v-2.58h-5.48v-.83h7.64s4.37.47 4.37-5.33c0-5.8-3.8-5.6-3.8-5.6h-2.27v3.21s.12 3.84-3.77 3.84H7.71s-3.65-.06-3.65 3.53v3.78s-.36 2.49 8.05 2.49zm2.9-1.57a1.04 1.04 0 1 1 0-2.08 1.04 1.04 0 0 1 0 2.08z"></path></svg>',
-    'java': '<svg class="svg-icon icon-tech icon-java" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218"/><path d="M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573"/><path d="M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627"/><path d="M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/></svg>',
-    'sql': '<svg class="svg-icon icon-tech icon-sql" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>',
-    'git': '<svg class="svg-icon icon-tech icon-git" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.661 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.218-.09-.423-.226-.605-.406-.521-.521-.662-1.268-.426-1.916L7.52 3.816.452 10.884c-.604.604-.604 1.582 0 2.188l10.48 10.478c.604.604 1.582.604 2.186 0l10.428-10.428c.604-.603.604-1.581 0-2.192z"></path></svg>',
-    'git-and-github': '<svg class="svg-icon icon-tech icon-git" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.661 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.218-.09-.423-.226-.605-.406-.521-.521-.662-1.268-.426-1.916L7.52 3.816.452 10.884c-.604.604-.604 1.582 0 2.188l10.48 10.478c.604.604 1.582.604 2.186 0l10.428-10.428c.604-.603.604-1.581 0-2.192z"></path></svg>',
+    'c': '<svg class="svg-icon icon-tech icon-c" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00599C" d="M12 2L2 7v10l10 5 10-5V7L12 2z"/><path fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M15 9.5a3.5 3.5 0 1 0 0 5"/></svg>',
+    'cpp': '<svg class="svg-icon icon-tech icon-cpp" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00599C" d="M12 2L2 7v10l10 5 10-5V7L12 2z"/><path fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 9.5a3 3 0 1 0 0 5M13.5 12h3M15 10.5v3M18 12h3M19.5 10.5v3"/></svg>',
+    'html': '<svg class="svg-icon icon-tech icon-html" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E34F26" d="M1.5 0h21l-1.91 21.563L11.97 24l-8.564-2.438L1.5 0z"/><path fill="#EF652A" d="M12 2.188v19.607l6.873-1.958 1.62-17.649H12z"/><path fill="#FFFFFF" d="M8.531 9.75l-.232-2.625h10.428l.232-2.625H5.438l.696 7.875h8.929l-.366 4.125-2.727.75-2.728-.75-.174-1.875H6.442l.348 3.938 5.18 1.423 5.18-1.423.714-8.063H8.531z"/></svg>',
+    'css': '<svg class="svg-icon icon-tech icon-css" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1572B6" d="M1.5 0h21l-1.91 21.563L11.97 24l-8.564-2.438L1.5 0z"/><path fill="#33A9DC" d="M12 2.188v19.607l6.873-1.958 1.62-17.649H12z"/><path fill="#FFFFFF" d="M15.656 14.625l.482-5.438H5.66l.232 2.625h7.625l-.25 2.813-1.297.352-1.3-.352-.083-.938H7.957l.214 2.408 3.799 1.053 3.799-1.053.886-9.917H5.212L4.748 1.875h14.504l-.232 2.625H7.139l.232 2.625h11.758z"/></svg>',
+    'js': '<svg class="svg-icon icon-tech icon-js" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#F7DF1E"/><path fill="#000000" d="M12.75 18.375c.375.625.938.938 1.75.938.813 0 1.313-.375 1.313-1.063 0-.688-.438-.938-1.375-1.313l-.5-.25c-1.438-.563-2.313-1.313-2.313-2.75 0-1.688 1.313-2.875 3.313-2.875 1.313 0 2.375.438 3.063 1.563l-1.375.875c-.375-.625-.875-.875-1.625-.875-.75 0-1.188.375-1.188.875 0 .563.375.813 1.25 1.188l.5.25c1.625.688 2.5 1.375 2.5 2.875 0 1.813-1.438 3.063-3.625 3.063-1.688 0-2.813-.688-3.5-1.938l1.438-.875zM6 18.25c.313.5.75.813 1.375.813.625 0 1.063-.25 1.063-1.25V11.25h1.875v6.563c0 2.063-1.188 3.063-2.938 3.063-1.375 0-2.313-.625-2.813-1.813L6 18.25z"/></svg>',
+    'python': '<svg class="svg-icon icon-tech icon-python" viewBox="0 0 24 24" aria-hidden="true"><path fill="#3776AB" d="M11.91 0c-5.74 0-5.38 2.49-5.38 2.49v2.58h5.48v.83H4.37S0 5.43 0 11.23c0 5.8 3.8 5.6 3.8 5.6h2.27v-3.21s-.12-3.84 3.77-3.84h6.47s3.65.06 3.65-3.53V2.49S20.32 0 11.91 0zm-2.9 1.57a1.04 1.04 0 1 1 0 2.08 1.04 1.04 0 0 1 0-2.08z"/><path fill="#FFD43B" d="M12.09 24c5.74 0 5.38-2.49 5.38-2.49v-2.58h-5.48v-.83h7.64s4.37.47 4.37-5.33c0-5.8-3.8-5.6-3.8-5.6h-2.27v3.21s.12 3.84-3.77 3.84H7.71s-3.65-.06-3.65 3.53v3.78s-.36 2.49 8.05 2.49zm2.9-1.57a1.04 1.04 0 1 1 0-2.08 1.04 1.04 0 0 1 0 2.08z"/></svg>',
+    'java': '<svg class="svg-icon icon-tech icon-java" viewBox="0 0 24 24" aria-hidden="true"><path fill="#5382A1" d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/><path fill="#E76F00" d="M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627"/></svg>',
+    'sql': '<svg class="svg-icon icon-tech icon-sql" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3" fill="#00758F"/><path fill="none" stroke="#00758F" stroke-width="2" d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/></svg>',
+    'mongodb': '<svg class="svg-icon icon-tech icon-mongodb" viewBox="0 0 32 32" aria-hidden="true"><path fill="#00ED64" d="M16.4 2.1c-.2-.3-.6-.3-.8 0C12.3 6.8 9 11.4 9 16.8c0 4.5 2.7 8.3 6.5 9.9l.5 3.2h.9l.5-3.2c3.8-1.6 6.5-5.4 6.5-9.9 0-5.4-3.3-10-6.6-14.7z"/><path fill="#00684A" d="M16 2.1v24.6l.5 3.2h.9l.5-3.2c3.8-1.6 6.5-5.4 6.5-9.9 0-5.4-3.3-10-6.6-14.7-.1-.2-.5-.2-.8 0z"/></svg>',
+    'git': '<svg class="svg-icon icon-tech icon-git" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F05032" d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.661 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.218-.09-.423-.226-.605-.406-.521-.521-.662-1.268-.426-1.916L7.52 3.816.452 10.884c-.604.604-.604 1.582 0 2.188l10.48 10.478c.604.604 1.582.604 2.186 0l10.428-10.428c.604-.603.604-1.581 0-2.192z"/></svg>',
+    'git-and-github': '<svg class="svg-icon icon-tech icon-git" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F05032" d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.661 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.218-.09-.423-.226-.605-.406-.521-.521-.662-1.268-.426-1.916L7.52 3.816.452 10.884c-.604.604-.604 1.582 0 2.188l10.48 10.478c.604.604 1.582.604 2.186 0l10.428-10.428c.604-.603.604-1.581 0-2.192z"/></svg>',
 
     // 3. Section Heading Icons
     'book': '<svg class="svg-icon icon-section" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>',
@@ -63,6 +64,7 @@
     { key: 'python', regex: /(\/python\/|^python\/|python\/index\.html)/i },
     { key: 'java', regex: /(\/java\/|^java\/|java\/index\.html)/i },
     { key: 'sql', regex: /(\/sql\/|^sql\/|sql\/index\.html)/i },
+    { key: 'mongodb', regex: /(\/mongodb\/|^mongodb\/|mongodb\/index\.html)/i },
     { key: 'git-and-github', regex: /(\/git-and-github\/|^git-and-github\/|git-and-github\/index\.html|\/git\/)/i }
   ];
 
@@ -250,22 +252,17 @@
     var dataIconEls = root.querySelectorAll('[data-icon]');
     for (var d = 0; d < dataIconEls.length; d++) {
       var iconEl = dataIconEls[d];
-      if (!iconEl.querySelector('svg')) {
-        var iconName = iconEl.getAttribute('data-icon');
-        if (iconName) {
-          var svgNode = createIcon(iconName);
-          if (svgNode) {
-            if (iconEl.childNodes.length > 0) {
-              iconEl.insertBefore(svgNode, iconEl.firstChild);
-            } else {
-              iconEl.appendChild(svgNode);
-            }
-          }
+      var iconName = iconEl.getAttribute('data-icon');
+      if (iconName) {
+        var svgNode = createIcon(iconName);
+        if (svgNode) {
+          iconEl.innerHTML = '';
+          iconEl.appendChild(svgNode);
         }
       }
     }
 
-    // 1. Process Container Icon Wrappers (.brand-logo, .hamburger-icon, .search-icon, .nav-icon)
+    // 1. Process Container Icon Wrappers (.brand-logo, .hamburger-icon, .search-icon, .nav-icon, .tech-pill)
     var brandLogos = root.querySelectorAll('.brand-logo');
     for (var b = 0; b < brandLogos.length; b++) {
       if (!brandLogos[b].querySelector('svg')) {
@@ -302,15 +299,31 @@
     var navIcons = root.querySelectorAll('.nav-icon');
     for (var n = 0; n < navIcons.length; n++) {
       var iconNode = navIcons[n];
-      if (!iconNode.querySelector('svg')) {
-        var link = iconNode.closest('a');
-        var href = link ? (link.getAttribute('href') || '').toLowerCase() : '';
-        var techKey = detectTechKeyFromUrl(href);
-        if (techKey) {
-          var techSvg = createIcon(techKey);
-          if (techSvg) {
-            iconNode.innerHTML = '';
-            iconNode.appendChild(techSvg);
+      var link = iconNode.closest('a');
+      var href = link ? (link.getAttribute('href') || '').toLowerCase() : '';
+      var techKey = detectTechKeyFromUrl(href);
+      if (techKey) {
+        var techSvg = createIcon(techKey);
+        if (techSvg) {
+          iconNode.innerHTML = '';
+          iconNode.appendChild(techSvg);
+        }
+      }
+    }
+
+    var techPills = root.querySelectorAll('.tech-pill');
+    for (var p = 0; p < techPills.length; p++) {
+      var pill = techPills[p];
+      var svgInPill = pill.querySelector('svg');
+      if (svgInPill) {
+        var cls = svgInPill.getAttribute('class') || '';
+        var match = cls.match(/icon-(c|cpp|html|css|js|python|java|sql|mongodb|git|git-and-github)\b/i);
+        if (match) {
+          var key = match[1].toLowerCase();
+          if (key === 'git') key = 'git-and-github';
+          var newSvg = createIcon(key);
+          if (newSvg) {
+            svgInPill.parentNode.replaceChild(newSvg, svgInPill);
           }
         }
       }

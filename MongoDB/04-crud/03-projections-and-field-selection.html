@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>05 Projections & Field Selection - MongoDB</title>
+  <title>03 Projections & Field Selection - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="05. Projections &amp; Field Selection">
+  <meta name="topic" content="03. Projections &amp; Field Selection">
   <meta name="keywords" content="mongodb, projection, field selection, inclusion, exclusion, _id, positional projection, slice, elemMatch projection, covered query">
 </head>
 <body>
@@ -22,21 +22,18 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>05. Projections &amp; Field Selection</h1>
+        <h1>03. Projections &amp; Field Selection</h1>
         <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
 
         <h2>Definition</h2>
-        <p>A <strong>Projection</strong> specifies or restricts the exact document fields returned from a query. Projections reduce network bandwidth payload size, decrease application memory consumption, and enable high-performance <strong>Covered Queries</strong> (where all required fields are served directly from an index without reading documents from disk).</p>
+        <p>A <strong>Projection</strong> specifies or restricts the exact document fields returned from a query. Projections reduce network payload bandwidth and enable high-performance <strong>Covered Queries</strong> (where all required fields are served directly from an index without reading documents from disk).</p>
 
         <h2>⚡ Projection Rules & Syntax</h2>
         <ul>
           <li><strong>Inclusion Mode (<code>1</code>):</strong> Specifies fields to return (e.g., <code>{ name: 1, email: 1 }</code>). Unspecified fields are omitted.</li>
           <li><strong>Exclusion Mode (<code>0</code>):</strong> Specifies fields to omit (e.g., <code>{ passwordHash: 0, internalNotes: 0 }</code>). Unspecified fields are returned.</li>
-          <li><strong>The <code>_id</code> Field Exception:</strong> The <code>_id</code> field is included by default in inclusion projections unless explicitly suppressed (`{ name: 1, _id: 0 }`). You cannot mix 1s and 0s in a projection document, except for suppressing `_id`.</li>
-          <li><strong>Positional Array Projection (<code>$</code>):</strong> Returns only the <em>first</em> matching array element based on query conditions (`{ "comments.$": 1 }`).</li>
-          <li><strong>Array <code>$elemMatch</code> Projection:</strong> Projects only array elements matching a specific condition regardless of query predicate.</li>
-          <li><strong>Array <code>$slice</code> Projection:</strong> Returns a subset range of array elements by index or count (`{ comments: { $slice: 5 } }` or `{ comments: { $slice: [10, 5] } }`).</li>
-          <li><strong>Text Search Score Projection (<code>$meta</code>):</strong> Returns the relevance score calculated by a text index (`{ score: { $meta: "textScore" } }`).</li>
+          <li><strong>The <code>_id</code> Field Exception:</strong> The <code>_id</code> field is included by default unless explicitly suppressed (<code>{ name: 1, _id: 0 }</code>).</li>
+          <li><strong>Array <code>$slice</code> Projection:</strong> Returns a subset range of array elements by index or count (<code>{ comments: { $slice: 5 } }</code>).</li>
         </ul>
 
         <h2>💻 Code Examples</h2>
@@ -50,24 +47,12 @@ db.users.find(
 db.posts.find(
   { _id: 101 },
   { title: 1, comments: { $slice: 3 } }
-);
-
-// 3. Array $elemMatch Projection (Returns only matching array element)
-db.orders.find(
-  { status: "shipped" },
-  { order_id: 1, items: { $elemMatch: { price: { $gt: 100 } } } }
-);
-
-// 4. Covered Query (When index covers { name: 1, status: 1 } and _id is excluded)
-db.users.find(
-  { status: "active" },
-  { name: 1, status: 1, _id: 0 }
 );</code></pre>
 
         <h2>Navigation</h2>
         <div class="navigation-footer">
-          <a href="04-array-query-operators.html" class="nav-btn">&larr; Previous: Array Operators</a>
-          <a href="../05-updates/index.html" class="nav-btn">Next Module: Updates &rarr;</a>
+          <a href="02-read-operations.html" class="nav-btn">&larr; Previous: Read Operations</a>
+          <a href="04-cursor-mechanics-batching-and-timeouts.html" class="nav-btn">Next: Cursors & Batching &rarr;</a>
         </div>
       </div>
     </main>
