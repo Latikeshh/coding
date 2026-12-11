@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/01-setup-python.html",
     "snippet": "01. Set Up Python Development Environment - Python 3 Curriculum Learn Coding Menu 01. Set Up Python 3 Development Environment \u25cf Difficulty: Beginner | Installation, REPL Shell, Interpreter Execution &amp; Virtual Environments Definition The Python Development Environment consists...",
     "topic": "Python Environment Setup",
-    "keywords": "python, setup, python3, pip, venv, vscode, interpreter, practice, expected, verification, script, multilingual, pitfalls, python script py, line-by-line, workflow, works, questions"
+    "keywords": "python, setup, python3, pip, venv, vscode, interpreter, breadcrumbs, common, roman, marathi, questions, challenge, python3 --version, development, environmental, practice, explanation:"
   },
   {
     "title": "02. Introduction to Python 3 &amp; Execution Model - Python 3 Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/02-introduction-to-python.html",
     "snippet": "02. Introduction to Python 3 & Execution Model - Python 3 Curriculum Learn Coding Menu 02. Introduction to Python 3 &amp; Execution Model \u25cf Difficulty: Beginner | High-Level Syntax, Bytecode Compilation, GIL &amp; Dynamic Typing Definition Python is an interpreted, high-level, ge...",
     "topic": "Introduction to Python",
-    "keywords": "python, introduction, guido van rossum, interpreted language, dynamic typing, practice, bytecode_demo py, simple, module, expected, rebinding, script, key, point, multilingual, pitfalls, line-by-line, bytecode"
+    "keywords": "python, introduction, guido van rossum, interpreted language, dynamic typing, breadcrumbs, common, roman, load_fast, marathi, questions, binary_op, challenge, inspecting, architecture, pattern, dynamic, dis dis calculate_square"
   },
   {
     "title": "01. Variables &amp; Dynamic Typing in Python - Python 3 Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/03-variables-and-data-types/01-variables-and-dynamic-typing.html",
     "snippet": "01. Variables &amp; Dynamic Typing - Python 3 Learn Coding Menu 01. Variables &amp; Dynamic Typing in Python \u25cf Difficulty: Beginner | Variable Names, Reference Tags &amp; Dynamic Binding Mechanics Definition In Python, a Variable is a named reference (or identifier) bound to an o...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, practice, score, conventions, naming, expected, 1st_user_score, terminal, multilingual, script, pitfalls, x 10, total-price, line-by-line"
+    "keywords": "variable, dynamic typing, data types, type casting, python, breadcrumbs, common, unpacking, roman, snake_case, marathi, questions, challenge, multiple, for 10, swapping, 1st_user_score, dynamic"
   },
   {
     "title": "02. Primitive Data Types &amp; Type Conversion in Python - Python 3 Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/03-variables-and-data-types/02-data-types-and-casting.html",
     "snippet": "02. Data Types &amp; Type Casting - Python 3 Learn Coding Menu 02. Primitive Data Types &amp; Type Conversion in Python \u25cf Difficulty: Beginner | Built-in Primitives, Implicit Promotion &amp; Explicit Casting Functions Definition Python provides standard built-in data types catego...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, practice, conversion, implicit, expected, truthiness, terminal, multilingual, core, pitfalls, script, line-by-line, isinstance, complex"
+    "keywords": "variable, dynamic typing, data types, type casting, python, breadcrumbs, common, parsing, roman, float, 5 2 0 - 7 0, 02-data-types-and-casting, marathi, questions, challenge, casting, int, isinstance"
   },
   {
     "title": "03. Object Mutability, Memory Identity (`id()`) &amp; `is` vs `==` - Python 3 Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/03-variables-and-data-types/03-mutability-and-immutability.html",
     "snippet": "03. Mutability &amp; Immutability - Python 3 Learn Coding Menu 03. Object Mutability, Memory Identity (`id()`) &amp; `is` vs `==` \u25cf Difficulty: Intermediate | Immutable Objects, Mutable Structures, Memory Caching &amp; Identity Comparisons Definition In Python, every object has a...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, practice, strings, id, mutability, tuple, expected, integer, multilingual, script, bytearray, pitfalls, 03-mutability-and-immutability, line-by-line"
+    "keywords": "variable, dynamic typing, data types, type casting, python, breadcrumbs, common, roman, float, marathi, questions, identity, challenge, bytes, dict, id a id b, int, integer"
   },
   {
     "title": "04. Object References, Aliasing, Shallow &amp; Deep Copying - Python 3 Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/03-variables-and-data-types/04-references-and-copying.html",
     "snippet": "04. Object References &amp; Copying - Python 3 Learn Coding Menu 04. Object References, Aliasing, Shallow &amp; Deep Copying \u25cf Difficulty: Advanced | Pass-by-Object-Reference, Reference Counting, Shallow vs Deep Copying Definition In Python, variables store object references (poi...",
     "topic": "Variables & Dynamic Typing",
-    "keywords": "variable, dynamic typing, data types, type casting, python, practice, 04-references-and-copying, copy copy obj, expected, b copy deepcopy a, counts, multilingual, script, copy copy a, pitfalls, line-by-line, questions, works:"
+    "keywords": "variable, dynamic typing, data types, type casting, python, breadcrumbs, common, roman, marathi, questions, copy copy a, challenge, b a, dict copy, inspecting, b a copy, practice, explanation:"
   },
   {
     "title": "04. Input &amp; Output Operations in Python (`print`, `input`, f-strings) - Python 3 Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/04-input-output.html",
     "snippet": "04. Input &amp; Output Operations - Python 3 Curriculum Learn Coding Menu 04. Input &amp; Output Operations in Python (`print`, `input`, f-strings) \u25cf Difficulty: Beginner | Terminal I/O, Stream Buffers, f-strings &amp; Format Specifiers Definition Input and Output (I/O) in Python...",
     "topic": "Input & Output in Python",
-    "keywords": "python, print, input, f-strings, format, console io, practice, parameters, simple, bar, expected, stdin, financial, multilingual, script, pitfalls, greeting, line-by-line"
+    "keywords": "python, print, input, f-strings, format, console io, breadcrumbs, common, roman, marathi, questions, and, challenge, flush true, streams, sys, practice, explanation:"
   },
   {
     "title": "01. Arithmetic Operators &amp; Floor Division in Python - Python 3 Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/05-operators/01-arithmetic-operators.html",
     "snippet": "01. Arithmetic &amp; Floor Division Operators - Python 3 Learn Coding Menu 01. Arithmetic Operators &amp; Floor Division in Python \u25cf Difficulty: Beginner | Addition, Subtraction, Multiplication, Division, Floor Division, Modulo &amp; Exponentiation Definition Arithmetic operators...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, practice, expected, multilingual, hh:mm:ss, script, pitfalls, line-by-line, basic, complex, questions, works:"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, breadcrumbs, common, roman, float, marathi, questions, challenge, int, 01-arithmetic-operators, time, decomposition"
   },
   {
     "title": "02. Comparison &amp; Relational Operators in Python - Python 3 Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/05-operators/02-comparison-operators.html",
     "snippet": "02. Comparison &amp; Relational Operators - Python 3 Learn Coding Menu 02. Comparison &amp; Relational Operators in Python \u25cf Difficulty: Beginner | Value Equality, Inequality, Chained Comparisons &amp; Lexicographical Ordering Definition Comparison (Relational) operators compare ...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, practice, true, expected, chained, multilingual, script, pitfalls, line-by-line, basic, questions, elif"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, breadcrumbs, common, roman, marathi, questions, and, challenge, elif, chained, lt, while"
   },
   {
     "title": "03. Logical Operators &amp; Short-Circuit Evaluation in Python - Python 3 Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/05-operators/03-logical-operators.html",
     "snippet": "03. Logical Operators &amp; Short-Circuiting - Python 3 Learn Coding Menu 03. Logical Operators &amp; Short-Circuit Evaluation in Python \u25cf Difficulty: Beginner | `and`, `or`, `not` Operators &amp; Truthiness Value Returning Definition Logical operators in Python combine or invert...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, practice, expected, terminal, multilingual, script, short-circuit, pitfalls, line-by-line, complex, questions, authentication"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, breadcrumbs, common, roman, marathi, questions, and, challenge, short-circuiting, authentication, practice, explanation:"
   },
   {
     "title": "04. Bitwise Operators &amp; Binary Operations in Python - Python 3 Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/05-operators/04-bitwise-operators.html",
     "snippet": "04. Bitwise Operators &amp; Binary Operations - Python 3 Learn Coding Menu 04. Bitwise Operators &amp; Binary Operations in Python \u25cf Difficulty: Beginner to Intermediate | Binary Bit Manipulation, Shift Operators &amp; Permission Bitmasks Definition Bitwise operators perform low-...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, practice, identification, expected, multilingual, script, x - x 1, xor, pitfalls, file, line-by-line, basic"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, breadcrumbs, common, roman, 04-bitwise-operators, -6, marathi, questions, number, challenge, file, 5 amp 3"
   },
   {
     "title": "05. Assignment &amp; Augmented Assignment Operators in Python - Python 3 Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/05-operators/05-assignment-operators.html",
     "snippet": "05. Assignment &amp; Augmented Operators - Python 3 Learn Coding Menu 05. Assignment &amp; Augmented Assignment Operators in Python \u25cf Difficulty: Beginner | `=` Assignment, Augmented Shortcuts (`+=`, `-=`, `*=`) &amp; Walrus Operator (`:=`) Definition Assignment operators bind a ...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, practice, counter, lst 4 5, expected, rebinding, multilingual, script, pitfalls, line-by-line, loops, basic"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, breadcrumbs, common, roman, marathi, questions, challenge, while, count 1, increments, 05-assignment-operators, practice"
   },
   {
     "title": "06. Special Python Operators: Membership (`in`, `not in`) &amp; Identity (`is`, `is not`) - Python 3 Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/05-operators/06-membership-identity.html",
     "snippet": "06. Membership &amp; Identity Operators - Python 3 Learn Coding Menu 06. Special Python Operators: Membership (`in`, `not in`) &amp; Identity (`is`, `is not`) \u25cf Difficulty: Beginner | Sequence Searching, Hash Lookup, Memory Address Comparison &amp; Singleton Inspections Definitio...",
     "topic": "Python Operators",
-    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, practice, strings, dictionary, expected, multilingual, key, script, 06-membership-identity, pitfalls, __eq__, line-by-line"
+    "keywords": "operators, arithmetic, comparison, logical, bitwise, assignment, python, dictionary, special, breadcrumbs, common, roman, is not, 06-membership-identity, marathi, questions, identity, challenge"
   },
   {
     "title": "01. The `if` Statement &amp; Truthiness Evaluation in Python - Python 3 Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/06-conditionals/01-if-statement.html",
     "snippet": "01. `if` Statement &amp; Truthiness Rules - Python 3 Learn Coding Menu 01. The `if` Statement &amp; Truthiness Evaluation in Python \u25cf Difficulty: Beginner | Conditional Branching, Block Scope Indentation &amp; Truthiness Rules Definition The if statement is Python's fundamental d...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, practice, true, statement, simple, implicit, guard, expected, truthiness, multilingual, script, pitfalls, line-by-line, bool obj, questions"
+    "keywords": "conditionals, if elif else, ternary operator, python, breadcrumbs, common, roman, marathi, questions, challenge, the, environmental, practice, explanation:, intermediate, condition, if, 0j"
   },
   {
     "title": "02. The `if-else` Dual Branch Statement in Python - Python 3 Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/06-conditionals/02-if-else-statement.html",
     "snippet": "02. `if-else` Statement - Python 3 Learn Coding Menu 02. The `if-else` Dual Branch Statement in Python \u25cf Difficulty: Beginner | Two-Way Branching &amp; Fallback Decision Logic Definition The if-else statement provides two-way conditional execution. If the tested condition is True...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, practice, true, statement, guard, expected, terminal, multilingual, if-else, script, pitfalls, file, line-by-line, syntaxerror, works"
+    "keywords": "conditionals, if elif else, ternary operator, python, breadcrumbs, common, roman, marathi, questions, challenge, the, elif, fallback, authentication, file, practice, explanation:, intermediate"
   },
   {
     "title": "03. Multi-Way Decision Making with `if-elif-else` Ladders - Python 3 Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/06-conditionals/03-elif-else-ladder.html",
     "snippet": "03. `elif` Else-If Ladder - Python 3 Learn Coding Menu 03. Multi-Way Decision Making with `if-elif-else` Ladders \u25cf Difficulty: Beginner | Multi-Branch Evaluation, Sequential Testing &amp; Fallback Handlers Definition The if-elif-else ladder (short for \"else if\") handles multi-way...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, practice, true, tiered, response, expected, elif condition_2, status, multilingual, script, if-else, pitfalls, line-by-line, works, questions"
+    "keywords": "conditionals, if elif else, ternary operator, python, elif score 80:, breadcrumbs, common, roman, score 90, marathi, questions, challenge, making, elif, practice, decision, explanation:, intermediate"
   },
   {
     "title": "04. Structural Pattern Matching with `match-case` in Python 3.10+ - Python 3 Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/06-conditionals/04-match-case-statement.html",
     "snippet": "04. Pattern Matching `match-case` - Python 3 Learn Coding Menu 04. Structural Pattern Matching with `match-case` in Python 3.10+ \u25cf Difficulty: Beginner to Intermediate | Python's Modern Switch-Case, Pattern Guards &amp; Sequence Destructuring Definition Introduced in Python 3.10 ...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, practice, case 0 y :, tuple, destructuring, expected, break, fall-through, multilingual, script, pitfalls, line-by-line, syntaxerror, match-case, guards"
+    "keywords": "conditionals, if elif else, ternary operator, python, command, if-elif-else, breadcrumbs, common, parsing, roman, case type : user_signup :, case stop quit :, fall-through, dispatcher, marathi, questions, challenge, payloads"
   },
   {
     "title": "05. Nested Conditional Statements in Python - Python 3 Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/06-conditionals/05-nested-conditionals.html",
     "snippet": "05. Nested Conditionals - Python 3 Learn Coding Menu 05. Nested Conditional Statements in Python \u25cf Difficulty: Beginner to Intermediate | Multi-Tier Decision Trees &amp; Code Refactoring Definition A nested conditional occurs when an if , if-else , or if-elif-else block is placed...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, practice, refactoring, expected, verification, navigation, multilingual, bank, script, conditional, statements, pitfalls, if-else, line-by-line, indentation-based"
+    "keywords": "conditionals, if elif else, ternary operator, python, if-elif-else, breadcrumbs, common, roman, marathi, early, questions, withdrawal, challenge, nesting, and, if not order: return, scope, nested"
   },
   {
     "title": "06. Conditional Expressions (Ternary Operator) in Python - Python 3 Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/06-conditionals/06-ternary-expression.html",
     "snippet": "06. Ternary Expression &amp; Conditional Assignments - Python 3 Learn Coding Menu 06. Conditional Expressions (Ternary Operator) in Python \u25cf Difficulty: Beginner | Inline Conditional Assignments &amp; Expression Syntax Definition A Conditional Expression (frequently referred to a...",
     "topic": "Conditionals in Python",
-    "keywords": "conditionals, if elif else, ternary operator, python, practice, tuple, simple, expected, status, multilingual, script, if-else, conditional, pitfalls, line-by-line, minimum, expressions, works:"
+    "keywords": "conditionals, if elif else, ternary operator, python, if-elif-else, breadcrumbs, common, roman, 06-ternary-expression, marathi, questions, challenge, nested, f-string, c-style, practice, explanation:, age 18"
   },
   {
     "title": "01. The `for` Loop, Iterables &amp; `range()` Function in Python - Python 3 Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/07-loops/01-for-loop-and-range.html",
     "snippet": "01. `for` Loop &amp; `range()` Function - Python 3 Learn Coding Menu 01. The `for` Loop, Iterables &amp; `range()` Function in Python \u25cf Difficulty: Beginner | Definite Iteration, Sequence Traversal, Enumerate &amp; Zip Utilities Definition A for loop in Python performs definite i...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, practice, parameters, dictionary, for int i 0 i lt n i, expected, multilingual, script, pitfalls, line-by-line, stop - 1"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, dictionary, breadcrumbs, common, unpacking, roman, for int i 0 i lt n i, marathi, questions, challenge, the"
   },
   {
     "title": "02. The `while` Loop &amp; Unique Loop `else` Clause in Python - Python 3 Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/07-loops/02-while-loop-and-else.html",
     "snippet": "02. `while` Loop &amp; `for-else` Clause - Python 3 Learn Coding Menu 02. The `while` Loop &amp; Unique Loop `else` Clause in Python \u25cf Difficulty: Beginner | Indefinite Iteration, Sentinel Conditions &amp; Loop Completion Handlers Definition A while loop performs indefinite itera...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, practice, counter, true, simple, expected, multilingual, script, pitfalls, line-by-line, loop"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, breadcrumbs, common, roman, marathi, questions, number, challenge, the, while, countdown"
   },
   {
     "title": "03. Nested Loops &amp; Multi-Dimensional Matrix Iteration - Python 3 Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/07-loops/03-nested-loops.html",
     "snippet": "03. Nested Loops &amp; 2D Matrix Traversal - Python 3 Learn Coding Menu 03. Nested Loops &amp; Multi-Dimensional Matrix Iteration \u25cf Difficulty: Beginner to Intermediate | Outer/Inner Loop Coordination, Pattern Printing &amp; Matrix Processing Definition A nested loop occurs when ...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, practice, duplicate, identification, expected, multilingual, script, ascii, pitfalls, multiplication_grid py, line-by-line"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, breadcrumbs, all-pairs, common, roman, triangle, marathi, questions, complexity, challenge, time"
   },
   {
     "title": "04. Loop Control Statements: `break`, `continue` &amp; `pass` - Python 3 Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/07-loops/04-break-continue-pass.html",
     "snippet": "04. Loop Control: `break`, `continue` &amp; `pass` - Python 3 Learn Coding Menu 04. Loop Control Statements: `break`, `continue` &amp; `pass` \u25cf Difficulty: Beginner | Early Termination, Iteration Skipping &amp; Syntactic Placeholders Definition Python provides 3 loop control stat...",
     "topic": "Loops in Python",
-    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, practice, class, expected, multilingual, script, pitfalls, line-by-line, loop, data, flow"
+    "keywords": "loops, for loop, while loop, range, enumerate, break, continue, python, breadcrumbs, common, roman, marathi, questions, and, challenge, practice, explanation:, intermediate"
   },
   {
     "title": "01. Defining Functions, Parameters &amp; Argument Mechanics (`def`, `*args`, `**kwargs`) - Python 3 Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/08-functions/01-defining-functions-and-arguments.html",
     "snippet": "01. Defining Functions &amp; Arguments - Python 3 Learn Coding Menu 01. Defining Functions, Parameters &amp; Argument Mechanics (`def`, `*args`, `**kwargs`) \u25cf Difficulty: Beginner to Intermediate | Reusable Logic, Default Parameters, Variadic Arguments &amp; Return Tuples Definit...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, positional-only, parameters, practice, f 10 20, simple, expected, summary, terminal, order, multilingual"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, breadcrumbs, common, unpacking, roman, 01-defining-functions-and-arguments, marathi, questions, and, challenge, multiple"
   },
   {
     "title": "02. Namespaces, Variable Scope &amp; the LEGB Resolution Rule - Python 3 Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/08-functions/02-scope-namespaces-and-legb.html",
     "snippet": "02. Variable Scope &amp; LEGB Rule - Python 3 Learn Coding Menu 02. Namespaces, Variable Scope &amp; the LEGB Resolution Rule \u25cf Difficulty: Beginner to Intermediate | Local, Enclosing, Global &amp; Built-in Scopes (`global`, `nonlocal` keywords) Definition A Namespace is a dictio...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, practice, counter, expected, navigation, multilingual, script, add, pitfalls, line-by-line, valueerror"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, breadcrumbs, common, roman, local, len, enclosing, marathi, global, questions, challenge"
   },
   {
     "title": "03. First-Class Functions, Higher-Order Functions &amp; Closures - Python 3 Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/08-functions/03-closures-and-first-class-functions.html",
     "snippet": "03. Closures &amp; First-Class Functions - Python 3 Learn Coding Menu 03. First-Class Functions, Higher-Order Functions &amp; Closures \u25cf Difficulty: Intermediate to Advanced | Functional Abstraction, Function Objects, Encapsulation &amp; Stateful Closures Definition In Python, fu...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, practice, expected, multilingual, script, funcs add mul, sorted items key len, pitfalls, line-by-line, questions, closures"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, breadcrumbs, common, roman, filter, sorted key, def inner x i :, limiter, marathi, questions, challenge"
   },
   {
     "title": "04. Decorators (`@decorator`), Parameterized Decorators &amp; `@functools.wraps` - Python 3 Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/08-functions/04-function-annotations-and-decorators.html",
     "snippet": "04. Decorators &amp; Function Annotations - Python 3 Learn Coding Menu 04. Decorators (`@decorator`), Parameterized Decorators &amp; `@functools.wraps` \u25cf Difficulty: Advanced | Metaprogramming, Wrapper Functions, Parameterized Decorators &amp; Function Annotations Definition A De...",
     "topic": "Functions in Python",
-    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, practice, arguments, decorators, functools wraps func, expected, multilingual, script, pitfalls, line-by-line, questions"
+    "keywords": "functions, def, args, kwargs, lambda, scope, return, python, breadcrumbs, common, roman, wrapper, marathi, questions, challenge, my_decorator, parameterized, functools"
   },
   {
     "title": "01. List Basics, Zero-Based &amp; Negative Indexing, and Slicing - Python 3 Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/09-lists/01-list-basics-and-indexing.html",
     "snippet": "01. List Basics, Indexing &amp; Slicing - Python 3 Learn Coding Menu 01. List Basics, Zero-Based &amp; Negative Indexing, and Slicing \u25cf Difficulty: Beginner | Ordered Mutable Collections, Index Access &amp; Sublist Extraction Definition A List in Python is an ordered, mutable (mo...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, practice, step, expected, multilingual, script, lst ::-1, pitfalls, line-by-line, stop, questions, works:"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, breadcrumbs, common, roman, lst ::-1, colors 0, marathi, questions, and, challenge, start, lst -1"
   },
   {
     "title": "02. Essential List Methods, In-Place Mutation &amp; Built-in Functions - Python 3 Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/09-lists/02-list-methods-and-operations.html",
     "snippet": "02. Essential List Methods &amp; Operations - Python 3 Learn Coding Menu 02. Essential List Methods, In-Place Mutation &amp; Built-in Functions \u25cf Difficulty: Beginner | Adding, Removing, Sorting, Reversing &amp; Statistical Aggregations Definition Python lists provide rich built-...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, essential, statistical, practice, extend iterable, expected, min, 02-list-methods-and-operations, multilingual, key, script, pitfalls"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, breadcrumbs, common, append, roman, len, marathi, questions, statistical, challenge, append item, lst sort"
   },
   {
     "title": "03. Iterable Unpacking (`*`), Aliasing, Shallow &amp; Deep Copying - Python 3 Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/09-lists/03-unpacking-and-copying.html",
     "snippet": "03. Unpacking &amp; Memory Copying - Python 3 Learn Coding Menu 03. Iterable Unpacking (`*`), Aliasing, Shallow &amp; Deep Copying \u25cf Difficulty: Intermediate | Asterisk Unpacking, Reference Aliasing, Shallow vs Deep Copying Definition Iterable Unpacking (using the asterisk * oper...",
     "topic": "Lists & Arrays",
-    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, practice, copy deepcopy a, iterable, expected, b copy deepcopy a, multilingual, script, pitfalls, line-by-line, merged list1 list2 99, first middle last numbers"
+    "keywords": "array, list, sequence, dynamic array, list comprehension, slicing, python, scores -1, breadcrumbs, common, unpacking, roman, iterable, marathi, questions, challenge, b a, last"
   },
   {
     "title": "01. Tuple Basics & Immutability in Python - Python 3 Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/10-tuples/01-tuple-basics-and-immutability.html",
     "snippet": "01. Tuple Basics & Immutability in Python - Python 3 Curriculum Learn Coding Menu 01. Tuple Basics & Immutability in Python \u25cf Beginner 1. Definition A Python tuple is an immutable, ordered sequence of elements enclosed in parentheses `(...)`. 2. Why It Is Used Tuples guarantee da...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, practice, index val start stop, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, immutability, syntax, used"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, immutability, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, 1 2, intermediate, index val start stop"
   },
   {
     "title": "02. Tuple Packing & Unpacking in Python - Python 3 Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/10-tuples/02-tuple-packing-unpacking.html",
     "snippet": "02. Tuple Packing & Unpacking in Python - Python 3 Curriculum Learn Coding Menu 02. Tuple Packing & Unpacking in Python \u25cf Beginner 1. Definition Tuple packing binds multiple values into a tuple. Tuple unpacking extracts values into individual variables. 2. Why It Is Used Unpackin...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, practice, first middle last seq, expected, multilingual, script, pitfalls, line-by-line, a b b a, works, questions, topics, marathi, syntax"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, common, roman, 02-tuple-packing-unpacking, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, beginner, definition"
   },
   {
     "title": "03. Namedtuples in Python (collections.namedtuple) - Python 3 Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/10-tuples/03-namedtuples.html",
     "snippet": "03. Namedtuples in Python (collections.namedtuple) - Python 3 Curriculum Learn Coding Menu 03. Namedtuples in Python (collections.namedtuple) \u25cf Intermediate 1. Definition `namedtuple` creates tuple subclasses with named fields accessible by attribute lookup as well as positional ...",
     "topic": "Tuples",
-    "keywords": "tuple, immutable sequence, packing, unpacking, python, practice, expected, multilingual, namedtuple, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used"
+    "keywords": "tuple, immutable sequence, packing, unpacking, python, namedtuple, common, roman, marathi, questions, challenge, code, namedtuples, topics, practice, explanation:, intermediate, beginner"
   },
   {
     "title": "01. Set Basics & Hashability in Python - Python 3 Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/11-sets/01-set-basics-and-hashability.html",
     "snippet": "01. Set Basics & Hashability in Python - Python 3 Curriculum Learn Coding Menu 01. Set Basics & Hashability in Python \u25cf Beginner 1. Definition A Python set is an unordered collection of unique, hashable elements enclosed in curly braces `{...}`. 2. Why It Is Used Sets eliminate d...",
     "topic": "Sets",
-    "keywords": "set, set operations, union, intersection, difference, python, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used"
+    "keywords": "set, set operations, union, intersection, difference, python, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, beginner, limitations"
   },
   {
     "title": "02. Set Mathematical Operations in Python - Python 3 Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/11-sets/02-set-mathematical-operations.html",
     "snippet": "02. Set Mathematical Operations in Python - Python 3 Curriculum Learn Coding Menu 02. Set Mathematical Operations in Python \u25cf Beginner 1. Definition Set mathematical operations compute overlaps between collections: `union()` (`|`), `intersection()` (`&`), `difference()` (`-`), an...",
     "topic": "Sets",
-    "keywords": "set, set operations, union, intersection, difference, python, practice, mathematical, expected, multilingual, script, 02-set-mathematical-operations, pitfalls, line-by-line, works, questions, topics, marathi"
+    "keywords": "set, set operations, union, intersection, difference, python, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, operations, intermediate, beginner"
   },
   {
     "title": "01. Dict Basics & Key Access in Python - Python 3 Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/12-dictionaries/01-dict-basics-and-key-access.html",
     "snippet": "01. Dict Basics & Key Access in Python - Python 3 Curriculum Learn Coding Menu 01. Dict Basics & Key Access in Python \u25cf Beginner 1. Definition A Python dictionary is a mutable, ordered key-value hash map enclosed in curly braces `{key: value}`. 2. Why It Is Used Dictionaries asso...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, practice, dict setdefault key default, expected, multilingual, key, script, pitfalls, line-by-line, key: default, works, questions, topics"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, common, roman, marathi, questions, challenge, code, 01-dict-basics-and-key-access, topics, practice, explanation:, intermediate, key"
   },
   {
     "title": "02. Dict Methods & Views in Python - Python 3 Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/12-dictionaries/02-dict-methods-and-views.html",
     "snippet": "02. Dict Methods & Views in Python - Python 3 Curriculum Learn Coding Menu 02. Dict Methods & Views in Python \u25cf Beginner 1. Definition Dict view objects (`keys()`, `values()`, `items()`) reflect dynamic, real-time views of dictionary keys and values. 2. Why It Is Used Dict method...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, practice, expected, dict pop key default, other, dict_values, multilingual, script, pitfalls, dict_keys, line-by-line, works, questions"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, common, roman, dict values, marathi, questions, challenge, code, dict_items, dict pop key default, topics, practice, explanation:"
   },
   {
     "title": "03. defaultdict & Counter in Python (collections) - Python 3 Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/12-dictionaries/03-defaultdict-and-counter.html",
     "snippet": "03. defaultdict & Counter in Python (collections) - Python 3 Curriculum Learn Coding Menu 03. defaultdict & Counter in Python (collections) \u25cf Intermediate 1. Definition `defaultdict` automatically initializes missing keys with default factory types. `Counter` counts hashable obje...",
     "topic": "Dictionaries & Maps",
-    "keywords": "dictionary, dict, hashmap, key value, map, python, practice, counter, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax"
+    "keywords": "dictionary, dict, hashmap, key value, map, python, common, defaultdict, roman, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, beginner"
   },
   {
     "title": "01. String Basics & Slicing in Python - Python 3 Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/13-strings/01-string-basics-and-slicing.html",
     "snippet": "01. String Basics & Slicing in Python - Python 3 Curriculum Learn Coding Menu 01. String Basics & Slicing in Python \u25cf Beginner 1. Definition A Python string is an immutable sequence of Unicode code points enclosed in single, double, or triple quotes. 2. Why It Is Used Strings han...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, practice, expected, multilingual, script, pitfalls, line-by-line, 01-string-basics-and-slicing, works, questions, topics, marathi, syntax, used"
+    "keywords": "string, f-strings, slicing, string methods, python, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, beginner, limitations, english"
   },
   {
     "title": "02. String Methods & Formatting in Python - Python 3 Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/13-strings/02-string-methods-and-formatting.html",
     "snippet": "02. String Methods & Formatting in Python - Python 3 Curriculum Learn Coding Menu 02. String Methods & Formatting in Python \u25cf Beginner 1. Definition String methods (`split()`, `join()`, `strip()`, `replace()`) transform text and f-strings format variables inline. 2. Why It Is Use...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, practice, true, find sub, expected, multilingual, script, pitfalls, line-by-line, rstrip, works, questions, topics, marathi"
+    "keywords": "string, f-strings, slicing, string methods, python, common, roman, join a b - gt a b, marathi, questions, challenge, code, hi strip - gt hi, 02-string-methods-and-formatting, lstrip, endswith suffix, topics, practice"
   },
   {
     "title": "03. Unicode & Character Encoding in Python - Python 3 Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/13-strings/03-unicode-and-character-encoding.html",
     "snippet": "03. Unicode & Character Encoding in Python - Python 3 Curriculum Learn Coding Menu 03. Unicode & Character Encoding in Python \u25cf Intermediate 1. Definition Python 3 strings are Unicode code points. `encode()` converts text to bytes (`b'...'`), and `decode()` converts bytes back to...",
     "topic": "Strings in Python",
-    "keywords": "string, f-strings, slicing, string methods, python, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code"
+    "keywords": "string, f-strings, slicing, string methods, python, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, character, beginner, 03-unicode-and-character-encoding"
   },
   {
     "title": "14. List Comprehensions & Generator Expressions in Python - Python 3 Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/14-list-comprehensions.html",
     "snippet": "14. List Comprehensions & Generator Expressions in Python - Python 3 Curriculum Learn Coding Menu 14. List Comprehensions & Generator Expressions in Python \u25cf Intermediate 1. Definition List comprehensions provide a concise syntax `[expression for item in iterable if condition]` f...",
     "topic": "List Comprehensions",
-    "keywords": "array, list, list comprehension, iteration, filtering, python, comprehensions, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, expressions, marathi, syntax"
+    "keywords": "array, list, list comprehension, iteration, filtering, python, common, roman, marathi, questions, challenge, code, 14-list-comprehensions, topics, practice, explanation:, intermediate, beginner"
   },
   {
     "title": "15. Functional Programming: Lambda, Map, Filter, and Reduce in Python - Python 3 Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/15-lambda-map-filter-reduce.html",
     "snippet": "15. Lambda, Map, Filter, and Reduce in Python - Python 3 Curriculum Learn Coding Menu 15. Functional Programming: Lambda, Map, Filter, and Reduce in Python \u25cf Advanced 1. Definition In Python, lambda expressions create anonymous inline functions. Built-in higher-order functions ma...",
     "topic": "Lambda & Functional Programming",
-    "keywords": "lambda, map, filter, reduce, functional programming, anonymous functions, python, practice, true, tools, expected, fn, terminal, sequence, multilingual, script, pitfalls, fn x"
+    "keywords": "lambda, map, filter, reduce, functional programming, anonymous functions, python, 15-lambda-map-filter-reduce, common, roman, marathi, questions, and, challenge, code, isinstance, tools, reduce fn iter"
   },
   {
     "title": "01. Python Modules & Imports - Python 3 Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/16-modules-and-packages/01-python-modules.html",
     "snippet": "01. Python Modules & Imports - Python 3 Curriculum Learn Coding Menu 01. Python Modules & Imports \u25cf Intermediate 1. Definition A Python module is a `.py` file containing functions, classes, and variables. `import` loads module objects into current namespace. 2. Why It Is Used Mod...",
     "topic": "01. Python Modules & Imports",
-    "keywords": "python, 01 python modules, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge, hindi, roman"
+    "keywords": "python, 01 python modules, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, beginner, limitations, english, modules, imports, hindi"
   },
   {
     "title": "02. Python Packages & __init__.py - Python 3 Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/16-modules-and-packages/02-python-packages.html",
     "snippet": "02. Python Packages & __init__.py - Python 3 Curriculum Learn Coding Menu 02. Python Packages & __init__.py \u25cf Intermediate 1. Definition A Python package is a directory containing multiple modules and an optional `__init__.py` file. 2. Why It Is Used Packages structure large code...",
     "topic": "02. Python Packages & __init__.py",
-    "keywords": "python, 02 python packages, practice, packages, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge, hindi"
+    "keywords": "python, 02 python packages, common, roman, marathi, questions, challenge, code, topics, __init__, explanation:, practice, intermediate, beginner, limitations, english, hindi, coding"
   },
   {
     "title": "01. Text File I/O &amp; `with open()` Context Managers in Python - Python 3 Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/17-file-handling/01-text-file-io-and-context-managers.html",
     "snippet": "01. Text File I/O &amp; Context Managers - Python 3 Learn Coding Menu 01. Text File I/O &amp; `with open()` Context Managers in Python \u25cf Difficulty: Intermediate | File Modes, Stream Reading/Writing, Buffer Auto-Closing &amp; Context Management Definition File handling in Python ...",
     "topic": "01. Text File I/O &amp; `with open()` Context Managers in Python",
-    "keywords": "python, 01 text file io and context managers, practice, fileexistserror, expected, terminal, multilingual, script, pitfalls, file, open, line-by-line, atomic, questions, works:, marathi, used, managers"
+    "keywords": "python, 01 text file io and context managers, breadcrumbs, common, roman, context, marathi, questions, challenge, efficient, modes, file, practice, explanation:, intermediate, beginner, files, reading"
   },
   {
     "title": "02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization - Python 3 Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/17-file-handling/02-binary-files-and-serialization.html",
     "snippet": "02. Binary File I/O &amp; Pickle Serialization - Python 3 Learn Coding Menu 02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization \u25cf Difficulty: Intermediate | Binary Streams, Bytes Objects, Bytearray &amp; Object Pickling Definition Binary File I/O processes ...",
     "topic": "02. Binary File Operations (`rb`/`wb`) &amp; `pickle` Object Serialization",
-    "keywords": "python, 02 binary files and serialization, practice, 02-binary-files-and-serialization, expected, raw, multilingual, script, bytearray, pitfalls, file, line-by-line, wb, questions, works:, marathi, used, image"
+    "keywords": "python, 02 binary files and serialization, inspection, breadcrumbs, common, roman, raw, bytes, marathi, questions, challenge, pickle load, modes, file, image, practice, explanation:, wb"
   },
   {
     "title": "03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules - Python 3 Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/17-file-handling/03-pathlib-os-and-sys.html",
     "snippet": "03. Pathlib, OS &amp; SYS System Interoperability - Python 3 Learn Coding Menu 03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules \u25cf Difficulty: Intermediate | Object-Oriented File Paths, Directory Iteration &amp; System Interoperability Definition The pathlib mod...",
     "topic": "03. Modern Path Handling (`pathlib.Path`), `os` &amp; `sys` Modules",
-    "keywords": "python, 03 pathlib os and sys, practice, path glob json, expected, multilingual, read, globbing, script, pitfalls, file, line-by-line, questions, works:, marathi, used, navigation, high-level"
+    "keywords": "python, 03 pathlib os and sys, inspection, breadcrumbs, common, roman, p path dir file txt, marathi, questions, challenge, handling, sys, auto-creation, file, path file txt, practice, explanation:, operations"
   },
   {
     "title": "01. Exception Handling with `try`, `except`, `else` &amp; `finally` - Python 3 Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/18-exception-handling/01-try-except-else-finally.html",
     "snippet": "01. `try`, `except`, `else` &amp; `finally` Blocks - Python 3 Learn Coding Menu 01. Exception Handling with `try`, `except`, `else` &amp; `finally` \u25cf Difficulty: Intermediate | Defensive Programming, Specific Exception Catching &amp; Guaranteed Resource Cleanup Definition An Exce...",
     "topic": "01. Exception Handling with `try`, `except`, `else` &amp; `finally`",
-    "keywords": "python, 01 try except else finally, practice, expected, specific, multilingual, script, pitfalls, graceful, file, line-by-line, except valueerror:, reader, flow, questions, works:, marathi, used"
+    "keywords": "python, 01 try except else finally, breadcrumbs, common, roman, try:, 01-try-except-else-finally, marathi, questions, and, challenge, multiple, retrying, except specificerror as e:, handling, fallback, try-except-else-finally, catching"
   },
   {
     "title": "02. Raising Exceptions (`raise`), Custom Error Classes &amp; Chaining (`raise ... from`) - Python 3 Curriculum",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/18-exception-handling/02-custom-exceptions-and-raising.html",
     "snippet": "02. Custom Exceptions &amp; Raising - Python 3 Learn Coding Menu 02. Raising Exceptions (`raise`), Custom Error Classes &amp; Chaining (`raise ... from`) \u25cf Difficulty: Intermediate | Exception Subclassing, Explicit Error Raising &amp; Traceback Chaining Definition In Python, exce...",
     "topic": "02. Raising Exceptions (`raise`), Custom Error Classes &amp; Chaining (`raise ... from`)",
-    "keywords": "python, 02 custom exceptions and raising, practice, expected, multilingual, script, pitfalls, line-by-line, valueerror, questions, hierarchy, works:, used, marathi, navigation, chaining, hindi, roman"
+    "keywords": "python, 02 custom exceptions and raising, breadcrumbs, common, roman, marathi, questions, challenge, insufficientfundserror, practice, explanation:, custom, intermediate, banking, subclassing, hierarchy, classes, beginner"
   },
   {
     "title": "01. Classes, Objects & __init__ in Python - Python 3 Curriculum",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/19-object-oriented-programming/01-classes-objects-init.html",
     "snippet": "01. Classes, Objects & __init__ in Python - Python 3 Curriculum Learn Coding Menu 01. Classes, Objects & __init__ in Python \u25cf Advanced 1. Definition A class is a blueprint for creating objects. The `__init__` constructor initializes instance attributes when an object is instantia...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, practice, expected, multilingual, script, classmethod, pitfalls, line-by-line, works, questions, topics, marathi"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, common, roman, marathi, questions, challenge, cls, code, def drive self, topics, static, __init__"
   },
   {
     "title": "02. Inheritance, MRO & super() in Python - Python 3 Curriculum",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/19-object-oriented-programming/02-inheritance-mro-super.html",
     "snippet": "02. Inheritance, MRO & super() in Python - Python 3 Curriculum Learn Coding Menu 02. Inheritance, MRO & super() in Python \u25cf Advanced 1. Definition Inheritance allows child classes to inherit attributes and methods from parent classes. `super()` invokes parent class implementation...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, practice, expected, super, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, super, common, roman, marathi, questions, challenge, code, topics, practice, explanation:, intermediate"
   },
   {
     "title": "03. Encapsulation & @property in Python - Python 3 Curriculum",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/19-object-oriented-programming/03-encapsulation-property.html",
     "snippet": "03. Encapsulation & @property in Python - Python 3 Curriculum Learn Coding Menu 03. Encapsulation & @property in Python \u25cf Advanced 1. Definition Encapsulation restricts direct attribute access using private naming conventions (`_protected`, `__private`). `@property` exposes contr...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, common, roman, encapsulation, marathi, questions, challenge, code, topics, practice, explanation:, intermediate"
   },
   {
     "title": "04. Polymorphism, Dunder Magic Methods &amp; Abstract Base Classes (`abc.ABC`) - Python 3 Curriculum",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/19-object-oriented-programming/04-polymorphism-magic-methods.html",
     "snippet": "04. Polymorphism, Magic Methods &amp; Abstract Base Classes - Python 3 Learn Coding Menu 04. Polymorphism, Dunder Magic Methods &amp; Abstract Base Classes (`abc.ABC`) \u25cf Difficulty: Advanced | Operator Overloading, Duck Typing, Dunder Methods &amp; Abstract Interfaces Definition ...",
     "topic": "Python OOP",
-    "keywords": "oop, class, object, self, dunder methods, inheritance, python, practice, overloading, vector, __len__, expected, __getitem__, abc, abstract, multilingual, script, pitfalls"
+    "keywords": "oop, class, object, self, dunder methods, inheritance, python, breadcrumbs, common, roman, len, __str__, marathi, questions, and, challenge, a __add__ b, obj i"
   },
   {
     "title": "01. Iterators & Iterable Protocol in Python - Python 3 Curriculum",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/20-iterators-and-generators/01-iterators-iterable-protocol.html",
     "snippet": "01. Iterators & Iterable Protocol in Python - Python 3 Curriculum Learn Coding Menu 01. Iterators & Iterable Protocol in Python \u25cf Advanced 1. Definition An iterable is an object implementing `__iter__()`. An iterator is a stateful stream producing items via `__next__()`, raising ...",
     "topic": "01. Iterators & Iterable Protocol in Python",
-    "keywords": "python, 01 iterators iterable protocol, practice, iterable, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge, hindi"
+    "keywords": "python, 01 iterators iterable protocol, common, roman, iterable, marathi, questions, challenge, code, topics, practice, explanation:, intermediate, 01-iterators-iterable-protocol, beginner, protocol, limitations, english"
   },
   {
     "title": "02. Generators & yield Expressions in Python - Python 3 Curriculum",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/20-iterators-and-generators/02-generators-yield-expressions.html",
     "snippet": "02. Generators & yield Expressions in Python - Python 3 Curriculum Learn Coding Menu 02. Generators & yield Expressions in Python \u25cf Advanced 1. Definition A generator is a function containing `yield` statements that pauses execution and yields values lazily, preserving execution ...",
     "topic": "02. Generators & yield Expressions in Python",
-    "keywords": "python, 02 generators yield expressions, practice, x x for x in range n, expected, multilingual, script, delegation, pitfalls, line-by-line, 02-generators-yield-expressions, sys getsizeof gen, works, questions, expressions, marathi, syntax, used"
+    "keywords": "python, 02 generators yield expressions, common, roman, marathi, questions, delegation, challenge, code, topics, practice, explanation:, benchmark, intermediate, 02-generators-yield-expressions, generators, beginner, yield from iterable"
   },
   {
     "title": "21. Enumerations in Python (`enum.Enum`, `IntEnum`, `auto()`) - Python 3 Curriculum",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/21-enums.html",
     "snippet": "21. Enumerations (enum Module) - Python 3 Curriculum Learn Coding Menu 21. Enumerations in Python (`enum.Enum`, `IntEnum`, `auto()`) \u25cf Difficulty: Intermediate | Type-Safe Symbolic Constants, Unique Enums &amp; Flag Enumerations Definition An Enumeration (Enum) is a set of symbol...",
     "topic": "Enumerations (Enum)",
-    "keywords": "enum, enumerations, constants, IntEnum, python, practice, enums, expected, bitwise, multilingual, value, script, pitfalls, line-by-line, questions, works:, marathi, used"
+    "keywords": "enum, enumerations, constants, IntEnum, python, breadcrumbs, common, roman, flag, marathi, questions, challenge, int, value, practice, explanation:, enums, intermediate"
   },
   {
     "title": "22. Context Managers, the `with` Statement &amp; `@contextmanager` - Python 3 Curriculum",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/22-context-managers.html",
     "snippet": "22. Context Managers &amp; `with` Protocol - Python 3 Curriculum Learn Coding Menu 22. Context Managers, the `with` Statement &amp; `@contextmanager` \u25cf Difficulty: Intermediate to Advanced | Resource Management, Dunder `__enter__`/`__exit__` &amp; Contextlib Generators Definition...",
     "topic": "Context Managers & with Statement",
-    "keywords": "context manager, with statement, __enter__, __exit__, resource management, python, practice, statement, contextlib, expected, creation, lock, multilingual, script, pitfalls, line-by-line, flow, questions"
+    "keywords": "context manager, with statement, __enter__, __exit__, resource management, python, breadcrumbs, common, roman, __enter__ self, context, marathi, questions, database, the, challenge, timer, as"
   },
   {
     "title": "Regular Expressions in Python (re Module) - Python 3 Curriculum",
@@ -596,7 +596,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/23-regular-expressions.html",
     "snippet": "Regular Expressions - Python 3 Learn Coding Menu Regular Expressions in Python ( re Module) \u25cf Intermediate Definition Regular Expressions (Regex) are special character search patterns used to match, extract, validate, and replace complex text sequences inside strings using Python...",
     "topic": "Regular Expressions (regex)",
-    "keywords": "regex, regular expressions, re module, pattern matching, search, findall, python, regular, module, key, core, mini, 0-9, notes, topics, engine, expressions, marathi"
+    "keywords": "regex, regular expressions, re module, pattern matching, search, findall, python, common, marathi, number, notes, challenge, real-world, mini, 0-9, topics, r pattern, key"
   },
   {
     "title": "Working with Dates and Time in Python (datetime Module) - Python 3 Curriculum",
@@ -606,7 +606,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/24-datetime.html",
     "snippet": "Datetime - Python 3 Learn Coding Menu Working with Dates and Time in Python ( datetime Module) \u25cf Intermediate Definition The datetime standard library module provides classes ( date , time , datetime , timedelta , timezone ) for parsing, formatting, calculating, and manipulating ...",
     "topic": "Date & Time Handling",
-    "keywords": "datetime, date, time, timedelta, timezone, strftime, python, module, 24-datetime, subscription, core, mini, notes, topics, marathi, navigation, challenge, hindi"
+    "keywords": "datetime, date, time, timedelta, timezone, strftime, python, common, parsing, marathi, and, working, dates, notes, challenge, real-world, mini, topics"
   },
   {
     "title": "Working with JSON in Python (json Module) - Python 3 Curriculum",
@@ -616,7 +616,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/25-json-and-data-serialization.html",
     "snippet": "JSON and Data Serialization - Python 3 Learn Coding Menu Working with JSON in Python ( json Module) \u25cf Intermediate Definition JSON (JavaScript Object Notation) is a lightweight, human-readable, text-based data format used to exchange structured data between client web application...",
     "topic": "JSON & Data Serialization",
-    "keywords": "json, serialization, dumps, loads, pickle, python, tuple, module, mini, file, notes, deserialization, rest, topics, marathi, navigation, challenge, hindi"
+    "keywords": "json, serialization, dumps, loads, pickle, python, rest, float, storage, common, marathi, working, notes, challenge, json dumps, mapping, dict, real-world"
   },
   {
     "title": "Working with CSV Files in Python (csv Module) - Python 3 Curriculum",
@@ -626,7 +626,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/26-working-with-csv.html",
     "snippet": "Working with CSV - Python 3 Learn Coding Menu Working with CSV Files in Python ( csv Module) \u25cf Intermediate Definition CSV (Comma-Separated Values) is a universal, tabular text format used to store table data where each row represents a record and columns are separated by commas ...",
     "topic": "CSV File Operations",
-    "keywords": "csv, csv reader, csv writer, DictReader, data parsing, python, module, mini, notes, reader, topics, marathi, navigation, challenge, hindi, csv dictwriter, common, with"
+    "keywords": "csv, csv reader, csv writer, DictReader, data parsing, python, common, marathi, working, notes, challenge, real-world, mini, topics, reader, student, yourself, dictwriter"
   },
   {
     "title": "Type Hints and Dataclasses in Python - Python 3 Curriculum",
@@ -636,7 +636,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/27-type-hints-and-dataclasses.html",
     "snippet": "Type Hints and Dataclasses - Python 3 Learn Coding Menu Type Hints and Dataclasses in Python \u25cf Intermediate Definition Type Hints (PEP 484): Optional annotations param: type -> return_type that document expected variable and function types to improve IDE auto-completion and stati...",
     "topic": "Type Hints & Dataclasses",
-    "keywords": "type hints, typing, dataclass, static type checking, mypy, python, employee, module, system, mini, notes, __eq__, __repr__, topics, marathi, navigation, param: type - return_type, type"
+    "keywords": "type hints, typing, dataclass, static type checking, mypy, python, common, marathi, and, notes, challenge, hints, real-world, mini, inventory, topics, 27-type-hints-and-dataclasses, employee"
   },
   {
     "title": "01. Automated Testing with unittest in Python - Python 3 Curriculum",
@@ -646,7 +646,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/28-testing-and-debugging/01-unittest-framework.html",
     "snippet": "01. Automated Testing with unittest in Python - Python 3 Curriculum Learn Coding Menu 01. Automated Testing with unittest in Python \u25cf Intermediate 1. Definition `unittest` is Python's built-in unit testing framework featuring `TestCase` suites, assertion methods, and `setUp()`/`t...",
     "topic": "01. Automated Testing with unittest in Python",
-    "keywords": "python, 01 unittest framework, practice, unittest, expected, multilingual, script, 01-unittest-framework, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge"
+    "keywords": "python, 01 unittest framework, common, roman, 01-unittest-framework, marathi, questions, challenge, code, unittest, topics, practice, explanation:, intermediate, beginner, limitations, english, hindi"
   },
   {
     "title": "02. Debugging with pdb & breakpoint() in Python - Python 3 Curriculum",
@@ -656,7 +656,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/28-testing-and-debugging/02-debugging-with-pdb.html",
     "snippet": "02. Debugging with pdb & breakpoint() in Python - Python 3 Curriculum Learn Coding Menu 02. Debugging with pdb & breakpoint() in Python \u25cf Intermediate 1. Definition `breakpoint()` launches Python's interactive `pdb` debugger, allowing developers to pause execution, inspect variab...",
     "topic": "02. Debugging with pdb & breakpoint() in Python",
-    "keywords": "python, 02 debugging with pdb, practice, fixtures, p var, expected, multilingual, script, pitfalls, pytest test_file py, 02-debugging-with-pdb, line-by-line, stacks, loops, pytest fixture, works, questions, topics"
+    "keywords": "python, 02 debugging with pdb, common, roman, marathi, questions, challenge, code, debugger, pytest, topics, practice, explanation:, p var, intermediate, pytest test_file py, pythonbreakpoint 0, call"
   },
   {
     "title": "Virtual Environments and Package Management (venv & pip) - Python 3 Curriculum",
@@ -666,7 +666,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/29-virtual-environments-and-pip.html",
     "snippet": "Virtual Environments and Pip - Python 3 Learn Coding Menu Virtual Environments and Package Management ( venv & pip ) \u25cf Intermediate Definition Virtual Environment ( venv ): An isolated self-contained Python directory environment that allows a project to install specific library d...",
     "topic": "Virtual Environments & Package Management",
-    "keywords": "virtualenv, venv, pip, requirements.txt, packages, python, requests, activating, package, environments, script, requirements txt, mini, notes, topics, marathi, navigation, challenge"
+    "keywords": "virtualenv, venv, pip, requirements.txt, packages, python, common, requirements txt, marathi, and, notes, challenge, real-world, requirements, mini, topics, txt, 29-virtual-environments-and-pip"
   },
   {
     "title": "Project Structure and PEP 8 Best Practices in Python - Python 3 Curriculum",
@@ -676,7 +676,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/30-project-structure-and-best-practices.html",
     "snippet": "Project Structure - Python 3 Learn Coding Menu Project Structure and PEP 8 Best Practices in Python \u25cf Intermediate Definition PEP 8: The official Style Guide for Python Code that defines formatting conventions (indentation, naming styles, line length, docstrings) to ensure maximu...",
     "topic": "Project Structure and PEP 8 Best Practices in Python",
-    "keywords": "python, 30 project structure and best practices, professional, naming, module, docstring, docstrings, core, mini, notes, clean, userprofile, topics, marathi, code, navigation, well-structured, challenge"
+    "keywords": "python, 30 project structure and best practices, snake_case, common, max_connections 10, marathi, userprofile, and, standard, notes, well-structured, code, challenge, real-world, mini, utils, 257, topics"
   },
   {
     "title": "01. Capstone Project: CLI Task Manager in Python - Python 3 Curriculum",
@@ -686,7 +686,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/31-mini-projects/01-cli-task-manager.html",
     "snippet": "01. Capstone Project: CLI Task Manager in Python - Python 3 Curriculum Learn Coding Menu 01. Capstone Project: CLI Task Manager in Python \u25cf Advanced 1. Definition This capstone project builds a persistent **CLI Task Manager** utilizing JSON storage, command-line arguments, and ex...",
     "topic": "01. Capstone Project: CLI Task Manager in Python",
-    "keywords": "python, 01 cli task manager, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge, hindi, roman"
+    "keywords": "python, 01 cli task manager, capstone, common, roman, marathi, questions, challenge, code, topics, practice, project:, explanation:, intermediate, beginner, limitations, english, hindi"
   },
   {
     "title": "02. Capstone Project: Weather API Fetcher in Python - Python 3 Curriculum",
@@ -696,7 +696,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/31-mini-projects/02-weather-api-fetcher.html",
     "snippet": "02. Capstone Project: Weather API Fetcher in Python - Python 3 Curriculum Learn Coding Menu 02. Capstone Project: Weather API Fetcher in Python \u25cf Advanced 1. Definition This capstone project builds a **Weather API Fetcher** utilizing HTTP requests, JSON parsing, error handling, a...",
     "topic": "02. Capstone Project: Weather API Fetcher in Python",
-    "keywords": "python, 02 weather api fetcher, practice, expected, multilingual, script, fetcher, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge, hindi"
+    "keywords": "python, 02 weather api fetcher, capstone, common, roman, marathi, questions, challenge, code, topics, practice, project:, explanation:, intermediate, beginner, weather, 02-weather-api-fetcher, limitations"
   },
   {
     "title": "03. Capstone Project: Expense Tracker in Python - Python 3 Curriculum",
@@ -706,7 +706,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/31-mini-projects/03-expense-tracker.html",
     "snippet": "03. Capstone Project: Expense Tracker in Python - Python 3 Curriculum Learn Coding Menu 03. Capstone Project: Expense Tracker in Python \u25cf Advanced 1. Definition This capstone project builds a **Personal Expense Tracker** utilizing OOP, CSV file export, dataclasses, and summary st...",
     "topic": "03. Capstone Project: Expense Tracker in Python",
-    "keywords": "python, 03 expense tracker, practice, expected, 03-expense-tracker, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax, used, code, challenge, hindi"
+    "keywords": "python, 03 expense tracker, capstone, common, roman, marathi, questions, challenge, code, expense, topics, practice, project:, explanation:, intermediate, beginner, limitations, english"
   },
   {
     "title": "32. Asynchronous Programming in Python (asyncio, async & await) - Python 3 Curriculum",
@@ -716,7 +716,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/32-asynchronous-programming-asyncio.html",
     "snippet": "32. Asynchronous Programming in Python (asyncio, async & await) - Python 3 Curriculum Learn Coding Menu 32. Asynchronous Programming in Python (asyncio, async & await) \u25cf Advanced 1. Definition `asyncio` enables cooperative multitasking using event loops, coroutines (`async def`),...",
     "topic": "Asynchronous Programming (asyncio)",
-    "keywords": "asyncio, async, await, event loop, coroutines, concurrency, python, practice, expected, multilingual, script, pitfalls, line-by-line, works, questions, topics, marathi, syntax"
+    "keywords": "asyncio, async, await, event loop, coroutines, concurrency, python, common, roman, marathi, asynchronous, questions, challenge, code, programming, topics, practice, explanation:"
   },
   {
     "title": "33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module) - Python 3 Curriculum",
@@ -726,7 +726,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/33-command-line-arguments-argparse.html",
     "snippet": "33. Command-Line Arguments &amp; Argparse - Python 3 Curriculum Learn Coding Menu 33. Command-Line Argument Parsing (`sys.argv` &amp; `argparse` Module) \u25cf Difficulty: Intermediate | CLI Parsing, Positional &amp; Optional Flags, Type Validation &amp; Help Menus Definition Command-...",
     "topic": "Command Line Arguments & Argparse",
-    "keywords": "python, argparse, sys.argv, CLI, flags, arguments, practice, true, simple, configuration, module, expected, script, multilingual, pitfalls, file, line-by-line, add_argument filename"
+    "keywords": "python, argparse, sys.argv, CLI, flags, arguments, add_argument -v --verbose, breadcrumbs, common, parsing, roman, marathi, questions, challenge, add_argument filename, int, sys, 33-command-line-arguments-argparse"
   },
   {
     "title": "34. Advanced Standard Library: `collections`, `itertools` &amp; `functools` - Python 3 Curriculum",
@@ -736,7 +736,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/34-collections-itertools-functools.html",
     "snippet": "34. Collections, Itertools &amp; Functools - Python 3 Curriculum Learn Coding Menu 34. Advanced Standard Library: `collections`, `itertools` &amp; `functools` \u25cf Difficulty: Advanced | Specialized Data Structures, Infinite Iterators &amp; Functional Higher-Order Utilities Definiti...",
     "topic": "Collections, Itertools & Functools",
-    "keywords": "python, collections, itertools, functools, lru_cache, counter, defaultdict, chain, practice, expected, multilingual, key, script, namedtuple, pitfalls, combinations, line-by-line, questions"
+    "keywords": "python, collections, itertools, functools, lru_cache, counter, defaultdict, chain, namedtuple, breadcrumbs, common, roman, reduce, marathi, questions, standard, challenge, partial"
   },
   {
     "title": "35. Application Logging Framework (`logging` Module) - Python 3 Curriculum",
@@ -746,7 +746,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/35-logging-framework.html",
     "snippet": "35. Application Logging Framework - Python 3 Curriculum Learn Coding Menu 35. Application Logging Framework (`logging` Module) \u25cf Difficulty: Intermediate | Log Levels, Handlers, Custom Formatting &amp; Rotating File Logging Definition The standard logging module provides a flexib...",
     "topic": "Logging Framework in Python",
-    "keywords": "python, logging, logger, handlers, formatters, debug, info, warning, error, practice, configuration, module, expected, terminal, multilingual, script, pitfalls, file"
+    "keywords": "python, logging, logger, handlers, formatters, debug, info, warning, error, breadcrumbs, common, roman, marathi, questions, standard, challenge, application, logger addhandler"
   },
   {
     "title": "36. Concurrent Execution: `threading`, `multiprocessing` &amp; the GIL - Python 3 Curriculum",
@@ -756,7 +756,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/36-threading-and-multiprocessing.html",
     "snippet": "36. Threading &amp; Multiprocessing - Python 3 Curriculum Learn Coding Menu 36. Concurrent Execution: `threading`, `multiprocessing` &amp; the GIL \u25cf Difficulty: Advanced | I/O-Bound Threading, CPU-Bound Parallel Processes &amp; Global Interpreter Lock (GIL) Definition Python offe...",
     "topic": "Threading & Multiprocessing",
-    "keywords": "python, threading, multiprocessing, GIL, lock, pool, concurrency, parallel, practice, t join, expected, multilingual, script, pipe, pitfalls, value, computing, line-by-line"
+    "keywords": "python, threading, multiprocessing, GIL, lock, pool, concurrency, parallel, breadcrumbs, common, roman, pipe, marathi, questions, challenge, the, array, start"
   },
   {
     "title": "37. System Subprocess Management (`subprocess` Module) - Python 3 Curriculum",
@@ -766,7 +766,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/37-subprocess-management.html",
     "snippet": "37. Subprocess Management - Python 3 Curriculum Learn Coding Menu 37. System Subprocess Management (`subprocess` Module) \u25cf Difficulty: Intermediate | Executing OS Commands, Capturing Standard Output &amp; Pipe Communication Definition The standard subprocess module allows Python ...",
     "topic": "Subprocess Management",
-    "keywords": "python, subprocess, popen, run, stdout, stderr, system commands, practice, parameters, subprocess run, simple, module, expected, multilingual, script, system, pitfalls, returncode"
+    "keywords": "python, subprocess, popen, run, stdout, stderr, system commands, subprocess popen, breadcrumbs, common, roman, ping, errors, marathi, asynchronous, questions, challenge, docker"
   },
   {
     "title": "38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module) - Python 3 Curriculum",
@@ -776,7 +776,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/38-networking-sockets.html",
     "snippet": "38. Networking Fundamentals &amp; Sockets - Python 3 Curriculum Learn Coding Menu 38. Networking Fundamentals &amp; Low-Level Socket Programming (`socket` Module) \u25cf Difficulty: Advanced | TCP/IP Communication, Socket Lifecycle, Server Bindings &amp; Client Connection Handshakes D...",
     "topic": "Networking & Sockets in Python",
-    "keywords": "python, socket, tcp, udp, networking, client, server, port, stream, requests, practice, simple, module, echo, expected, multilingual, script, pitfalls"
+    "keywords": "python, socket, tcp, udp, networking, client, server, port, stream, socket gethostbyname, fundamentals, common, roman, urllib, multi-threaded, breadcrumbs, echo, marathi"
   },
   {
     "title": "39. Embedded Relational Database Connectivity (`sqlite3` Module) - Python 3 Curriculum",
@@ -786,7 +786,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/39-sqlite-database-connectivity.html",
     "snippet": "39. SQLite Database Connectivity - Python 3 Curriculum Learn Coding Menu 39. Embedded Relational Database Connectivity (`sqlite3` Module) \u25cf Difficulty: Intermediate | Embedded Relational Databases, SQL CRUD Queries, Parameterized Security &amp; Transactions Definition The standar...",
     "topic": "SQLite Database Connectivity",
-    "keywords": "python, sqlite3, database, sql, cursor, connect, commit, query, practice, embedded, module, row, expected, cur execute sql params, multilingual, script, pitfalls, line-by-line"
+    "keywords": "python, sqlite3, database, sql, cursor, connect, commit, query, breadcrumbs, common, roman, conn rollback, 39-sqlite-database-connectivity, context, marathi, questions, challenge, db-api"
   },
   {
     "title": "40. Python Packaging, Distribution &amp; PyPI Publishing (`pyproject.toml`, `build`, `twine`) - Python 3 Curriculum",
@@ -796,7 +796,7 @@ if (!window.SEARCH_INDEX_COURSES['python']) {
     "url": "Python/40-python-packaging-and-distribution.html",
     "snippet": "40. Python Packaging &amp; Distribution - Python 3 Curriculum Learn Coding Menu 40. Python Packaging, Distribution &amp; PyPI Publishing (`pyproject.toml`, `build`, `twine`) \u25cf Difficulty: Advanced | Modern Packaging Standards, `pyproject.toml`, Wheel Distribution &amp; PyPI Publi...",
     "topic": "Python Packaging & Distribution",
-    "keywords": "python, setup.py, pyproject.toml, build, wheel, pypi, twine, package, practice, __init__ py, pip install mypackage, dist tar gz, expected, packaging, multilingual, point, script, pitfalls"
+    "keywords": "python, setup.py, pyproject.toml, build, wheel, pypi, twine, package, breadcrumbs, common, roman, marathi, questions, standard, the, code, challenge, setuptools"
   }
 ]);
 }
