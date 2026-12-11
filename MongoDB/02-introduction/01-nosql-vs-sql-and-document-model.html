@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 NoSQL vs SQL & Document Model - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. NoSQL vs SQL &amp; Document Model">
+  <meta name="keywords" content="mongodb, nosql, sql, document model, rdbms, JSON, BSON, schema">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. NoSQL vs SQL &amp; Document Model</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+
+        <h2>Overview</h2>
+        <p>MongoDB stores data in flexible, JSON-like <strong>BSON (Binary JSON)</strong> documents inside <strong>Collections</strong>. Unlike relational SQL databases with rigid schemas and tables, MongoDB allows dynamic fields, embedded arrays, and sub-documents.</p>
+
+        <h2>Relational SQL vs MongoDB NoSQL Comparison</h2>
+        <table>
+          <thead>
+            <tr><th>Relational SQL (PostgreSQL/MySQL)</th><th>MongoDB NoSQL</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Database &rarr; Tables &rarr; Rows &rarr; Columns</td><td>Database &rarr; Collections &rarr; Documents &rarr; Fields</td></tr>
+            <tr><td>Pre-defined SQL Schema (`CREATE TABLE`)</td><td>Dynamic Schema or Optional Validation (`$jsonSchema`)</td></tr>
+            <tr><td>Relational `JOIN`s across tables</td><td>Embedded Documents or `$lookup` Pipeline Joins</td></tr>
+            <tr><td>Vertical Scaling (CPU / Memory upgrade)</td><td>Horizontal Scaling (Sharded Clusters)</td></tr>
+            <tr><td>ACID Transactions by default across tables</td><td>Document-level atomicity + Multi-Document ACID Transactions</td></tr>
+          </tbody>
+        </table>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Document databases allow related data to be stored together in a single document (polymorphic and embedded schemas), avoiding expensive cross-table relational joins.</p>
+
+        <h3>Hindi</h3>
+        <p>Relational SQL databases mein data ko multiple tables mein normalized rakha jata hai, jabki MongoDB mein hum related data ko ek hi Document ke andar embed karke store kar sakte hain.</p>
+
+        <h3>Marathi</h3>
+        <p>MongoDB madhe relational SQL sarkhe strict schema nasto. Documents madhe flexible attributes ani arrays save karta yetat.</p>
+
+        <h3>Hinglish</h3>
+        <p>SQL me agar 1 student ke multiple addresses ho toh `addresses` table banani padti hai, par MongoDB me student document ke andar hi `addresses: [...]` array insert kar sakte ho.</p>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-wiredtiger-storage-engine.html" class="nav-btn">Next: WiredTiger Engine &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

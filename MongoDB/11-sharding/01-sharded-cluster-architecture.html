@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Sharded Cluster Architecture & Shard Keys - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Sharded Cluster Architecture &amp; Keys">
+  <meta name="keywords" content="mongodb, sharding, mongos, config server, shard key, hashed shard key, chunks, auto balancing, scatter gather">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Sharded Cluster Architecture &amp; Shard Keys</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Sharding</strong> is MongoDB's method for horizontal database scaling. As dataset sizes and throughput requirements exceed the hardware capacity of a single machine or replica set, sharding partitions collection data across multiple independent underlying Replica Sets called <strong>Shards</strong>.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>A Sharded Cluster consists of three main infrastructure components: <strong>`mongos` query routers</strong> (intercept application requests and route queries), <strong>Config Server Replica Set</strong> (stores cluster metadata and chunk routing maps), and <strong>Shard Replica Sets</strong> (store partitioned chunks of data).</p>
+
+        <h3>Hindi</h3>
+        <p>Sharding ke dwara hum database ke data ko chhote-chhote hisson (Chunks) mein baant kar alag-alag Shard servers par distribute kar dete hain. Application seedhe <code>mongos</code> router se connect hoti hai jo query ko sahi Shard server par route karta hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Sharding mhanje horizontal scaling. Mothya pramanatil data wadhlyavar Shard Keys chya aadhare data chunks madhe vibhagla jato. Config Servers metadata maintain kartat tar <code>mongos</code> routing chya kaam karto.</p>
+
+        <h3>Hinglish</h3>
+        <p>Vertical scaling (RAM/CPU badhana) ki ek hardware limit hoti hai. Horizontal scaling (Sharding) me hum multiple budget servers add karke multi-terabyte datasets and millions of operations handle kar sakte hain.</p>
+
+        <h2>⚡ Shard Key Strategies & Partitioning</h2>
+        <ul>
+          <li><strong>Ranged Shard Keys:</strong> Partition data based on ranges of the shard key value. Ideal for range queries (e.g., <code>{ age: 1 }</code>), but can cause write hotspotting if keys are monotonically increasing.</li>
+          <li><strong>Hashed Shard Keys:</strong> Uses an MD5 hash of the field value (e.g., <code>{ user_id: "hashed" }</code>). Guarantees even data write distribution across all shards, but range queries require scatter-gather execution.</li>
+          <li><strong>Compound Shard Keys:</strong> Combines multiple fields (e.g., <code>{ country: 1, user_id: "hashed" }</code>) to support targeted multi-tenant routing.</li>
+        </ul>
+
+        <h2>💻 Production Example: Sharding Execution & Monitoring</h2>
+        <pre><code class="language-javascript">// Connecting to mongos router CLI
+// mongosh "mongodb://mongos1.example.com:27017"
+
+// Step 1: Enable sharding on the target database
+sh.enableSharding("ecommerce");
+
+// Step 2: Create required index before sharding collection
+db.orders.createIndex({ customer_id: "hashed" });
+
+// Step 3: Shard collection using a Hashed Shard Key for write distribution
+sh.shardCollection("ecommerce.orders", { customer_id: "hashed" });
+
+// Step 4: Inspecting Sharded Cluster Status & Chunk distribution
+sh.status();
+
+// Targeted Query (Fast: routed directly to single shard containing customer_id)
+db.orders.find({ customer_id: "CUST_9910" });
+
+// Scatter-Gather Query (Slower: broadcasted to all shards because shard key is omitted)
+db.orders.find({ totalAmount: { $gt: 500 } });</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Monotonically Increasing Keys Pitfall:</strong> Avoid using <code>ObjectId</code>, auto-increment IDs, or timestamps as Ranged Shard Keys. All new inserts will land on the highest chunk on a single shard, completely defeating sharding.</li>
+          <li><strong>High Cardinality Requirement:</strong> Choose shard key fields with a large number of distinct values. Low cardinality fields (e.g., <code>gender</code> or <code>status</code>) create un-splittable "Jumbo Chunks".</li>
+          <li><strong>Shard Key Selection is Critical:</strong> Although MongoDB 5.0+ allows refining and changing shard keys, changing keys on live multi-terabyte collections requires significant cluster planning.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../12-security/index.html" class="nav-btn">Next: Security & Administration &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

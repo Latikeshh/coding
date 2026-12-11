@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Atlas Search & Vector Search for AI (RAG) - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. Atlas Search &amp; Vector Search for AI (RAG)">
+  <meta name="keywords" content="mongodb, vector search, atlas search, lucene, hnsw, rag, genai, embeddings, $vectorSearch">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Atlas Search &amp; Vector Search for AI (RAG)</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Atlas Search</strong> integrates Apache Lucene directly into MongoDB for full-text search capabilities (fuzzy search, autocomplete, custom analyzers). <strong>Atlas Vector Search (<code>$vectorSearch</code>)</strong> stores high-dimensional vector embeddings (from OpenAI, HuggingFace, Cohere) alongside document data to perform K-Nearest Neighbor (KNN) semantic search for Generative AI and Retrieval-Augmented Generation (RAG) architectures.</p>
+
+        <h2>⚡ Vector Search Architectural Pillars</h2>
+        <ul>
+          <li><strong>HNSW Index Algorithm:</strong> Uses Hierarchical Navigable Small World (HNSW) graph indexing algorithms for fast, scalable high-dimensional vector similarity lookups.</li>
+          <li><strong>Unified Data Store:</strong> Eliminates the need to export data out to external vector databases (Pinecone, Milvus) by keeping operational data and vector embeddings in the exact same MongoDB collection.</li>
+          <li><strong>Cosine & Euclidean Distance Metrics:</strong> Supports `dotProduct`, `euclidean`, and `cosine` distance metrics.</li>
+          <li><strong>Hybrid Search ($search + $vectorSearch):</strong> Combines BM25 keyword matching with dense vector semantic search for optimal relevance scoring.</li>
+        </ul>
+
+        <h2>💻 Production Vector Search Pipeline Example</h2>
+        <pre><code class="language-javascript">// Performing Semantic Vector Similarity Search ($vectorSearch) for RAG
+const promptEmbedding = [0.012, -0.043, 0.892, /* ... 1536 dimensions */];
+
+db.knowledge_base.aggregate([
+  {
+    $vectorSearch: {
+      index: "vector_index",
+      path: "text_embedding",
+      queryVector: promptEmbedding,
+      numCandidates: 100, // Candidates evaluated by HNSW graph
+      limit: 5 // Top-K nearest semantic documents returned
+    }
+  },
+  {
+    $project: {
+      _id: 1,
+      title: 1,
+      content: 1,
+      score: { $meta: "vectorSearchScore" }
+    }
+  }
+]);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-change-streams-and-triggers.html" class="nav-btn">&larr; Previous: Change Streams</a>
+          <a href="../index.html" class="nav-btn">Back to MongoDB Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

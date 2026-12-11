@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Window Operators & Time Series Analytics - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Window Operators &amp; Time Series Analytics">
+  <meta name="keywords" content="mongodb, aggregation, setWindowFields, denseRank, derivative, expMovingAvg, window operators, time series analytics">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Window Operators &amp; Time Series Analytics</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>The <strong><code>$setWindowFields</code></strong> pipeline stage enables SQL-like window function analytical calculations over span ranges of documents (moving averages, running totals, lead/lag comparisons, and ranking) without grouping documents into array buckets.</p>
+
+        <h2>⚡ Key Window Functions & Accumulators</h2>
+        <ul>
+          <li><strong><code>$rank</code> & <code>$denseRank</code>:</strong> Ranks documents within a window partition based on sort order.</li>
+          <li><strong><code>$shift</code>:</strong> Accesses values from documents leading or lagging behind the current document.</li>
+          <li><strong><code>$expMovingAvg</code>:</strong> Computes exponential moving averages across time-series metrics.</li>
+          <li><strong><code>$derivative</code>:</strong> Calculates rate of change for numeric fields over time intervals.</li>
+        </ul>
+
+        <h2>💻 Production Pipeline Example</h2>
+        <pre><code class="language-javascript">// Computing running total and moving average stock prices per symbol
+db.stock_ticks.aggregate([
+  {
+    $setWindowFields: {
+      partitionBy: "$symbol",
+      sortBy: { timestamp: 1 },
+      output: {
+        runningVolume: {
+          $sum: "$volume",
+          window: { documents: ["unbounded", "current"] }
+        },
+        movingAvgPrice: {
+          $avg: "$price",
+          window: { documents: [-5, "current"] } // 5-tick rolling window
+        },
+        priceRank: {
+          $denseRank: {}
+        }
+      }
+    }
+  }
+]);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-advanced-aggregation-joins-and-facets.html" class="nav-btn">&larr; Previous: Joins & Facets</a>
+          <a href="../09-transactions/index.html" class="nav-btn">Next Module: ACID Transactions &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

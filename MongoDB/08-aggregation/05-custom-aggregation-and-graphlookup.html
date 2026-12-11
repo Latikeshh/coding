@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 Custom Aggregations & $graphLookup Hierarchy - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="05. Custom Aggregations &amp; $graphLookup Hierarchy">
+  <meta name="keywords" content="mongodb, aggregation, graphLookup, accumulator, function, recursive, hierarchy, map, filter, reduce">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>05. Custom Aggregations &amp; <code>$graphLookup</code> Hierarchy</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Advanced MongoDB aggregation pipelines handle complex analytical processing: <strong><code>$graphLookup</code></strong> performs recursive graph searches across parent-child document hierarchies (such as organizational charts, category trees, and bill of materials), while custom JavaScript expressions (<strong><code>$accumulator</code></strong> and <strong><code>$function</code></strong>) allow executing custom JavaScript functions inside pipeline stages.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>In relational databases, recursive tree traversal requires complex CTEs (`WITH RECURSIVE`). In MongoDB, `$graphLookup` traverses linked document keys up to a specified `maxDepth` in a single aggregation stage.</p>
+
+        <h3>Hindi</h3>
+        <p>Organizational employee reporting hierarchy ya multi-level e-commerce category trees ko traverse karne ke liye `$graphLookup` stage ka use kiya jata hai. Isse recursion depth automated handle ho jati hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Tree Structure ani Multi-level Category Search saathi `$graphLookup` waaparala जातो. Complex math saathi custom `$accumulator` liyava laagto.</p>
+
+        <h3>Hinglish</h3>
+        <p>`$graphLookup` target collection, startWith key, connectFromField aur connectToField params lekar complete parent-child chain array format mein return karta hai.</p>
+
+        <h2>💻 Code Examples: Recursive Graph Lookup & Array Pipelines</h2>
+        <pre><code class="language-javascript">// 1. Recursive Tree Traversal with $graphLookup (Management Hierarchy)
+db.employees.aggregate([
+  { $match: { name: "Alice CEO" } },
+  {
+    $graphLookup: {
+      from: "employees",
+      startWith: "$_id",
+      connectFromField: "_id",
+      connectToField: "reportsTo",
+      as: "allSubordinates",
+      maxDepth: 3,
+      depthField: "managementLevel"
+    }
+  }
+]);
+
+// 2. Functional Array Processing ($map, $filter, $reduce)
+db.orders.aggregate([
+  {
+    $project: {
+      highValueItems: {
+        $filter: {
+          input: "$items",
+          as: "item",
+          cond: { $gt: ["$$item.price", 100] }
+        }
+      }
+    }
+  }
+]);</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Memory Limits ($graphLookup):</strong> `$graphLookup` results are stored in memory and subject to the 100 MB aggregation RAM limit. For large graphs, ensure index exists on `connectToField`.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../09-transactions/index.html" class="nav-btn">Next Module: ACID Transactions &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

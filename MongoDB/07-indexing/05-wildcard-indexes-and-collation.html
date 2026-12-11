@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 Wildcard Indexes, Collation & Online Index Builds - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="05. Wildcard Indexes, Collation &amp; Online Index Builds">
+  <meta name="keywords" content="mongodb, index, wildcard, collation, case insensitive, online index build, lock, strength">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>05. Wildcard Indexes, Collation &amp; Online Index Builds</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Advanced indexing features in MongoDB address complex production query patterns: <strong>Wildcard Indexes</strong> (<code>"$**"</code>) index highly dynamic or unpredictable document sub-fields (such as user-defined custom attributes), <strong>Collation Indexes</strong> specify language-aware string comparison and case-insensitive matching rules (e.g., matching "admin" with "Admin"), and modern <strong>Online Index Build Mechanics</strong> allow index creation on live clusters without taking write locks.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>In e-commerce systems where different products have unique attributes (e.g. `attributes.color`, `attributes.size`, `attributes.voltage`), Wildcard Indexes allow query optimization without explicitly creating 50 individual compound indexes.</p>
+
+        <h3>Hindi</h3>
+        <p>Unpredictable sub-fields ke liye Wildcard Index (`db.collection.createIndex({ "attributes.$**": 1 })`) ka use karke sabhi dynamic fields ko ek sath index kiya jata hai. Case-insensitive matching ke liye Collation strength 2 set ki jati hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Dynamic sub-fields saathi Wildcard Index (`"$**"`) aani Case-Insensitive search saathi Collation (`strength: 2`) cha waapar kela jato.</p>
+
+        <h3>Hinglish</h3>
+        <p>MongoDB 4.4+ mein index builds fully online waaparate hain, jisse index build start hone par database write operations block nahi hoti.</p>
+
+        <h2>💻 Code Examples: Wildcard Indexes & Collation</h2>
+        <pre><code class="language-javascript">// 1. Create Wildcard Index on Dynamic 'attributes' Object
+db.products.createIndex({ "attributes.$**": 1 });
+
+// Queries targeting attributes.RAM or attributes.screenSize now use index:
+db.products.find({ "attributes.RAM": "16GB" });
+
+// 2. Case-Insensitive Index using Collation (Strength 2 = ignores case)
+db.users.createIndex(
+  { email: 1 },
+  {
+    collation: { locale: "en", strength: 2 },
+    name: "case_insensitive_email_idx"
+  }
+);
+
+// Query using Collation matches "USER@EXAMPLE.COM" with "user@example.com"
+db.users.find({ email: "USER@EXAMPLE.COM" })
+  .collation({ locale: "en", strength: 2 });</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Collation Query Match Requirement:</strong> To use a collation index, queries MUST explicitly pass the exact same collation object in `.collation()` as specified during index creation.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../08-aggregation/index.html" class="nav-btn">Next Module: Aggregation Framework &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

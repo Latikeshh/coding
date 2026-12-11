@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Distributed Transactions & Retryable Writes - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Distributed Transactions &amp; Retryable Writes">
+  <meta name="keywords" content="mongodb, transactions, distributed transactions, retryable writes, startSession, withTransaction, 2PC, two phase commit">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Distributed Transactions &amp; Retryable Writes</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Multi-Document ACID Transactions</strong> operate across multiple collections, databases, and shards using client Sessions (<code>client.startSession()</code>). In sharded clusters, MongoDB uses a <strong>Two-Phase Commit (2PC)</strong> protocol managed by Transaction Coordinators, while <strong>Retryable Writes (<code>retryWrites=true</code>)</strong> automatically handle transient network errors without duplicate operations.</p>
+
+        <h2>⚡ Distributed Transaction Mechanics</h2>
+        <ul>
+          <li><strong>Client Session Scoping:</strong> All operations inside a transaction must pass the <code>{ session }</code> object explicitly or execute within <code>session.withTransaction()</code> helper callbacks.</li>
+          <li><strong>Transient Transaction Errors:</strong> Drivers automatically catch network interruptions or write conflicts and retry the entire transaction block.</li>
+          <li><strong>Two-Phase Commit (2PC):</strong> In Sharded Clusters, a Transaction Coordinator coordinates `prepare` and `commit` phases across participating shard replica sets.</li>
+          <li><strong>Retryable Writes (<code>retryWrites=true</code>):</strong> Configured by default in MongoDB 4.2+ connection strings, ensuring network dropouts do not result in duplicate insert/update executions.</li>
+        </ul>
+
+        <h2>💻 Driver Session Code Example</h2>
+        <pre><code class="language-javascript">// Executing a multi-document ACID transaction using Session API in Node.js
+const session = client.startSession();
+
+try {
+  await session.withTransaction(async () => {
+    const accounts = client.db("banking").collection("accounts");
+
+    // Step 1: Debit Source Account
+    await accounts.updateOne(
+      { accountId: "ACC_101", balance: { $gte: 500 } },
+      { $inc: { balance: -500 } },
+      { session }
+    );
+
+    // Step 2: Credit Destination Account
+    await accounts.updateOne(
+      { accountId: "ACC_202" },
+      { $inc: { balance: 500 } },
+      { session }
+    );
+  });
+  console.log("Transaction Committed Successfully!");
+} catch (err) {
+  console.error("Transaction Aborted Due to Error:", err);
+} finally {
+  await session.endSession();
+}</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-read-write-concerns-and-preferences.html" class="nav-btn">&larr; Previous: Read & Write Concerns</a>
+          <a href="../10-replication/index.html" class="nav-btn">Next Module: Replication &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

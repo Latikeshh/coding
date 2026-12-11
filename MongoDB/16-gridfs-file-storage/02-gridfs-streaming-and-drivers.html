@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 GridFS Streaming & Drivers - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. GridFS Streaming Buckets &amp; Driver Integration">
+  <meta name="keywords" content="mongodb, gridfs, bucket, gridfsbucket, streaming, uploadstream, openDownloadStream, express, nodejs, pymongo">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. GridFS Streaming Buckets &amp; Driver Integration</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Driver integration with GridFS revolves around <strong>Streaming Buckets</strong> (such as <code>GridFSBucket</code> in Node.js and <code>GridFSBucket</code> in PyMongo). Streaming allows web application APIs to pipe incoming file uploads directly from HTTP multipart requests into MongoDB chunks, and pipe video playback chunks directly to HTTP response streams with full range headers support.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Using <code>openUploadStream()</code> and <code>openDownloadStream()</code> prevents server RAM exhaustion by streaming byte buffers directly between the client HTTP connection and the MongoDB database driver.</p>
+
+        <h3>Hindi</h3>
+        <p>Node.js aur Express apps mein `GridFSBucket` ka use karke hum direct file streaming upload aur download implement karte hain. Isse server memory par bina loading burden ke bade video files play ho sakte hain.</p>
+
+        <h3>Marathi</h3>
+        <p>Express Web API madhe GridFSBucket cha waapar karun file upload ani streaming video response karta yeto. Memory overflow nova mhanun stream piping cha waapar kela jato.</p>
+
+        <h3>Hinglish</h3>
+        <p>Streaming piping (`fs.createReadStream().pipe(uploadStream)`) se large files direct database mein chunks ki tarah write hoti hain, bina RAM cache exhaust kiye.</p>
+
+        <h2>💻 Production Node.js & Express GridFS Streaming API</h2>
+        <pre><code class="language-javascript">const express = require("express");
+const fs = require("fs");
+const { MongoClient, GridFSBucket, ObjectId } = require("mongodb");
+
+const app = express();
+const client = new MongoClient("mongodb://127.0.0.1:27017");
+
+let bucket;
+
+async function initDB() {
+  await client.connect();
+  const db = client.db("mediadb");
+  // Initialize GridFS Bucket targeting 'uploads' collection bucket
+  bucket = new GridFSBucket(db, { bucketName: "uploads" });
+  console.log("GridFS Bucket initialized.");
+}
+initDB();
+
+// 1. Upload Video Stream via HTTP POST
+app.post("/api/upload", (req, res) => {
+  const uploadStream = bucket.openUploadStream("sample_video.mp4", {
+    metadata: { uploader: "admin_user", category: "movies" }
+  });
+
+  req.pipe(uploadStream)
+    .on("error", (err) => res.status(500).json({ error: err.message }))
+    .on("finish", () => res.status(201).json({
+      message: "Video uploaded successfully",
+      fileId: uploadStream.id
+    }));
+});
+
+// 2. Stream Video Range Playback to Frontend Player
+app.get("/api/video/:id", (req, res) => {
+  const fileId = new ObjectId(req.params.id);
+
+  res.setHeader("Content-Type", "video/mp4");
+  res.setHeader("Accept-Ranges", "bytes");
+
+  // Pipe GridFS download stream directly to Express HTTP response
+  const downloadStream = bucket.openDownloadStream(fileId);
+  downloadStream.on("error", () => res.status(404).send("Video file not found."));
+  downloadStream.pipe(res);
+});
+
+app.listen(3000, () => console.log("GridFS Video Stream Server running on port 3000"));</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>HTTP Partial Content (Range Headers):</strong> For HTML5 video players (<code>&lt;video&gt;</code>), calculate HTTP Range headers (<code>206 Partial Content</code>) and pass start/end options to <code>openDownloadStreamByName</code> or custom slice streams.</li>
+          <li><strong>Orphan Chunks Cleanup:</strong> If an upload stream breaks mid-way, delete partially uploaded chunks or use atomic completion logic to avoid orphaned chunks occupying disk space.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../17-profiling-and-monitoring/index.html" class="nav-btn">Next Module: Database Profiling & Monitoring &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

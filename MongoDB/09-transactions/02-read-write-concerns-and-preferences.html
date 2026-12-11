@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Read & Write Concerns & Read Preferences - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. Read &amp; Write Concerns &amp; Read Preferences">
+  <meta name="keywords" content="mongodb, write concern, read concern, read preference, majority, snapshot, journaling, primary, secondary, nearest">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Read &amp; Write Concerns &amp; Read Preferences</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>In distributed MongoDB clusters (Replica Sets and Sharded Clusters), <strong>Write Concern</strong> configures the level of write acknowledgment requested from nodes, <strong>Read Concern</strong> controls the consistency and isolation guarantees of read data, and <strong>Read Preference</strong> determines which replica set nodes (Primary vs Secondaries) process read queries.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Write Concern guarantees data durability (e.g., <code>w: "majority", j: true</code> ensures a write is written to the majority of nodes and flushed to disk). Read Concern controls stale read prevention (e.g., <code>readConcern: "majority"</code> ensures data cannot be rolled back if a primary fails). Read Preference controls query routing to secondary replicas for read scaling.</p>
+
+        <h3>Hindi</h3>
+        <p>Distributed system me Write Concern batata hai ki kitne servers par write acknowledge honi chahiye. Read Concern yeh ensure karta hai ki aap jo data read kar rahe hain woh confirm majority committed hai ya nahi. Read Preference batata hai ki query Primary server se padhni hai ya Secondary se.</p>
+
+        <h3>Marathi</h3>
+        <p>MongoDB mhadhe `w: majority` mule data purna cluster mhadhe safely save honyachi khatri milte. Read Preference mule Secondary nodes var read load shift karta येतो.</p>
+
+        <h3>Hinglish</h3>
+        <p>Financial transaction ke liye hamesha `w: "majority"` aur `readConcern: "majority"` use karein. Non-critical analytics ke liye `readPreference: "secondaryPreferred"` best option hai.</p>
+
+        <h2>⚡ Level Specifications & Options</h2>
+        <ul>
+          <li><strong>Write Concern Levels:</strong>
+            <ul>
+              <li><code>w: 1</code>: Acknowledges write once written to the Primary node (default).</li>
+              <li><code>w: "majority"</code>: Acknowledges write only after a majority of replica set nodes apply it.</li>
+              <li><code>j: true</code>: Acknowledges write only after flushing data to the WiredTiger on-disk journal file.</li>
+              <li><code>wtimeout</code>: Time limit in milliseconds to prevent write commands from blocking indefinitely waiting for secondaries.</li>
+            </ul>
+          </li>
+          <li><strong>Read Concern Levels:</strong>
+            <ul>
+              <li><code>"local"</code>: Returns node's current data without verifying if it has been committed to majority (default).</li>
+              <li><code>"majority"</code>: Returns data acknowledged by a majority of nodes; immune to failover rollbacks.</li>
+              <li><code>"snapshot"</code>: Used inside multi-document transactions to provide point-in-time snapshot consistency.</li>
+            </ul>
+          </li>
+          <li><strong>Read Preference Modes:</strong>
+            <ul>
+              <li><code>primary</code>: All reads go to Primary (default). Guaranteed strict consistency.</li>
+              <li><code>primaryPreferred</code>: Reads from Primary; if Primary is down, falls back to Secondaries.</li>
+              <li><code>secondary</code>: All reads routed to Secondary nodes.</li>
+              <li><code>secondaryPreferred</code>: Reads from Secondaries; if none available, falls back to Primary.</li>
+              <li><code>nearest</code>: Reads from the node with the lowest network latency regardless of node role.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2>💻 Production Example: Configuring Concerns in mongosh & Drivers</h2>
+        <pre><code class="language-javascript">// Step 1: Executing a write with Majority Write Concern & Journaling in mongosh
+db.orders.insertOne(
+  {
+    order_id: "ORD_9910",
+    customer: "Elena",
+    amount: 340.00,
+    status: "paid"
+  },
+  {
+    writeConcern: {
+      w: "majority",
+      j: true,
+      wtimeout: 5000
+    }
+  }
+);
+
+// Step 2: Querying with Majority Read Concern and Secondary Read Preference
+db.orders
+  .find({ status: "paid" })
+  .readConcern("majority")
+  .readPref("secondaryPreferred");</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Stale Reads with Secondary Read Preference:</strong> Secondary nodes replicate data asynchronously. Reading from Secondaries may return slightly stale data. Use <code>readConcern: "majority"</code> to minimize dirty reads.</li>
+          <li><strong>Indefinite Blocking Without wtimeout:</strong> Always specify a <code>wtimeout</code> when using <code>w: "majority"</code>. If secondary nodes go offline, the write operation will block until secondaries recover unless a timeout is configured.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-acid-transactions-and-isolation.html" class="nav-btn">&larr; Previous: ACID Transactions</a>
+          <a href="../10-replication/index.html" class="nav-btn">Next Module: Replication &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

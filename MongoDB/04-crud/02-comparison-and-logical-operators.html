@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Comparison & Logical Condition Operators - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. Comparison &amp; Logical Condition Operators">
+  <meta name="keywords" content="mongodb, comparison, logical, eq, ne, gt, gte, lt, lte, in, nin, and, or, nor, not">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Comparison &amp; Logical Condition Operators</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>MongoDB query criteria use <strong>Comparison Operators</strong> to evaluate values against document fields, and <strong>Logical Condition Operators</strong> to combine multiple expressions into complex boolean conditions.</p>
+
+        <h2>⚡ Comparison Operators</h2>
+        <ul>
+          <li><strong><code>$eq</code> / <code>$ne</code>:</strong> Matches values equal or not equal to a specified value.</li>
+          <li><strong><code>$gt</code> / <code>$gte</code>:</strong> Matches values greater than or greater than or equal to a value.</li>
+          <li><strong><code>$lt</code> / <code>$lte</code>:</strong> Matches values less than or less than or equal to a value.</li>
+          <li><strong><code>$in</code> / <code>$nin</code>:</strong> Matches any or none of the values specified in an array set.</li>
+        </ul>
+
+        <h2>⚡ Logical Condition Operators</h2>
+        <ul>
+          <li><strong><code>$and</code>:</strong> Joins query clauses with a logical AND; returns documents that match all conditions.</li>
+          <li><strong><code>$or</code>:</strong> Joins query clauses with a logical OR; returns documents that match at least one condition.</li>
+          <li><strong><code>$nor</code>:</strong> Joins query clauses with a logical NOR; returns documents that fail all specified conditions.</li>
+          <li><strong><code>$not</code>:</strong> Inverts the effect of a query expression and returns documents that do not match.</li>
+        </ul>
+
+        <h2>💻 Code Examples</h2>
+        <pre><code class="language-javascript">// 1. Comparison with $gte and $in
+db.products.find({
+  price: { $gte: 100, $lte: 500 },
+  category: { $in: ["electronics", "appliances"] }
+});
+
+// 2. Complex Logical $or and $and condition
+db.orders.find({
+  $or: [
+    { status: "urgent" },
+    { $and: [{ totalAmount: { $gt: 1000 } }, { paymentMethod: "credit_card" }] }
+  ]
+});</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-insert-and-read-basics.html" class="nav-btn">&larr; Previous: Insert & Read</a>
+          <a href="03-element-and-evaluation-operators.html" class="nav-btn">Next: Element & Evaluation &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

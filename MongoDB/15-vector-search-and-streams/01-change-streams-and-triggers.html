@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Real-Time Change Streams & Triggers - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Real-Time Change Streams &amp; Triggers">
+  <meta name="keywords" content="mongodb, change streams, watch, triggers, oplog, resume token, event driven">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Real-Time Change Streams &amp; Database Triggers</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Change Streams</strong> allow applications to subscribe to real-time data modifications (inserts, updates, deletes, replaces) on collections, databases, or entire deployment clusters without database polling. They leverage the Oplog and supply <strong>Resume Tokens (<code>_data</code>)</strong> for guaranteed event processing durability across network disconnects.</p>
+
+        <h2>⚡ Architectural Features</h2>
+        <ul>
+          <li><strong>Oplog-Backed Streaming:</strong> Requires MongoDB deployments running as a Replica Set or Sharded Cluster.</li>
+          <li><strong>Pipeline Filtering:</strong> Pass aggregation pipeline stages (e.g., <code>$match</code>) to filter change notifications directly on the database server before sending over the wire.</li>
+          <li><strong>Resume Tokens (<code>_data</code>):</strong> If an event listener disconnects, passing the saved <code>resumeAfter: token</code> allows resuming event consumption exactly where it left off without dropping notifications.</li>
+          <li><strong>Full Document Lookup:</strong> Setting <code>fullDocument: "updateLookup"</code> includes the most current delta document inside update event payloads.</li>
+        </ul>
+
+        <h2>💻 Node.js Change Stream Listener Example</h2>
+        <pre><code class="language-javascript">const { MongoClient } = require("mongodb");
+const client = new MongoClient("mongodb://127.0.0.1:27017");
+
+async function startChangeStream() {
+  await client.connect();
+  const db = client.db("ecommerce");
+  const orders = db.collection("orders");
+
+  // Filter change stream for high-value paid orders
+  const pipeline = [
+    {
+      $match: {
+        operationType: "insert",
+        "fullDocument.totalAmount": { $gte: 500 }
+      }
+    }
+  ];
+
+  const changeStream = orders.watch(pipeline, { fullDocument: "updateLookup" });
+
+  console.log("⚡ Listening for live high-value orders...");
+  for await (const change of changeStream) {
+    console.log("Live Order Inserted:", change.fullDocument);
+    // Save resume token for fault tolerance
+    const resumeToken = change._id;
+  }
+}
+startChangeStream().catch(console.error);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-atlas-search-and-vector-search.html" class="nav-btn">Next: Atlas & Vector Search &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

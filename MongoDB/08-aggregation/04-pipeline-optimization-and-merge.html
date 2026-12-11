@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Pipeline Optimization, Indexing & $merge - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Pipeline Optimization, Indexing &amp; $merge">
+  <meta name="keywords" content="mongodb, aggregation, pipeline optimization, index usage, $merge, $out, allowDiskUse, 100MB limit">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Pipeline Optimization, Indexing &amp; `$merge`</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Optimizing Aggregation Framework pipelines involves leveraging indexes during initial stages (<code>$match</code> and <code>$sort</code>), staying below the 100MB RAM stage limit using <code>allowDiskUse: true</code>, and persisting analytical output results to existing or new collections using <strong><code>$merge</code></strong> or <strong><code>$out</code></strong>.</p>
+
+        <h2>⚡ Pipeline Optimization Best Practices</h2>
+        <ul>
+          <li><strong>Early Filtering & Sorting:</strong> Place <code>$match</code> and <code>$sort</code> as the very first stages in the pipeline so MongoDB can use B-Tree indexes to filter and order documents before passing them down the pipeline.</li>
+          <li><strong>Memory Constraints & <code>allowDiskUse</code>:</strong> Pipeline stages (like <code>$group</code> and <code>$sort</code>) have a 100MB RAM limit per stage. Passing <code>{ allowDiskUse: true }</code> allows MongoDB to spill temporary files to disk when processing large datasets.</li>
+          <li><strong><code>$merge</code> vs <code>$out</code>:</strong>
+            <ul>
+              <li><code>$out</code> — Completely replaces the target output collection.</li>
+              <li><code>$merge</code> — On-the-fly upserting into target collections (supports matching, updating, replacing, or inserting results).</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2>💻 Code Example: On-the-Fly Aggregation Materialization with $merge</h2>
+        <pre><code class="language-javascript">// Persisting daily sales summary results directly into 'daily_sales_summary' collection
+db.orders.aggregate([
+  { $match: { orderDate: { $gte: new ISODate("2025-01-01") } } },
+  {
+    $group: {
+      _id: { date: "$orderDate", category: "$category" },
+      totalRevenue: { $sum: "$totalAmount" },
+      totalOrders: { $sum: 1 }
+    }
+  },
+  {
+    $merge: {
+      into: "daily_sales_summary",
+      on: "_id",
+      whenMatched: "replace",
+      whenNotMatched: "insert"
+    }
+  }
+], { allowDiskUse: true });</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="03-window-operators-and-accumulators.html" class="nav-btn">&larr; Previous: Window Operators</a>
+          <a href="../09-transactions/index.html" class="nav-btn">Next Module: ACID Transactions &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

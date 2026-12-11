@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Production Schema Design Patterns - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Production Schema Design Patterns">
+  <meta name="keywords" content="mongodb, schema patterns, bucket pattern, attribute pattern, subset pattern, extended reference, outlier pattern, schema versioning">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Production Schema Design Patterns</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Production MongoDB applications rely on established <strong>Schema Design Patterns</strong> to optimize working set memory, eliminate unnecessary <code>$lookup</code> joins, handle extreme data outliers, and maintain high performance at scale.</p>
+
+        <h2>⚡ Core Production Design Patterns</h2>
+        <ul>
+          <li><strong>Bucket Pattern:</strong> Groups time-series or streaming event data into time-bounded document buckets (e.g., 1 hour per document) to compress index sizes and stay well below the 16MB document size limit.</li>
+          <li><strong>Attribute Pattern:</strong> Standardizes key-value arrays (e.g., <code>attributes: [{ k: "color", v: "red" }]</code>) when documents have hundreds of sparse, non-standard fields.</li>
+          <li><strong>Subset Pattern:</strong> Embeds only the most frequently accessed subset of data (e.g., top 10 recent reviews) in the main document, storing the remaining thousands of historical reviews in a separate collection.</li>
+          <li><strong>Extended Reference Pattern:</strong> Duplicates frequently queried immutable fields (e.g., customer name and shipping address) directly inside the order document to eliminate cross-collection joins.</li>
+          <li><strong>Outlier Pattern:</strong> Handles rare high-volume entities (e.g., a celebrity with 10 million followers) by flagging the document with an <code>has_extra_followers: true</code> field pointing to overflow documents.</li>
+          <li><strong>Schema Versioning Pattern:</strong> Includes a <code>schema_version: 2</code> field in documents, allowing legacy and upgraded application code paths to coexist seamlessly without blocking database migrations.</li>
+        </ul>
+
+        <h2>💻 Code Example: Bucket Pattern for IoT Telemetry</h2>
+        <pre><code class="language-javascript">// Bucket Pattern: Grouping 1 hour of sensor readings into a single document
+db.sensor_buckets.updateOne(
+  {
+    sensor_id: "SENSOR_881",
+    day: new ISODate("2025-01-01T00:00:00Z"),
+    count: { $lt: 60 } // Max 60 readings per hourly bucket document
+  },
+  {
+    $push: { readings: { timestamp: new Date(), temp: 22.4, humidity: 55 } },
+    $inc: { count: 1, sum_temp: 22.4 }
+  },
+  { upsert: true }
+);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-schema-validation-and-patterns.html" class="nav-btn">&larr; Previous: Schema Validation</a>
+          <a href="../07-indexing/index.html" class="nav-btn">Next Module: Indexing &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

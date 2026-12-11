@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 Updates with Aggregation Pipeline - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="05. Updates with Aggregation Pipeline">
+  <meta name="keywords" content="mongodb, update, aggregation pipeline, updateMany, $set, $unset, $replaceRoot, conditional update">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>05. Updates with Aggregation Pipeline</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Introduced in MongoDB 4.2+, <strong>Updates with Aggregation Pipeline</strong> allow developers to use aggregation stages (`$set`, `$unset`, `$replaceRoot`, `$project`) inside <code>updateOne()</code>, <code>updateMany()</code>, and <code>findAndModify()</code> calls. This enables conditional field updates, calculating new field values based on existing document fields, and string concatenation directly within database update operations.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Traditional update syntax (`$set: { total: 100 }`) can only write static values. By passing an array `[ { $set: ... } ]` to `updateMany()`, you can write dynamic conditional expressions (e.g. `$cond`) that reference existing document fields in a single atomic update.</p>
+
+        <h3>Hindi</h3>
+        <p>Aggregation Pipeline Updates ke dwaara hum existing fields ke values par conditional calculation karke fields update kar sakte hain. Iske liye `updateMany({}, [ { $set: ... } ])` mein array bracket passar kiya jata hai.</p>
+
+        <h3>Marathi</h3>
+        <p>MongoDB 4.2+ madhe Pipeline Update waaparun existing fields vr math calculations, conditional `$cond` ani string join atomic padhatine karta yetat.</p>
+
+        <h3>Hinglish</h3>
+        <p>Pehle do field ko add karke tisre field mein save karne ke liye application code likhna padta tha, ab pipeline update se single atomic query mein ho jata hai.</p>
+
+        <h2>⚡ Dynamic Field Calculation & Conditional Updates</h2>
+        <pre><code class="language-javascript">// 1. Calculate 'totalPrice' dynamically from 'price' * 'quantity'
+db.orders.updateMany(
+  { status: "PENDING" },
+  [
+    {
+      $set: {
+        totalPrice: { $multiply: ["$price", "$quantity"] },
+        updatedAt: "$$NOW"
+      }
+    }
+  ]
+);
+
+// 2. Conditional Tier Upgrade based on 'totalSpent' field value
+db.customers.updateMany(
+  {},
+  [
+    {
+      $set: {
+        tier: {
+          $cond: {
+            if: { $gte: ["$totalSpent", 1000] },
+            then: "GOLD",
+            else: "SILVER"
+          }
+        }
+      }
+    }
+  ]
+);</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Array Brackets syntax:</strong> Notice the square brackets `[ { $set: ... } ]`. Passing an array signals to MongoDB that the second parameter is an aggregation pipeline, not a standard update operator document.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../06-schemas/index.html" class="nav-btn">Next Module: Schema Design & Validation &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

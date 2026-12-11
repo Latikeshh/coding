@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Time-Series & Capped Collections - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Time-Series &amp; Capped Collections">
+  <meta name="keywords" content="mongodb, time series collections, capped collections, iot, telemetry, granularity, tailable cursor, expireafterseconds">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Time-Series &amp; Capped Collections</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>MongoDB provides specialized collection types optimized for high-volume sequential data. <strong>Time-Series Collections</strong> (introduced in MongoDB 5.0+) efficiently store sequences of measurements or events over time (IoT, financial ticks, telemetry). <strong>Capped Collections</strong> are fixed-size circular buffers that automatically overwrite older entries when full and support real-time <strong>Tailable Cursors</strong>.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Time-Series collections optimize query performance and storage density by organizing measurements into compressed, columnar internal bucket documents based on a designated <code>timeField</code>, optional <code>metaField</code>, and <code>granularity</code> setting. Capped collections maintain strict insertion order and guarantee fixed memory overhead.</p>
+
+        <h3>Hindi</h3>
+        <p>Time-Series collections me IoT sensor data, stock prices, ya log events ko efficiently store kiya jata hai. MongoDB pichhe se data ko compress karke time buckets me store karta hai jisse storage size bohot kam ho jata hai. Capped collections fixed size ki collections hoti hain jo log management ke liye use hoti hain.</p>
+
+        <h3>Marathi</h3>
+        <p>Time-Series Collections mule IoT ani log data cha storage 70% ne kam hoto. Direct `timeField` aani `granularity` set karun data automatic expire karata yeto.</p>
+
+        <h3>Hinglish</h3>
+        <p>Agar aapko high-speed sensor telemetry ya real-time server logs store karne hain, toh standard collection ki jagah Time-Series ya Capped collection best solution hai.</p>
+
+        <h2>⚡ Key Technical Specifications</h2>
+        <ul>
+          <li><strong>Time-Series Parameters:</strong>
+            <ul>
+              <li><code>timeField</code>: Required top-level date field storing event timestamps.</li>
+              <li><code>metaField</code>: Optional field identifying the metadata key (e.g., <code>sensor_id</code> or <code>device_mac</code>).</li>
+              <li><code>granularity</code>: Expected time delta between consecutive measurements (<code>"seconds"</code>, <code>"minutes"</code>, or <code>"hours"</code>).</li>
+            </ul>
+          </li>
+          <li><strong>Capped Collections Features:</strong>
+            <ul>
+              <li>Fixed byte size (<code>size</code> in bytes) and optional max document count (<code>max</code>).</li>
+              <li>Supports <strong>Tailable Cursors</strong> that remain open and stream new documents as they are inserted.</li>
+              <li>Individual document deletion is prohibited.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h2>💻 Production Example: Time-Series & Capped Collections</h2>
+        <pre><code class="language-javascript">// Step 1: Creating a Time-Series Collection for IoT Weather Telemetry
+db.createCollection("weather_telemetry", {
+  timeseries: {
+    timeField: "timestamp",
+    metaField: "sensor_id",
+    granularity: "seconds"
+  },
+  expireAfterSeconds: 2592000 // Automatically purge data after 30 days
+});
+
+// Inserting IoT sensor measurements
+db.weather_telemetry.insertMany([
+  {
+    sensor_id: "SENSOR_ALPHA_01",
+    timestamp: new ISODate("2025-01-01T12:00:00Z"),
+    metrics: { temperature: 24.5, humidity: 62.1 }
+  },
+  {
+    sensor_id: "SENSOR_ALPHA_01",
+    timestamp: new ISODate("2025-01-01T12:00:05Z"),
+    metrics: { temperature: 24.6, humidity: 62.0 }
+  }
+]);
+
+// Step 2: Creating a Capped Collection for System Event Logging
+db.createCollection("audit_logs", {
+  capped: true,
+  size: 10485760, // 10 MB maximum storage cap
+  max: 5000       // Maximum 5000 documents
+});
+
+// Tailable Cursor stream in Node.js / mongosh
+const cursor = db.audit_logs.find({}, { tailable: true, awaitData: true });
+while (cursor.hasNext()) {
+  console.log("⚡ Live Log Streamed:", cursor.next());
+}</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Immutable Time/Meta Fields:</strong> In Time-Series collections, you cannot modify or change the value of the designated <code>timeField</code> or <code>metaField</code>.</li>
+          <li><strong>Granularity Selection:</strong> Choose <code>granularity</code> carefully. Setting <code>seconds</code> for data reported once every hour will create suboptimal internal bucket sizes.</li>
+          <li><strong>No Deletions in Capped Collections:</strong> Do not use capped collections if your application logic requires deleting or resizing individual documents.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-objectid-internals.html" class="nav-btn">&larr; Previous: ObjectId Internals</a>
+          <a href="../04-crud/index.html" class="nav-btn">Next Module: CRUD Operations &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

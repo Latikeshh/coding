@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Oplog PITR & Zero-Downtime Migration - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. Oplog Point-In-Time Recovery &amp; Zero-Downtime Migration">
+  <meta name="keywords" content="mongodb, pitr, oplog, oplogLimit, mongosync, migration, replication, zero downtime, timestamp">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Oplog Point-In-Time Recovery &amp; Zero-Downtime Migration</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Point-In-Time Recovery (PITR)</strong> enables database restoration to an exact millisecond timestamp prior to a catastrophic incident (such as an accidental <code>db.collection.drop()</code>). It works by restoring a base snapshot and replaying sequential write operations from the replication <code>local.oplog.rs</code> collection up to the exact target BSON Timestamp. For continuous cluster migrations across self-hosted and cloud providers, <strong><code>mongosync</code></strong> executes zero-downtime live replication.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>By tailing the oplog, backup tools record every idempotent state change. Restoring with <code>mongorestore --oplogLimit="&lt;seconds&gt;:&lt;inc&gt;"</code> replays transactions sequentially, halting right before an accidental deletion operation.</p>
+
+        <h3>Hindi</h3>
+        <p>Agar kisi developer dwara galati se poora collection delete ho jata hai, to Oplog Point-In-Time Recovery (PITR) ke dwara hum database ko us galati se thik 1 second pehle ki state mein wapas restore kar sakte hain.</p>
+
+        <h3>Marathi</h3>
+        <p>Point-In-Time Recovery (PITR) cha waapar karun Oplog replay द्वारे exact timestamp var database restore karta eto. Live migration saathi `mongosync` cha waapar hoto.</p>
+
+        <h3>Hinglish</h3>
+        <p>`mongosync` source aur destination cluster ke beech continuously write events copy karta hai. Jab replication lag zero hota hai, tab cutover perform karke zero-downtime migration achieve hota hai.</p>
+
+        <h2>⚡ PITR Oplog Replay via <code>mongorestore</code></h2>
+        <pre><code class="language-bash"># 1. Inspect local.oplog.rs in mongosh to find the exact drop timestamp
+# Example BSON Timestamp: Timestamp(1709280000, 1)
+
+# 2. Restore base dump and replay oplog up to exact Timestamp limit
+mongorestore \
+  --uri="mongodb://admin:secret@127.0.0.1:27017" \
+  --oplogReplay \
+  --oplogLimit="1709280000:1" \
+  /var/backups/base_snapshot/</code></pre>
+
+        <h2>💻 Zero-Downtime Cluster Migration with <code>mongosync</code></h2>
+        <pre><code class="language-json">// mongosync_config.json configuration file
+{
+  "source": "mongodb://admin:secret@source-cluster.net:27017",
+  "destination": "mongodb://admin:secret@target-cluster.net:27017",
+  "verbosity": "INFO"
+}</code></pre>
+        <pre><code class="language-bash"># Start mongosync continuous live synchronization service
+mongosync --config mongosync_config.json
+
+# Check sync status via HTTP REST endpoint
+curl http://localhost:27182/api/v1/progress
+
+# Execute cutover when lag reaches 0
+curl -X POST http://localhost:27182/api/v1/commit</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Oplog Window Sizing:</strong> Ensure `local.oplog.rs` size is large enough to hold at least 24 to 72 hours of write operations. If the oplog rolls over too fast, PITR gaps occur.</li>
+          <li><strong>Index Build Locks during Sync:</strong> Ensure secondary node index builds do not block `mongosync` CDC (Change Data Capture) event streams during live cutovers.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../19-atlas-cloud-app-services-and-edge-sync/index.html" class="nav-btn">Next Module: Atlas Cloud & Edge Sync &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

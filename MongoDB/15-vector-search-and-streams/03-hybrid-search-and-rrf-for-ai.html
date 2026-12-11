@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Hybrid Search & Reciprocal Rank Fusion for AI - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Hybrid Search &amp; Reciprocal Rank Fusion for AI">
+  <meta name="keywords" content="mongodb, hybrid search, RRF, reciprocal rank fusion, vector search, atlas search, BM25, RAG, AI agents">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Hybrid Search &amp; Reciprocal Rank Fusion for AI</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Hybrid Search</strong> combines traditional keyword-based full-text BM25 search (<code>$search</code>) with semantic dense vector search (<code>$vectorSearch</code>). By utilizing <strong>Reciprocal Rank Fusion (RRF)</strong> in MongoDB Aggregation pipelines, AI applications deliver highly relevant context to Large Language Models (LLMs) in RAG architectures.</p>
+
+        <h2>⚡ Hybrid Search Mechanics</h2>
+        <ul>
+          <li><strong>Why Hybrid Search?:</strong> Keyword search excels at specific product IDs, exact name matches, or technical jargon. Vector search excels at conceptual understanding, synonyms, and natural language intent.</li>
+          <li><strong>Reciprocal Rank Fusion (RRF):</strong> Re-ranks documents by combining position ranks from both search pipelines using the formula <code>RRF_Score = 1 / (60 + rank_keyword) + 1 / (60 + rank_vector)</code>.</li>
+          <li><strong>Metadata Pre-Filtering:</strong> Filters vector search candidates by structured fields (e.g., price, date range, or user permissions) before computing high-dimensional vector distances.</li>
+        </ul>
+
+        <h2>💻 Hybrid Search RRF Aggregation Pipeline Example</h2>
+        <pre><code class="language-javascript">// Executing Hybrid Search using $facet and RRF scoring stage
+db.documents.aggregate([
+  {
+    $facet: {
+      vectorSearchStage: [
+        {
+          $vectorSearch: {
+            index: "vector_index",
+            path: "embedding",
+            queryVector: [0.012, -0.043, /* ... */],
+            numCandidates: 100,
+            limit: 10
+          }
+        }
+      ],
+      keywordSearchStage: [
+        {
+          $search: {
+            index: "text_index",
+            text: { query: "database replication", path: "content" }
+          }
+        },
+        { $limit: 10 }
+      ]
+    }
+  }
+]);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-atlas-search-and-vector-search.html" class="nav-btn">&larr; Previous: Vector Search</a>
+          <a href="../index.html" class="nav-btn">Back to MongoDB Course Index &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

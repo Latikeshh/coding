@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Array Query Operators - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Array Query Operators">
+  <meta name="keywords" content="mongodb, array operators, elemMatch, all, size, sub-documents">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Array Query Operators</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Array Query Operators</strong> allow querying documents based on array contents, checking exact sequence subsets (<code>$all</code>), exact array lengths (<code>$size</code>), or matching multiple criteria on individual embedded sub-document array elements (<code>$elemMatch</code>).</p>
+
+        <h2>⚡ Key Array Operators</h2>
+        <ul>
+          <li><strong><code>$elemMatch</code>:</strong> Matches documents that contain an array field with at least one element that satisfies <em>all</em> specified query criteria simultaneously.</li>
+          <li><strong><code>$all</code>:</strong> Matches arrays that contain all specified elements regardless of sequence or extra elements.</li>
+          <li><strong><code>$size</code>:</strong> Matches documents where an array field contains the exact specified number of elements.</li>
+        </ul>
+
+        <h2>💻 Code Examples</h2>
+        <pre><code class="language-javascript">// 1. Matching sub-document array elements where single element meets ALL criteria
+db.orders.find({
+  items: {
+    $elemMatch: { product_id: "P_100", quantity: { $gte: 2 }, price: { $lt: 50 } }
+  }
+});
+
+// 2. Querying array containing all specified elements ($all)
+db.products.find({
+  tags: { $all: ["apparel", "winter", "sale"] }
+});
+
+// 3. Exact array length matching ($size)
+db.teams.find({
+  members: { $size: 5 }
+});</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="03-element-and-evaluation-operators.html" class="nav-btn">&larr; Previous: Element & Evaluation</a>
+          <a href="05-projections-and-field-selection.html" class="nav-btn">Next: Projections & Field Selection &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

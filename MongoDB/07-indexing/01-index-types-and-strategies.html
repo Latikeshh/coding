@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Index Types & Strategies - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Index Types &amp; ESR Rule Strategies">
+  <meta name="keywords" content="mongodb, 01 index types and strategies, esr, range, navigation, index, equality, strategies, the, sort, rule, types, 01-index-types-and-strategies, amp">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Index Types &amp; ESR Rule Strategies</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>The ESR Rule (Equality, Sort, Range)</h2>
+        <p>When creating compound indexes, place fields matched with <strong>Equality</strong> filters first, followed by <strong>Sort</strong> fields, and finally <strong>Range</strong> filters.</p>
+
+        <pre><code class="language-javascript">// Compound Index following ESR Rule: category (E), score (S), price (R)
+db.products.createIndex(
+  { category: 1, score: -1, price: 1 },
+  { name: "idx_category_score_price" }
+);
+
+// TTL Index for auto-deleting sessions after 1 hour (3600 seconds)
+db.sessions.createIndex(
+  { createdAt: 1 },
+  { expireAfterSeconds: 3600 }
+);
+
+// Geospatial 2dsphere Index
+db.places.createIndex({ location: "2dsphere" });</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-explain-plans-and-tuning.html" class="nav-btn">Next: explain() &amp; Tuning &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

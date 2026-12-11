@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Array Positional & Filtered Updates - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Array Positional &amp; Filtered Updates">
+  <meta name="keywords" content="mongodb, updates, array, positional operator, arrayFilters, $[], $[identifier]">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Array Positional &amp; Filtered Updates</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Updating nested elements inside array documents is accomplished using three positional update variants: <strong>First Matching Positional Operator (<code>$</code>)</strong>, <strong>All Elements Positional Operator (<code>$[]</code>)</strong>, and <strong>Filtered Positional Operator (<code>$[&lt;identifier&gt;]</code> with <code>arrayFilters</code>)</strong>.</p>
+
+        <h2>⚡ Positional Operator Mechanics</h2>
+        <ul>
+          <li><strong><code>$</code> Operator:</strong> Acts as a placeholder for the <em>first</em> array element that matches the query document predicate.</li>
+          <li><strong><code>$[]</code> Operator:</strong> Modifies <em>all</em> elements in the specified array field for all documents matching the query filter.</li>
+          <li><strong><code>$[&lt;identifier&gt;]</code> with <code>arrayFilters</code>:</strong> Selectively targets and updates only those array elements that satisfy custom condition expressions defined in the <code>arrayFilters</code> array.</li>
+        </ul>
+
+        <h2>💻 Production Code Examples</h2>
+        <pre><code class="language-javascript">// 1. Updating FIRST matching array item using $
+db.grades.updateOne(
+  { student_id: 101, "scores.type": "quiz" },
+  { $set: { "scores.$.score": 95 } }
+);
+
+// 2. Modifying ALL elements in an array using $[]
+db.products.updateMany(
+  { category: "clearance" },
+  { $mul: { "prices.$[]": 0.8 } }
+);
+
+// 3. Updating specific array items selectively using filtered $[elem] + arrayFilters
+db.students.updateMany(
+  { gradeLevel: 10 },
+  { $inc: { "scores.$[elem].score": 5 } },
+  { arrayFilters: [{ "elem.score": { $lt: 60 } }] }
+);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-delete-and-bulk-write.html" class="nav-btn">&larr; Previous: Delete & Bulk Write</a>
+          <a href="../06-schemas/index.html" class="nav-btn">Next Module: Schema Design &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

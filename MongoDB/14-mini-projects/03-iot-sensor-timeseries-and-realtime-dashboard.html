@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Capstone: IoT Sensor Time-Series & Real-Time Dashboard - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Capstone: IoT Sensor Time-Series &amp; Real-Time Dashboard">
+  <meta name="keywords" content="mongodb, mini project, iot, time series, bucket pattern, change streams, websockets, real time dashboard">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Capstone: IoT Sensor Time-Series &amp; Real-Time Dashboard</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Project Overview</h2>
+        <p>In this end-to-end capstone mini-project, build a production-grade <strong>IoT Sensor Monitoring System</strong>. You will create a <strong>MongoDB Time-Series Collection</strong> using the Bucket Pattern to store high-frequency telemetry readings (temperature, humidity, pressure), compute real-time analytical window aggregations (`$setWindowFields`), and stream live sensor telemetry alerts to a web dashboard using <strong>MongoDB Change Streams & Socket.io WebSockets</strong>.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Storing millions of raw sensor measurements per minute causes collection bloat. MongoDB Time-Series collections compress data internally using columnar storage, reducing storage footprint by up to 70% while accelerating time-bucketed aggregations.</p>
+
+        <h3>Hindi</h3>
+        <p>Is project mein hum IoT sensors ka telemetry data Time-Series Collection mein write karenge. Real-time alerts broadcast karne ke liye MongoDB Change Streams `watch()` ko Socket.io WebSocket server ke sath integrate kiya jata hai.</p>
+
+        <h3>Marathi</h3>
+        <p>IoT Sensor telemetry project mhadhe MongoDB Time-Series collection ani Change Streams cha waapar karun real-time live web dashboard build kela jaato.</p>
+
+        <h3>Hinglish</h3>
+        <p>Time-series collection create karne ke liye `timeField: "timestamp"` aur `granularity: "seconds"` define karte hain, jisse automatic internal bucket compression active ho jata hai.</p>
+
+        <h2>💻 Step 1: Create Time-Series Collection in `mongosh`</h2>
+        <pre><code class="language-javascript">// Create optimized Time-Series Collection
+db.createCollection("sensor_telemetry", {
+  timeseries: {
+    timeField: "timestamp",
+    metaField: "metadata",
+    granularity: "seconds"
+  }
+});
+
+// Insert Telemetry Reading
+db.sensor_telemetry.insertOne({
+  timestamp: new Date(),
+  metadata: { sensorId: "SENSOR-101", location: "Factory Floor 1" },
+  metrics: { temperature: 78.5, humidity: 45.2, pressure: 1013.25 }
+});</code></pre>
+
+        <h2>💻 Step 2: Real-Time WebSocket Server (Node.js + Change Streams)</h2>
+        <pre><code class="language-javascript">const express = require("express");
+const http = require("http");
+const { Server } = require("socket.io");
+const { MongoClient } = require("mongodb");
+
+const app = express();
+const server = http.createServer(app);
+const io = new Server(server, { cors: { origin: "*" } });
+
+const client = new MongoClient("mongodb://127.0.0.1:27017");
+
+async function startIoTBridge() {
+  await client.connect();
+  const db = client.db("iot_db");
+  const collection = db.collection("sensor_telemetry");
+
+  console.log("Connected to MongoDB. Listening for real-time Change Streams...");
+
+  // Listen for real-time sensor inserts via Change Streams
+  const changeStream = collection.watch([
+    { $match: { operationType: "insert" } }
+  ]);
+
+  changeStream.on("change", (change) => {
+    const sensorData = change.fullDocument;
+    console.log(`Live Telemetry Broadcast: Sensor ${sensorData.metadata.sensorId}`);
+
+    // Broadcast live sensor data to connected React / Vue web clients
+    io.emit("telemetry_update", sensorData);
+  });
+}
+
+startIoTBridge();
+server.listen(4000, () => console.log("IoT WebSocket Server running on port 4000"));</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../15-vector-search-and-streams/index.html" class="nav-btn">Next Module: Vector Search & Streams &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

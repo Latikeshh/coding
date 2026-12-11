@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Covered Queries & Partial Indexes - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Covered Queries &amp; Partial Indexes">
+  <meta name="keywords" content="mongodb, covered query, partial index, sparse index, partialFilterExpression, totalDocsExamined, index intersection">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Covered Queries &amp; Partial Indexes</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>A <strong>Covered Query</strong> is a query that can be satisfied entirely from index keys without fetching BSON documents from disk or WiredTiger RAM cache (<code>totalDocsExamined: 0</code>). <strong>Partial Indexes</strong> index only documents that satisfy a specified filter expression, dramatically reducing index storage overhead and RAM usage.</p>
+
+        <h2>⚡ Covered Queries & Partial Index Rules</h2>
+        <ul>
+          <li><strong>Covered Query Criteria:</strong> All fields in the query predicate <em>and</em> the projection must be part of the same compound index, and the <code>_id</code> field must be explicitly suppressed (`_id: 0`).</li>
+          <li><strong>Partial Indexes (<code>partialFilterExpression</code>):</strong> Only index a subset of documents (e.g., active orders or users with premium subscriptions), saving RAM and write amplification.</li>
+          <li><strong>Sparse Indexes:</strong> Only contains entries for documents that actually have the indexed field.</li>
+          <li><strong>Index Intersection:</strong> MongoDB can use two separate single-field indexes together to satisfy a query, though compound indexes remain significantly faster.</li>
+        </ul>
+
+        <h2>💻 Code Examples</h2>
+        <pre><code class="language-javascript">// 1. Creating a Partial Index (Indexes ONLY active users)
+db.users.createIndex(
+  { email: 1 },
+  { partialFilterExpression: { status: "active" }, unique: true }
+);
+
+// 2. Executing a Covered Query (totalDocsExamined: 0 in explain plan)
+// Compound Index: { country: 1, age: 1, name: 1 }
+db.users.find(
+  { country: "US", age: { $gte: 21 } },
+  { name: 1, age: 1, country: 1, _id: 0 }
+);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="03-specialized-indexes-text-ttl-geospatial.html" class="nav-btn">&larr; Previous: Specialized Indexes</a>
+          <a href="../08-aggregation/index.html" class="nav-btn">Next Module: Aggregation &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Embedding vs Referencing - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Embedding vs Referencing Relationships">
+  <meta name="keywords" content="mongodb, 01 embedding vs referencing, navigation, relationships, 01-embedding-vs-referencing, referencing, embedding">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Embedding vs Referencing Relationships</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <p>Choose <strong>Embedding</strong> for data queried together and bounded growth (1:Few). Choose <strong>Referencing</strong> for unbounded growth (1:Many / N:M) or frequently updated independent entities.</p>
+
+        <pre><code class="language-javascript">// 1. Embedded Document Schema (Fast Single-Read Query)
+{
+  _id: ObjectId("65913e..."),
+  name: "Jane Doe",
+  address: { street: "123 Main St", city: "NYC", zip: "10001" } // Embedded
+}
+
+// 2. Referenced Document Schema (Unbounded Growth)
+{
+  _id: ObjectId("65913e..."),
+  title: "MongoDB Masterclass",
+  author_id: ObjectId("65913e99...") // Reference to Users collection
+}</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-schema-validation-and-patterns.html" class="nav-btn">Next: Validation &amp; Patterns &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 ACID Transactions & Isolation Levels - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. ACID Transactions &amp; Isolation Levels">
+  <meta name="keywords" content="mongodb, acid transactions, sessions, wiredtiger, snapshot isolation, read concern, write concern, rollback, commit, mongosh">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. ACID Transactions &amp; Isolation Levels</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>MongoDB supports <strong>multi-document ACID transactions</strong> across multiple operations, collections, and databases within Replica Sets and Sharded Clusters. While single-document operations in MongoDB are inherently atomic, multi-document transactions allow developers to execute complex workflows (such as financial transfers) with full <strong>Atomicity, Consistency, Isolation, and Durability</strong> guarantees.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Multi-document transactions guarantee that either all modifications within a session succeed, or none take effect. MongoDB utilizes <strong>Snapshot Isolation</strong>, ensuring that operations inside a transaction read a consistent snapshot of data without seeing uncommitted writes from other concurrent operations.</p>
+
+        <h3>Hindi</h3>
+        <p>Multi-document transactions ensure karte hain ki ya toh saare database operations ek saath successful honge ya fir koi bhi changes apply nahi honge (all-or-nothing). Snapshot isolation ke dwara transaction ke dauran data ki ek consistent state read hoti hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Multi-document transactions dwara sarv operations ekach veli execute hotat kiwa sagle rollback hotat. Technical bhashat yala Snapshot Isolation mhatle jate, jyamaule concurrent reads war kontaahi vaait parinam hot nahi.</p>
+
+        <h3>Hinglish</h3>
+        <p>Banking applications me jab Account A se Account B me money transfer karna ho, toh <code>startSession()</code> aur <code>startTransaction()</code> ka use karke guarantee di jati hai ki dono updates ek saath commit honge ya rollback.</p>
+
+        <h2>⚡ Key Mechanics & Snapshot Isolation</h2>
+        <ul>
+          <li><strong>Session Lifecycle:</strong> Every transaction runs within an explicit client <code>ClientSession</code>.</li>
+          <li><strong>Snapshot Isolation:</strong> Reads inside the transaction return data committed before the transaction's read timestamp.</li>
+          <li><strong>Two-Phase Commit (2PC):</strong> Used internally by WiredTiger and `mongos` query routers to coordinate atomic writes across replica set nodes and cluster shards.</li>
+          <li><strong>Read Concern & Write Concern:</strong> Transactions enforce <code>readConcern: "snapshot"</code> and <code>writeConcern: { w: "majority" }</code> for durability.</li>
+        </ul>
+
+        <h2>💻 Production Example: Financial Money Transfer</h2>
+        <pre><code class="language-javascript">// Executing a multi-document ACID transaction in mongosh
+const session = db.getMongo().startSession();
+
+// Start transaction with explicit snapshot isolation and majority write concern
+session.startTransaction({
+  readConcern: { level: "snapshot" },
+  writeConcern: { w: "majority" },
+  maxCommitTimeMS: 5000
+});
+
+try {
+  const bankDb = session.getDatabase("bank");
+  const accounts = bankDb.accounts;
+  const auditLogs = bankDb.audit_logs;
+
+  // Step 1: Deduct balance from sender account
+  const deductResult = accounts.updateOne(
+    { _id: "ACC_USER_A", balance: { $gte: 500 } },
+    { $inc: { balance: -500 } },
+    { session }
+  );
+
+  if (deductResult.modifiedCount === 0) {
+    throw new Error("Insufficient funds or invalid sender account!");
+  }
+
+  // Step 2: Credit balance to receiver account
+  accounts.updateOne(
+    { _id: "ACC_USER_B" },
+    { $inc: { balance: 500 } },
+    { session }
+  );
+
+  // Step 3: Insert audit log entry
+  auditLogs.insertOne(
+    {
+      from: "ACC_USER_A",
+      to: "ACC_USER_B",
+      amount: 500,
+      timestamp: new Date()
+    },
+    { session }
+  );
+
+  // Commit all writes atomically across the cluster
+  session.commitTransaction();
+  console.log("Transaction committed successfully!");
+} catch (error) {
+  console.error("Transaction failed! Aborting changes...", error.message);
+  session.abortTransaction();
+} finally {
+  session.endSession();
+}</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Schema Design First:</strong> Multi-document transactions carry performance overhead. Design schemas using embedded documents whenever possible so operations remain single-document atomic.</li>
+          <li><strong>60-Second Transaction Limit:</strong> By default, transactions expire after 60 seconds (<code>transactionLifetimeLimitSeconds</code>). Keep transaction blocks short and fast.</li>
+          <li><strong>DDL Operations Prohibited:</strong> You cannot create collections or indexes inside an active transaction. Pre-create collections before initiating transactions.</li>
+          <li><strong>Error Handling:</strong> Production drivers must implement automatic retry logic for <code>TransientTransactionError</code> and <code>UnknownTransactionCommitResult</code>.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../10-replication/index.html" class="nav-btn">Next: Replication & High Availability &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

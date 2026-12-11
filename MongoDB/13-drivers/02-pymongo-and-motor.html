@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 PyMongo & Motor (Python MongoDB Drivers) - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. Python Integration: PyMongo &amp; Motor Async">
+  <meta name="keywords" content="mongodb, python, pymongo, motor, async, asyncio, fastapi, bson, connection pool">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Python Integration: PyMongo &amp; Motor Async</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Python applications interact with MongoDB using either <strong>PyMongo</strong> (the official synchronous Python driver for Django, Flask, or CLI scripts) or <strong>Motor</strong> (the official asynchronous driver built on <code>asyncio</code> for high-concurrency frameworks like FastAPI or Sanic).</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>PyMongo converts BSON documents directly into native Python dictionaries, lists, and <code>datetime</code> objects. Motor wraps PyMongo with non-blocking <code>async</code> / <code>await</code> syntax, allowing thousands of concurrent web requests without blocking the event loop.</p>
+
+        <h3>Hindi</h3>
+        <p>Python me MongoDB connect karne ke do tarike hain: **PyMongo** (synchronous / blocking) jo traditional scripts aur Django me use hota hai, aur **Motor** (asynchronous / non-blocking) jo FastAPI aur `asyncio` applications ke saath best kaam karta hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Python sah MongoDB waapartana PyMongo sync driver mhanun waaparlla jato tar FastAPI kiva Asyncio web apps saathi Motor async driver cha waapar kela jato.</p>
+
+        <h3>Hinglish</h3>
+        <p>Agar aap FastAPI ya Tornado use kar rahe hain toh hamesha `motor.motor_asyncio` use karein taaki database I/O web server ko freeze na kare.</p>
+
+        <h2>⚡ PyMongo vs Motor Comparison</h2>
+        <ul>
+          <li><strong>PyMongo (Sync):</strong> Simple, thread-safe, direct dictionary mapping, built-in connection pool management.</li>
+          <li><strong>Motor (Async):</strong> Non-blocking coroutines, uses <code>await</code> for all database I/O operations, integrates natively with Python's <code>asyncio</code> event loop.</li>
+          <li><strong>BSON Type Conversion:</strong> Handles Python <code>datetime.datetime</code>, <code>bson.objectid.ObjectId</code>, and <code>bson.decimal128.Decimal128</code> automatically.</li>
+        </ul>
+
+        <h2>💻 Production Example: Synchronous PyMongo & Async Motor</h2>
+        <pre><code class="language-python"># 1. Synchronous Integration with PyMongo
+from pymongo import MongoClient
+import datetime
+
+# Establish connection pool
+sync_client = MongoClient("mongodb://localhost:27017/", maxPoolSize=50)
+db = sync_client["store_db"]
+
+# Inserting document
+product_doc = {
+    "title": "Wireless Gaming Mouse",
+    "price": 59.99,
+    "category": "Electronics",
+    "created_at": datetime.datetime.now(datetime.timezone.utc)
+}
+result = db.products.insert_one(product_doc)
+print(f"Inserted Product ID: {result.inserted_id}")
+
+# Querying documents
+for product in db.products.find({"price": {"$gte": 50}}):
+    print(product["title"], product["price"])
+
+
+# 2. Asynchronous Integration with Motor & asyncio
+import asyncio
+from motor.motor_asyncio import AsyncIOMotorClient
+
+async def run_async_operations():
+    # Initialize async client
+    async_client = AsyncIOMotorClient("mongodb://localhost:27017/")
+    async_db = async_client["store_db"]
+
+    # Async insert
+    new_user = {"username": "alex_py", "email": "alex@example.com"}
+    res = await async_db.users.insert_one(new_user)
+    print(f"Async User Inserted: {res.inserted_id}")
+
+    # Async query iteration with async for loop
+    cursor = async_db.users.find({"email": {"$regex": "@example.com$"}})
+    async for user_doc in cursor:
+        print("Found User:", user_doc["username"])
+
+# Run async loop
+asyncio.run(run_async_operations())</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Blocking Event Loops:</strong> Never use synchronous PyMongo (<code>MongoClient</code>) inside an <code>async def</code> FastAPI route. Doing so blocks the entire async event loop, destroying web server concurrency.</li>
+          <li><strong>ObjectId JSON Serialization:</strong> Pydantic and FastAPI cannot serialize <code>bson.ObjectId</code> directly to JSON. Convert ObjectIds to strings (<code>str(doc["_id"])</code>) or define custom Pydantic ObjectId validators.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-node-driver-and-mongoose.html" class="nav-btn">&larr; Previous: Node.js & Mongoose</a>
+          <a href="../14-mini-projects/index.html" class="nav-btn">Next: Practical Mini-Projects &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

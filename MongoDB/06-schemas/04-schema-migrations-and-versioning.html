@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Schema Migrations & Versioning Patterns - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Schema Migrations &amp; Versioning Patterns">
+  <meta name="keywords" content="mongodb, schema, migration, schemaVersion, zero downtime, lazy migration, dual write, refactoring">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Schema Migrations &amp; Versioning Patterns</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Although MongoDB supports flexible dynamic schemas, evolving production application requirements necessitate structural schema refactoring. **Zero-Downtime Schema Migration** uses the **Schema Versioning Pattern** (storing a <code>schemaVersion</code> integer field inside documents) combined with **Lazy Migration** or **Dual-Write / Shadow-Read Strategies** to upgrade database schemas without taking applications offline.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>In relational SQL databases, `ALTER TABLE` locks tables and forces application downtime. In MongoDB, application code handles multiple schema versions concurrently: documents are lazily upgraded to the new schema format whenever they are fetched and saved by users.</p>
+
+        <h3>Hindi</h3>
+        <p>MongoDB mein Schema upgrade bina application downtime ke kiya jata hai. Document mein `schemaVersion: 2` add karke, application read layer v1 aur v2 dono schemas handle karti hai aur lazily update karti hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Zero-downtime schema migration saathi Schema Versioning Pattern waaparala jato. Read kartaana junya v1 document la application level vr transform karun save kartaana v2 mhadhe convert kela jato.</p>
+
+        <h3>Hinglish</h3>
+        <p>Lazy Migration strategy se heavy background migration script ki jarurat nahi padti. On-the-fly document fetch hote hi code auto-migrate karke latest schema structure mein write kar deta hai.</p>
+
+        <h2>💻 Implementation: Schema Versioning & Lazy Migration</h2>
+        <pre><code class="language-javascript">// Lazy Schema Migration Handler in Express / Mongoose Service Layer
+async function getUserProfile(userId) {
+  let user = await db.collection("users").findOne({ _id: userId });
+
+  if (!user) return null;
+
+  // Check Schema Version
+  if (!user.schemaVersion || user.schemaVersion === 1) {
+    // Migrate v1 schema (name: "John Doe") to v2 schema (firstName, lastName)
+    const nameParts = (user.name || "").split(" ");
+
+    user.firstName = nameParts[0] || "";
+    user.lastName = nameParts.slice(1).join(" ") || "";
+    user.schemaVersion = 2;
+
+    // Save migrated document lazily back to database
+    await db.collection("users").updateOne(
+      { _id: userId },
+      {
+        $set: {
+          firstName: user.firstName,
+          lastName: user.lastName,
+          schemaVersion: 2
+        },
+        $unset: { name: "" }
+      }
+    );
+    console.log(`Lazy schema migration applied for User ${userId} (v1 -> v2)`);
+  }
+
+  return user;
+}</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Dual-Write Phase during Major Refactoring:</strong> When splitting collections or refactoring references, deploy an application version that writes to both old and new schema fields simultaneously before deprecating the old field.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../07-indexing/index.html" class="nav-btn">Next Module: Indexing & Performance &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

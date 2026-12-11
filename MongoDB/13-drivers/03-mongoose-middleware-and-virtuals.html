@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Mongoose Middleware Hooks & Virtuals - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="03. Mongoose Middleware Hooks &amp; Virtuals">
+  <meta name="keywords" content="mongodb, mongoose, middleware, hooks, pre save, post save, virtuals, population, discriminators">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>03. Mongoose Middleware Hooks &amp; Virtuals</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Mongoose Middleware</strong> (also called pre/post hooks) intercept document execution during validation, saving, updating, or deleting (e.g., password bcrypt hashing). <strong>Virtuals</strong> are document attributes that can be read and written but are not persisted to MongoDB collections, while <strong>Deep Population</strong> resolves document references across collections.</p>
+
+        <h2>⚡ Mongoose Advanced ODM Features</h2>
+        <ul>
+          <li><strong>Pre-Save Middleware:</strong> Executes custom logic (e.g., password hashing with `bcrypt.hash`) right before a document is written to MongoDB.</li>
+          <li><strong>Virtual Properties:</strong> Computed fields (e.g., `fullName` derived from `firstName` and `lastName`) that serialize cleanly into JSON responses.</li>
+          <li><strong>Deep Population:</strong> Resolves referenced ObjectId pointers across multiple levels (`.populate({ path: "orders", populate: { path: "items.product" } })`).</li>
+          <li><strong>Discriminators:</strong> Schema inheritance mechanism allowing multiple models with distinct schemas to share the same underlying MongoDB collection.</li>
+        </ul>
+
+        <h2>💻 Code Example: Bcrypt Password Pre-Save Hook & Virtuals</h2>
+        <pre><code class="language-javascript">const mongoose = require("mongoose");
+const bcrypt = require("bcrypt");
+
+const userSchema = new mongoose.Schema({
+  firstName: String,
+  lastName: String,
+  email: { type: String, required: true, unique: true },
+  password: { type: String, required: true }
+});
+
+// Virtual getter for full name
+userSchema.virtual("fullName").get(function() {
+  return `${this.firstName} ${this.lastName}`;
+});
+
+// Pre-save hook: Hash password before persisting to database
+userSchema.pre("save", async function(next) {
+  if (!this.isModified("password")) return next();
+  this.password = await bcrypt.hash(this.password, 10);
+  next();
+});
+
+const User = mongoose.model("User", userSchema);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="02-pymongo-and-motor.html" class="nav-btn">&larr; Previous: PyMongo & Motor</a>
+          <a href="../14-mini-projects/index.html" class="nav-btn">Next Module: Mini-Projects &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

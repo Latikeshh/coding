@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Shard Key Selection & Partitioning Strategies - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="02. Shard Key Selection &amp; Partitioning Strategies">
+  <meta name="keywords" content="mongodb, sharding, shard key, cardinality, write hotspot, hashed shard key, compound shard key">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>02. Shard Key Selection &amp; Partitioning Strategies</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Choosing the correct <strong>Shard Key</strong> is the single most critical architectural decision in a sharded cluster. A poor shard key causes write hotspots, un-splittable jumbo chunks, and inefficient scatter-gather queries across all shards.</p>
+
+        <h2>⚡ Shard Key Selection Criteria</h2>
+        <ul>
+          <li><strong>High Cardinality:</strong> Ensures the shard key has millions of distinct values so chunks can be split evenly.</li>
+          <li><strong>High Frequency / Low Monotonicity:</strong> Avoid auto-incrementing timestamps or ObjectIDs as Ranged Shard Keys; otherwise all write traffic lands on the single highest chunk shard (Hotspotting).</li>
+          <li><strong>Query Isolation:</strong> Choose keys that align with frequent application queries so `mongos` can route requests directly to a single shard rather than broadcasting to all shards.</li>
+          <li><strong>Hashed Shard Keys:</strong> Hashes key values using MD5, guaranteeing uniform write distribution across all shards.</li>
+          <li><strong>Compound Shard Keys:</strong> Combines low-cardinality fields with high-cardinality fields (e.g., `{ tenant_id: 1, user_id: "hashed" }`).</li>
+        </ul>
+
+        <h2>💻 Shard Key Creation Commands</h2>
+        <pre><code class="language-javascript">// 1. Sharding a multi-tenant collection with a Compound Shard Key
+sh.shardCollection("enterprise.users", { tenant_id: 1, user_id: "hashed" });
+
+// 2. Refining an existing shard key in MongoDB 5.0+
+sh.refineCollectionShardKey("enterprise.users", { tenant_id: 1, user_id: "hashed", createdAt: 1 });</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="01-sharded-cluster-architecture.html" class="nav-btn">&larr; Previous: Cluster Architecture</a>
+          <a href="03-sharded-cluster-operations-and-balancing.html" class="nav-btn">Next: Cluster Operations &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

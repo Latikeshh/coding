@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 BSON Types Deep Dive - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. BSON Data Types Deep Dive">
+  <meta name="keywords" content="mongodb, 01 bson types deep dive, bindata, navigation, int32, 01-bson-types-deep-dive, decimal128, isodate, bson, dive, int64, overview, types, data, deep">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. BSON Data Types Deep Dive</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+
+        <h2>Overview</h2>
+        <p>BSON supports rich data types beyond standard JSON, including <code>Decimal128</code> for financial precision, <code>Int32</code>, <code>Int64</code>, <code>BinData</code>, and <code>ISODate</code>.</p>
+
+        <pre><code class="language-javascript">// Specifying exact BSON types in mongosh
+db.accounts.insertOne({
+  account_id: NumberInt(1001),            // Int32 (Type 16)
+  balance: NumberDecimal("14920.50"),     // Decimal128 (Type 19)
+  created_at: new ISODate("2025-01-01T00:00:00Z"), // Date (Type 9)
+  tags: ["premium", "active"]             // Array (Type 4)
+});</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-objectid-internals.html" class="nav-btn">Next: ObjectId Internals &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

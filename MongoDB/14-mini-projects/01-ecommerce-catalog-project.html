@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 E-Commerce Catalog Engine Mini-Project - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. E-Commerce Product Catalog Engine">
+  <meta name="keywords" content="mongodb, mini project, ecommerce, catalog, attribute pattern, faceted search, text search, atomic stock update">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. E-Commerce Product Catalog Engine</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Practical Capstone Project</p></blockquote>
+
+        <h2>Project Goal</h2>
+        <p>In this capstone mini-project, you will design and implement a flexible <strong>E-Commerce Product Catalog Engine</strong>. The engine supports variable product specifications across different categories using the <strong>Attribute Pattern</strong>, full-text keyword search, multi-faceted filtering (brands, price range, ratings), and atomic stock inventory management.</p>
+
+        <h2>🏗️ Document Schema Design</h2>
+        <pre><code class="language-javascript">// Document Schema using Attribute Pattern for dynamic specs
+{
+  "_id": ObjectId("658000000000000000000101"),
+  "title": "Ultra-Noise Cancelling Headphones",
+  "brand": "AudioPro",
+  "category": "Electronics",
+  "price": 199.99,
+  "stockQuantity": 45,
+  "attributes": [
+    { "k": "connectivity", "v": "Bluetooth 5.3" },
+    { "k": "battery_life_hrs", "v": 30 },
+    { "k": "color", "v": "Matte Black" }
+  ],
+  "ratings": { "average": 4.8, "count": 320 }
+}</code></pre>
+
+        <h2>💻 Step-by-Step Implementation</h2>
+
+        <h3>Step 1: Setup Collection Indexes</h3>
+        <pre><code class="language-javascript">// 1. Compound Index for category filtering & price sorting (ESR Rule)
+db.products.createIndex({ category: 1, price: 1 });
+
+// 2. Multikey Index for dynamic attribute searching
+db.products.createIndex({ "attributes.k": 1, "attributes.v": 1 });
+
+// 3. Text Index for full-text keyword search
+db.products.createIndex({ title: "text", brand: "text" });</code></pre>
+
+        <h3>Step 2: Seed Sample Catalog Data</h3>
+        <pre><code class="language-javascript">db.products.insertMany([
+  {
+    title: "Pro Gaming Laptop 16-inch",
+    brand: "TechZone",
+    category: "Laptops",
+    price: 1299.00,
+    stockQuantity: 12,
+    attributes: [
+      { k: "ram_gb", v: 32 },
+      { k: "cpu", v: "Intel i9" },
+      { k: "gpu", v: "RTX 4080" }
+    ],
+    ratings: { average: 4.9, count: 85 }
+  },
+  {
+    title: "Ergonomic Wireless Mouse",
+    brand: "TechZone",
+    category: "Accessories",
+    price: 49.99,
+    stockQuantity: 150,
+    attributes: [
+      { k: "dpi", v: 16000 },
+      { k: "wireless", v: true }
+    ],
+    ratings: { average: 4.6, count: 210 }
+  }
+]);</code></pre>
+
+        <h3>Step 3: Multi-Faceted Aggregation Search Pipeline</h3>
+        <pre><code class="language-javascript">// Multi-faceted catalog search pipeline returning products and filter metadata
+db.products.aggregate([
+  // Match keyword and category filter
+  {
+    $match: {
+      $text: { $search: "laptop gaming" },
+      price: { $gte: 100, $lte: 2000 }
+    }
+  },
+  // Faceted branching into 3 parallel analytics sub-pipelines
+  {
+    $facet: {
+      paginatedResults: [
+        { $sort: { score: { $meta: "textScore" }, price: 1 } },
+        { $skip: 0 },
+        { $limit: 10 }
+      ],
+      brandFacets: [
+        { $group: { _id: "$brand", productCount: { $sum: 1 } } },
+        { $sort: { productCount: -1 } }
+      ],
+      priceStats: [
+        { $group: { _id: null, minPrice: { $min: "$price" }, maxPrice: { $max: "$price" } } }
+      ]
+    }
+  }
+]);</code></pre>
+
+        <h3>Step 4: Atomic Stock Reservation Query</h3>
+        <pre><code class="language-javascript">// Safely deduct stock atomically to prevent race conditions during checkout
+db.products.updateOne(
+  {
+    _id: ObjectId("658000000000000000000101"),
+    stockQuantity: { $gte: 2 } // Optimistic concurrency check
+  },
+  {
+    $inc: { stockQuantity: -2 }
+  }
+);</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-social-feed-and-analytics-project.html" class="nav-btn">Next: Social Feed Engine &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

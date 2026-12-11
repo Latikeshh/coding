@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Node.js Driver & Mongoose ODM - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Node.js Native Driver &amp; Mongoose ODM">
+  <meta name="keywords" content="mongodb, nodejs, mongoose, odm, schema, population, hooks, validation, connection pool">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Node.js Native Driver &amp; Mongoose ODM</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Node.js applications integrate with MongoDB using either the high-performance <strong>Native MongoDB Node.js Driver</strong> (<code>mongodb</code> npm package) or <strong>Mongoose ODM</strong> (Object Data Modeling). Mongoose adds schema validation, type casting, business logic hooks, virtual properties, and document population on top of the native driver.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>The Native Driver provides a low-level asynchronous API matching <code>mongosh</code> commands directly. Mongoose introduces a structured <strong>Schema & Model architecture</strong>, enforcing strict application-level validation rules, middleware hooks (pre/post save), and relational-like <code>populate()</code> operations.</p>
+
+        <h3>Hindi</h3>
+        <p>Node.js applications ke liye Mongoose sabse popular ODM library hai. Mongoose ke dwara hum database documents ke liye Schemas aur Models define karte hain, jisse automatic validation, middleware hooks, aur reference population (`.populate()`) aasan ho jata hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Node.js mhadhe MongoDB cha waapar kartana Mongoose ODM waaparne khup sopya ahe. Custom Schema banavun data validation, pre-save encryption, ani Relational Join saarkhe `.populate()` sahaj karta yetat.</p>
+
+        <h3>Hinglish</h3>
+        <p>Raw performance ke liye Native Driver best hai, jabki large enterprise backend projects (Express.js/NestJS) ke liye Mongoose Schema validation aur business hooks provide karta hai.</p>
+
+        <h2>⚡ Mongoose Concepts: Schemas, Hooks & Population</h2>
+        <ul>
+          <li><strong>Schema & Models:</strong> Define the document structure, allowed types, required rules, default values, and custom validators.</li>
+          <li><strong>Middleware (Hooks):</strong> Intercept operations before or after lifecycle events (e.g., hashing password before <code>save</code>).</li>
+          <li><strong>Virtuals:</strong> Document properties that can be gotten and set but are not persisted to MongoDB (e.g., <code>fullName</code> computed from <code>firstName</code> + <code>lastName</code>).</li>
+          <li><strong>Population:</strong> Automatically replaces ObjectId references in a document with the full matching document from another collection (similar to SQL join).</li>
+        </ul>
+
+        <h2>💻 Production Example: Mongoose Schema, Hooks & Population</h2>
+        <pre><code class="language-javascript">const mongoose = require("mongoose");
+
+// Connect to MongoDB with connection pooling settings
+mongoose.connect("mongodb://127.0.0.1:27017/shopdb", {
+  maxPoolSize: 10,
+  serverSelectionTimeoutMS: 5000
+});
+
+// Step 1: Define User Schema with Validation & Hooks
+const userSchema = new mongoose.Schema({
+  name: { type: String, required: true, trim: true },
+  email: { type: String, required: true, unique: true, lowercase: true },
+  role: { type: String, enum: ["customer", "admin"], default: "customer" },
+  createdAt: { type: Date, default: Date.now }
+});
+
+// Pre-save hook: Capitalize user name before saving
+userSchema.pre("save", function(next) {
+  if (this.isModified("name")) {
+    this.name = this.name.toUpperCase();
+  }
+  next();
+});
+
+const User = mongoose.model("User", userSchema);
+
+// Step 2: Define Order Schema referencing User Model
+const orderSchema = new mongoose.Schema({
+  user: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
+  totalAmount: { type: Number, required: true, min: 0 },
+  items: [{ productName: String, price: Number }]
+});
+
+const Order = mongoose.model("Order", orderSchema);
+
+// Step 3: Querying with Population
+async function getOrderDetails(orderId) {
+  const order = await Order.findById(orderId)
+    .populate("user", "name email role") // Populates user details (excluding password)
+    .exec();
+
+  console.log("Order fetched with populated user:", order);
+}</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Connection Pool Re-use:</strong> Do not call <code>mongoose.connect()</code> or <code>new MongoClient()</code> inside Express route handlers. Establish a single connection on server startup and reuse it across requests.</li>
+          <li><strong>N+1 Population Performance:</strong> Deep population on large arrays can cause significant query slowdowns. For analytics pipelines, prefer native MongoDB Aggregation <code>$lookup</code> over Mongoose `.populate()`.</li>
+          <li><strong>Lean Queries for Read Performance:</strong> Use <code>.lean()</code> when executing read-only queries (e.g., <code>Order.find().lean()</code>) to bypass Mongoose document hydration overhead and return plain JavaScript objects.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-pymongo-and-motor.html" class="nav-btn">Next: PyMongo & Motor (Python) &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

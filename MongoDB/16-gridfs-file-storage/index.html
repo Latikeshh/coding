@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>16. GridFS & Large File Storage - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="16. GridFS &amp; Large File Storage">
+  <meta name="keywords" content="mongodb, gridfs, chunks, files, binary storage, 16mb limit, streaming, bucket, nodejs, pymongo">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>16. GridFS &amp; Large File Storage</h1>
+        <p>BSON documents cap at 16MB. GridFS is MongoDB's official specification for storing and retrieving binary files exceeding 16MB by splitting them into chunks (`fs.files` and `fs.chunks`) and streaming media seamlessly.</p>
+        <hr>
+        <h2>🍃 Sub-Topics</h2>
+        <div class="subtopics-grid">
+          <a href="01-gridfs-architecture-and-chunks.html" class="card">
+            <h3>01. GridFS Architecture &amp; Chunking Mechanics</h3>
+            <p>Understand how GridFS circumvents the 16MB BSON size limit by storing file metadata in fs.files and binary byte chunks in fs.chunks.</p>
+          </a>
+          <a href="02-gridfs-streaming-and-drivers.html" class="card">
+            <h3>02. GridFS Streaming Buckets &amp; Driver Integration</h3>
+            <p>Implement high-performance upload/download audio/video streaming HTTP endpoints using Node.js GridFSBucket and PyMongo GridFS.</p>
+          </a>
+        </div>
+        <hr>
+        <h2>Navigation</h2>
+        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-gridfs-architecture-and-chunks.html">Start Lesson 01: GridFS Architecture &rarr;</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

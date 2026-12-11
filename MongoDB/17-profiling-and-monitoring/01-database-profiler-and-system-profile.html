@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Database Profiler & system.profile Analysis - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="01. Database Profiler &amp; system.profile Analysis">
+  <meta name="keywords" content="mongodb, profiler, system.profile, setProfilingLevel, slowms, executionTimeMillis, docsExamined, collscan">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>01. Database Profiler &amp; <code>system.profile</code> Analysis</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>The <strong>MongoDB Database Profiler</strong> captures fine-grained execution metrics for database operations (queries, updates, aggregation pipelines, and command calls). Profiling results are automatically written into a capped system collection named <code>system.profile</code>, allowing database administrators to identify slow-running queries and high CPU/memory consumers.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>You can configure profiling levels dynamically using <code>db.setProfilingLevel(level, options)</code>. Level 0 disables profiling, Level 1 logs operations exceeding <code>slowms</code> threshold (default 100ms), and Level 2 logs all database operations.</p>
+
+        <h3>Hindi</h3>
+        <p>Database Profiler slow queries ko identify karne ke liye sabse best diagnostic tool hai. `db.setProfilingLevel(1, { slowms: 50 })` command se 50 milliseconds se jyada waqt lene wale sabhi queries `system.profile` collection mein log ho jate hain.</p>
+
+        <h3>Marathi</h3>
+        <p>MongoDB Profiler slow queries shodhaneya saathi <code>system.profile</code> नावाच्या capped collection madhe data log karto. Level 1 mhadhe threshold millisec adjust karta yeto.</p>
+
+        <h3>Hinglish</h3>
+        <p>Production environments mein Level 1 set karke `slowms: 100` enable karna recommended hota hai. Isse zero overhead ke sath slow query telemetry inspect kar sakte hain.</p>
+
+        <h2>⚡ Profiling Levels & Configuration Commands</h2>
+        <pre><code class="language-javascript">// Check current profiling status
+db.getProfilingStatus();
+// Output: { "was": 0, "slowms": 100, "sampleRate": 1.0 }
+
+// Set Profiling to Level 1 (Slow operations only) with 50ms threshold
+db.setProfilingLevel(1, { slowms: 50, sampleRate: 1.0 });
+
+// Set Profiling to Level 2 (Log ALL operations - USE IN DEV ONLY)
+db.setProfilingLevel(2);
+
+// Disable Profiling
+db.setProfilingLevel(0);</code></pre>
+
+        <h2>💻 Querying <code>system.profile</code> for Slow Operations</h2>
+        <pre><code class="language-javascript">// 1. Find the 10 slowest queries logged in system.profile
+db.system.profile.find()
+  .sort({ millis: -1 })
+  .limit(10)
+  .pretty();
+
+// 2. Find queries causing Collection Scans (COLLSCAN - Unindexed)
+db.system.profile.find({
+  "planSummary": "COLLSCAN",
+  "op": "query"
+}).projection({
+  ts: 1,
+  ns: 1,
+  millis: 1,
+  execStats: 1,
+  command: 1
+});
+
+// 3. Find operations where documents examined exceeds returned count
+db.system.profile.find({
+  "docsExamined": { $gt: 1000 },
+  "nreturned": { $lt: 10 }
+});</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Level 2 Overhead:</strong> Never leave Profiling at Level 2 in high-throughput production environments, as logging every query creates heavy write locks on <code>system.profile</code>.</li>
+          <li><strong>Capped Collection Size:</strong> By default, <code>system.profile</code> is a 1 MB capped collection. You can resize it by dropping <code>system.profile</code> and recreating it with a larger size limit.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="02-mongostat-mongotop-and-wiredtiger-metrics.html" class="nav-btn">Next: mongostat, mongotop & Metrics &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

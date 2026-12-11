@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Java, Go Drivers & Serverless Connection Caching - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="04. Java, Go Drivers &amp; Serverless Connection Caching">
+  <meta name="keywords" content="mongodb, java, spring data, go, mongo-driver, connection pool, serverless, vercel, lambda, maxPoolSize">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>04. Java, Go Drivers &amp; Serverless Connection Caching</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Enterprise microservices integrate with MongoDB using official language drivers like <strong>Spring Data MongoDB / Java Driver</strong> and <strong>Official Go Driver (<code>go.mongodb.org/mongo-driver</code>)</strong>. Modern cloud deployment on serverless platforms (Vercel, Next.js, AWS Lambda) requires strict **Connection Pool Caching** to prevent connection starvation on the database cluster.</p>
+
+        <h2>🌍 Multilingual Explanations</h2>
+        <h3>English</h3>
+        <p>Serverless functions re-execute code per HTTP request. Creating a new `MongoClient` per request spawns 100s of idle socket connections, rapidly exhausting MongoDB Atlas connection limits. Global connection caching reuses socket pools across warm serverless invocations.</p>
+
+        <h3>Hindi</h3>
+        <p>Serverless architecture (Next.js / AWS Lambda) mein har request par new database connection create karne ke bajaaye global caching variable ka use kiya jata hai. Java Spring Data mein `MongoTemplate` connection pooling auto-manage karta hai.</p>
+
+        <h3>Marathi</h3>
+        <p>Go Driver aani Spring Data Java mhadhe Connection Pool tuning khup mahatvache ahe. Serverless Vercel deployments mhadhe global connection reuse karaava.</p>
+
+        <h3>Hinglish</h3>
+        <p>Serverless setups ke liye `maxPoolSize: 1` ya `maxPoolSize: 10` tuning parameter pass karein, aur `global.mongoose` cache pattern execute karein.</p>
+
+        <h2>💻 Code Example: Go Driver & Next.js Serverless Connection Caching</h2>
+
+        <h3>1. Official Go Driver Setup (`mongo-driver`)</h3>
+        <pre><code class="language-go">package main
+
+import (
+	"context"
+	"fmt"
+	"time"
+	"go.mongodb.org/mongo-driver/mongo"
+	"go.mongodb.org/mongo-driver/mongo/options"
+)
+
+func connectMongoDB() (*mongo.Client, error) {
+	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+	defer cancel()
+
+	// Configure Connection Pooling
+	clientOpts := options.Client().
+		ApplyURI("mongodb://127.0.0.1:27017").
+		SetMaxPoolSize(50).
+		SetMinPoolSize(10)
+
+	client, err := mongo.Connect(ctx, clientOpts)
+	if err != nil {
+		return nil, err
+	}
+	fmt.Println("Connected to MongoDB via Go Driver!")
+	return client, nil
+}</code></pre>
+
+        <h3>2. Next.js / Vercel Serverless Connection Caching Pattern</h3>
+        <pre><code class="language-javascript">// lib/mongodb.js - Serverless Global Connection Cache
+import { MongoClient } from "mongodb";
+
+const uri = process.env.MONGODB_URI;
+const options = { maxPoolSize: 10 };
+
+let client;
+let clientPromise;
+
+if (process.env.NODE_ENV === "development") {
+  // In development, use global variable to preserve connection across HMR
+  if (!global._mongoClientPromise) {
+    client = new MongoClient(uri, options);
+    global._mongoClientPromise = client.connect();
+  }
+  clientPromise = global._mongoClientPromise;
+} else {
+  // In production, instantiate single client
+  client = new MongoClient(uri, options);
+  clientPromise = client.connect();
+}
+
+export default clientPromise;</code></pre>
+
+        <h2>Common Pitfalls & Best Practices</h2>
+        <ul>
+          <li><strong>Connection Exhaustion:</strong> In serverless functions, avoid calling <code>client.close()</code> at the end of route handlers, as closing sockets destroys cached connections and forces expensive TLS handshakes on the next call.</li>
+        </ul>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="index.html" class="nav-btn">&larr; Module Hub</a>
+          <a href="../14-mini-projects/index.html" class="nav-btn">Next Module: Mini-Projects &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
