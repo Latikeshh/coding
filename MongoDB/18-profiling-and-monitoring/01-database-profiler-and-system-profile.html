@@ -55,14 +55,24 @@ db.setProfilingLevel(2);
 // Disable Profiling
 db.setProfilingLevel(0);</code></pre>
 
-        <h2>💻 Querying <code>system.profile</code> for Slow Operations</h2>
+        <h2>💻 Querying <code>system.profile</code> &amp; Real-Time Diagnostics (`db.currentOp()`)</h2>
         <pre><code class="language-javascript">// 1. Find the 10 slowest queries logged in system.profile
 db.system.profile.find()
   .sort({ millis: -1 })
   .limit(10)
   .pretty();
 
-// 2. Find queries causing Collection Scans (COLLSCAN - Unindexed)
+// 2. Real-Time Diagnostics: Find active queries running longer than 3 seconds (3000ms)
+db.currentOp({
+  "active": true,
+  "secs_running": { $gte: 3 },
+  "op": { $ne: "none" }
+});
+
+// 3. Terminate a rogue query blocking WiredTiger tickets or holding write locks
+db.killOp(1234567 /* opid from db.currentOp() */);
+
+// 4. Find queries causing Collection Scans (COLLSCAN - Unindexed)
 db.system.profile.find({
   "planSummary": "COLLSCAN",
   "op": "query"
@@ -74,7 +84,7 @@ db.system.profile.find({
   command: 1
 });
 
-// 3. Find operations where documents examined exceeds returned count
+// 5. Find operations where documents examined exceeds returned count
 db.system.profile.find({
   "docsExamined": { $gt: 1000 },
   "nreturned": { $lt: 10 }

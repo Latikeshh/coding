@@ -25,23 +25,49 @@
         <h1>01. Index Types &amp; ESR Rule Strategies</h1>
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
 
-        <h2>The ESR Rule (Equality, Sort, Range)</h2>
-        <p>When creating compound indexes, place fields matched with <strong>Equality</strong> filters first, followed by <strong>Sort</strong> fields, and finally <strong>Range</strong> filters.</p>
+        <h2>The ESR (Equality, Sort, Range) Rule for Compound Indexes</h2>
+        <p>The <strong>ESR Rule</strong> is the golden design pattern for ordering fields in compound indexes to achieve zero in-memory sort penalties (eliminating the <code>SORT</code> stage in explain plans):</p>
+        <ol>
+          <li><strong>Equality (E):</strong> Place fields queried with exact value matches (e.g., <code>{ status: "ACTIVE" }</code>) first in the index key pattern.</li>
+          <li><strong>Sort (S):</strong> Place fields used in the <code>sort()</code> clause second. This allows MongoDB to scan the B-Tree index in sorted order without loading unsorted documents into RAM.</li>
+          <li><strong>Range (R):</strong> Place fields queried with inequalities (e.g., <code>{ price: { $gte: 10, $lte: 100 } }</code>) last. Placing Range fields before Sort fields breaks index sort order and forces an in-memory sort.</li>
+        </ol>
 
-        <pre><code class="language-javascript">// Compound Index following ESR Rule: category (E), score (S), price (R)
-db.products.createIndex(
-  { category: 1, score: -1, price: 1 },
-  { name: "idx_category_score_price" }
+        <h2>💻 Production Compound Index &amp; Special Index Snippets</h2>
+        <pre><code class="language-javascript">// 1. Compound Index following ESR Rule: status (E), createdAt (S), price (R)
+db.orders.createIndex(
+  { status: 1, createdAt: -1, price: 1 },
+  { name: "idx_orders_status_created_price" }
 );
 
-// TTL Index for auto-deleting sessions after 1 hour (3600 seconds)
+// Query fully optimized by ESR compound index:
+db.orders.find({ status: "COMPLETED", price: { $gte: 50 } })
+         .sort({ createdAt: -1 });
+
+// 2. TTL Index: Automatically purge session documents after 1 hour (3600s)
 db.sessions.createIndex(
   { createdAt: 1 },
   { expireAfterSeconds: 3600 }
 );
 
-// Geospatial 2dsphere Index
-db.places.createIndex({ location: "2dsphere" });</code></pre>
+// 3. Geospatial 2dsphere Index for location queries ($near, $geoWithin)
+db.store_locations.createIndex({ location: "2dsphere" });</code></pre>
+
+        <h2>⚙️ Online Two-Phase Index Builds, Hidden Indexes &amp; `$indexStats`</h2>
+        <ul>
+          <li><strong>Two-Phase Index Builds (MongoDB 4.4+):</strong> Index builds occur simultaneously across primary and secondary nodes using a two-phase protocol that holds intent locks, ensuring heavy index creation does not lock out live client writes.</li>
+          <li><strong>Hidden Indexes:</strong> Temporarily hide an index from the query planner to test query degradation prior to dropping it:
+            <pre><code class="language-javascript">// Hide index to evaluate query performance impact
+db.orders.hideIndex("idx_orders_status_created_price");
+
+// Unhide index if queries degrade
+db.orders.unhideIndex("idx_orders_status_created_price");</code></pre>
+          </li>
+          <li><strong>Identifying Unused Indexes (`$indexStats`):</strong>
+            <pre><code class="language-javascript">// Check index access frequency across all nodes
+db.orders.aggregate([{ $indexStats: {} }]);</code></pre>
+          </li>
+        </ul>
 
         <h2>Navigation</h2>
         <div class="navigation-footer">

@@ -34,8 +34,30 @@
           <li><strong>Attribute Pattern:</strong> Standardizes key-value arrays (e.g., <code>attributes: [{ k: "color", v: "red" }]</code>) when documents have hundreds of sparse fields.</li>
           <li><strong>Subset Pattern:</strong> Embeds only the most frequently accessed subset of data (e.g., top 10 recent reviews) in the main document.</li>
           <li><strong>Extended Reference Pattern:</strong> Duplicates immutable fields (e.g., customer name and shipping address) directly inside order documents to eliminate cross-collection joins.</li>
+          <li><strong>Polymorphic Pattern:</strong> Stores distinct document structures in a single collection, using a common discriminator field (e.g., <code>type: "PHYSICAL_PRODUCT"</code> vs <code>type: "DIGITAL_DOWNLOAD"</code>) for unified index strategies.</li>
+          <li><strong>Tree &amp; Hierarchical Patterns:</strong> Models organizational charts or category taxonomies using Parent References, Child References, Array of Ancestors, or Materialized Paths, enabling fast recursive queries via <code>$graphLookup</code>.</li>
+          <li><strong>Computed / Pre-aggregated Pattern:</strong> Pre-calculates heavy totals (e.g., <code>totalSpend</code>, <code>averageRating</code>) during write operations rather than aggregating millions of documents on read.</li>
           <li><strong>Outlier Pattern:</strong> Flags rare high-volume entities (e.g., a celebrity with 10M followers) with <code>has_extra_followers: true</code> pointing to overflow collections.</li>
         </ul>
+
+        <h2>🛡️ Live Schema Governance &amp; Modifying Validation (`collMod`)</h2>
+        <p>In enterprise systems, schema validation rules must evolve without dropping collections. Use <code>collMod</code> to update <code>$jsonSchema</code> rules on live databases:</p>
+        <pre><code class="language-javascript">// Updating validation rules on an existing collection using collMod
+db.runCommand({
+  collMod: "users",
+  validator: {
+    $jsonSchema: {
+      bsonType: "object",
+      required: ["email", "status"],
+      properties: {
+        email: { bsonType: "string", pattern: "^.+@.+$" },
+        status: { enum: ["ACTIVE", "SUSPENDED", "PENDING"] }
+      }
+    }
+  },
+  validationLevel: "moderate", // "strict" (checks all docs) vs "moderate" (checks new/modified docs only)
+  validationAction: "error"    // "error" (rejects invalid writes) vs "warn" (logs violation to mongod.log)
+});</code></pre>
 
         <h2>⚠️ Common Schema Anti-Patterns to Avoid</h2>
         <ul>

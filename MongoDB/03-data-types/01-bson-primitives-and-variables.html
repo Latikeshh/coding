@@ -46,17 +46,29 @@
           </tbody>
         </table>
 
+        <h2>💻 Extended JSON Specifications (Canonical vs Relaxed BSON)</h2>
+        <p>Because standard JSON lacks native types for 64-bit integers, exact decimals, or dates, MongoDB specifies <strong>Extended JSON v2</strong> format for inter-system data transfer and REST APIs:</p>
+        <ul>
+          <li><strong>Canonical Extended JSON:</strong> Preserves exact BSON type fidelity without data loss (e.g., <code>{"balance": {"$numberDecimal": "99.95"}}</code> or <code>{"created_at": {"$date": {"$numberLong": "1735689600000"}}}</code>).</li>
+          <li><strong>Relaxed Extended JSON:</strong> Uses standard JSON primitives where possible for developer readability (e.g., <code>{"created_at": "2025-01-01T00:00:00Z"}</code>).</li>
+        </ul>
+
         <h2>💻 Managing Variables in <code>mongosh</code> Scripts</h2>
-        <pre><code class="language-javascript">// Defining variables in mongosh shell
+<pre><code class="language-javascript">// Extended JSON & Variable Manipulation in mongosh shell
 const adminUser = "ADMIN_ALPHA";
 let maxAttempts = NumberInt(5);
 let createdDate = new ISODate("2025-01-01T00:00:00Z");
+
+// Extended JSON Canonical representation parsing
+const canonicalJsonStr = '{"_id": {"$oid": "6580a1b2c3d4e5f6a7b8c9d0"}, "amount": {"$numberDecimal": "1499.99"}}';
+const parsedDoc = EJSON.parse(canonicalJsonStr, { relaxed: false });
 
 // Inserting document using variables
 db.user_sessions.insertOne({
   username: adminUser,
   attemptsRemaining: maxAttempts,
-  created_at: createdDate
+  created_at: createdDate,
+  openingBalance: parsedDoc.amount
 });</code></pre>
 
         <h2>Navigation</h2>

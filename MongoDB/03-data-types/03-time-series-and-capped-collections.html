@@ -22,11 +22,11 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>03. Time-Series &amp; Capped Collections</h1>
+        <h1>03. Physical Collection Storage Formats: Time-Series, Capped &amp; Clustered Collections</h1>
         <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
 
-        <h2>Definition</h2>
-        <p>MongoDB provides specialized collection types optimized for high-volume sequential data. <strong>Time-Series Collections</strong> (introduced in MongoDB 5.0+) efficiently store sequences of measurements or events over time (IoT, financial ticks, telemetry). <strong>Capped Collections</strong> are fixed-size circular buffers that automatically overwrite older entries when full and support real-time <strong>Tailable Cursors</strong>.</p>
+        <h2>Definition &amp; Classification</h2>
+        <p>While BSON defines byte-level document field primitives, MongoDB provides three <strong>Specialized Collection Storage Formats</strong> that dictate physical layout on disk and WiredTiger storage page organization: <strong>Time-Series Collections</strong> (MongoDB 5.0+ columnar compressed buckets), <strong>Capped Collections</strong> (fixed-size circular buffers with tailable cursors), and <strong>Clustered Collections</strong> (MongoDB 5.3+ index-organized tables keyed on <code>_id</code>).</p>
 
         <h2>🌍 Multilingual Explanations</h2>
         <h3>English</h3>

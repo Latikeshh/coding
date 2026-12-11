@@ -30,11 +30,21 @@
 
         <h2>⚡ Key Engine Architectural Pillars</h2>
         <ul>
-          <li><strong>Document-Level Concurrency & Tickets:</strong> Uses Optimistic Concurrency Control (OCC) and ticket-based execution (default 128 read/write tickets). Mutating one document does not lock adjacent documents in the collection.</li>
+          <li><strong>Document-Level Concurrency &amp; Tickets:</strong> Uses Optimistic Concurrency Control (OCC) and ticket-based execution (default 128 read/write tickets). Mutating one document does not lock adjacent documents in the collection.</li>
+          <li><strong>Hierarchical Locking &amp; Intent Locks:</strong> MongoDB manages a multi-granularity lock hierarchy: Global (<code>R</code>/<code>W</code>), Database (<code>r</code>/<code>w</code>), Collection (<code>r</code>/<code>w</code>), and Document Level (WiredTiger OCC). Higher levels use <strong>Intent Shared (IS)</strong> or <strong>Intent Exclusive (IX)</strong> locks to allow concurrent fine-grained document operations without table-level blocking. Long-running queries yield locks during disk page-in operations.</li>
           <li><strong>In-Memory Page Cache:</strong> Allocates RAM based on <code>50% of (Total RAM - 1GB)</code> (minimum 256MB). Stores uncompressed BSON pages in memory for ultra-fast query execution.</li>
           <li><strong>Eviction Thresholds (Clean vs. Dirty Pages):</strong> When dirty page cache usage exceeds 5% (<code>eviction_trigger</code>) or clean cache usage exceeds 80% (<code>eviction_target</code>), WiredTiger background threads begin evicting pages to disk.</li>
-          <li><strong>Block & Index Compression:</strong> Compresses collection data blocks using <code>snappy</code> (default) or <code>zlib</code>/<code>zstd</code> and compresses index prefix data, reducing disk storage requirements by up to 70%.</li>
-          <li><strong>Journaling & Checkpoints:</strong> Writes operation transactions to an on-disk journal file every 100ms for crash durability and creates consistent, point-in-time snapshots to disk every 60 seconds (or 2GB of journal data).</li>
+          <li><strong>Block &amp; Index Compression:</strong> Compresses collection data blocks using <code>snappy</code> (default) or <code>zlib</code>/<code>zstd</code> and compresses index prefix data, reducing disk storage requirements by up to 70%.</li>
+          <li><strong>Journaling &amp; Checkpoints:</strong> Writes operation transactions to an on-disk journal file every 100ms for crash durability and creates consistent, point-in-time snapshots to disk every 60 seconds (or 2GB of journal data).</li>
+        </ul>
+
+        <h2>⚙️ Enterprise Linux OS Kernel Tuning Prerequisites</h2>
+        <p>For high-throughput production MongoDB nodes running on Linux, the OS kernel must be tuned to eliminate WiredTiger memory fragmentation, thread starvation, and I/O latency spikes:</p>
+        <ul>
+          <li><strong>Disable Transparent Huge Pages (THP):</strong> Mandatory. Standard 4KB pages are required. Set <code>echo never &gt; /sys/kernel/mm/transparent_hugepage/enabled</code> and <code>echo never &gt; /sys/kernel/mm/transparent_hugepage/defrag</code> to avoid severe memory allocation delays.</li>
+          <li><strong>NUMA Hardware Configuration:</strong> Disable NUMA zone memory allocation in BIOS or run <code>mongod</code> via <code>numactl --interleave=all mongod -f /etc/mongod.conf</code> to prevent single-socket memory exhaustion.</li>
+          <li><strong>Resource Limits (ulimits):</strong> Configure <code>nofile = 64000</code> (open file descriptors) and <code>nproc = 64000</code> (max process threads) in <code>/etc/security/limits.conf</code>.</li>
+          <li><strong>Kernel Swappiness &amp; File System:</strong> Set <code>vm.swappiness = 1</code> to prevent aggressive OS page swapping. Format data partitions using <strong>XFS filesystem</strong> (ext4 has known directory locking bottlenecks with WiredTiger block files).</li>
         </ul>
 
         <h2>💻 Configuration & Diagnostic Snippets</h2>

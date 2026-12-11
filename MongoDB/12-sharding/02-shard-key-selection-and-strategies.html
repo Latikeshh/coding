@@ -37,12 +37,19 @@
           <li><strong>Compound Shard Keys:</strong> Combines low-cardinality fields with high-cardinality fields (e.g., `{ tenant_id: 1, user_id: "hashed" }`).</li>
         </ul>
 
-        <h2>💻 Shard Key Creation Commands</h2>
-        <pre><code class="language-javascript">// 1. Sharding a multi-tenant collection with a Compound Shard Key
+        <h2>💻 Shard Key Creation, Refining &amp; Online Resharding</h2>
+        <pre><code class="language-javascript">// 1. Initializing a collection with a Compound Hashed Shard Key
 sh.shardCollection("enterprise.users", { tenant_id: 1, user_id: "hashed" });
 
-// 2. Refining an existing shard key in MongoDB 5.0+
-sh.refineCollectionShardKey("enterprise.users", { tenant_id: 1, user_id: "hashed", createdAt: 1 });</code></pre>
+// 2. Refining an existing shard key in MongoDB 4.4+ (adding a suffix field without downtime)
+sh.refineCollectionShardKey("enterprise.users", { tenant_id: 1, user_id: "hashed", createdAt: 1 });
+
+// 3. Online Resharding in MongoDB 5.0+ (Complete live zero-downtime shard key change)
+sh.reshardCollection(
+  "enterprise.users",
+  { organization_id: 1, email: "hashed" },
+  { timeoutMillis: 7200000 }
+);</code></pre>
 
         <h2>Navigation</h2>
         <div class="navigation-footer">
