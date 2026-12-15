@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>06 Keyset Pagination & Cursor-Based API Design - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="06. Keyset Pagination &amp; Cursor-Based API Design">
+  <meta name="keywords" content="mongodb, cursor, keyset pagination, seek pagination, offset pagination, skip limit, Base64 token, Relay GraphQL, REST API">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>06. Keyset Pagination &amp; Cursor-Based API Design</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p><strong>Keyset Pagination</strong> (also known as Seek Pagination) relies on range filters over indexed document attributes to fetch subsequent result pages in constant $O(1)$ time. In production web and GraphQL APIs, pagination cursors are serialized into <strong>Opaque Base64 Tokens</strong> to decouple database implementation details from client consumers.</p>
+
+        <h2>⚡ Offset Pagination ($O(N)$) vs Keyset Pagination ($O(1)$)</h2>
+        <ul>
+          <li><strong>The Offset Trap (<code>skip(N).limit(L)</code>):</strong> To skip 100,000 documents, MongoDB must walk the B-tree index and scan 100,000 index keys, discarding them one by one. As page numbers increase, execution times degrade exponentially from milliseconds to seconds, causing severe CPU and I/O bottlenecks.</li>
+          <li><strong>Keyset Pagination ($O(1)$):</strong> By querying relative to the last seen document's indexed keys (e.g. <code>{ _id: { $gt: lastSeenId } }</code>), MongoDB seeks directly to the target B-tree node in $O(\log N)$ or constant $O(1)$ index time regardless of page depth.</li>
+          <li><strong>Data Drift Prevention:</strong> Offset pagination causes duplicate or missed records if items are inserted or deleted while a user navigates between pages. Keyset pagination provides deterministic result stability.</li>
+        </ul>
+
+        <h2>⚡ Compound Keyset Pagination & Opaque Tokens</h2>
+        <ul>
+          <li><strong>Compound Keysets:</strong> When sorting by non-unique fields (e.g. <code>createdAt</code>), tie-breaking requires combining a primary sort field with a unique key (such as <code>_id</code>):
+            <br><code>{ $or: [ { createdAt: { $lt: lastDate } }, { createdAt: lastDate, _id: { $lt: lastId } } ] }</code></li>
+          <li><strong>Opaque Base64 Cursor Tokens:</strong> Web REST and GraphQL APIs encode pagination state into an opaque string token (e.g. <code>Buffer.from(JSON.stringify({ lastId, lastDate })).toString('base64')</code>). Clients pass this token back as <code>?after=eyJ...</code> without knowing database internals.</li>
+        </ul>
+
+        <h2>💻 Code Examples: Keyset Pagination & API Implementation</h2>
+        <pre><code class="language-javascript">// 1. Performance Flaw: High-Latency Offset Pagination
+// Scans & discards 50,000 index keys -> SLOW O(N)
+db.products.find({ category: "electronics" })
+  .sort({ _id: 1 })
+  .skip(50000)
+  .limit(20);
+
+// 2. High Performance: Single-Field Keyset Pagination (Constant O(1) Time)
+db.products.find({
+  category: "electronics",
+  _id: { $gt: ObjectId("6582a9f1b73e412a9c80d1e4") }
+}).sort({ _id: 1 }).limit(20);
+
+// 3. Compound Keyset Query (Sorting by createdAt DESC, _id DESC)
+db.posts.find({
+  $or: [
+    { createdAt: { $lt: new Date("2024-01-15T10:00:00Z") } },
+    {
+      createdAt: new Date("2024-01-15T10:00:00Z"),
+      _id: { $lt: ObjectId("6582a9f1b73e412a9c80d1e4") }
+    }
+  ]
+}).sort({ createdAt: -1, _id: -1 }).limit(20);
+
+// 4. Production Express API Endpoint with Opaque Base64 Cursor Tokens
+app.get("/api/feed", async (req, res) => {
+  const pageSize = 20;
+  const cursorToken = req.query.after;
+  let query = {};
+
+  if (cursorToken) {
+    const { lastId, lastDate } = JSON.parse(
+      Buffer.from(cursorToken, "base64").toString("utf-8")
+    );
+    query = {
+      $or: [
+        { createdAt: { $lt: new Date(lastDate) } },
+        { createdAt: new Date(lastDate), _id: { $lt: new ObjectId(lastId) } }
+      ]
+    };
+  }
+
+  const items = await db.collection("posts")
+    .find(query)
+    .sort({ createdAt: -1, _id: -1 })
+    .limit(pageSize)
+    .toArray();
+
+  const lastItem = items[items.length - 1];
+  const nextCursor = lastItem
+    ? Buffer.from(JSON.stringify({
+        lastId: lastItem._id,
+        lastDate: lastItem.createdAt
+      })).toString("base64")
+    : null;
+
+  res.json({ data: items, pageInfo: { nextCursor, hasNextPage: items.length === pageSize } });
+});</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="05-cursor-methods-iteration-and-streaming.html" class="nav-btn">&larr; Previous: Cursor Methods & Iteration</a>
+          <a href="07-specialized-cursors-tailable-change-streams-and-diagnostics.html" class="nav-btn">Next: Specialized Cursors & Diagnostics &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

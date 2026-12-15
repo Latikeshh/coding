@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>04 Cursor Mechanics, Batching & Keyset Pagination - MongoDB</title>
+  <title>04 Server-Side Cursor Mechanics, Wire Protocol & Timeouts - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="04. Cursor Mechanics, Batching &amp; Keyset Pagination">
-  <meta name="keywords" content="mongodb, cursor, batchSize, noCursorTimeout, keyset pagination, cursor flags, skip, limit">
+  <meta name="topic" content="04. Server-Side Cursor Mechanics, Wire Protocol &amp; Timeouts">
+  <meta name="keywords" content="mongodb, cursor, wire protocol, getMore, batchSize, noCursorTimeout, killCursors, WiredTiger snapshot, cursor ID">
 </head>
 <body>
   <div class="site-wrapper">
@@ -22,31 +22,61 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>04. Cursor Mechanics, Batching &amp; Keyset Pagination</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+        <h1>04. Server-Side Cursor Mechanics, Wire Protocol &amp; Timeouts</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
 
         <h2>Definition</h2>
-        <p>A <strong>MongoDB Cursor</strong> is a pointer to the result set of a query stored on the database server. Rather than transferring huge datasets to client memory all at once, cursors stream documents in configurable batches (default 101 documents or 4MB initial batch size).</p>
+        <p>A <strong>MongoDB Cursor</strong> is a server-side pointer to the result set of a database query. Rather than materializing entire datasets into memory at once, <code>mongod</code> returns documents in configured network batches using a 64-bit Cursor ID bound to a point-in-time WiredTiger storage engine read snapshot.</p>
 
-        <h2>⚡ Cursor Flags & Keyset Pagination</h2>
+        <h2>⚡ Wire Protocol & Batching Mechanics (<code>getMore</code>)</h2>
         <ul>
-          <li><strong>Cursor Batch Size (<code>batchSize</code>):</strong> Controls how many documents are fetched over the wire in each network round-trip.</li>
-          <li><strong>Keyset Pagination vs Offset Pagination:</strong> Offset pagination using <code>.skip(10000).limit(20)</code> forces MongoDB to scan and discard 10,000 index entries. Keyset pagination using range queries on indexed fields (e.g. <code>_id: { $gt: lastSeenId }</code>) executes in constant <code>O(1)</code> time.</li>
+          <li><strong>Initial Batch:</strong> When executing a <code>find()</code> request, the server returns an initial batch containing up to <strong>101 documents</strong> or <strong>4 MB</strong> of BSON data (whichever threshold is reached first), along with a unique 64-bit <code>cursorId</code>.</li>
+          <li><strong>Subsequent Batches (<code>getMore</code>):</strong> As the client driver consumes documents, it sends <code>getMore</code> commands to the server referencing the <code>cursorId</code>. Subsequent batches fetch up to <strong>4 MB</strong> per wire network round-trip.</li>
+          <li><strong>Tuning <code>batchSize(n)</code>:</strong> Setting <code>.batchSize(1000)</code> increases batch document count to reduce network round-trips over high-latency connections, whereas smaller batch sizes reduce memory spikes on client applications.</li>
+          <li><strong>Cursor ID Zero:</strong> When all documents matching the query are consumed or the cursor is explicitly closed, the server returns a <code>cursorId</code> of <code>0</code>, signaling that the cursor resource has been freed from server RAM.</li>
         </ul>
 
-        <h2>💻 Code Example: Keyset Pagination</h2>
-        <pre><code class="language-javascript">// Constant time O(1) Keyset Pagination
-function fetchNextPage(lastObjectId, pageSize = 20) {
-  return db.posts.find(
-    { _id: { $gt: lastObjectId } },
-    { title: 1, createdAt: 1 }
-  ).sort({ _id: 1 }).limit(pageSize);
-}</code></pre>
+        <h2>⚡ Cursor Lifecycle, Idle Timeouts & Explicit Teardown</h2>
+        <ul>
+          <li><strong>10-Minute Idle Expiry:</strong> To prevent server memory exhaustion from unclosed cursors, <code>mongod</code> automatically closes cursors that remain idle without a <code>getMore</code> request for 10 minutes.</li>
+          <li><strong><code>noCursorTimeout</code> Flag:</strong> Disables the 10-minute automatic idle timeout. <em>Caution:</em> Must be used with extreme care (e.g. long-running ETLE/batch processing jobs) and paired with an explicit <code>try...finally</code> block to close the cursor, avoiding permanent server memory leaks.</li>
+          <li><strong>Explicit Teardown (<code>killCursors</code>):</strong> Active cursors can be forcefully closed at any time using the <code>killCursors</code> administrative database command.</li>
+        </ul>
+
+        <h2>💻 Code Examples: Batch Size & Cursor Timeout Management</h2>
+        <pre><code class="language-javascript">// 1. Configuring Custom Batch Size & Handling Cursor Iteration
+const cursor = db.orders.find({ status: "PROCESSING" })
+  .batchSize(500); // Fetch 500 documents per getMore network trip
+
+while (cursor.hasNext()) {
+  const order = cursor.next();
+  // Process order document...
+}
+
+// 2. Safe Usage of noCursorTimeout for Heavy Background Processing
+const longJobCursor = db.analytics_logs.find({ year: 2024 })
+  .addOption(16); // 16 = DBQuery.Option.noTimeout in mongosh / driver
+
+try {
+  while (longJobCursor.hasNext()) {
+    const log = longJobCursor.next();
+    // Heavy computational task exceeding 10 minutes...
+  }
+} finally {
+  // CRITICAL: Always explicitly close noCursorTimeout cursors!
+  longJobCursor.close();
+}
+
+// 3. Administrative Teardown of Orphan Server Cursors
+db.runCommand({
+  killCursors: "orders",
+  cursors: [ NumberLong("7384920194827104829") ]
+});</code></pre>
 
         <h2>Navigation</h2>
         <div class="navigation-footer">
           <a href="03-projections-and-field-selection.html" class="nav-btn">&larr; Previous: Projections</a>
-          <a href="../05-operators/index.html" class="nav-btn">Next Module: Operators &rarr;</a>
+          <a href="05-cursor-methods-iteration-and-streaming.html" class="nav-btn">Next: Cursor Methods & Iteration &rarr;</a>
         </div>
       </div>
     </main>

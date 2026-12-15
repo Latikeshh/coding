@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>07 Specialized Cursors & Server Diagnostics - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="07. Specialized Cursors &amp; Server Diagnostics">
+  <meta name="keywords" content="mongodb, specialized cursors, tailable cursor, awaitData, change streams, ChangeStreamCursor, resumeAfter, aggregation cursor, gridfs stream, currentOp, serverStatus">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>07. Specialized Cursors &amp; Server Diagnostics</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> Advanced</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>Beyond standard query iteration, MongoDB supports <strong>Specialized Cursors</strong> tailored for continuous real-time streaming, Change Data Capture (CDC), and binary storage. MongoDB also provides administrative tools to inspect, monitor, and profile active server cursors.</p>
+
+        <h2>⚡ Specialized MongoDB Cursor Types</h2>
+        <ul>
+          <li><strong>Tailable &amp; AwaitData Cursors:</strong> Designed for Capped Collections and Replica Set Oplog tailing (<code>local.oplog.rs</code>). Tailable cursors remain open after reaching the end of data. With the <code>awaitData</code> flag, the server blocks network requests for a period waiting for new document writes before returning, eliminating poll latency.</li>
+          <li><strong>Change Stream Cursors (<code>ChangeStreamCursor</code>):</strong> Opens a persistent stream tracking real-time data modifications across collections, databases, or clusters. Returns change notification events along with an <code>_id</code> <strong>Resume Token</strong>, enabling seamless stream resumption via <code>resumeAfter</code> or <code>startAfter</code> following network interruptions.</li>
+          <li><strong>Aggregation Pipeline Cursors:</strong> <code>db.collection.aggregate()</code> returns a cursor streaming pipeline stage results. Passing <code>{ allowDiskUse: true }</code> allows stages (like <code>$sort</code> or <code>$group</code>) to spill temporary data to <code>_tmp</code> disk files if in-memory processing exceeds 100 MB.</li>
+          <li><strong>GridFS Download Stream Cursors:</strong> Used by GridFS buckets to iterate sequentially over binary data chunks stored in the <code>fs.chunks</code> collection, ordered by <code>files_id</code> and chunk index <code>n</code>.</li>
+        </ul>
+
+        <h2>⚡ Diagnostic Commands & Server Cursor Metrics</h2>
+        <ul>
+          <li><strong><code>db.currentOp()</code> Cursor Inspection:</strong> Filters running database operations to inspect active cursors, cursor ages, client IP addresses, and <code>getMore</code> thread execution:
+            <br><code>db.currentOp({ "command.getMore": { $exists: true } })</code></li>
+          <li><strong>Server Cursor Status Metrics:</strong> Querying <code>db.serverStatus().metrics.cursor</code> reveals real-time cursor statistics:
+            <ul>
+              <li><code>open.total</code>: Total active cursors maintained in server memory.</li>
+              <li><code>open.noTimeout</code>: Number of open cursors configured with <code>noCursorTimeout</code>.</li>
+              <li><code>timedOut</code>: Cumulative counter of idle cursors closed by the 10-minute timeout engine.</li>
+            </ul>
+          </li>
+          <li><strong>Execution Profiling (<code>explain("executionStats")</code>):</strong> Running <code>.explain("executionStats")</code> on a cursor returns full execution plan telemetry, including <code>nReturned</code>, <code>totalKeysExamined</code>, <code>totalDocsExamined</code>, and batch counts.</li>
+        </ul>
+
+        <h2>💻 Code Examples: Specialized Cursors & Diagnostics</h2>
+        <pre><code class="language-javascript">// 1. Tailable Cursor with awaitData on a Capped Collection
+const tailableCursor = db.system_logs.find(
+  { severity: "ERROR" },
+  { tailable: true, awaitData: true }
+);
+
+while (tailableCursor.hasNext()) {
+  const newLogError = tailableCursor.next();
+  console.log("⚡ Live Streamed Log Error:", newLogError);
+}
+
+// 2. Change Stream Cursor with Resume Token Fault Tolerance
+const changeStream = db.orders.watch(
+  [ { $match: { "fullDocument.total": { $gt: 1000 } } } ],
+  { fullDocument: "updateLookup" }
+);
+
+let lastResumeToken = null;
+
+try {
+  for await (const change of changeStream) {
+    lastResumeToken = change._id; // Save resume token
+    console.log("Real-time High Value Order Event:", change.operationType, change.fullDocument);
+  }
+} catch (err) {
+  console.warn("Connection lost. Resuming change stream from token...");
+  const resumedStream = db.orders.watch([], { resumeAfter: lastResumeToken });
+}
+
+// 3. Aggregation Cursor with Spill-to-Disk Enabled
+const aggCursor = db.sales.aggregate([
+  { $match: { year: 2024 } },
+  { $group: { _id: "$storeId", totalRevenue: { $sum: "$amount" } } },
+  { $sort: { totalRevenue: -1 } }
+], { allowDiskUse: true });
+
+// 4. Monitoring Server Cursor Health
+db.serverStatus().metrics.cursor;
+/* Returns:
+{
+  "timedOut": 14,
+  "open": {
+    "noTimeout": 2,
+    "pinned": 0,
+    "total": 5
+  }
+}
+*/</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="06-keyset-pagination-and-cursor-apis.html" class="nav-btn">&larr; Previous: Keyset Pagination & Cursor APIs</a>
+          <a href="../05-operators/index.html" class="nav-btn">Next Module: Operators &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>

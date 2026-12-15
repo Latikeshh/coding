@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
   <meta name="topic" content="04. CRUD Operations">
-  <meta name="keywords" content="mongodb, index, insertOne, insertMany, find, findOne, projections, cursors, keyset pagination">
+  <meta name="keywords" content="mongodb, index, insertOne, insertMany, find, findOne, projections, cursors, getMore, batchSize, keyset pagination, tailable cursor, change streams">
 </head>
 <body>
   <div class="site-wrapper">
@@ -23,7 +23,7 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>04. CRUD Operations</h1>
-        <p>Master document creation, queries, projections, cursor batching, and high-performance keyset pagination.</p>
+        <p>Master document creation, queries, projections, server-side wire protocol cursor batching, memory-safe iteration, keyset pagination, and specialized cursors.</p>
         <hr>
         <h2>🍃 Sub-Topics</h2>
         <div class="subtopics-grid">
@@ -40,8 +40,20 @@
             <p>Master inclusion/exclusion rules, _id suppression, $slice, and covered queries.</p>
           </a>
           <a href="04-cursor-mechanics-batching-and-timeouts.html" class="card">
-            <h3>04. Cursor Mechanics, Batching &amp; Keyset Pagination</h3>
-            <p>Master cursor iteration, batchSize tuning, and O(1) constant-time Keyset Pagination.</p>
+            <h3>04. Server-Side Cursor Mechanics, Wire Protocol &amp; Timeouts</h3>
+            <p>Master 64-bit Cursor IDs, getMore batching protocol, 10-minute idle timeouts, and killCursors.</p>
+          </a>
+          <a href="05-cursor-methods-iteration-and-streaming.html" class="card">
+            <h3>05. Cursor Methods, Driver Iteration &amp; Memory Safety</h3>
+            <p>Master cursor query modifiers, avoiding toArray() OOM heap crashes with async iteration and streams.</p>
+          </a>
+          <a href="06-keyset-pagination-and-cursor-apis.html" class="card">
+            <h3>06. Keyset Pagination &amp; Cursor-Based API Design</h3>
+            <p>Master O(1) constant-time seek pagination over O(N) offset skip(), and Base64 opaque cursor API tokens.</p>
+          </a>
+          <a href="07-specialized-cursors-tailable-change-streams-and-diagnostics.html" class="card">
+            <h3>07. Specialized Cursors &amp; Server Diagnostics</h3>
+            <p>Master Tailable/AwaitData cursors, Change Streams, Aggregation cursors, currentOp(), and server metrics.</p>
           </a>
         </div>
         <hr>

@@ -84,6 +84,18 @@ window.SIDEBAR_DATA['MongoDB'] = {
         {
           "title": "04. Cursor Mechanics Batching And Timeouts",
           "href": "04-crud/04-cursor-mechanics-batching-and-timeouts.html"
+        },
+        {
+          "title": "05. Cursor Methods Iteration And Streaming",
+          "href": "04-crud/05-cursor-methods-iteration-and-streaming.html"
+        },
+        {
+          "title": "06. Keyset Pagination And Cursor Apis",
+          "href": "04-crud/06-keyset-pagination-and-cursor-apis.html"
+        },
+        {
+          "title": "07. Specialized Cursors Tailable Change Streams And Diagnostics",
+          "href": "04-crud/07-specialized-cursors-tailable-change-streams-and-diagnostics.html"
         }
       ]
     },

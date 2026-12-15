@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 Cursor Methods, Driver Iteration & Memory Safety - MongoDB</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/custom.css">
+  <meta name="topic" content="05. Cursor Methods, Driver Iteration &amp; Memory Safety">
+  <meta name="keywords" content="mongodb, cursor methods, sort, limit, skip, hint, maxTimeMS, comment, allowPartialResults, toArray, stream, async for, OOM">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="mobile-header">
+      <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
+
+    <main class="main-content">
+      <div class="content-wrapper">
+        <h1>05. Cursor Methods, Driver Iteration &amp; Memory Safety</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> Intermediate</p></blockquote>
+
+        <h2>Definition</h2>
+        <p>MongoDB provides fluent <strong>Cursor Methods</strong> to configure query execution policies on the server (such as index hints, sorting, and execution timeouts), alongside driver-level <strong>Streaming Patterns</strong> designed to iterate over millions of documents without exhausting client application heap memory.</p>
+
+        <h2>⚡ Cursor Configuration Methods</h2>
+        <ul>
+          <li><strong><code>sort(spec)</code> &amp; <code>limit(n)</code> &amp; <code>skip(n)</code>:</strong> Configures server-side result ordering and pagination limits. In-memory sorts without an index fail if memory exceeds 100 MB unless <code>allowDiskUse()</code> is enabled.</li>
+          <li><strong><code>hint(indexSpec)</code>:</strong> Overrides the MongoDB query planner by forcing execution through a specific index (e.g. <code>.hint({ status: 1, createdAt: -1 })</code>).</li>
+          <li><strong><code>maxTimeMS(ms)</code>:</strong> Enforces an absolute execution deadline on the server. If query evaluation exceeds the timeout, the server aborts the operation and returns an error.</li>
+          <li><strong><code>comment(string)</code>:</strong> Attaches a diagnostic text label to the query, visible in <code>db.currentOp()</code> and database profiler logs (<code>system.profile</code>).</li>
+          <li><strong><code>allowPartialResults()</code>:</strong> On sharded clusters, allows the cursor to return data from surviving shards if one or more shards are currently unreachable.</li>
+        </ul>
+
+        <h2>⚡ Driver Iteration Patterns & Memory Management</h2>
+        <ul>
+          <li><strong>The <code>toArray()</code> Hazard (OOM Risk):</strong> Calling <code>await cursor.toArray()</code> loads all matching documents simultaneously into client V8/JVM/Python heap memory. For large queries, this causes catastrophic <strong>Out-Of-Memory (OOM) application crashes</strong>.</li>
+          <li><strong>Async Stream Iteration ($O(1)$ Memory):</strong> Iterating via <code>for await (const doc of cursor)</code> in Node.js or <code>async for doc in cursor</code> in Python Motor processes documents batch-by-batch as they arrive over the socket, maintaining minimal $O(1)$ constant client memory.</li>
+          <li><strong>Node.js Backpressure (<code>cursor.stream()</code>):</strong> Node.js drivers support piping MongoDB cursor streams directly into writable HTTP responses or file streams, automatically handling stream backpressure.</li>
+        </ul>
+
+        <h2>💻 Code Examples: Modifiers & Driver Iteration</h2>
+        <pre><code class="language-javascript">// 1. Chaining Server Query Modifiers & Safeguards
+const highPriorityQuery = db.orders.find({ status: "PENDING" })
+  .sort({ priority: -1, createdAt: 1 })
+  .limit(100)
+  .hint("status_1_priority_-1") // Force index selection
+  .maxTimeMS(2000)               // Timeout after 2 seconds
+  .comment("order-fulfillment-cron-job");
+
+// 2. Safe Async Iteration in Node.js Driver (Memory Safe)
+const cursor = collection.find({ active: true });
+
+// Process document by document without loading all into RAM
+for await (const doc of cursor) {
+  await processUser(doc);
+}
+
+// 3. Node.js Stream Piping with Backpressure to HTTP Response
+app.get("/export-users", async (req, res) => {
+  res.setHeader("Content-Type", "application/json");
+  const userCursor = db.collection("users").find({}).stream();
+
+  userCursor.on("data", (doc) => {
+    res.write(JSON.stringify(doc) + "\n");
+  });
+  userCursor.on("end", () => res.end());
+});</code></pre>
+
+        <pre><code class="language-python"># 4. Async Stream Iteration in Python (Motor / PyMongo)
+import asyncio
+from motor.motor_asyncio import AsyncIOMotorClient
+
+async def stream_documents():
+    client = AsyncIOMotorClient("mongodb://localhost:27017")
+    db = client.analytics
+    cursor = db.events.find({"type": "click"})
+
+    # Memory-safe async iteration over MongoDB cursor
+    async for document in cursor:
+        print(f"Event ID: {document['_id']}")
+
+asyncio.run(stream_documents())</code></pre>
+
+        <h2>Navigation</h2>
+        <div class="navigation-footer">
+          <a href="04-cursor-mechanics-batching-and-timeouts.html" class="nav-btn">&larr; Previous: Cursor Mechanics & Timeouts</a>
+          <a href="06-keyset-pagination-and-cursor-apis.html" class="nav-btn">Next: Keyset Pagination & Cursor APIs &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/icons.js"></script>
+  <script src="../../assets/js/repository-scanner.js"></script>
+  <script src="../../assets/js/course-registry.js"></script>
+  <script src="../../assets/js/navigation-snapshot.js"></script>
+  <script src="../../assets/js/sidebar-data.js"></script>
+  <script src="../../assets/js/sidebar.js"></script>
+  <script src="../../assets/js/course-navigation.js"></script>
+  <script src="../../assets/js/search-data.js"></script>
+  <script src="../../assets/js/search.js"></script>
+  <script src="../../assets/js/contributors.js"></script>
+</body>
+</html>
