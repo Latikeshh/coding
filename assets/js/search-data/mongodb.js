@@ -79,12 +79,12 @@ if (!window.SEARCH_INDEX_COURSES['mongodb']) {
     "keywords": "mongodb, 02 objectid internals, binary, navigation, internals, 12-byte, objectid, structure, composition, amp, 02-objectid-internals"
   },
   {
-    "title": "03. Time-Series &amp; Capped Collections - MongoDB Curriculum",
+    "title": "03. Physical Collection Storage Formats: Time-Series, Capped &amp; Clustered Collections - MongoDB Curriculum",
     "course": "MongoDB Curriculum",
     "course_id": "MongoDB",
     "file": "03-time-series-and-capped-collections.html",
     "url": "MongoDB/03-data-types/03-time-series-and-capped-collections.html",
-    "snippet": "03 Time-Series & Capped Collections - MongoDB Learn Coding Menu 03. Time-Series &amp; Capped Collections \u25cf Intermediate Definition MongoDB provides specialized collection types optimized for high-volume sequential data. Time-Series Collections (introduced in MongoDB 5.0+) efficie...",
+    "snippet": "03 Time-Series & Capped Collections - MongoDB Learn Coding Menu 03. Physical Collection Storage Formats: Time-Series, Capped &amp; Clustered Collections \u25cf Intermediate Definition &amp; Classification While BSON defines byte-level document field primitives, MongoDB provides three ...",
     "topic": "03. Time-Series &amp; Capped Collections",
     "keywords": "mongodb, time series collections, capped collections, iot, telemetry, granularity, tailable cursor, expireafterseconds"
   },
@@ -334,7 +334,7 @@ if (!window.SEARCH_INDEX_COURSES['mongodb']) {
     "course_id": "MongoDB",
     "file": "01-index-types-and-strategies.html",
     "url": "MongoDB/08-indexing/01-index-types-and-strategies.html",
-    "snippet": "01 Index Types & Strategies - MongoDB Learn Coding Menu 01. Index Types &amp; ESR Rule Strategies \u25cf Intermediate The ESR Rule (Equality, Sort, Range) When creating compound indexes, place fields matched with Equality filters first, followed by Sort fields, and finally Range filte...",
+    "snippet": "01 Index Types & Strategies - MongoDB Learn Coding Menu 01. Index Types &amp; ESR Rule Strategies \u25cf Intermediate The ESR (Equality, Sort, Range) Rule for Compound Indexes The ESR Rule is the golden design pattern for ordering fields in compound indexes to achieve zero in-memory s...",
     "topic": "01. Index Types &amp; ESR Rule Strategies",
     "keywords": "mongodb, 01 index types and strategies, esr, range, navigation, index, equality, strategies, the, sort, rule, types, 01-index-types-and-strategies, amp"
   },
