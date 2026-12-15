@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/01-setup-js.html",
     "snippet": "01 setup js - JavaScript Learn Coding Menu Set Up JavaScript Environment \u25cf Beginner Definition JavaScript can run directly inside any modern web browser or in a standalone runtime environment like Node.js . Setting up your environment involves learning how to run JavaScript in th...",
     "topic": "JavaScript Environment Setup",
-    "keywords": "javascript, setup, node.js, console, developer tools, script tag, js, index html, f12, console log hello world, defer, hindi, common, node script js, why, 01-setup-js, environment, enter"
+    "keywords": "javascript, setup, node.js, console, developer tools, script tag, js, set, common, f12, why, mistakes, node script js, defer, 01-setup-js, script, index html, explanation"
   },
   {
     "title": "\u26a1 Introduction to JavaScript & Engine Architecture - JavaScript Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/02-introduction-to-js.html",
     "snippet": "02 introduction to js - JavaScript Learn Coding Menu \u26a1 Introduction to JavaScript & Engine Architecture \u25cf Beginner Definition JavaScript (JS) is a high-level, dynamic, interpreted (JIT-compiled), single-threaded, multi-paradigm programming language that powers interactive user ex...",
     "topic": "Introduction to JavaScript",
-    "keywords": "javascript, introduction, ECMAScript, dynamic language, web development, js, compilation, building, house, examples, jit, structure, let x 10 x hello, student name: studentname, common, 02-introduction-to-js, syntax, code"
+    "keywords": "javascript, introduction, ECMAScript, dynamic language, web development, js, structure, topics, common, f12, typeerror, mistakes, syntax, 125 8, let x 10 x hello, 02-introduction-to-js, ctrl shift i, explanation"
   },
   {
     "title": "01. Variable Declarations: Scope &amp; Mutability (`var`, `let`, `const`) - JavaScript Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/03-variables/01-var-let-const.html",
     "snippet": "01. var, let &amp; const Scope Rules - JS Learn Coding Menu 01. Variable Declarations: Scope &amp; Mutability (`var`, `let`, `const`) \u25cf Difficulty: Beginner | Function vs Block Scope, Reassignment &amp; Immutability Definition JavaScript provides three keywords for declaring vari...",
     "topic": "Variables in JavaScript",
-    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, coding, questions, mutability, line-by-line, challenge, hindi, 01-var-let-const, english, example:, const maxlimit 500"
+    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, roman, const maxlimit 500, let blockvariable, script, multilingual, explanation, practice, 01-var-let-const, line-by-line, amp"
   },
   {
     "title": "02. Hoisting Mechanics &amp; The Temporal Dead Zone (TDZ) - JavaScript Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/03-variables/02-variable-hoisting-and-tdz.html",
     "snippet": "02. Variable Hoisting &amp; TDZ - JS Learn Coding Menu 02. Hoisting Mechanics &amp; The Temporal Dead Zone (TDZ) \u25cf Difficulty: Beginner | Creation Phase, Uninitialized TDZ &amp; ReferenceErrors Definition Hoisting is JavaScript's default behavior of moving variable declarations t...",
     "topic": "Variables in JavaScript",
-    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, coding, questions, zone, letvariable, line-by-line, challenge, 02-variable-hoisting-and-tdz, hindi, english, example:"
+    "keywords": "variable, var, let, const, scope, hoisting, js, javascript, roman, letvariable, script, multilingual, explanation, dead, practice, line-by-line, temporal, the"
   },
   {
     "title": "Primitive Data Types in JavaScript - JavaScript Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/04-data-types/01-primitive-types.html",
     "snippet": "01 Primitive Data Types - JavaScript Learn Coding Menu Primitive Data Types in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Primitive Data Types represent immutable single values stored directly on the V8 Engine Call Stack. JavaScript features 7 primitive types...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, 01-primitive-types, summary, startswith pre, boolean, string, example:, primitive, hi length - gt 2, code includes od - gt true, symbol, null, banana lastindexof a - gt 5"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, hi length - gt 2, multilingual, null, summary, bigint, navigation, number, table, string, primitive, lastindexof sub, startswith pre"
   },
   {
     "title": "Reference Data Types & Heap Memory in JavaScript - JavaScript Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/04-data-types/02-reference-types.html",
     "snippet": "02 Reference Data Types & Heap Memory - JavaScript Learn Coding Menu Reference Data Types & Heap Memory in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Reference Data Types (Objects, Arrays, Functions) are mutable data structures stored in the V8 Memory Heap. V...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, memory, data, heap, summary, 02-reference-types, multilingual, definition, types, navigation, code, reference, example"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, data, example, navigation, definition, summary, types, reference, heap, code, memory, multilingual, 02-reference-types"
   },
   {
     "title": "Type Coercion & Truthy/Falsy in JavaScript - JavaScript Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/04-data-types/03-type-coercion-and-conversion.html",
     "snippet": "03 Type Coercion & Truthy/Falsy - JavaScript Learn Coding Menu Type Coercion & Truthy/Falsy in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Type Coercion is the automatic/implicit conversion of values from one data type to another during operations. Type Conver...",
     "topic": "Data Types in JavaScript",
-    "keywords": "data types, primitives, reference types, type conversion, js, javascript, summary, boolean, falsy, string, example, nan, type, false, null, code, coercion, number"
+    "keywords": "data types, primitives, reference types, type conversion, js, javascript, truthy, multilingual, null, -0, nan, summary, falsy, example, navigation, number, string, 03-type-coercion-and-conversion"
   },
   {
     "title": "Arithmetic & Exponentiation in JavaScript - JavaScript Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/01-arithmetic-operators.html",
     "snippet": "01 Arithmetic & Exponentiation - JavaScript Learn Coding Menu Arithmetic & Exponentiation in JavaScript \u25cf Beginner Definition Arithmetic Operators in JS include addition, subtraction, multiplication, division, modulo, and ES6 exponentiation ( ** ). \u26a1 Code Example let sq = 2 ** 3;...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, exponentiation, 01-arithmetic-operators, definition, navigation, code, example"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, definition, code, exponentiation, 01-arithmetic-operators"
   },
   {
     "title": "Relational & Strict Equality in JavaScript - JavaScript Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/02-relational-operators.html",
     "snippet": "02 Relational & Strict Equality - JavaScript Learn Coding Menu Relational & Strict Equality in JavaScript \u25cf Beginner Definition JavaScript provides loose equality ( == ) and strict equality ( === ) which checks both value and data type. \u26a1 Code Example console.log(5 == \"5\"); // tr...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, equality, strict, definition, navigation, code, 02-relational-operators, relational"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, relational, strict, definition, equality, code, 02-relational-operators"
   },
   {
     "title": "Logical & Nullish Coalescing in JavaScript - JavaScript Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/03-logical-operators.html",
     "snippet": "03 Logical & Nullish Coalescing - JavaScript Learn Coding Menu Logical & Nullish Coalescing in JavaScript \u25cf Beginner Definition Includes logical AND ( &amp;&amp; ), OR ( || ), NOT ( ! ), and ES2020 Nullish Coalescing ( ?? ) . \u26a1 Code Example let user = null; let name = user ?? \"Gu...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, nullish, 03-logical-operators, coalescing, definition, amp amp, navigation, code, example"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, amp amp, coalescing, 03-logical-operators, definition, nullish, code"
   },
   {
     "title": "Bitwise Operators in JavaScript - JavaScript Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/04-bitwise-operators.html",
     "snippet": "04 Bitwise Operators - JavaScript Learn Coding Menu Bitwise Operators in JavaScript \u25cf Beginner Definition Bitwise Operators perform bit-level operations directly on binary representations of integers. \ud83c\udf0d Multilingual Summary English Use &amp; , | , ^ (XOR), ~ (NOT), &lt;&lt; , and...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, gt gt, summary, javascriptode, multilingual, amp, bitwise, definition, lt lt, 04-bitwise-operators, navigation"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, definition, summary, bitwise, lt lt, javascriptode, 04-bitwise-operators, multilingual, amp"
   },
   {
     "title": "Assignment Operators in JavaScript - JavaScript Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/05-assignment-operators.html",
     "snippet": "05 Assignment Operators - JavaScript Learn Coding Menu Assignment Operators in JavaScript \u25cf Beginner Definition JS includes assignment ( = ), compound math ( += ), and logical assignment operators ( &amp;&amp;= , ||= , ??= ). \u26a1 Code Example let x = 10; x += 5; // 15 Navigation &l...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, 05-assignment-operators, definition, amp amp, navigation, code, example"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, navigation, amp amp, 05-assignment-operators, definition, code"
   },
   {
     "title": "Increment & Decrement in JavaScript - JavaScript Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/06-increment-decrement.html",
     "snippet": "06 Increment & Decrement - JavaScript Learn Coding Menu Increment & Decrement in JavaScript \u25cf Beginner Definition Increment ( ++ ) and Decrement ( -- ) Operators increase or decrease an integer variable's value by 1. \ud83c\udf0d Multilingual Summary English Pre-increment ( ++x ) increases ...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, decrement, summary, javascriptode, multilingual, --, definition, increment, navigation, 06-increment-decrement, example"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, increment, navigation, definition, summary, decrement, 06-increment-decrement, javascriptode, multilingual, --"
   },
   {
     "title": "Special JS Operators in JavaScript - JavaScript Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/05-operators/07-special-js-operators.html",
     "snippet": "07 Special JS Operators - JavaScript Learn Coding Menu Special JS Operators in JavaScript \u25cf Beginner Definition Special JS operators include typeof , instanceof , in , optional chaining ( ?. ), and delete . \u26a1 Code Example let user = { profile: { name: \"Alex\" } }; console.log(user...",
     "topic": "JavaScript Operators",
-    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, 07-special-js-operators, in, typeof, code, delete, instanceof, definition, navigation, special, example"
+    "keywords": "operators, arithmetic, comparison, logical, assignment, ternary, js, javascript, example, special, navigation, 07-special-js-operators, delete, definition, instanceof, typeof, in, code"
   },
   {
     "title": "If Statement in JS in JavaScript - JavaScript Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/06-conditionals/01-if-statement.html",
     "snippet": "01 If Statement in JS - JavaScript Learn Coding Menu If Statement in JS in JavaScript \u25cf Beginner Definition An if statement in JS tests boolean expressions and Truthy/Falsy values. \u26a1 Code Example let name = \"Alex\"; if (name) { console.log(\"Hello \" + name); } Navigation &larr; Mod...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, definition, navigation, code, 01-if-statement, example"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, example, navigation, definition, statement, code, 01-if-statement"
   },
   {
     "title": "If-Else Statement in JS in JavaScript - JavaScript Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/06-conditionals/02-if-else-statement.html",
     "snippet": "02 If-Else Statement in JS - JavaScript Learn Coding Menu If-Else Statement in JS in JavaScript \u25cf Beginner Definition An if-else statement executes alternative blocks in JavaScript. \u26a1 Code Example let num = 10; if (num % 2 === 0) { console.log(\"Even\"); } else { console.log(\"Odd\")...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, statement, 02-if-else-statement, definition, navigation, code, if-else, example"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, example, navigation, 02-if-else-statement, definition, statement, code, if-else"
   },
   {
     "title": "Else-If Ladder in JS in JavaScript - JavaScript Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/06-conditionals/03-else-if-ladder.html",
     "snippet": "03 Else-If Ladder in JS - JavaScript Learn Coding Menu Else-If Ladder in JS in JavaScript \u25cf Beginner Definition An else-if ladder checks sequential conditions in JavaScript. \u26a1 Code Example let score = 85; if (score >= 90) console.log(\"A\"); else if (score >= 80) console.log(\"B\"); ...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, else-if, definition, 03-else-if-ladder, navigation, code, ladder, example"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, ladder, example, navigation, 03-else-if-ladder, definition, code, else-if"
   },
   {
     "title": "Switch Statement in JS in JavaScript - JavaScript Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/06-conditionals/04-switch-statement.html",
     "snippet": "04 Switch Statement in JS - JavaScript Learn Coding Menu Switch Statement in JS in JavaScript \u25cf Beginner Definition A switch statement in JS uses strict equality ( === ) for matching case expressions. \u26a1 Code Example let role = \"admin\"; switch (role) { case \"admin\": console.log(\"F...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, 04-switch-statement, statement, definition, navigation, code, example"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, example, navigation, definition, statement, 04-switch-statement, code"
   },
   {
     "title": "Nested Conditionals in JS in JavaScript - JavaScript Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/06-conditionals/05-nested-conditionals.html",
     "snippet": "05 Nested Conditionals in JS - JavaScript Learn Coding Menu Nested Conditionals in JS in JavaScript \u25cf Intermediate Definition Nested conditionals check multi-level criteria in JS. Use guard clauses (`if (!valid) return;`) for clean code. \u26a1 Code Example function checkAccess(user) ...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, nested, 05-nested-conditionals, definition, navigation, code, example"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, example, navigation, definition, nested, 05-nested-conditionals, code"
   },
   {
     "title": "Ternary Operator in JS in JavaScript - JavaScript Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/06-conditionals/06-ternary-operator.html",
     "snippet": "06 Ternary Operator in JS - JavaScript Learn Coding Menu Ternary Operator in JS in JavaScript \u25cf Beginner Definition The Ternary Operator ( cond ? a : b ) assigns inline values in JS. \u26a1 Code Example let age = 20; let status = (age >= 18) ? \"Adult\" : \"Minor\"; console.log(status); N...",
     "topic": "Conditionals in JavaScript",
-    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, example, 06-ternary-operator, cond a : b, definition, navigation, code, ternary, operator"
+    "keywords": "conditionals, if else, switch, truthy falsy, js, javascript, example, navigation, ternary, cond a : b, definition, operator, code, 06-ternary-operator"
   },
   {
     "title": "The do...while Loop in JavaScript - JavaScript Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/07-loops/do-while-loop.html",
     "snippet": "The do...while Loop - JavaScript Learn Coding Menu The do...while Loop in JavaScript \u25cf Beginner Level | Post-Tested Condition Loop Definition The do...while loop executes its body statements first before evaluating the condition. Consequently, the loop body is guaranteed to run a...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, expected, purpose, line-by-line, examples, do while condition, edge, 11 5, do, variations"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, 11 5, common, do count while count 1, expected, mistakes, condition, do while, syntax, do"
   },
   {
     "title": "The for...in Loop in JavaScript - JavaScript Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/07-loops/for-in-loop.html",
     "snippet": "for...in Loop - JavaScript Learn Coding Menu The for...in Loop in JavaScript \u25cf Beginner Level | Object Key Enumeration Definition The for...in loop iterates over all enumerable string properties of an object, yielding the **key names** (property keys) in arbitrary order. \ud83e\udd14 Purpos...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, expected, for const key in obj, purpose, for in, for-in-loop, line-by-line, examples, edge, variations"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, for, common, expected, mistakes, syntax, tiered, multilingual, for const key in obj, user key"
   },
   {
     "title": "The for Loop in JavaScript - JavaScript Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/07-loops/for-loop.html",
     "snippet": "The for Loop - JavaScript Learn Coding Menu The for Loop in JavaScript \u25cf Beginner Level | Counter Iteration Definition The for loop repeats a block of code a specific number of times using an initialization variable, a termination condition, and a step increment expression. \ud83e\udd14 Pur...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, expected, purpose, initialization, for let i 0 i n i, line-by-line, i 5, examples, edge, variations"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, for, common, expected, mistakes, condition, syntax, tiered, multilingual, parameters"
   },
   {
     "title": "The for...of Loop in JavaScript - JavaScript Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/07-loops/for-of-loop.html",
     "snippet": "for...of Loop - JavaScript Learn Coding Menu The for...of Loop in JavaScript \u25cf Beginner Level | Iterable Value Iteration Definition Introduced in **ES6**, the for...of loop creates a loop iterating over iterable objects (Arrays, Strings, Maps, Sets, NodeLists) yielding the **valu...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, expected, purpose, for in, line-by-line, examples, for const color of colors, color, for const value of iterable, edge"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, for, common, color, expected, mistakes, for-of-loop, syntax, tiered, multilingual"
   },
   {
     "title": "The while Loop in JavaScript - JavaScript Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/07-loops/while-loop.html",
     "snippet": "The while Loop - JavaScript Learn Coding Menu The while Loop in JavaScript \u25cf Beginner Level | Pre-Tested Condition Loop Definition The while loop evaluates a test condition before each iteration. The loop body executes repeatedly as long as the condition evaluates to a truthy val...",
     "topic": "Loops in JavaScript",
-    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, expected, purpose, while count 0, line-by-line, examples, edge, count, variations, true"
+    "keywords": "loops, for loop, while loop, for...of, for...in, break, continue, js, javascript, common, expected, mistakes, condition, true, syntax, tiered, multilingual, while-loop"
   },
   {
     "title": "Function Declarations & Expressions in JavaScript - JavaScript Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/08-functions/01-function-declarations-and-expressions.html",
     "snippet": "01 Function Declarations & Expressions - JavaScript Learn Coding Menu Function Declarations & Expressions in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition A Function Declaration uses the function keyword to define a named, hoisted block of code. A Function Expre...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, undefined, declarations, example, production, warnings, expressions, let, common, uninitialized, if, code"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, declarations, multiply a b, common, var, if, tiered, multilingual, practice, warnings, exercises, expressions"
   },
   {
     "title": "Arrow Functions & Lexical 'this' in JavaScript - JavaScript Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/08-functions/02-arrow-functions.html",
     "snippet": "02 Arrow Functions & Lexical 'this' - JavaScript Learn Coding Menu Arrow Functions & Lexical 'this' in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Arrow Functions (introduced in ES6) offer a compact syntax for writing function expressions and inherit lexical t...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, matrix, regular, gt, function name, lexical, example, production, this, common, code, prototype"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, prototype, common, typeerror, arguments, tiered, multilingual, practice, gt, this, exercises, matrix"
   },
   {
     "title": "Parameters, Default Values & Rest Syntax in JavaScript - JavaScript Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/08-functions/03-parameters-and-arguments.html",
     "snippet": "03 Parameters, Default Values & Rest Syntax - JavaScript Learn Coding Menu Parameters, Default Values & Rest Syntax in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition JavaScript function parameters support Default Parameters (fallback values for missing arguments)...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, 03-parameters-and-arguments, example, default, production, common, syntax, sumall numbers, array reduce, code, pitfalls, arguments"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, common, syntax, arguments, tiered, default, multilingual, practice, exercises, example, navigation, rest"
   },
   {
     "title": "First-Class & Higher-Order Functions in JavaScript - JavaScript Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/08-functions/04-first-class-and-higher-order-functions.html",
     "snippet": "04 First-Class & Higher-Order Functions - JavaScript Learn Coding Menu First-Class & Higher-Order Functions in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition In JavaScript, functions are First-Class Citizens , meaning they can be stored in variables, passed as ar...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, higher-order, settimeout myfunc 1000, map, action, example, production, common, createlogger prefix, array prototype map, code, first-class"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, reduce, common, map, 04-first-class-and-higher-order-functions, tiered, multilingual, settimeout myfunc 1000, repeataction n action, higher-order, practice, exercises"
   },
   {
     "title": "Function Scope, Closures & IIFE in JavaScript - JavaScript Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/08-functions/05-function-scope-closures-and-iife.html",
     "snippet": "05 Function Scope, Closures & IIFE - JavaScript Learn Coding Menu Function Scope, Closures & IIFE in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition A Closure is the combination of a function bundled together with references to its surrounding lexical environment ...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, scope, closures, example, production, let, common, iife, code, pitfalls, definition, explanations"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, common, var, tiered, iife, multilingual, closures, practice, scope, exercises, example, navigation"
   },
   {
     "title": "Explicit Binding (call, apply, bind) & 'this' in JavaScript - JavaScript Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/08-functions/06-call-apply-bind-and-this.html",
     "snippet": "06 Explicit Binding (call, apply, bind) & 'this' - JavaScript Learn Coding Menu Explicit Binding (call, apply, bind) & 'this' in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition JavaScript provides three explicit methods\u2014 .call() , .apply() , and .bind() \u2014to manual...",
     "topic": "Functions in JavaScript",
-    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, binding, matrix, call thisarg arg1 arg2, example, production, bind, bind thisarg arg1, this, common, 06-call-apply-bind-and-this, code"
+    "keywords": "functions, arrow functions, parameters, return values, callbacks, js, javascript, common, apply thisarg args, bind thisarg arg1, tiered, multilingual, binding, practice, bind, method, this, exercises"
   },
   {
     "title": "Array Basics & Mutating Methods in JavaScript - JavaScript Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/09-arrays/01-array-basics-and-mutating-methods.html",
     "snippet": "01 Array Basics & Mutating Methods - JavaScript Learn Coding Menu Array Basics & Mutating Methods in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Arrays in JavaScript are ordered collections. Mutating Methods modify the original array in-place (e.g. push , pop ...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, unshift, basics, es2023, example:, tosorted, immutable, sort"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, with, 01-array-basics-and-mutating-methods, arr sort, immutable, basics, copy-by-value, mutating"
   },
   {
     "title": "Searching & Non-Mutating Methods in JavaScript - JavaScript Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/09-arrays/02-searching-and-iterating.html",
     "snippet": "02 Searching & Non-Mutating Methods - JavaScript Learn Coding Menu Searching & Non-Mutating Methods in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Non-Mutating Search Methods inspect arrays and return boolean test results or elements without modifying the orig...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, findlastindex, find predicate, some, example:, every, includes, findlast"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, inspection, some predicate, every, find predicate, findlast, some, 02-searching-and-iterating"
   },
   {
     "title": "Functional Array Transformations in JavaScript - JavaScript Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/09-arrays/03-functional-array-methods.html",
     "snippet": "03 Functional Array Transformations - JavaScript Learn Coding Menu Functional Array Transformations in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Functional array methods ( map , filter , reduce , flat , flatMap ) transform and flatten data functionally witho...",
     "topic": "Arrays in JavaScript",
-    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, map fn, filter fn, reduce fn init, example:, flat depth 1, flatmap, mapping"
+    "keywords": "array, array methods, map, filter, reduce, push, pop, slice, splice, js, javascript, functional, flat, flatmap, transformations, mapping, flattening, navigation"
   },
   {
     "title": "Object Literals & Static Methods in JavaScript - JavaScript Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/10-objects/01-object-literals-and-properties.html",
     "snippet": "01 Object Literals & Static Methods - JavaScript Learn Coding Menu Object Literals & Static Methods in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Objects store key-value properties. Static methods like Object.keys() , Object.values() , Object.entries() , Obje...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, object assign, object keys, object entries, static, object freeze, object values, definition, 01-object-literals-and-properties, literals, navigation"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, example, navigation, object assign, definition, static, 01-object-literals-and-properties, literals, code, object entries, object freeze"
   },
   {
     "title": "Maps & Sets Keyed Collections in JavaScript - JavaScript Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/10-objects/02-maps-and-sets.html",
     "snippet": "02 Maps & Sets Keyed Collections - JavaScript Learn Coding Menu Maps & Sets Keyed Collections in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Map is an ordered dictionary supporting arbitrary key types. Set stores unique primitive or object reference values. \u26a1 ...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, collections, keyed, map, set, maps, 02-maps-and-sets, definition, navigation, sets, code"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, maps, keyed, example, navigation, set, 02-maps-and-sets, definition, collections, map, code"
   },
   {
     "title": "Date & RegExp Pattern Matching in JavaScript - JavaScript Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/10-objects/03-date-and-regexp.html",
     "snippet": "03 Date & RegExp Pattern Matching - JavaScript Learn Coding Menu Date & RegExp Pattern Matching in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition The Date object parses and formats date/time stamps. RegExp handles regular expression pattern matching and string va...",
     "topic": "Objects in JavaScript",
-    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, matching, regexp, 03-date-and-regexp, definition, date, navigation, pattern, code, example"
+    "keywords": "object, key-value, properties, methods, prototype, destructuring, js, javascript, matching, example, navigation, regexp, definition, date, 03-date-and-regexp, pattern, code"
   },
   {
     "title": "Scope, Hoisting & Temporal Dead Zone in JavaScript - JavaScript Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/11-es6-scope-and-features/01-scope-hoisting-and-tdz.html",
     "snippet": "01 Scope, Hoisting & Temporal Dead Zone - JavaScript Learn Coding Menu Scope, Hoisting & Temporal Dead Zone in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition JavaScript supports Global, Function, and Block scope ( {} ). var is function-scoped and hoisted with und...",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, scope, hoisting, const, 01-scope-hoisting-and-tdz, zone, let, temporal, definition, var, navigation"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, example, navigation, temporal, let, const, definition, undefined, zone, scope, 01-scope-hoisting-and-tdz"
   },
   {
     "title": "Destructuring & Rest/Spread Operators in JavaScript - JavaScript Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/11-es6-scope-and-features/02-destructuring-and-rest-spread.html",
     "snippet": "02 Destructuring & Rest/Spread Operators - JavaScript Learn Coding Menu Destructuring & Rest/Spread Operators in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Destructuring unpacks values from arrays or objects into distinct variables. The Spread Operator ( ... ...",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, example, operators, definition, spread, 02-destructuring-and-rest-spread, navigation, code, rest"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, example, navigation, spread, rest, 02-destructuring-and-rest-spread, definition, code, operators"
   },
   {
     "title": "Template Literals & Optional Chaining in JavaScript - JavaScript Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/11-es6-scope-and-features/03-template-literals-and-optional-chaining.html",
     "snippet": "03 Template Literals & Optional Chaining - JavaScript Learn Coding Menu Template Literals & Optional Chaining in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Template Literals enable string interpolation ( `${expr}` ). Optional Chaining ( ?. ) safely reads nest...",
     "topic": "ES6+ Modern Features",
-    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, optional, 03-template-literals-and-optional-chaining, undefined, template, definition, null, chaining, literals, navigation, expr"
+    "keywords": "es6, arrow functions, destructuring, rest spread, template literals, modules, js, javascript, example, navigation, template, definition, undefined, expr, optional, 03-template-literals-and-optional-chaining, literals, code"
   },
   {
     "title": "01. First-Class Functions, Callbacks &amp; Higher-Order Functions (HOFs) - JavaScript Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/14-closures-and-callbacks/01-callbacks-and-higher-order-functions.html",
     "snippet": "01. Callbacks &amp; Higher-Order Functions - JS Learn Coding Menu 01. First-Class Functions, Callbacks &amp; Higher-Order Functions (HOFs) \u25cf Difficulty: Intermediate | Functions as First-Class Citizens, Callback Arguments &amp; HOF Execution Definition In JavaScript, functions ar...",
     "topic": "01. First-Class Functions, Callbacks &amp; Higher-Order Functions (HOFs)",
-    "keywords": "js, 01 callbacks and higher order functions, higher-order, coding, hofs, processor, functions, questions, map, actioncallback, line-by-line, challenge, hindi, english, example:, repeat n actioncallback, explanation:, first-class"
+    "keywords": "js, 01 callbacks and higher order functions, roman, map, script, multilingual, explanation, higher-order, practice, line-by-line, callbacks, amp, functions, filter, explanation:, challenge, repeat n actioncallback, navigation"
   },
   {
     "title": "02. Closures, Lexical Scoping &amp; Private State Encapsulation - JavaScript Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/14-closures-and-callbacks/02-closures-and-lexical-environment.html",
     "snippet": "02. Closures &amp; Lexical Environment - JS Learn Coding Menu 02. Closures, Lexical Scoping &amp; Private State Encapsulation \u25cf Difficulty: Intermediate | Lexical Scope Chain, Retained Outer References &amp; Counter Functions Definition A Closure is the combination of a function ...",
     "topic": "02. Closures, Lexical Scoping &amp; Private State Encapsulation",
-    "keywords": "js, 02 closures and lexical environment, coding, private, counter, questions, countera, line-by-line, closures, challenge, hindi, english, example:, lexical, count, scoping, createsecretholder secret, explanation:"
+    "keywords": "js, 02 closures and lexical environment, roman, counter, script, multilingual, explanation, closures, practice, line-by-line, amp, createcounter, counterb, explanation:, challenge, countera, encapsulation, navigation"
   },
   {
     "title": "Asynchronous JS, Promises & Async/Await - JavaScript Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/15-async-javascript/01-promises-and-async-await.html",
     "snippet": "15 promises and async await - JavaScript Learn Coding Menu Asynchronous JS, Promises & Async/Await \u25cf Advanced Definition JavaScript is single-threaded. To prevent time-consuming operations (API calls, timers, file I/O) from freezing the user interface, JavaScript handles them asy...",
     "topic": "Async JavaScript",
-    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, await, pending, hindi, promise, then, catch, 01-promises-and-async-await, common, syntax, reject"
+    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, catch, common, mistakes, syntax, then, rejected, the, try, usage, real-world"
   },
   {
     "title": "Fetch API & Working with JSON - JavaScript Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/15-async-javascript/02-fetch-api-and-json.html",
     "snippet": "16 fetch api and json - JavaScript Learn Coding Menu Fetch API & Working with JSON \u25cf Advanced Definition JSON (JavaScript Object Notation): A lightweight, text-based data format used to transmit structured data between client web applications and backend servers. Fetch API: A mod...",
     "topic": "Async JavaScript",
-    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, await, handling, hindi, put, example:, working, essential, json, response status, response ok"
+    "keywords": "async, promises, async await, fetch, event loop, callbacks, js, javascript, with, common, json stringify, mistakes, making, handling, 02-fetch-api-and-json, complete, body, try"
   },
   {
     "title": "Prototypes, this Keyword & Explicit Binding - JavaScript Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/18-object-oriented-js/01-prototypes-and-this.html",
     "snippet": "17 prototypes and this - JavaScript Learn Coding Menu Prototypes, this Keyword & Explicit Binding \u25cf Advanced Definition this Keyword: Refers to the execution context object that calls the current function. Its value is determined by how the function is invoked at runtime. Prototy...",
     "topic": "Prototypes, this Keyword & Explicit Binding",
-    "keywords": "js, 01 prototypes and this, keyword, binding, prototypes, hindi, example:, bind, behavior, __proto__, this, 01-prototypes-and-this, common, methods, arrow, real-world, definition, usage"
+    "keywords": "js, 01 prototypes and this, common, mistakes, keyword, behavior, complete, binding, bind, try, 01-prototypes-and-this, prototypes, real-world, this, usage, __proto__, explicit, navigation"
   },
   {
     "title": "ES6 Classes & Object-Oriented JS - JavaScript Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/18-object-oriented-js/02-classes-and-oop.html",
     "snippet": "18 classes and oop - JavaScript Learn Coding Menu ES6 Classes & Object-Oriented JS \u25cf Advanced Definition ES6 Classes provide modern, clean syntactic sugar over JavaScript's prototype-based inheritance model. Classes encapsulate state (properties), behavior (methods), constructors...",
     "topic": "ES6 Classes & Object-Oriented JS",
-    "keywords": "js, 02 classes and oop, super, private, object-oriented, javascript, hindi, fields, example:, car, classes, constructor, class, common, inheritance, vehicle, extends, oop"
+    "keywords": "js, 02 classes and oop, common, mistakes, extends, complete, brand, object-oriented, vehicle, try, classes, javascript, usage, real-world, constructor, inheritance, super, class"
   },
   {
     "title": "\ud83c\udf33 DOM Selection, Modification & Dynamic Node Manipulation - JavaScript Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/19-dom-and-events/01-dom-manipulation.html",
     "snippet": "19 dom manipulation - JavaScript Learn Coding Menu \ud83c\udf33 DOM Selection, Modification & Dynamic Node Manipulation \u25cf Intermediate Definition The Document Object Model (DOM) is an object-oriented representation of an HTML document structured as a logical tree of nodes in memory. JavaScr...",
     "topic": "DOM & Event Engine",
-    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, node, 01-dom-manipulation, textcontent, innerhtml, challenge, examples, classlist toggle, production, dynamic, common, null"
+    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, node, topics, common, mini, mistakes, manipulation, dynamic, explanation, multilingual, null, textcontent"
   },
   {
     "title": "Event Bubbling, Delegation & Web APIs - JavaScript Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/19-dom-and-events/02-event-delegation-and-web-apis.html",
     "snippet": "20 event delegation and web apis - JavaScript Learn Coding Menu Event Bubbling, Delegation & Web APIs \u25cf Advanced Definition Event Listener: A function attached to a DOM node that executes when a specific event (like click , submit , keydown ) occurs. Event Bubbling: The process w...",
     "topic": "DOM & Event Engine",
-    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, event preventdefault, capturing, web, event, hindi, target, example:, click, keydown, high-performance, 02-event-delegation-and-web-apis"
+    "keywords": "dom, queryselector, event listener, event delegation, dom manipulation, js, javascript, currenttarget, common, capturing, mistakes, event preventdefault, complete, web, event currenttarget, try, keydown, apis"
   },
   {
     "title": "Persistent Storage with localStorage in JavaScript - JavaScript Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/21-web-storage/01-local-storage.html",
     "snippet": "01 Persistent Storage with localStorage - JavaScript Learn Coding Menu Persistent Storage with localStorage in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition localStorage provides persistent same-origin key-value storage (up to ~5MB) that remains saved even after...",
     "topic": "Persistent Storage with localStorage in JavaScript",
-    "keywords": "js, 01 local storage, storage, javascript, persistent, with, definition, navigation, localstorage, code, 01-local-storage, example"
+    "keywords": "js, 01 local storage, example, localstorage, navigation, with, javascript, definition, 01-local-storage, code, persistent, storage"
   },
   {
     "title": "Temporary Storage with sessionStorage in JavaScript - JavaScript Curriculum",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/21-web-storage/02-session-storage.html",
     "snippet": "02 Temporary Storage with sessionStorage - JavaScript Learn Coding Menu Temporary Storage with sessionStorage in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition sessionStorage maintains a separate storage area for each given origin that is available for the durati...",
     "topic": "Temporary Storage with sessionStorage in JavaScript",
-    "keywords": "js, 02 session storage, storage, 02-session-storage, javascript, with, sessionstorage, definition, navigation, temporary, code, example"
+    "keywords": "js, 02 session storage, example, navigation, with, javascript, sessionstorage, definition, 02-session-storage, temporary, code, storage"
   },
   {
     "title": "Cookies vs Web Storage & Security in JavaScript - JavaScript Curriculum",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/21-web-storage/03-cookies-vs-storage.html",
     "snippet": "03 Cookies vs Web Storage & Security - JavaScript Learn Coding Menu Cookies vs Web Storage & Security in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition HTTP Cookies store small data sent with every HTTP request. Combining HttpOnly and SameSite flags secures cooki...",
     "topic": "Cookies vs Web Storage & Security in JavaScript",
-    "keywords": "js, 03 cookies vs storage, cookies, 03-cookies-vs-storage, storage, samesite, javascript, web, security, definition, navigation, httponly, code, example"
+    "keywords": "js, 03 cookies vs storage, example, navigation, web, javascript, cookies, definition, 03-cookies-vs-storage, security, code, samesite, httponly, storage"
   },
   {
     "title": "Try-Catch-Finally Blocks in JavaScript - JavaScript Curriculum",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/22-error-handling/01-try-catch-finally.html",
     "snippet": "01 Try-Catch-Finally Blocks - JavaScript Learn Coding Menu Try-Catch-Finally Blocks in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition try...catch...finally handles runtime errors gracefully, preventing uncaught exceptions from crashing your application. \u26a1 Code Ex...",
     "topic": "Try-Catch-Finally Blocks in JavaScript",
-    "keywords": "js, 01 try catch finally, try catch finally, 01-try-catch-finally, javascript, try-catch-finally, definition, blocks, navigation, code, example"
+    "keywords": "js, 01 try catch finally, example, navigation, try catch finally, javascript, try-catch-finally, definition, 01-try-catch-finally, code, blocks"
   },
   {
     "title": "Built-in Error Types in JavaScript - JavaScript Curriculum",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/22-error-handling/02-built-in-error-types.html",
     "snippet": "02 Built-in Error Types - JavaScript Learn Coding Menu Built-in Error Types in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition JavaScript features native error objects: TypeError , ReferenceError , SyntaxError , RangeError , and URIError . \u26a1 Code Example try { nul...",
     "topic": "Built-in Error Types in JavaScript",
-    "keywords": "js, 02 built in error types, built-in, 02-built-in-error-types, syntaxerror, rangeerror, javascript, error, referenceerror, definition, types, navigation, typeerror, code, urierror, example"
+    "keywords": "js, 02 built in error types, example, navigation, referenceerror, javascript, typeerror, definition, rangeerror, error, built-in, urierror, types, 02-built-in-error-types, syntaxerror, code"
   },
   {
     "title": "Custom Error Classes in JavaScript - JavaScript Curriculum",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/22-error-handling/03-custom-error-classes.html",
     "snippet": "03 Custom Error Classes - JavaScript Learn Coding Menu Custom Error Classes in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Custom Error classes extend native Error to provide domain-specific error attributes and stack traces. \u26a1 Code Example class ValidationErr...",
     "topic": "Custom Error Classes in JavaScript",
-    "keywords": "js, 03 custom error classes, example, 03-custom-error-classes, javascript, custom, error, definition, navigation, code, classes"
+    "keywords": "js, 03 custom error classes, example, navigation, 03-custom-error-classes, classes, javascript, definition, error, code, custom"
   },
   {
     "title": "ES Modules (import / export) in JavaScript - JavaScript Curriculum",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/23-modules/01-es-modules-import-export.html",
     "snippet": "01 ES Modules (import / export) - JavaScript Learn Coding Menu ES Modules (import / export) in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition ES Modules (ESM) offer standard browser &amp; Node.js module syntax using export and import statements. \u26a1 Code Example //...",
     "topic": "ES Modules (import / export) in JavaScript",
-    "keywords": "js, 01 es modules import export, modules, javascript, 01-es-modules-import-export, definition, import, navigation, code, export, example"
+    "keywords": "js, 01 es modules import export, example, navigation, javascript, import, definition, export, modules, code, 01-es-modules-import-export"
   },
   {
     "title": "CommonJS & Node.js Modules in JavaScript - JavaScript Curriculum",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/23-modules/02-commonjs-and-node.html",
     "snippet": "02 CommonJS & Node.js Modules - JavaScript Learn Coding Menu CommonJS & Node.js Modules in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition CommonJS (CJS) is Node.js's traditional module system using module.exports and require() . \u26a1 Code Example // logger.js module...",
     "topic": "CommonJS & Node.js Modules in JavaScript",
-    "keywords": "js, 02 commonjs and node, node, modules, module exports, commonjs, javascript, require, definition, 02-commonjs-and-node, navigation, code, example"
+    "keywords": "js, 02 commonjs and node, example, navigation, node, commonjs, module exports, javascript, definition, modules, 02-commonjs-and-node, code, require"
   },
   {
     "title": "Script Type & Bundlers in JavaScript - JavaScript Curriculum",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/23-modules/03-script-type-and-bundlers.html",
     "snippet": "03 Script Type & Bundlers - JavaScript Learn Coding Menu Script Type & Bundlers in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition Browsers load ESM modules via &lt;script type=\"module\"&gt; . Modern bundlers (Vite, Webpack) package modules into single assets. \u26a1 Co...",
     "topic": "Script Type & Bundlers in JavaScript",
-    "keywords": "js, 03 script type and bundlers, 03-script-type-and-bundlers, type, javascript, bundlers, definition, navigation, code, lt script type module gt, script, example"
+    "keywords": "js, 03 script type and bundlers, example, navigation, lt script type module gt, type, javascript, definition, 03-script-type-and-bundlers, script, code, bundlers"
   },
   {
     "title": "Capstone JavaScript Mini Projects - JavaScript Curriculum",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/24-mini-projects.html",
     "snippet": "24 mini projects - JavaScript Learn Coding Menu Capstone JavaScript Mini Projects \u25cf Advanced Definition The best way to consolidate your JavaScript knowledge is by building real-world, interactive web applications. These capstone mini projects combine variables, functions, DOM se...",
     "topic": "JavaScript Capstone Mini Projects",
-    "keywords": "javascript, mini projects, DOM projects, web applications, js, real-time, manager, await, weather, next, stopwatch, steps, advice, event, digital, project, html, task"
+    "keywords": "javascript, mini projects, DOM projects, web applications, js, real-time, task, with, topics, mini, interactive, html, 24-mini-projects, m : s ms, multilingual, manager, related, portfolio"
   },
   {
     "title": "Console Methods & Diagnostics in JavaScript - JavaScript Curriculum",
@@ -596,7 +596,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/25-javascript-debugging/01-console-methods.html",
     "snippet": "01 Console Methods & Diagnostics - JavaScript Learn Coding Menu Console Methods & Diagnostics in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition The console API provides diagnostic methods: console.log() , console.table() , console.group() , console.time() , and c...",
     "topic": "Console Methods & Diagnostics in JavaScript",
-    "keywords": "js, 01 console methods, console assert, 01-console-methods, methods, javascript, console log, definition, console group, diagnostics, console, navigation, code, console time, console table, example"
+    "keywords": "js, 01 console methods, example, navigation, console time, console assert, console log, console table, javascript, console group, definition, 01-console-methods, methods, console, code, diagnostics"
   },
   {
     "title": "Breakpoints & DevTools Inspection in JavaScript - JavaScript Curriculum",
@@ -606,7 +606,7 @@ if (!window.SEARCH_INDEX_COURSES['js']) {
     "url": "JS/25-javascript-debugging/02-breakpoints-and-devtools.html",
     "snippet": "02 Breakpoints & DevTools Inspection - JavaScript Learn Coding Menu Breakpoints & DevTools Inspection in JavaScript \u25cf Beginner Level | JavaScript Core Syntax Definition DevTools Sources panel allows setting line breakpoints, conditional breakpoints, DOM mutation breakpoints, and ...",
     "topic": "Breakpoints & DevTools Inspection in JavaScript",
-    "keywords": "js, 02 breakpoints and devtools, example, inspection, javascript, definition, breakpoints, navigation, code, 02-breakpoints-and-devtools, devtools"
+    "keywords": "js, 02 breakpoints and devtools, example, navigation, breakpoints, inspection, javascript, 02-breakpoints-and-devtools, definition, code, devtools"
   }
 ]);
 }
