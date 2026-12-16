@@ -23,10 +23,42 @@
     <main class="main-content">
       <div class="content-wrapper">
         <h1>01. Installation &amp; Atlas Cloud Setup</h1>
-        <blockquote><p><span class="badge-dot badge-beginner">●</span> Beginner</p></blockquote>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Community Edition, Docker Containers &amp; Atlas Cloud Setup</p></blockquote>
 
         <h2>Definition</h2>
         <p>MongoDB can be deployed as a local <strong>Community Server</strong> service, run inside isolated <strong>Docker containers</strong>, or provisioned as a fully managed multi-cloud database cluster on <strong>MongoDB Atlas Cloud</strong>.</p>
+
+        <h2>MongoDB Deployment Options Comparison</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Deployment Method</th>
+              <th>Ideal Use Case</th>
+              <th>Setup Complexity</th>
+              <th>Connection String Standard</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>MongoDB Community Edition</strong></td>
+              <td>Offline local workstation development &amp; bare-metal servers</td>
+              <td>Low (OS Service Manager)</td>
+              <td><code>mongodb://127.0.0.1:27017/dbname</code></td>
+            </tr>
+            <tr>
+              <td><strong>Docker Container</strong></td>
+              <td>Isolated integration testing &amp; CI/CD pipelines</td>
+              <td>Minimal (Single <code>docker run</code>)</td>
+              <td><code>mongodb://admin:secret@127.0.0.1:27017/dbname</code></td>
+            </tr>
+            <tr>
+              <td><strong>MongoDB Atlas Cloud</strong></td>
+              <td>Production multi-region applications &amp; automated scaling</td>
+              <td>Managed Cloud Portal</td>
+              <td><code>mongodb+srv://user:pass@cluster.mongodb.net/dbname</code></td>
+            </tr>
+          </tbody>
+        </table>
 
         <h2>🌍 Multilingual Explanations</h2>
         <h3>English</h3>
@@ -57,7 +89,7 @@ mongosh "mongodb://admin:secret@127.0.0.1:27017/admin"</code></pre>
         <h2>Common Pitfalls & Best Practices</h2>
         <ul>
           <li><strong>Port Conflicts:</strong> Port <code>27017</code> is the default MongoDB port. Ensure no existing local <code>mongod</code> service occupies this port before launching Docker containers.</li>
-          <li><strong>Missing Data Volume:</strong> Always attach persistent volumes (`-v mongo_data:/data/db`) so that container restarts do not wipe database collections.</li>
+          <li><strong>Missing Data Volume:</strong> Always attach persistent volumes (<code>-v mongo_data:/data/db</code>) so that container restarts do not wipe database collections.</li>
           <li><strong>Atlas Network Access:</strong> In MongoDB Atlas, you must whitelist your client IP address under Security &rarr; Network Access before connections will succeed.</li>
         </ul>
 

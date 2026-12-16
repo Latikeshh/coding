@@ -8,12 +8,12 @@
   window.SEARCH_INDEX = window.SEARCH_INDEX || [];
   window.SEARCH_INDEX_COURSES = window.SEARCH_INDEX_COURSES || {};
 
-  var ALL_COURSES = ['c', 'cpp', 'html', 'css', 'js', 'python', 'java', 'sql', 'git-and-github'];
+  var ALL_COURSES = ["c", "cpp", "css", "git-and-github", "html", "java", "js", "mongodb", "python", "sql"];
 
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
+    var courses = ["C", "CPP", "CSS", "Git-and-GitHub", "HTML", "Java", "JS", "MongoDB", "Python", "SQL", "_pages"];
     for (var i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         var depth = parts.length - i - 1;

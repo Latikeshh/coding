@@ -9,9 +9,10 @@
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
+    var systemFolders = ['assets', '_components', 'node_modules', 'scripts', 'scratch', '_pages'];
     for (var i = parts.length - 1; i >= 0; i--) {
-      if (courses.indexOf(parts[i]) !== -1) {
+      var p = parts[i];
+      if (systemFolders.indexOf(p) === -1 && !p.endsWith('.html')) {
         var depth = parts.length - i - 1;
         return depth > 0 ? '../'.repeat(depth) : './';
       }

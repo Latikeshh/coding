@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>05. Update & Delete - MongoDB</title>
+  <title>06. Update & Delete - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="05. Update &amp; Delete Operations">
+  <meta name="topic" content="06. Update &amp; Delete Operations">
   <meta name="keywords" content="mongodb, index, navigation, bulkwrite, update, delete, operations, amp, sub-topics, findOneAndUpdate">
 </head>
 <body>
@@ -22,31 +22,57 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>05. Update &amp; Delete Operations</h1>
+        <h1>Module 06: Update &amp; Delete Operations Guide</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Atomic Mutations, Upserts, Array Positional Updates &amp; bulkWrite()</p></blockquote>
+
         <p>Master document updates using field operators, array positional operators, upsert mechanics, atomic <code>findAndModify</code> calls, and high-throughput <code>bulkWrite()</code> execution.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-update-operators.html" class="card">
-            <h3>01. Update Operators &amp; Field Operators</h3>
-            <p>Learn $set, $inc, $mul, $push, $pull, $addToSet, and field update logic.</p>
-          </a>
-          <a href="02-delete-and-bulk-write.html" class="card">
-            <h3>02. Delete Operations &amp; `bulkWrite()` API</h3>
-            <p>Master deleteOne(), deleteMany(), upserts, and ordered/unordered bulkWrite() operations.</p>
-          </a>
-          <a href="03-array-positional-and-filtered-updates.html" class="card">
-            <h3>03. Array Positional &amp; Filtered Updates</h3>
-            <p>Master positional $, positional all $[], and filtered array updates $[elem] with arrayFilters.</p>
-          </a>
-          <a href="04-atomic-findandmodify-and-upserts.html" class="card">
-            <h3>04. Atomic `findAndModify` &amp; Upsert Operations</h3>
-            <p>Master findOneAndUpdate(), findOneAndReplace(), atomic work queues, $setOnInsert, and returnDocument settings.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-update-operators.html">Start Lesson 01: Update Operators &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Update Operators &amp; Field Mutations</td>
+              <td>Learn <code>$set</code>, <code>$inc</code>, <code>$mul</code>, <code>$push</code>, <code>$pull</code>, <code>$addToSet</code>, and field update logic.</td>
+              <td><a href="01-update-operators.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Delete Operations &amp; <code>bulkWrite()</code> API</td>
+              <td>Master <code>deleteOne()</code>, <code>deleteMany()</code>, upserts, and ordered/unordered <code>bulkWrite()</code> operations.</td>
+              <td><a href="02-delete-and-bulk-write.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Array Positional &amp; Filtered Updates</td>
+              <td>Master positional <code>$</code>, positional all <code>$[]</code>, and filtered array updates <code>$[elem]</code> with <code>arrayFilters</code>.</td>
+              <td><a href="03-array-positional-and-filtered-updates.html">Open Lesson 03</a></td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Atomic <code>findAndModify</code> &amp; Upserts</td>
+              <td>Master <code>findOneAndUpdate()</code>, <code>findOneAndReplace()</code>, atomic work queues, <code>$setOnInsert</code>, and <code>returnDocument</code> settings.</td>
+              <td><a href="04-atomic-findandmodify-and-upserts.html">Open Lesson 04</a></td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td>Updates with Aggregation Pipeline</td>
+              <td>Execute conditional document updates using aggregation stages inside <code>update()</code> commands.</td>
+              <td><a href="05-update-with-aggregation-pipeline.html">Open Lesson 05</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../05-operators/index.html">&larr; Module 05 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-update-operators.html">Start Lesson 01: Update Operators &rarr;</a></p>
       </div>
     </main>
   </div>

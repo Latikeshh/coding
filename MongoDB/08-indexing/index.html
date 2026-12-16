@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>07. Indexes & Optimization - MongoDB</title>
+  <title>08. Indexes & Optimization - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="07. Indexes &amp; Performance Optimization">
+  <meta name="topic" content="08. Indexes &amp; Performance Optimization">
   <meta name="keywords" content="mongodb, index, 2dsphere, navigation, explain executionstats, optimization, indexes, amp, sub-topics, performance">
 </head>
 <body>
@@ -22,31 +22,57 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>07. Indexes &amp; Performance Optimization</h1>
+        <h1>Module 08: Indexes &amp; Performance Optimization Guide</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | B-Tree Compound Indexes, ESR Rule &amp; explain() Profiling</p></blockquote>
+
         <p>Master B-Tree index strategies (Compound, Multikey, Geospatial <code>2dsphere</code>, TTL), ESR Rule, covered queries, partial indexes, and query analysis using <code>explain("executionStats")</code>.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-index-types-and-strategies.html" class="card">
-            <h3>01. Index Types &amp; ESR Rule Strategies</h3>
-            <p>Create Single-Field, Compound, Multikey, and covered index strategies following Equality, Sort, Range (ESR).</p>
-          </a>
-          <a href="02-explain-plans-and-tuning.html" class="card">
-            <h3>02. `explain()` Query Profiling &amp; Tuning</h3>
-            <p>Analyze execution stats, replace COLLSCAN with IXSCAN, and eliminate in-memory sorting bottlenecks.</p>
-          </a>
-          <a href="03-specialized-indexes-text-ttl-geospatial.html" class="card">
-            <h3>03. Specialized Indexes: Text, TTL, Wildcard &amp; Geospatial</h3>
-            <p>Master 2dsphere geospatial proximity searches ($near), TTL document expirations, text search, and $** wildcard indexes.</p>
-          </a>
-          <a href="04-covered-queries-and-partial-indexes.html" class="card">
-            <h3>04. Covered Queries &amp; Partial Indexes</h3>
-            <p>Master covered queries (totalDocsExamined: 0), partialFilterExpression, sparse indexes, and index intersection.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-index-types-and-strategies.html">Start Lesson 01: Index Types &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Index Types &amp; ESR Rule Strategies</td>
+              <td>Create Single-Field, Compound, Multikey, and covered index strategies following Equality, Sort, Range (ESR).</td>
+              <td><a href="01-index-types-and-strategies.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td><code>explain()</code> Query Profiling &amp; Tuning</td>
+              <td>Analyze execution stats, replace COLLSCAN with IXSCAN, and eliminate in-memory sorting bottlenecks.</td>
+              <td><a href="02-explain-plans-and-tuning.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Specialized Indexes: Text, TTL, Wildcard &amp; Geospatial</td>
+              <td>Master <code>2dsphere</code> geospatial proximity searches (<code>$near</code>), TTL document expirations, text search, and <code>$**</code> wildcard indexes.</td>
+              <td><a href="03-specialized-indexes-text-ttl-geospatial.html">Open Lesson 03</a></td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Covered Queries &amp; Partial Indexes</td>
+              <td>Master covered queries (totalDocsExamined: 0), partialFilterExpression, sparse indexes, and index intersection.</td>
+              <td><a href="04-covered-queries-and-partial-indexes.html">Open Lesson 04</a></td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td>Wildcard Indexes &amp; Collation Settings</td>
+              <td>Index arbitrary dynamic fields with <code>$**</code> wildcard indexes and configure locale-aware string comparison collations.</td>
+              <td><a href="05-wildcard-indexes-and-collation.html">Open Lesson 05</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../07-schemas/index.html">&larr; Module 07 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-index-types-and-strategies.html">Start Lesson 01: Index Types &rarr;</a></p>
       </div>
     </main>
   </div>

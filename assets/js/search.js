@@ -71,9 +71,10 @@
     }
     const path = window.location.pathname.replace(/\\/g, '/');
     const parts = path.split('/').filter(Boolean);
-    const courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
+    const systemFolders = ['assets', '_components', 'node_modules', 'scripts', 'scratch', '_pages'];
     for (let i = parts.length - 1; i >= 0; i--) {
-      if (courses.indexOf(parts[i]) !== -1) {
+      const p = parts[i];
+      if (systemFolders.indexOf(p) === -1 && !p.endsWith('.html')) {
         const depth = parts.length - i - 1;
         return '../'.repeat(depth);
       }
@@ -169,10 +170,12 @@
       if (courseAttr) return courseAttr;
     }
     const path = window.location.pathname.replace(/\\/g, '/');
-    const courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub'];
-    for (let i = 0; i < courses.length; i++) {
-      if (path.indexOf('/' + courses[i] + '/') !== -1) {
-        return courses[i];
+    const parts = path.split('/').filter(Boolean);
+    const systemFolders = ['assets', '_components', 'node_modules', 'scripts', 'scratch', '_pages'];
+    for (let i = 0; i < parts.length; i++) {
+      const p = parts[i];
+      if (systemFolders.indexOf(p) === -1 && !p.endsWith('.html')) {
+        return p;
       }
     }
     return null;

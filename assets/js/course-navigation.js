@@ -13,10 +13,12 @@
     }
 
     var path = window.location.pathname.replace(/\\/g, '/');
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
-    for (var i = 0; i < courses.length; i++) {
-      if (path.lastIndexOf('/' + courses[i] + '/') !== -1) {
-        return courses[i];
+    var parts = path.split('/').filter(Boolean);
+    var systemFolders = ['assets', '_components', 'node_modules', 'scripts', 'scratch', '_pages'];
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (systemFolders.indexOf(p) === -1 && !p.endsWith('.html')) {
+        return p;
       }
     }
     return null;

@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>16. GridFS & Large File Storage - MongoDB</title>
+  <title>17. GridFS & Large File Storage - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="16. GridFS &amp; Large File Storage">
+  <meta name="topic" content="17. GridFS &amp; Large File Storage">
   <meta name="keywords" content="mongodb, gridfs, chunks, files, binary storage, 16mb limit, streaming, bucket, nodejs, pymongo">
 </head>
 <body>
@@ -22,23 +22,39 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>16. GridFS &amp; Large File Storage</h1>
-        <p>BSON documents cap at 16MB. GridFS is MongoDB's official specification for storing and retrieving binary files exceeding 16MB by splitting them into chunks (`fs.files` and `fs.chunks`) and streaming media seamlessly.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-gridfs-architecture-and-chunks.html" class="card">
-            <h3>01. GridFS Architecture &amp; Chunking Mechanics</h3>
-            <p>Understand how GridFS circumvents the 16MB BSON size limit by storing file metadata in fs.files and binary byte chunks in fs.chunks.</p>
-          </a>
-          <a href="02-gridfs-streaming-and-drivers.html" class="card">
-            <h3>02. GridFS Streaming Buckets &amp; Driver Integration</h3>
-            <p>Implement high-performance upload/download audio/video streaming HTTP endpoints using Node.js GridFSBucket and PyMongo GridFS.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-gridfs-architecture-and-chunks.html">Start Lesson 01: GridFS Architecture &rarr;</a></p>
+        <h1>Module 17: GridFS &amp; Large File Storage Guide</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Binary Chunking (`fs.files`, `fs.chunks`) &amp; Media Streaming Buckets</p></blockquote>
+
+        <p>BSON documents cap at 16MB. GridFS is MongoDB's official specification for storing and retrieving binary files exceeding 16MB by splitting them into chunks (<code>fs.files</code> and <code>fs.chunks</code>) and streaming media seamlessly.</p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>GridFS Architecture &amp; Chunking Mechanics</td>
+              <td>Understand how GridFS circumvents the 16MB BSON size limit by storing file metadata in <code>fs.files</code> and binary byte chunks in <code>fs.chunks</code>.</td>
+              <td><a href="01-gridfs-architecture-and-chunks.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>GridFS Streaming Buckets &amp; Driver Integration</td>
+              <td>Implement high-performance upload/download audio/video streaming HTTP endpoints using Node.js GridFSBucket and PyMongo GridFS.</td>
+              <td><a href="02-gridfs-streaming-and-drivers.html">Open Lesson 02</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../16-vector-search-and-streams/index.html">&larr; Module 16 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-gridfs-architecture-and-chunks.html">Start Lesson 01: GridFS Architecture &rarr;</a></p>
       </div>
     </main>
   </div>

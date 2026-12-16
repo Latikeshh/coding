@@ -3,42 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>17. Database Profiling & Performance Diagnostics - MongoDB</title>
+  <title>18. Database Profiling & Performance Diagnostics - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="17. Database Profiling &amp; Performance Diagnostics">
+  <meta name="topic" content="18. Database Profiling &amp; Performance Diagnostics">
   <meta name="keywords" content="mongodb, profiling, profiler, system.profile, mongostat, mongotop, serverStatus, wiredtiger, metrics, diagnostics">
 </head>
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
     <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>17. Database Profiling &amp; Performance Diagnostics</h1>
-        <p>Production MongoDB optimization requires real-time diagnostic visibility. Learn how to configure the Database Profiler (`db.setProfilingLevel()`), query `system.profile`, monitor server metrics with `mongostat` and `mongotop`, and diagnose WiredTiger cache starvation.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-database-profiler-and-system-profile.html" class="card">
-            <h3>01. Database Profiler &amp; `system.profile` Analysis</h3>
-            <p>Configure profiling levels (0, 1, 2), set slowms execution thresholds, and query system.profile capped collection for unindexed queries.</p>
-          </a>
-          <a href="02-mongostat-mongotop-and-wiredtiger-metrics.html" class="card">
-            <h3>02. `mongostat`, `mongotop` &amp; WiredTiger Metrics</h3>
-            <p>Diagnose real-time collection read/write locks using mongotop, active connections with mongostat, and WiredTiger ticket starvation via db.serverStatus().</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-database-profiler-and-system-profile.html">Start Lesson 01: Database Profiler &rarr;</a></p>
+        <h1>Module 18: Database Profiling &amp; Performance Diagnostics Guide</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Database Profiler, system.profile, mongostat &amp; WiredTiger Metrics</p></blockquote>
+
+        <p>Production MongoDB optimization requires real-time diagnostic visibility. Learn how to configure the Database Profiler (<code>db.setProfilingLevel()</code>), query <code>system.profile</code>, monitor server metrics with <code>mongostat</code> and <code>mongotop</code>, and diagnose WiredTiger cache starvation.</p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Database Profiler &amp; <code>system.profile</code> Analysis</td>
+              <td>Configure profiling levels (0, 1, 2), set slowms execution thresholds, and query system.profile capped collection for unindexed queries.</td>
+              <td><a href="01-database-profiler-and-system-profile.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td><code>mongostat</code>, <code>mongotop</code> &amp; WiredTiger Metrics</td>
+              <td>Diagnose real-time collection read/write locks using mongotop, active connections with mongostat, and WiredTiger ticket starvation via db.serverStatus().</td>
+              <td><a href="02-mongostat-mongotop-and-wiredtiger-metrics.html">Open Lesson 02</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../17-gridfs-file-storage/index.html">&larr; Module 17 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-database-profiler-and-system-profile.html">Start Lesson 01: Database Profiler &rarr;</a></p>
       </div>
     </main>
   </div>

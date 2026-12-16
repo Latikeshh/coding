@@ -3,42 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>18. Backup, Restore & Data Migration - MongoDB</title>
+  <title>19. Backup, Restore & Data Migration - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="18. Backup, Restore &amp; Data Migration">
+  <meta name="topic" content="19. Backup, Restore &amp; Data Migration">
   <meta name="keywords" content="mongodb, mongodump, mongorestore, mongoexport, mongoimport, pbm, pitr, oplog, mongosync, migration">
 </head>
 <body>
   <div class="site-wrapper">
     <header class="mobile-header">
       <a href="../index.html" class="mobile-brand"><span class="brand-logo" data-icon="brand"></span><span>Learn Coding</span></a>
-      <button class="sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle navigation menu"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
+      <button class="sidebar-toggle-btn" id="sidebar-toggle"><span class="hamburger-icon" data-icon="menu"></span> Menu</button>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
     <aside class="sidebar" id="sidebar" data-course="MongoDB"></aside>
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>18. Backup, Restore &amp; Data Migration</h1>
-        <p>Ensure enterprise business continuity and zero data loss. Master logical backups (`mongodump`, `mongorestore`, `mongoexport`, `mongoimport`), Percona Backup for MongoDB (PBM), Oplog tailing Point-In-Time Recovery (PITR), and zero-downtime database migration using `mongosync`.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-mongodump-mongorestore-and-pbm.html" class="card">
-            <h3>01. Logical &amp; Physical Backups: `mongodump`, `mongorestore` &amp; PBM</h3>
-            <p>Perform binary BSON backups with mongodump, restore targeted database collections with mongorestore, and manage cluster snapshots with Percona Backup for MongoDB.</p>
-          </a>
-          <a href="02-oplog-tailing-pitr-and-zero-downtime-migration.html" class="card">
-            <h3>02. Oplog Point-In-Time Recovery &amp; Zero-Downtime Migration</h3>
-            <p>Implement Point-In-Time Recovery (PITR) by replaying oplog timestamps and execute continuous live migrations using mongosync utility.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-mongodump-mongorestore-and-pbm.html">Start Lesson 01: Logical & Physical Backups &rarr;</a></p>
+        <h1>Module 19: Backup, Restore &amp; Data Migration Guide</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Logical/Physical Backups, PITR Oplog Tailing &amp; Zero-Downtime Migration</p></blockquote>
+
+        <p>Ensure enterprise business continuity and zero data loss. Master logical backups (<code>mongodump</code>, <code>mongorestore</code>, <code>mongoexport</code>, <code>mongoimport</code>), Percona Backup for MongoDB (PBM), Oplog tailing Point-In-Time Recovery (PITR), and zero-downtime database migration using <code>mongosync</code>.</p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Logical &amp; Physical Backups: <code>mongodump</code>, <code>mongorestore</code> &amp; PBM</td>
+              <td>Perform binary BSON backups with mongodump, restore targeted database collections with mongorestore, and manage cluster snapshots with Percona Backup for MongoDB.</td>
+              <td><a href="01-mongodump-mongorestore-and-pbm.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Oplog Point-In-Time Recovery &amp; Zero-Downtime Migration</td>
+              <td>Implement Point-In-Time Recovery (PITR) by replaying oplog timestamps and execute continuous live migrations using mongosync utility.</td>
+              <td><a href="02-oplog-tailing-pitr-and-zero-downtime-migration.html">Open Lesson 02</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../18-profiling-and-monitoring/index.html">&larr; Module 18 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-mongodump-mongorestore-and-pbm.html">Start Lesson 01: Logical & Physical Backups &rarr;</a></p>
       </div>
     </main>
   </div>

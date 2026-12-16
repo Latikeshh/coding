@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>10. Replication - MongoDB</title>
+  <title>11. Replication - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="10. Replication &amp; High Availability">
+  <meta name="topic" content="11. Replication &amp; High Availability">
   <meta name="keywords" content="mongodb, index, navigation, replication, high, availability, amp, sub-topics">
 </head>
 <body>
@@ -22,27 +22,45 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>10. Replication &amp; High Availability</h1>
+        <h1>Module 11: Replication &amp; High Availability Guide</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Replica Sets, Raft Consensus Elections, Oplog &amp; Failover</p></blockquote>
+
         <p>Master Replica Set topologies (Primary, Secondary, Arbiter), Raft elections, Oplog mechanics, Write Concerns, and automated failover.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-replica-set-architecture.html" class="card">
-            <h3>01. Replica Set Architecture</h3>
-            <p>Deploy 3-node Replica Sets, member priorities, arbiters, and election voting quorum mechanics.</p>
-          </a>
-          <a href="02-oplog-write-concern-and-failover.html" class="card">
-            <h3>02. Oplog, Write Concern &amp; Automatic Failover</h3>
-            <p>Master the Oplog time window, Write Concerns (w: majority, j: true), Read Preferences, and failover.</p>
-          </a>
-          <a href="03-replica-set-maintenance-and-deployment.html" class="card">
-            <h3>03. Replica Set Maintenance &amp; Keyfile Security</h3>
-            <p>Reconfigure clusters with rs.reconfig(), deploy delayed secondaries, and secure inter-node traffic with keyfiles.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-replica-set-architecture.html">Start Lesson 01: Replica Sets &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Replica Set Architecture</td>
+              <td>Deploy 3-node Replica Sets, member priorities, arbiters, and election voting quorum mechanics.</td>
+              <td><a href="01-replica-set-architecture.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Oplog, Write Concern &amp; Automatic Failover</td>
+              <td>Master the Oplog time window, Write Concerns (<code>w: majority</code>, <code>j: true</code>), Read Preferences, and failover.</td>
+              <td><a href="02-oplog-write-concern-and-failover.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Replica Set Maintenance &amp; Keyfile Security</td>
+              <td>Reconfigure clusters with <code>rs.reconfig()</code>, deploy delayed secondaries, and secure inter-node traffic with keyfiles.</td>
+              <td><a href="03-replica-set-maintenance-and-deployment.html">Open Lesson 03</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../10-transactions/index.html">&larr; Module 10 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-replica-set-architecture.html">Start Lesson 01: Replica Sets &rarr;</a></p>
       </div>
     </main>
   </div>

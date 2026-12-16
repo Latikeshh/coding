@@ -22,55 +22,87 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>05. Query, Update &amp; Aggregation Operators</h1>
+        <h1>Module 05: Query, Update &amp; Aggregation Operators Guide</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Comparison, Logical, Element, Array, Field &amp; Window Operators</p></blockquote>
+
         <p>MongoDB provides a rich vocabulary of operators for selecting documents, mutating fields, filtering embedded arrays, aggregating data pipelines, and performing windowed calculations.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-comparison-operators.html" class="card">
-            <h3>01. Query Comparison Operators</h3>
-            <p>Master <code>$eq</code>, <code>$ne</code>, <code>$gt</code>, <code>$gte</code>, <code>$lt</code>, <code>$lte</code>, <code>$in</code>, and <code>$nin</code>.</p>
-          </a>
-          <a href="02-logical-operators.html" class="card">
-            <h3>02. Logical Condition Operators</h3>
-            <p>Combine query criteria with <code>$and</code>, <code>$or</code>, <code>$not</code>, and <code>$nor</code>.</p>
-          </a>
-          <a href="03-element-and-type-operators.html" class="card">
-            <h3>03. Element &amp; BSON Type Operators</h3>
-            <p>Query field existence with <code>$exists</code> and filter BSON types with <code>$type</code>.</p>
-          </a>
-          <a href="04-evaluation-operators.html" class="card">
-            <h3>04. Evaluation &amp; Regex Operators</h3>
-            <p>Execute pattern matching with <code>$regex</code>, same-document expressions with <code>$expr</code>, and <code>$mod</code>.</p>
-          </a>
-          <a href="05-array-query-operators.html" class="card">
-            <h3>05. Array Query Selectors</h3>
-            <p>Query array elements with <code>$elemMatch</code>, <code>$all</code>, and exact length <code>$size</code>.</p>
-          </a>
-          <a href="06-field-update-operators.html" class="card">
-            <h3>06. Field Update Operators</h3>
-            <p>Mutate document fields with <code>$set</code>, <code>$unset</code>, <code>$inc</code>, <code>$mul</code>, <code>$rename</code>, and <code>$min</code>/<code>$max</code>.</p>
-          </a>
-          <a href="07-array-update-operators.html" class="card">
-            <h3>07. Array Update Operators</h3>
-            <p>Modify array content with <code>$push</code>, <code>$addToSet</code>, <code>$pop</code>, <code>$pull</code>, <code>$each</code>, and <code>$slice</code>.</p>
-          </a>
-          <a href="08-positional-and-filtered-array-operators.html" class="card">
-            <h3>08. Positional &amp; Filtered Array Operators</h3>
-            <p>Target specific array items using <code>$</code>, <code>$[]</code>, and <code>$[&lt;identifier&gt;]</code> with <code>arrayFilters</code>.</p>
-          </a>
-          <a href="09-aggregation-pipeline-operators.html" class="card">
-            <h3>09. Aggregation Pipeline Operators</h3>
-            <p>Reshape streams with <code>$match</code>, <code>$project</code>, <code>$group</code>, <code>$unwind</code>, <code>$lookup</code>, and <code>$facet</code>.</p>
-          </a>
-          <a href="10-window-accumulator-and-bitwise-operators.html" class="card">
-            <h3>10. Window, Accumulator &amp; Bitwise Operators</h3>
-            <p>Perform analytical calculations with <code>$setWindowFields</code>, accumulators, and bitwise operations.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-comparison-operators.html">Start Lesson 01: Comparison Operators &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Query Comparison Operators</td>
+              <td>Master <code>$eq</code>, <code>$ne</code>, <code>$gt</code>, <code>$gte</code>, <code>$lt</code>, <code>$lte</code>, <code>$in</code>, and <code>$nin</code>.</td>
+              <td><a href="01-comparison-operators.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Logical Condition Operators</td>
+              <td>Combine query criteria with <code>$and</code>, <code>$or</code>, <code>$not</code>, and <code>$nor</code>.</td>
+              <td><a href="02-logical-operators.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Element &amp; BSON Type Operators</td>
+              <td>Query field existence with <code>$exists</code> and filter BSON types with <code>$type</code>.</td>
+              <td><a href="03-element-and-type-operators.html">Open Lesson 03</a></td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Evaluation &amp; Regex Operators</td>
+              <td>Execute pattern matching with <code>$regex</code>, same-document expressions with <code>$expr</code>, and <code>$mod</code>.</td>
+              <td><a href="04-evaluation-operators.html">Open Lesson 04</a></td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td>Array Query Selectors</td>
+              <td>Query array elements with <code>$elemMatch</code>, <code>$all</code>, and exact length <code>$size</code>.</td>
+              <td><a href="05-array-query-operators.html">Open Lesson 05</a></td>
+            </tr>
+            <tr>
+              <td>06</td>
+              <td>Field Update Operators</td>
+              <td>Mutate document fields with <code>$set</code>, <code>$unset</code>, <code>$inc</code>, <code>$mul</code>, <code>$rename</code>, and <code>$min</code>/<code>$max</code>.</td>
+              <td><a href="06-field-update-operators.html">Open Lesson 06</a></td>
+            </tr>
+            <tr>
+              <td>07</td>
+              <td>Array Update Operators</td>
+              <td>Modify array content with <code>$push</code>, <code>$addToSet</code>, <code>$pop</code>, <code>$pull</code>, <code>$each</code>, and <code>$slice</code>.</td>
+              <td><a href="07-array-update-operators.html">Open Lesson 07</a></td>
+            </tr>
+            <tr>
+              <td>08</td>
+              <td>Positional &amp; Filtered Array Operators</td>
+              <td>Target specific array items using <code>$</code>, <code>$[]</code>, and <code>$[&lt;identifier&gt;]</code> with <code>arrayFilters</code>.</td>
+              <td><a href="08-positional-and-filtered-array-operators.html">Open Lesson 08</a></td>
+            </tr>
+            <tr>
+              <td>09</td>
+              <td>Aggregation Pipeline Operators</td>
+              <td>Reshape streams with <code>$match</code>, <code>$project</code>, <code>$group</code>, <code>$unwind</code>, <code>$lookup</code>, and <code>$facet</code>.</td>
+              <td><a href="09-aggregation-pipeline-operators.html">Open Lesson 09</a></td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>Window, Accumulator &amp; Bitwise Operators</td>
+              <td>Perform analytical calculations with <code>$setWindowFields</code>, accumulators, and bitwise operations.</td>
+              <td><a href="10-window-accumulator-and-bitwise-operators.html">Open Lesson 10</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../04-crud/index.html">&larr; Module 04 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-comparison-operators.html">Start Lesson 01: Comparison Operators &rarr;</a></p>
       </div>
     </main>
   </div>

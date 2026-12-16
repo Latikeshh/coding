@@ -22,43 +22,69 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>04. CRUD Operations</h1>
+        <h1>Module 04: CRUD Operations Guide</h1>
+        <blockquote><p><span class="badge-dot badge-beginner">●</span> <strong>Difficulty: Beginner</strong> | Document Creation, Queries, Projections &amp; Cursor Mechanics</p></blockquote>
+
         <p>Master document creation, queries, projections, server-side wire protocol cursor batching, memory-safe iteration, keyset pagination, and specialized cursors.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-insert-operations.html" class="card">
-            <h3>01. Insert Document Operations</h3>
-            <p>Master insertOne(), insertMany(), ordered vs. unordered batch writes.</p>
-          </a>
-          <a href="02-read-operations.html" class="card">
-            <h3>02. Read Document Operations</h3>
-            <p>Master find(), findOne(), and exact document field matching predicates.</p>
-          </a>
-          <a href="03-projections-and-field-selection.html" class="card">
-            <h3>03. Projections &amp; Field Selection</h3>
-            <p>Master inclusion/exclusion rules, _id suppression, $slice, and covered queries.</p>
-          </a>
-          <a href="04-cursor-mechanics-batching-and-timeouts.html" class="card">
-            <h3>04. Server-Side Cursor Mechanics, Wire Protocol &amp; Timeouts</h3>
-            <p>Master 64-bit Cursor IDs, getMore batching protocol, 10-minute idle timeouts, and killCursors.</p>
-          </a>
-          <a href="05-cursor-methods-iteration-and-streaming.html" class="card">
-            <h3>05. Cursor Methods, Driver Iteration &amp; Memory Safety</h3>
-            <p>Master cursor query modifiers, avoiding toArray() OOM heap crashes with async iteration and streams.</p>
-          </a>
-          <a href="06-keyset-pagination-and-cursor-apis.html" class="card">
-            <h3>06. Keyset Pagination &amp; Cursor-Based API Design</h3>
-            <p>Master O(1) constant-time seek pagination over O(N) offset skip(), and Base64 opaque cursor API tokens.</p>
-          </a>
-          <a href="07-specialized-cursors-tailable-change-streams-and-diagnostics.html" class="card">
-            <h3>07. Specialized Cursors &amp; Server Diagnostics</h3>
-            <p>Master Tailable/AwaitData cursors, Change Streams, Aggregation cursors, currentOp(), and server metrics.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-insert-operations.html">Start Lesson 01: Insert Operations &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Insert Document Operations</td>
+              <td>Master <code>insertOne()</code>, <code>insertMany()</code>, and ordered vs. unordered batch write execution.</td>
+              <td><a href="01-insert-operations.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Read Document Operations</td>
+              <td>Master <code>find()</code>, <code>findOne()</code>, and exact document field matching predicates.</td>
+              <td><a href="02-read-operations.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Projections &amp; Field Selection</td>
+              <td>Master inclusion/exclusion rules, <code>_id</code> suppression, <code>$slice</code>, and covered queries.</td>
+              <td><a href="03-projections-and-field-selection.html">Open Lesson 03</a></td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Server-Side Cursor Mechanics, Wire Protocol &amp; Timeouts</td>
+              <td>Master 64-bit Cursor IDs, <code>getMore</code> batching protocol, 10-minute idle timeouts, and <code>killCursors</code>.</td>
+              <td><a href="04-cursor-mechanics-batching-and-timeouts.html">Open Lesson 04</a></td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td>Cursor Methods, Driver Iteration &amp; Memory Safety</td>
+              <td>Master cursor query modifiers, avoiding <code>toArray()</code> OOM heap crashes with async iteration and streams.</td>
+              <td><a href="05-cursor-methods-iteration-and-streaming.html">Open Lesson 05</a></td>
+            </tr>
+            <tr>
+              <td>06</td>
+              <td>Keyset Pagination &amp; Cursor-Based API Design</td>
+              <td>Master $O(1)$ constant-time seek pagination over $O(N)$ offset <code>skip()</code>, and Base64 opaque cursor API tokens.</td>
+              <td><a href="06-keyset-pagination-and-cursor-apis.html">Open Lesson 06</a></td>
+            </tr>
+            <tr>
+              <td>07</td>
+              <td>Specialized Cursors &amp; Server Diagnostics</td>
+              <td>Master Tailable/AwaitData cursors, Change Streams, Aggregation cursors, <code>currentOp()</code>, and server metrics.</td>
+              <td><a href="07-specialized-cursors-tailable-change-streams-and-diagnostics.html">Open Lesson 07</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../03-data-types/index.html">&larr; Module 03 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-insert-operations.html">Start Lesson 01: Insert Operations &rarr;</a></p>
       </div>
     </main>
   </div>

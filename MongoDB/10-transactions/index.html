@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>09. Transactions - MongoDB</title>
+  <title>10. Transactions - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="09. Multi-Document ACID Transactions">
+  <meta name="topic" content="10. Multi-Document ACID Transactions">
   <meta name="keywords" content="mongodb, index, acid, multi-document, navigation, transactions, sub-topics">
 </head>
 <body>
@@ -22,27 +22,45 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>09. Multi-Document ACID Transactions</h1>
+        <h1>Module 10: Multi-Document ACID Transactions Guide</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | ClientSession, Snapshot Isolation, Read/Write Concerns &amp; 2PC</p></blockquote>
+
         <p>Master multi-document ACID transactions, ClientSession handling, WiredTiger document-level locking, Read/Write Concerns, distributed 2PC, and retryable writes.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-acid-transactions-and-isolation.html" class="card">
-            <h3>01. ACID Transactions &amp; Isolation Levels</h3>
-            <p>Execute multi-document ACID transactions with ClientSession, withTransaction(), and majority write concern.</p>
-          </a>
-          <a href="02-read-write-concerns-and-preferences.html" class="card">
-            <h3>02. Read &amp; Write Concerns &amp; Read Preferences</h3>
-            <p>Master majority read/write concerns, journaling, and routing queries to secondary replicas.</p>
-          </a>
-          <a href="03-distributed-transactions-and-retryable-writes.html" class="card">
-            <h3>03. Distributed Transactions &amp; Retryable Writes</h3>
-            <p>Master Client Sessions, transient transaction error retries, retryable writes (retryWrites=true), and Two-Phase Commit (2PC).</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-acid-transactions-and-isolation.html">Start Lesson 01: ACID Transactions &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>ACID Transactions &amp; Isolation Levels</td>
+              <td>Execute multi-document ACID transactions with ClientSession, <code>withTransaction()</code>, and majority write concern.</td>
+              <td><a href="01-acid-transactions-and-isolation.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Read &amp; Write Concerns &amp; Read Preferences</td>
+              <td>Master majority read/write concerns, journaling, and routing queries to secondary replicas.</td>
+              <td><a href="02-read-write-concerns-and-preferences.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Distributed Transactions &amp; Retryable Writes</td>
+              <td>Master Client Sessions, transient transaction error retries, retryable writes (<code>retryWrites=true</code>), and Two-Phase Commit (2PC).</td>
+              <td><a href="03-distributed-transactions-and-retryable-writes.html">Open Lesson 03</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../09-aggregation/index.html">&larr; Module 09 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-acid-transactions-and-isolation.html">Start Lesson 01: ACID Transactions &rarr;</a></p>
       </div>
     </main>
   </div>

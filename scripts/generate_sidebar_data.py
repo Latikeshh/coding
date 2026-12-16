@@ -2,45 +2,32 @@ import os
 import glob
 import re
 import json
+import sys
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
-COURSES = {
-    "CSS": { "title": "CSS3 Curriculum", "badge": "32 Modules" },
-    "C": { "title": "C Language", "badge": "24 Modules" },
-    "CPP": { "title": "C++ Curriculum", "badge": "23 Modules" },
-    "HTML": { "title": "HTML5 Curriculum", "badge": "32 Modules" },
-    "JS": { "title": "JavaScript Curriculum", "badge": "25 Modules" },
-    "Python": { "title": "Python 3 Curriculum", "badge": "32 Modules" },
-    "Java": { "title": "Java SE Curriculum", "badge": "26 Modules" },
-    "SQL": { "title": "SQL Database Curriculum", "badge": "30 Modules" },
-    "MongoDB": { "title": "MongoDB Curriculum", "badge": "20 Modules" },
-    "Git-and-GitHub": { "title": "Git & GitHub Curriculum", "badge": "30 Modules" }
-}
-
 EXCLUDED_NAMES = {
     'index.html', '00-README.html', 'assets', 'node_modules', '_components',
-    '_pages', 'scratch', '.git', '.idea', '.github'
+    '_pages', 'scratch', '.git', '.idea', '.github', '.artifacts', 'venv', '__pycache__'
 }
 
-def write_if_changed(file_path, new_content):
-    """
-    Writes new_content to file_path ONLY if the file does not exist or if content has changed.
-    Returns True if file was created or modified, False if skipped.
-    """
-    if os.path.exists(file_path):
-        try:
-            with open(file_path, 'r', encoding='utf-8') as f:
-                existing = f.read()
-            if existing.strip() == new_content.strip():
-                return False
-        except Exception:
-            pass
+SYSTEM_EXCLUDED_DIRECTORIES = {
+    'assets', 'node_modules', '_components', '_pages', 'scripts',
+    'scratch', '.git', '.github', '.idea', '.artifacts', 'venv', '__pycache__'
+}
 
-    os.makedirs(os.path.dirname(file_path), exist_ok=True)
-    with open(file_path, 'w', encoding='utf-8') as f:
-        f.write(new_content)
-    return True
+KNOWN_TITLES = {
+    "CSS": "CSS3 Curriculum",
+    "C": "C Language",
+    "CPP": "C++ Curriculum",
+    "HTML": "HTML5 Curriculum",
+    "JS": "JavaScript Curriculum",
+    "Python": "Python 3 Curriculum",
+    "Java": "Java SE Curriculum",
+    "SQL": "SQL Database Curriculum",
+    "MongoDB": "MongoDB Curriculum",
+    "Git-and-GitHub": "Git & GitHub Curriculum"
+}
 
 def natural_sort_key(s):
     return [int(text) if text.isdigit() else text.lower() for text in re.split(r'(\d+)', s)]
@@ -62,6 +49,56 @@ def is_valid_item(name):
         return False
     if name in EXCLUDED_NAMES:
         return False
+    return True
+
+def count_course_modules(course_dir):
+    course_path = os.path.join(ROOT_DIR, course_dir)
+    if not os.path.exists(course_path):
+        return 0
+    items = [
+        item for item in os.listdir(course_path)
+        if is_valid_item(item) and item.lower() != 'index.html'
+    ]
+    return len(items)
+
+def discover_courses():
+    courses = {}
+    for entry in sorted(os.listdir(ROOT_DIR), key=natural_sort_key):
+        full_path = os.path.join(ROOT_DIR, entry)
+        if not os.path.isdir(full_path):
+            continue
+        if entry in SYSTEM_EXCLUDED_DIRECTORIES or entry.startswith('.'):
+            continue
+        
+        title = KNOWN_TITLES.get(entry, f"{format_title(entry)} Curriculum")
+        mod_count = count_course_modules(entry)
+        badge = f"{mod_count} Modules"
+        
+        courses[entry] = {
+            "title": title,
+            "badge": badge
+        }
+    return courses
+
+COURSES = discover_courses()
+
+def write_if_changed(file_path, new_content):
+    """
+    Writes new_content to file_path ONLY if the file does not exist or if content has changed.
+    Returns True if file was created or modified, False if skipped.
+    """
+    if os.path.exists(file_path):
+        try:
+            with open(file_path, 'r', encoding='utf-8') as f:
+                existing = f.read()
+            if existing.strip() == new_content.strip():
+                return False
+        except Exception:
+            pass
+
+    os.makedirs(os.path.dirname(file_path), exist_ok=True)
+    with open(file_path, 'w', encoding='utf-8') as f:
+        f.write(new_content)
     return True
 
 def validate_components():
@@ -362,7 +399,7 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
+    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'MongoDB', 'Git-and-GitHub', '_pages'];
     for (var i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         var depth = parts.length - i - 1;
@@ -390,6 +427,9 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
     if write_if_changed(sidebar_router_path, sidebar_router_js):
         sidebar_modified += 1
 
+    all_courses_json = json.dumps([c.lower() for c in COURSES.keys()])
+    courses_json = json.dumps(list(COURSES.keys()) + ['_pages'])
+
     # 3. Generate Lightweight Router & Lazy-Loader assets/js/search-data.js
     search_router_js = """/**
  * Lightweight Router & Lazy-Loader for Search Data - Learn Coding Developer Hub
@@ -401,12 +441,12 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
   window.SEARCH_INDEX = window.SEARCH_INDEX || [];
   window.SEARCH_INDEX_COURSES = window.SEARCH_INDEX_COURSES || {};
 
-  var ALL_COURSES = ['c', 'cpp', 'html', 'css', 'js', 'python', 'java', 'sql', 'git-and-github'];
+  var ALL_COURSES = __ALL_COURSES__;
 
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'Git-and-GitHub', '_pages'];
+    var courses = __COURSES__;
     for (var i = parts.length - 1; i >= 0; i--) {
       if (courses.indexOf(parts[i]) !== -1) {
         var depth = parts.length - i - 1;
@@ -470,7 +510,7 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
     });
   };
 })();
-"""
+""".replace("__ALL_COURSES__", all_courses_json).replace("__COURSES__", courses_json)
     search_router_path = os.path.join(ROOT_DIR, "assets", "js", "search-data.js")
     if write_if_changed(search_router_path, search_router_js):
         search_modified += 1

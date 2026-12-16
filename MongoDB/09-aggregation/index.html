@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>08. Aggregation Framework - MongoDB</title>
+  <title>09. Aggregation Framework - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="08. Aggregation Framework Pipeline">
+  <meta name="topic" content="09. Aggregation Framework Pipeline">
   <meta name="keywords" content="mongodb, index, unwind, navigation, match, lookup, framework, group, facet, aggregation, pipeline, sub-topics">
 </head>
 <body>
@@ -22,31 +22,57 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>08. Aggregation Framework Pipeline</h1>
+        <h1>Module 09: Aggregation Framework Pipeline Guide</h1>
+        <blockquote><p><span class="badge-dot badge-intermediate">●</span> <strong>Difficulty: Intermediate</strong> | Analytical Stream Pipelines, $lookup Joins &amp; Window Functions</p></blockquote>
+
         <p>Master multi-stage analytical stream processing using <code>$match</code>, <code>$group</code>, <code>$unwind</code>, relational joins with <code>$lookup</code>, multi-faceted search with <code>$facet</code>, window functions, and output materialization with <code>$merge</code>.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-pipeline-stages-and-operators.html" class="card">
-            <h3>01. Pipeline Stages &amp; Accumulator Operators</h3>
-            <p>Master $match, $project, $group, $sort, $unwind, $addFields, and accumulators ($sum, $avg).</p>
-          </a>
-          <a href="02-advanced-aggregation-joins-and-facets.html" class="card">
-            <h3>02. Relational Joins (`$lookup`) &amp; Faceted Search</h3>
-            <p>Perform joins across collections with $lookup and build faceted search results using $facet.</p>
-          </a>
-          <a href="03-window-operators-and-accumulators.html" class="card">
-            <h3>03. Window Operators (`$setWindowFields`) &amp; Time Series Analytics</h3>
-            <p>Calculate moving averages, running totals, lead/lag comparisons, and ranking with $denseRank.</p>
-          </a>
-          <a href="04-pipeline-optimization-and-merge.html" class="card">
-            <h3>04. Pipeline Optimization, Indexing &amp; `$merge`</h3>
-            <p>Leverage indexes in aggregation pipelines, manage 100MB RAM limits with allowDiskUse, and persist outputs with $merge.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-pipeline-stages-and-operators.html">Start Lesson 01: Pipeline Stages &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Pipeline Stages &amp; Accumulator Operators</td>
+              <td>Master <code>$match</code>, <code>$project</code>, <code>$group</code>, <code>$sort</code>, <code>$unwind</code>, <code>$addFields</code>, and accumulators.</td>
+              <td><a href="01-pipeline-stages-and-operators.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Relational Joins (<code>$lookup</code>) &amp; Faceted Search</td>
+              <td>Perform joins across collections with <code>$lookup</code> and build faceted search results using <code>$facet</code>.</td>
+              <td><a href="02-advanced-aggregation-joins-and-facets.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Window Operators (<code>$setWindowFields</code>) &amp; Analytics</td>
+              <td>Calculate moving averages, running totals, lead/lag comparisons, and ranking with <code>$denseRank</code>.</td>
+              <td><a href="03-window-operators-and-accumulators.html">Open Lesson 03</a></td>
+            </tr>
+            <tr>
+              <td>04</td>
+              <td>Pipeline Optimization, Indexing &amp; <code>$merge</code></td>
+              <td>Leverage indexes in aggregation pipelines, manage 100MB RAM limits with <code>allowDiskUse</code>, and persist outputs.</td>
+              <td><a href="04-pipeline-optimization-and-merge.html">Open Lesson 04</a></td>
+            </tr>
+            <tr>
+              <td>05</td>
+              <td>Custom Aggregation &amp; <code>$graphLookup</code> Recursive Queries</td>
+              <td>Master hierarchical graph traversal queries with <code>$graphLookup</code> and custom accumulator functions.</td>
+              <td><a href="05-custom-aggregation-and-graphlookup.html">Open Lesson 05</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../08-indexing/index.html">&larr; Module 08 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-pipeline-stages-and-operators.html">Start Lesson 01: Pipeline Stages &rarr;</a></p>
       </div>
     </main>
   </div>

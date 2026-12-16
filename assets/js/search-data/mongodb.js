@@ -14,7 +14,7 @@ if (!window.SEARCH_INDEX_COURSES['mongodb']) {
     "course_id": "MongoDB",
     "file": "01-installation-and-atlas-cloud.html",
     "url": "MongoDB/01-setup/01-installation-and-atlas-cloud.html",
-    "snippet": "01 Installation & Atlas Cloud Setup - MongoDB Learn Coding Menu 01. Installation &amp; Atlas Cloud Setup \u25cf Beginner Definition MongoDB can be deployed as a local Community Server service, run inside isolated Docker containers , or provisioned as a fully managed multi-cloud databa...",
+    "snippet": "01 Installation & Atlas Cloud Setup - MongoDB Learn Coding Menu 01. Installation &amp; Atlas Cloud Setup \u25cf Difficulty: Beginner | Community Edition, Docker Containers &amp; Atlas Cloud Setup Definition MongoDB can be deployed as a local Community Server service, run inside isolat...",
     "topic": "01. Installation &amp; Atlas Cloud Setup",
     "keywords": "mongodb, setup, community edition, atlas, cloud, docker, connection uri, port 27017"
   },

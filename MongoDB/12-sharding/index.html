@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>11. Sharding - MongoDB</title>
+  <title>12. Sharding - MongoDB</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/custom.css">
-  <meta name="topic" content="11. Sharding &amp; Horizontal Scaling">
+  <meta name="topic" content="12. Sharding &amp; Horizontal Scaling">
   <meta name="keywords" content="mongodb, index, navigation, sharding, horizontal, mongos, amp, sub-topics, scaling">
 </head>
 <body>
@@ -22,27 +22,45 @@
 
     <main class="main-content">
       <div class="content-wrapper">
-        <h1>11. Sharding &amp; Horizontal Scaling</h1>
+        <h1>Module 12: Sharding &amp; Horizontal Scaling Guide</h1>
+        <blockquote><p><span class="badge-dot badge-advanced">●</span> <strong>Difficulty: Advanced</strong> | Sharded Clusters, mongos Routers, Shard Keys &amp; Chunk Balancer</p></blockquote>
+
         <p>Master horizontal database scaling with Sharded Clusters, <code>mongos</code> query routers, Config Servers, Shard Key strategies, and chunk balancing.</p>
-        <hr>
-        <h2>🍃 Sub-Topics</h2>
-        <div class="subtopics-grid">
-          <a href="01-sharded-cluster-architecture.html" class="card">
-            <h3>01. Sharded Cluster Architecture</h3>
-            <p>Understand mongos routers, Config server replica sets, shard replica sets, and chunk routing.</p>
-          </a>
-          <a href="02-shard-key-selection-and-strategies.html" class="card">
-            <h3>02. Shard Key Selection &amp; Partitioning Strategies</h3>
-            <p>Master cardinality, Ranged vs Hashed shard keys, compound keys, and preventing monotonic write hotspots.</p>
-          </a>
-          <a href="03-sharded-cluster-operations-and-balancing.html" class="card">
-            <h3>03. Sharded Cluster Operations &amp; Balancer</h3>
-            <p>Configure cluster balancer active windows, handle jumbo chunks, and diagnose scatter-gather queries.</p>
-          </a>
-        </div>
-        <hr>
-        <h2>Navigation</h2>
-        <p><a href="../index.html">&larr; Back to MongoDB Course Index</a> | <a href="01-sharded-cluster-architecture.html">Start Lesson 01: Sharding &rarr;</a></p>
+
+        <h2>Subtopic Lessons in This Module</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Lesson #</th>
+              <th>Lesson Topic</th>
+              <th>Key Focus Areas</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01</td>
+              <td>Sharded Cluster Architecture</td>
+              <td>Understand <code>mongos</code> routers, Config server replica sets, shard replica sets, and chunk routing.</td>
+              <td><a href="01-sharded-cluster-architecture.html">Open Lesson 01</a></td>
+            </tr>
+            <tr>
+              <td>02</td>
+              <td>Shard Key Selection &amp; Partitioning Strategies</td>
+              <td>Master cardinality, Ranged vs Hashed shard keys, compound keys, and preventing monotonic write hotspots.</td>
+              <td><a href="02-shard-key-selection-and-strategies.html">Open Lesson 02</a></td>
+            </tr>
+            <tr>
+              <td>03</td>
+              <td>Sharded Cluster Operations &amp; Balancer</td>
+              <td>Configure cluster balancer active windows, handle jumbo chunks, and diagnose scatter-gather queries.</td>
+              <td><a href="03-sharded-cluster-operations-and-balancing.html">Open Lesson 03</a></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Module Navigation</h2>
+        <p><a href="../11-replication/index.html">&larr; Module 11 Guide</a> | <a href="../index.html">MongoDB Master Syllabus</a> | <a href="01-sharded-cluster-architecture.html">Start Lesson 01: Sharding &rarr;</a></p>
       </div>
     </main>
   </div>
