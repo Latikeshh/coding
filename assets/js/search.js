@@ -71,7 +71,7 @@
     }
     const path = window.location.pathname.replace(/\\/g, '/');
     const parts = path.split('/').filter(Boolean);
-    const knownCourses = ['c', 'cpp', 'html', 'css', 'js', 'python', 'java', 'sql', 'mongodb', 'git-and-github'];
+    const knownCourses = ['c', 'cpp', 'html', 'css', 'js', 'python', 'java', 'sql', 'mongodb', 'git-and-github', '_pages'];
     for (let i = 0; i < parts.length; i++) {
       const p = parts[i].toLowerCase();
       if (knownCourses.indexOf(p) !== -1) {

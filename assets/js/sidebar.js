@@ -13,10 +13,19 @@
 
     var idx = pathLower.lastIndexOf(markerLower);
     if (idx !== -1) {
-      return path.substring(idx + markerLower.length);
+      var rel = path.substring(idx + markerLower.length);
+      return rel || 'index.html';
     }
 
-    var parts = path.split('/');
+    var parts = path.split('/').filter(Boolean);
+    var cKeyLower = courseKey.toLowerCase();
+    for (var i = parts.length - 1; i >= 0; i--) {
+      if (parts[i].toLowerCase() === cKeyLower) {
+        var relParts = parts.slice(i + 1);
+        return relParts.join('/') || 'index.html';
+      }
+    }
+
     return parts[parts.length - 1] || 'index.html';
   }
 
@@ -173,11 +182,10 @@
     var lessonsMenu = sidebarEl.querySelector('#course-lessons-menu') || sidebarEl.querySelector('.course-lessons-menu');
     var lessonsHtml = '';
     var lessons = courseTree.lessons || [];
-    var courseRoot = rootPrefix + courseKey + '/';
 
     for (var i = 0; i < lessons.length; i++) {
       var item = lessons[i];
-      var itemHref = courseRoot + item.href;
+      var itemHref = prefix + item.href;
       var isActive = (pageRelPath === item.href);
       var hasSubItems = item.subItems && item.subItems.length > 0;
 
@@ -216,7 +224,7 @@
         lessonsHtml += '      <ul class="nav-sub-menu"' + subMenuDisplay + '>';
         for (var j = 0; j < item.subItems.length; j++) {
           var sub = item.subItems[j];
-          var subHref = courseRoot + sub.href;
+          var subHref = prefix + sub.href;
           var isSubActive = (pageRelPath === sub.href);
           var subActiveClass = isSubActive ? ' active' : '';
           var subAriaCurrent = isSubActive ? ' aria-current="page"' : '';
@@ -238,7 +246,7 @@
       tracksHtml += '<ul class="nav-menu">';
       for (var t = 0; t < courseTree.tracks.length; t++) {
         var trk = courseTree.tracks[t];
-        var trkHref = prefix + trk.href;
+        var trkHref = rootPrefix + trk.href.replace(/^\.\.\//, '');
         var trkMatch = trk.href.match(/\.\.\/([^\/]+)\//);
         var trkKey = trkMatch ? trkMatch[1] : '';
         var trkDynamicBadge = (trkKey && window.SIDEBAR_DATA && window.SIDEBAR_DATA[trkKey]) ? countCourseModules(window.SIDEBAR_DATA[trkKey]) : null;
