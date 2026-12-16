@@ -16,7 +16,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/01-setup-css.html",
     "snippet": "01. Setup CSS Environment - CSS3 Curriculum Learn Coding Menu 01. Setting Up the CSS Development Environment \u25cf Beginner 1. Definition A CSS Development Environment consists of the essential software tools\u2014a modern Code Editor (VS Code), local development server (Live Server), web...",
     "topic": "01. Setting Up the CSS Development Environment",
-    "keywords": "css, 01 setup css, definition, multilingual, related, coding, advanced, rel, limitations, comparison, code, pitfalls, terminal, practice, script, intermediate, important, production"
+    "keywords": "css, 01 setup css, works, advanced, multilingual, topics, output, tool, browser, setup, lt head gt, href assets css custom css, variants, pitfalls, limitations, hindi, related, lt link gt"
   },
   {
     "title": "02. Introduction to CSS &amp; The Rendering Pipeline - CSS3 Curriculum",
@@ -26,7 +26,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/02-introduction-to-css.html",
     "snippet": "02. Introduction to CSS - CSS3 Curriculum Learn Coding Menu 02. Introduction to CSS &amp; The Rendering Pipeline \u25cf Beginner 1. Definition CSS (Cascading Style Sheets) is the standard stylesheet language used to specify the visual presentation, typography, colors, layout positioni...",
     "topic": "02. Introduction to CSS &amp; The Rendering Pipeline",
-    "keywords": "css, 02 introduction to css, card, pipeline, definition, class card, color: 2563eb, multilingual, related, render, coding, advanced, 02-introduction-to-css, format, limitations, property, tree, code"
+    "keywords": "css, 02 introduction to css, works, border-radius: 8px, advanced, multilingual, topics, format, output, lt color gt, rendering, browser, padding: 24px, pipeline, class card, variants, pitfalls, limitations"
   },
   {
     "title": "03. History &amp; W3C Standards Evolution of CSS - CSS3 Curriculum",
@@ -36,7 +36,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/03-history-and-standards.html",
     "snippet": "03. History & Standards of CSS - CSS3 Curriculum Learn Coding Menu 03. History &amp; W3C Standards Evolution of CSS \u25cf Beginner 1. Definition CSS was proposed by H\u00e5kon Wium Lie on October 10, 1994 at CERN, developed with Bert Bos, and standardized by the World Wide Web Consortium ...",
     "topic": "03. History &amp; W3C Standards Evolution of CSS",
-    "keywords": "css, 03 history and standards, definition, lt center gt, multilingual, related, historical, coding, advanced, limitations, comparison, code, pitfalls, theme, terminal, practice, milestones, script"
+    "keywords": "css, 03 history and standards, works, advanced, multilingual, topics, output, clamp, browser, lt font gt, :has, pitfalls, limitations, hindi, related, evolution, definition, historical"
   },
   {
     "title": "04. Types of CSS (Inline, Internal, External &amp; @import) - CSS3 Curriculum",
@@ -46,7 +46,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/04-types-and-inclusion.html",
     "snippet": "04. Types of CSS & Inclusion Methods - CSS3 Curriculum Learn Coding Menu 04. Types of CSS (Inline, Internal, External &amp; @import) \u25cf Beginner 1. Definition CSS can be included in HTML documents via four distinct methods: Inline CSS ( style=\"...\" attribute), Internal CSS ( &lt;s...",
     "topic": "04. Types of CSS (Inline, Internal, External &amp; @import)",
-    "keywords": "css, 04 types and inclusion, internal, inclusion, definition, import, multilingual, related, external, coding, advanced, limitations, comparison, code, pitfalls, terminal, practice, modular"
+    "keywords": "css, 04 types and inclusion, works, advanced, multilingual, topics, inclusion, output, modular, browser, inline, internal, methods, lt head gt, pitfalls, limitations, lt style gt, hindi"
   },
   {
     "title": "05. CSS Syntax Rules, Declaration Blocks &amp; Comments - CSS3 Curriculum",
@@ -56,7 +56,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/05-syntax-and-comments.html",
     "snippet": "05. CSS Syntax & Comments - CSS3 Curriculum Learn Coding Menu 05. CSS Syntax Rules, Declaration Blocks &amp; Comments \u25cf Beginner 1. Definition A CSS Rule Set consists of a selector pointing to HTML elements and a declaration block enclosed in curly braces { ... } containing prope...",
     "topic": "05. CSS Syntax Rules, Declaration Blocks &amp; Comments",
-    "keywords": "css, 05 syntax and comments, border: 2px solid blue, blocks, definition, multilingual, related, coding, advanced, limitations, comparison, code, pitfalls, terminal, practice, border-color, script, position"
+    "keywords": "css, 05 syntax and comments, works, border-style, advanced, declaration, multilingual, topics, image, longhand, output, browser, pitfalls, limitations, 2563eb, comment, hindi, related"
   },
   {
     "title": "02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS - CSS3 Curriculum",
@@ -66,7 +66,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/06-basic-selectors/02-class-and-id-selectors.html",
     "snippet": "02. Class &amp; ID Selectors - CSS3 Learn Coding Menu 02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS \u25cf Difficulty: Beginner | Reusable Classes, Unique IDs &amp; Specificity Weighting Definition A Class Selector ( .classname ) targets elements based on their clas...",
     "topic": "02. Class Selectors (`.class`) &amp; ID Selectors (`#id`) in CSS",
-    "keywords": "css, 02 class and id selectors, example:, definition, multilingual, coding, styling, and, practice, script, id, breadcrumbs, class, practical, why, btn, classname, line-by-line"
+    "keywords": "css, 02 class and id selectors, id, hero-banner, and, multilingual, example:, 02-class-and-id-selectors, breadcrumbs, hindi, definition, practical, explanation:, english, navigation, btn, classname, challenge"
   },
   {
     "title": "03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining - CSS3 Curriculum",
@@ -76,7 +76,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/06-basic-selectors/03-grouping-and-chaining.html",
     "snippet": "03. Grouping &amp; Chaining Selectors - CSS3 Learn Coding Menu 03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining \u25cf Difficulty: Beginner | Selector Grouping, Compound Selectors &amp; Specificity Narrowing Definition Selector Grouping uses commas ( , ) to apply id...",
     "topic": "03. Grouping Selectors (Comma `,`) &amp; Compound Selector Chaining",
-    "keywords": "css, 03 grouping and chaining, example:, definition, chaining, lt button gt, multilingual, coding, btn-danger, grouping, and, practice, a b, script, h1 title active, comma, breadcrumbs, 03-grouping-and-chaining"
+    "keywords": "css, 03 grouping and chaining, and, multilingual, 03-grouping-and-chaining, example:, h1 h2 h3 font-family: serif, button primary, breadcrumbs, hindi, btn-danger, definition, div box, practical, explanation:, comma, h1 title active, english"
   },
   {
     "title": "07. Specificity Scoring, Cascade Order, Inheritance &amp; @layer - CSS3 Curriculum",
@@ -86,7 +86,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/07-specificity-and-cascade.html",
     "snippet": "07. Specificity & Cascade - CSS3 Curriculum Learn Coding Menu 07. Specificity Scoring, Cascade Order, Inheritance &amp; @layer \u25cf Intermediate 1. Definition The Cascade , Specificity , and Inheritance resolve property conflicts when multiple CSS rules target the exact same element...",
     "topic": "07. Specificity Scoring, Cascade Order, Inheritance &amp; @layer",
-    "keywords": "css, 07 specificity and cascade, reference, definition, :hover, cascade, multilingual, layers, related, coding, advanced, limitations, 07-specificity-and-cascade, 0 0 1 0, code, pitfalls, specificity, terminal"
+    "keywords": "css, 07 specificity and cascade, unset, works, inline id class element, initial, advanced, multilingual, 1 0 0 0, topics, type text, output, browser, pitfalls, limitations, 07-specificity-and-cascade, hindi, related"
   },
   {
     "title": "01. The CSS Box Model: Content, Padding, Border &amp; Margin - CSS3 Curriculum",
@@ -96,7 +96,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/08-sizing-and-box-model/01-box-model-content-padding-border-margin.html",
     "snippet": "01. Box Model Components - CSS3 Learn Coding Menu 01. The CSS Box Model: Content, Padding, Border &amp; Margin \u25cf Difficulty: Beginner | Rectangular Boxes, Inner Padding, Outer Margins &amp; Dimensions Definition In CSS, every HTML element is rendered as a rectangular box consisti...",
     "topic": "01. The CSS Box Model: Content, Padding, Border &amp; Margin",
-    "keywords": "css, 01 box model content padding border margin, example:, definition, multilingual, coding, styling, margin, script, 01-box-model-content-padding-border-margin, 1px, layer, breadcrumbs, practical, the, 20px, line-by-line, explanation:"
+    "keywords": "css, 01 box model content padding border margin, margin: 15px, 1px, multilingual, padding, border, example:, model, breadcrumbs, hindi, border: 2px solid cbd5e1, definition, practical, explanation:, padding: 20px, english, navigation"
   },
   {
     "title": "02. Predictable Sizing with `box-sizing: border-box` - CSS3 Curriculum",
@@ -106,7 +106,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/08-sizing-and-box-model/02-box-sizing-border-box.html",
     "snippet": "02. Box Sizing Border Box - CSS3 Learn Coding Menu 02. Predictable Sizing with `box-sizing: border-box` \u25cf Difficulty: Beginner | `content-box` vs `border-box` &amp; Global Sizing Resets Definition By default, CSS uses box-sizing: content-box , where specified width and height app...",
     "topic": "02. Predictable Sizing with `box-sizing: border-box`",
-    "keywords": "css, 02 box sizing border box, example:, definition, sizing, predictable, multilingual, global, box-sizing:, coding, width: 100, 02-box-sizing-border-box, script, content-box, width, with, breadcrumbs, practical"
+    "keywords": "css, 02 box sizing border box, multilingual, example:, with, sizing, breadcrumbs, hindi, border-box, width: 100, ::before ::after, box-sizing:, definition, practical, content-box, predictable, global, explanation:"
   },
   {
     "title": "03. Width, Height Constraints &amp; `overflow` Handling - CSS3 Curriculum",
@@ -116,7 +116,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/08-sizing-and-box-model/03-width-height-overflow.html",
     "snippet": "03. Width, Height &amp; Overflow Control - CSS3 Learn Coding Menu 03. Width, Height Constraints &amp; `overflow` Handling \u25cf Difficulty: Beginner | `max-width`, `min-height`, `overflow: hidden/auto/scroll` Definition CSS properties min-width , max-width , min-height , and max-heig...",
     "topic": "03. Width, Height Constraints &amp; `overflow` Handling",
-    "keywords": "css, 03 width height overflow, example:, definition, visible, overflow: auto, multilingual, max-height, scrollable, coding, overflow-y: auto, scroll, script, width, breadcrumbs, handling, practical, max-width"
+    "keywords": "css, 03 width height overflow, multilingual, max-width: 600px, scrollable, example:, overflow-y: auto, breadcrumbs, hindi, min-width, definition, practical, explanation:, english, navigation, overflow: auto, handling, max-width"
   },
   {
     "title": "01. Absolute Sizing Units (px, pt, cm, mm, in) - CSS3 Curriculum",
@@ -126,7 +126,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/09-css-units/01-absolute-units.html",
     "snippet": "01. Absolute Units - CSS3 Curriculum Learn Coding Menu 01. Absolute Sizing Units (px, pt, cm, mm, in) \u25cf Beginner 1. Definition Absolute CSS Units have fixed physical length measurements regardless of screen resolution, viewport dimensions, or user browser zoom settings. The basel...",
     "topic": "01. Absolute Sizing Units (px, pt, cm, mm, in)",
-    "keywords": "css, 01 absolute units, reference, definition, media print, sizing, multilingual, related, coding, advanced, limitations, pixel, code, pitfalls, terminal, units, practice, ratio"
+    "keywords": "css, 01 absolute units, 1px, works, advanced, multilingual, topics, pt, output, units, browser, mm, in, pixel, cm, pitfalls, limitations, sizing"
   },
   {
     "title": "02. Relative Font &amp; Parent Units (rem, em, ch, %) - CSS3 Curriculum",
@@ -136,7 +136,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/09-css-units/02-relative-font-units.html",
     "snippet": "02. Relative Font Units - CSS3 Curriculum Learn Coding Menu 02. Relative Font &amp; Parent Units (rem, em, ch, %) \u25cf Beginner 1. Definition Relative Sizing Units scale dynamically based on font size or container dimensions: rem (root em = relative to &lt;html&gt; font size), em (r...",
     "topic": "02. Relative Font &amp; Parent Units (rem, em, ch, %)",
-    "keywords": "css, 02 relative font units, font, definition, reference, parent, scalable, em, multilingual, related, coding, advanced, 16px, limitations, code, pitfalls, 02-relative-font-units, terminal"
+    "keywords": "css, 02 relative font units, works, advanced, multilingual, topics, 1 5rem 24px, output, units, browser, lt html gt, ch, 02-relative-font-units, 2rem 32px, pitfalls, rem, limitations, hindi"
   },
   {
     "title": "03. Viewport &amp; Dynamic Units (vw, vh, dvh, svh, cqw) - CSS3 Curriculum",
@@ -146,7 +146,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/09-css-units/03-viewport-and-dynamic-units.html",
     "snippet": "03. Viewport & Dynamic Units - CSS3 Curriculum Learn Coding Menu 03. Viewport &amp; Dynamic Units (vw, vh, dvh, svh, cqw) \u25cf Beginner 1. Definition Viewport Units scale relative to screen window dimensions: 1vw = 1% of viewport width, 1vh = 1% of viewport height. Dynamic mobile vi...",
     "topic": "03. Viewport &amp; Dynamic Units (vw, vh, dvh, svh, cqw)",
-    "keywords": "css, 03 viewport and dynamic units, reference, definition, multilingual, related, cqw, coding, advanced, limitations, viewport, code, pitfalls, 100dvh, terminal, units, practice, script"
+    "keywords": "css, 03 viewport and dynamic units, works, 100svh, advanced, unit, svh, multilingual, topics, 1vw, 1vh, output, vw, units, browser, viewport, pitfalls, limitations"
   },
   {
     "title": "01. CSS Color Systems (HEX, RGB, HSL, OKLCH, color-mix) - CSS3 Curriculum",
@@ -156,7 +156,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/10-colors-and-gradients/01-color-systems.html",
     "snippet": "01. Color Systems - CSS3 Curriculum Learn Coding Menu 01. CSS Color Systems (HEX, RGB, HSL, OKLCH, color-mix) \u25cf Beginner 1. Definition CSS supports multiple color models: HEX ( #2563eb ), RGB ( rgb(37 99 235 / 0.8) ), HSL ( hsl(222 83% 53%) ), modern wide-gamut OKLCH ( oklch(0.6 ...",
     "topic": "01. CSS Color Systems (HEX, RGB, HSL, OKLCH, color-mix)",
-    "keywords": "css, 01 color systems, hsl 222 83 53, reference, definition, oklch, multilingual, related, rgb 37 99 235 0 8, coding, advanced, limitations, code, pitfalls, terminal, color-mix in oklch 70 white, practice, script"
+    "keywords": "css, 01 color systems, systems, works, oklch 0 6 0 25 250, advanced, multilingual, topics, rgb, output, browser, mixing, color-mix in oklch 70 white, hsl, pitfalls, limitations, 2563eb, hindi"
   },
   {
     "title": "02. CSS Gradients (Linear, Radial &amp; Conic Gradients) - CSS3 Curriculum",
@@ -166,7 +166,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/10-colors-and-gradients/02-linear-radial-conic-gradients.html",
     "snippet": "02. CSS Gradients - CSS3 Curriculum Learn Coding Menu 02. CSS Gradients (Linear, Radial &amp; Conic Gradients) \u25cf Beginner 1. Definition CSS Gradients are image values generated by the browser rendering engine: linear-gradient() (transitions along a straight line), radial-gradient...",
     "topic": "02. CSS Gradients (Linear, Radial &amp; Conic Gradients)",
-    "keywords": "css, 02 linear radial conic gradients, reference, definition, conic, 135deg, circle at center, multilingual, related, coding, advanced, chart, limitations, property, code, pitfalls, terminal, practice"
+    "keywords": "css, 02 linear radial conic gradients, works, gradients, function, advanced, multilingual, topics, to right bottom, output, border, browser, linear, pitfalls, limitations, hindi, related, 135deg"
   },
   {
     "title": "01. Background Images, Positioning, Sizing &amp; Multiple Backgrounds - CSS3 Curriculum",
@@ -176,7 +176,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/11-backgrounds-and-borders/01-background-properties.html",
     "snippet": "01. Background Properties - CSS3 Curriculum Learn Coding Menu 01. Background Images, Positioning, Sizing &amp; Multiple Backgrounds \u25cf Beginner 1. Definition CSS Background properties style element backdrops: background-image , background-repeat , background-position , background-...",
     "topic": "01. Background Images, Positioning, Sizing &amp; Multiple Backgrounds",
-    "keywords": "css, 01 background properties, definition, sizing, multilingual, related, coding, options, advanced, positioning, limitations, alt, code, pitfalls, background-size: cover, size, terminal, background-size"
+    "keywords": "css, 01 background properties, works, contain, advanced, multilingual, multiple, topics, output, browser, background-repeat, images, pitfalls, limitations, sizing, hindi, related, alt"
   },
   {
     "title": "02. Borders, Outlines, outline-offset &amp; Box/Text Shadows - CSS3 Curriculum",
@@ -186,7 +186,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/11-backgrounds-and-borders/02-borders-outlines-shadows.html",
     "snippet": "02. Borders & Shadows - CSS3 Curriculum Learn Coding Menu 02. Borders, Outlines, outline-offset &amp; Box/Text Shadows \u25cf Beginner 1. Definition Borders frame element box boundaries. outline sits outside the border without consuming box-model space (ideal for accessible focus indi...",
     "topic": "02. Borders, Outlines, outline-offset &amp; Box/Text Shadows",
-    "keywords": "css, 02 borders outlines shadows, outline-offset, definition, differences, multilingual, related, coding, shadows, advanced, limitations, border-radius, code, pitfalls, terminal, practice, script, box-shadow"
+    "keywords": "css, 02 borders outlines shadows, works, advanced, multilingual, topics, outline-offset: 4px, shadows, output, border, outline, browser, border-radius, differences, borders, pitfalls, limitations, outlines"
   },
   {
     "title": "12. Margins, Padding &amp; Vertical Margin Collapse Rules - CSS3 Curriculum",
@@ -196,7 +196,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/12-margins-padding-collapse.html",
     "snippet": "12. Margins & Padding - CSS3 Curriculum Learn Coding Menu 12. Margins, Padding &amp; Vertical Margin Collapse Rules \u25cf Beginner 1. Definition Padding creates space inside an element's border. Margin creates transparent space outside the border to separate adjacent elements. Vertic...",
     "topic": "12. Margins, Padding &amp; Vertical Margin Collapse Rules",
-    "keywords": "css, 12 margins padding collapse, vertical, 12-margins-padding-collapse, margin: 20px, reference, definition, margin: 10px 20px 30px, display: inline-block, multilingual, related, max-width: 960px, coding, advanced, limitations, margin: 10px 20px 30px 40px, code, pitfalls"
+    "keywords": "css, 12 margins padding collapse, works, vertical, advanced, multilingual, topics, padding, display: flow-root, output, margin-inline: auto, browser, display: inline-block, collapse, block, wrapper, pitfalls, limitations"
   },
   {
     "title": "13. The Display Property (block, inline, inline-block, none) - CSS3 Curriculum",
@@ -206,7 +206,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/13-display-property.html",
     "snippet": "13. Display Property - CSS3 Curriculum Learn Coding Menu 13. The Display Property (block, inline, inline-block, none) \u25cf Beginner 1. Definition The display property specifies an element's outer formatting context and inner layout rendering behavior: block , inline , inline-block ,...",
     "topic": "13. The Display Property (block, inline, inline-block, none)",
-    "keywords": "css, 13 display property, definition, flex, multilingual, related, expected, coding, advanced, limitations, property, comparison, code, pitfalls, terminal, practice, none, script"
+    "keywords": "css, 13 display property, works, advanced, multilingual, topics, output, 13-display-property, browser, inline, display: none, block, flow, pitfalls, limitations, hindi, related, grid"
   },
   {
     "title": "01. Static Flow &amp; Relative Positioning - CSS3 Curriculum",
@@ -216,7 +216,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/14-positioning-and-stacking/01-static-relative-positioning.html",
     "snippet": "01. Static & Relative Positioning - CSS3 Curriculum Learn Coding Menu 01. Static Flow &amp; Relative Positioning \u25cf Beginner 1. Definition position: static is the default document layout flow. position: relative offsets an element from its normal static position using top , right ...",
     "topic": "01. Static Flow &amp; Relative Positioning",
-    "keywords": "css, 01 static relative positioning, top: 10px, definition, multilingual, related, coding, advanced, positioning, limitations, comparison, code, pitfalls, terminal, practice, static, script, table"
+    "keywords": "css, 01 static relative positioning, works, advanced, multilingual, topics, output, browser, flow, pitfalls, limitations, hindi, related, top, definition, practical, code, bottom"
   },
   {
     "title": "02. Absolute Overlay &amp; Fixed Viewport Positioning - CSS3 Curriculum",
@@ -226,7 +226,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/14-positioning-and-stacking/02-absolute-fixed-positioning.html",
     "snippet": "02. Absolute & Fixed Positioning - CSS3 Curriculum Learn Coding Menu 02. Absolute Overlay &amp; Fixed Viewport Positioning \u25cf Intermediate 1. Definition position: absolute removes an element from normal document flow and places it relative to its nearest positioned ancestor. posit...",
     "topic": "02. Absolute Overlay &amp; Fixed Viewport Positioning",
-    "keywords": "css, 02 absolute fixed positioning, definition, multilingual, related, coding, advanced, positioning, limitations, viewport, comparison, code, centering, pitfalls, terminal, practice, transform: translate -50 -50, script"
+    "keywords": "css, 02 absolute fixed positioning, works, advanced, multilingual, topics, output, browser, viewport, centering, pitfalls, limitations, hindi, related, absolute, definition, practical, code"
   },
   {
     "title": "03. Sticky Headers, z-index &amp; Stacking Contexts (isolation) - CSS3 Curriculum",
@@ -236,7 +236,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/14-positioning-and-stacking/03-sticky-zindex-stacking.html",
     "snippet": "03. Sticky Positioning & z-index - CSS3 Curriculum Learn Coding Menu 03. Sticky Headers, z-index &amp; Stacking Contexts (isolation) \u25cf Intermediate 1. Definition position: sticky acts as relative positioning until a scroll threshold is met, whereupon it sticks like fixed position...",
     "topic": "03. Sticky Headers, z-index &amp; Stacking Contexts (isolation)",
-    "keywords": "css, 03 sticky zindex stacking, definition, position: sticky, multilingual, related, coding, advanced, limitations, code, pitfalls, isolation, terminal, practice, script, context, table, intermediate"
+    "keywords": "css, 03 sticky zindex stacking, works, advanced, multilingual, sticky, topics, output, context, position: sticky, isolation: isolate, browser, pitfalls, limitations, top: 0, hindi, related, headers"
   },
   {
     "title": "15. Float, Clear &amp; Legacy Clearfix Layouts - CSS3 Curriculum",
@@ -246,7 +246,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/15-floats-and-clears.html",
     "snippet": "15. Floats & Clears - CSS3 Curriculum Learn Coding Menu 15. Float, Clear &amp; Legacy Clearfix Layouts \u25cf Beginner 1. Definition float: left / right shifts an element box to the left or right margin, allowing text inline content to wrap around it. clear: both forces elements below...",
     "topic": "15. Float, Clear &amp; Legacy Clearfix Layouts",
-    "keywords": "css, 15 floats and clears, definition, clearfix, multilingual, related, coding, advanced, limitations, code, pitfalls, display: flow-root, terminal, practice, none, script, display: block, 15-floats-and-clears"
+    "keywords": "css, 15 floats and clears, works, display: block, advanced, multilingual, topics, display: flow-root, output, browser, pitfalls, limitations, hindi, related, clear: both, modern, float: left right, legacy"
   },
   {
     "title": "01. Flex Container Properties (direction, justify, align, wrap, gap) - CSS3 Curriculum",
@@ -256,7 +256,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/16-flexbox/01-flex-container.html",
     "snippet": "01. Flex Container Properties - CSS3 Curriculum Learn Coding Menu 01. Flex Container Properties (direction, justify, align, wrap, gap) \u25cf Intermediate 1. Definition Declaring display: flex converts an element into a 1-dimensional Flex Container. Container properties control layout...",
     "topic": "01. Flex Container Properties (direction, justify, align, wrap, gap)",
-    "keywords": "css, 01 flex container, flex-end, wrap, reference, definition, space-around, flex, multilingual, related, coding, advanced, gap, limitations, justify-content, flex-direction: row, code, pitfalls"
+    "keywords": "css, 01 flex container, works, line-by-line, flex-direction: row, advanced, multilingual, space-between, topics, output, justify, browser, pitfalls, gap, limitations, align, grid, hindi"
   },
   {
     "title": "02. Flex Item Sizing (grow, shrink, basis, align-self, order) - CSS3 Curriculum",
@@ -266,7 +266,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/16-flexbox/02-flex-items.html",
     "snippet": "02. Flex Item Properties - CSS3 Curriculum Learn Coding Menu 02. Flex Item Sizing (grow, shrink, basis, align-self, order) \u25cf Intermediate 1. Definition Flex Item properties control child element growth and alignment: flex-grow (expands into free space), flex-shrink (shrinks on ov...",
     "topic": "02. Flex Item Sizing (grow, shrink, basis, align-self, order)",
-    "keywords": "css, 02 flex items, reference, definition, sizing, flex, flex: 1 1 auto, multilingual, basis, related, coding, advanced, limitations, code, pitfalls, terminal, practice, 02-flex-items"
+    "keywords": "css, 02 flex items, works, advanced, multilingual, topics, output, browser, align-self, flex: grow shrink basis, pitfalls, limitations, sizing, hindi, related, reordering, flex-shrink, shrink"
   },
   {
     "title": "01. Grid Container &amp; Track Sizing (fr, minmax, auto-fit, auto-fill) - CSS3 Curriculum",
@@ -276,7 +276,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/17-grid/01-grid-container.html",
     "snippet": "01. Grid Container & Track Sizing - CSS3 Curriculum Learn Coding Menu 01. Grid Container &amp; Track Sizing (fr, minmax, auto-fit, auto-fill) \u25cf Intermediate 1. Definition CSS Grid Layout is a 2-dimensional grid-based layout engine designed to align content into rows and columns s...",
     "topic": "01. Grid Container &amp; Track Sizing (fr, minmax, auto-fit, auto-fill)",
-    "keywords": "css, 01 grid container, dashboard, reference, definition, sizing, track, multilingual, related, coding, advanced, gap, limitations, code, pitfalls, terminal, 01-grid-container, practice"
+    "keywords": "css, 01 grid container, works, advanced, multilingual, 1fr, minmax, auto-fill, topics, output, browser, 01-grid-container, display: grid, pitfalls, limitations, sizing, gap, grid"
   },
   {
     "title": "02. Grid Items, Spanning, Template Areas &amp; Subgrid - CSS3 Curriculum",
@@ -286,7 +286,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/17-grid/02-grid-items-and-areas.html",
     "snippet": "02. Grid Items & Subgrid - CSS3 Curriculum Learn Coding Menu 02. Grid Items, Spanning, Template Areas &amp; Subgrid \u25cf Intermediate 1. Definition Grid Item properties place child elements across tracks: grid-column: span 2 (spans multiple columns), grid-template-areas (named ASCII...",
     "topic": "02. Grid Items, Spanning, Template Areas &amp; Subgrid",
-    "keywords": "css, 02 grid items and areas, reference, definition, items, multilingual, related, spanning, coding, advanced, limitations, code, pitfalls, grid-column: span 2, terminal, practice, template, script"
+    "keywords": "css, 02 grid items and areas, works, grid-column: span 2, advanced, template, multilingual, topics, output, grid-area, browser, pitfalls, limitations, grid, hindi, related, 02-grid-items-and-areas, items"
   },
   {
     "title": "01. Responsive Web Design Fundamentals &amp; Viewport Meta Tag - CSS3 Curriculum",
@@ -296,7 +296,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/18-responsive-design/01-responsive-fundamentals.html",
     "snippet": "01. Responsive Fundamentals - CSS3 Curriculum Learn Coding Menu 01. Responsive Web Design Fundamentals &amp; Viewport Meta Tag \u25cf Beginner 1. Definition Responsive Web Design (RWD) is an architectural approach where web pages adapt layout, font sizing, and media display fluidly ac...",
     "topic": "01. Responsive Web Design Fundamentals &amp; Viewport Meta Tag",
-    "keywords": "css, 01 responsive fundamentals, definition, multilingual, related, media max-width: 768px, expected, coding, advanced, max-width: 100, limitations, tag, viewport, code, pitfalls, terminal, practice, integration"
+    "keywords": "css, 01 responsive fundamentals, fundamentals, media max-width: 768px, works, media min-width: 768px, meta, advanced, multilingual, topics, max-width: 100, output, browser, viewport, pitfalls, limitations, hindi, related"
   },
   {
     "title": "02. Media Queries (@media, Breakpoints &amp; Accessibility) - CSS3 Curriculum",
@@ -306,7 +306,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/18-responsive-design/02-media-queries.html",
     "snippet": "02. Media Queries - CSS3 Curriculum Learn Coding Menu 02. Media Queries (@media, Breakpoints &amp; Accessibility) \u25cf Intermediate 1. Definition Media Queries ( @media (min-width: 768px) { ... } ) apply conditional CSS rules based on device viewport width, orientation, hover capabi...",
     "topic": "02. Media Queries (@media, Breakpoints &amp; Accessibility)",
-    "keywords": "css, 02 media queries, reference, accessibility, definition, multilingual, related, coding, advanced, limitations, code, pitfalls, terminal, practice, accessible, prefers-reduced-motion, script, feature"
+    "keywords": "css, 02 media queries, works, media min-width: 768px, advanced, multilingual, topics, feature, output, accessible, browser, pitfalls, limitations, hindi, related, media hover: hover, min-width, breakpoints"
   },
   {
     "title": "03. CSS Container Queries (@container &amp; cqw) - CSS3 Curriculum",
@@ -316,7 +316,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/18-responsive-design/03-container-queries.html",
     "snippet": "03. Container Queries - CSS3 Curriculum Learn Coding Menu 03. CSS Container Queries (@container &amp; cqw) \u25cf Advanced 1. Definition Container Queries ( @container (min-width: 400px) { ... } ) allow component cards to style themselves based on their parent container width rather t...",
     "topic": "03. CSS Container Queries (@container &amp; cqw)",
-    "keywords": "css, 03 container queries, definition, multilingual, related, cqw, coding, advanced, limitations, container-type, code, pitfalls, terminal, practice, container min-width: 400px, script, column, table"
+    "keywords": "css, 03 container queries, works, advanced, multilingual, topics, output, browser, column, pitfalls, limitations, hindi, related, definition, design, practical, code, system"
   },
   {
     "title": "01. Pseudo-classes (:hover, :focus-visible, :focus-within, :nth-child) - CSS3 Curriculum",
@@ -326,7 +326,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/19-pseudo-classes-and-elements/01-pseudo-classes.html",
     "snippet": "01. Pseudo-classes - CSS3 Curriculum Learn Coding Menu 01. Pseudo-classes (:hover, :focus-visible, :focus-within, :nth-child) \u25cf Intermediate 1. Definition A Pseudo-class ( :selector ) targets elements based on state or position: user interaction ( :hover , :focus-visible , :focus...",
     "topic": "01. Pseudo-classes (:hover, :focus-visible, :focus-within, :nth-child)",
-    "keywords": "css, 01 pseudo classes, pseudo-classes, definition, :hover, form, multilingual, related, expected, coding, advanced, limitations, code, pitfalls, terminal, :active, practice, script"
+    "keywords": "css, 01 pseudo classes, works, form, advanced, multilingual, topics, output, focus-within, browser, :not, pitfalls, limitations, :checked, hindi, related, field, :hover"
   },
   {
     "title": "02. Pseudo-elements (::before, ::after, ::placeholder, ::marker) - CSS3 Curriculum",
@@ -336,7 +336,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/19-pseudo-classes-and-elements/02-pseudo-elements.html",
     "snippet": "02. Pseudo-elements - CSS3 Curriculum Learn Coding Menu 02. Pseudo-elements (::before, ::after, ::placeholder, ::marker) \u25cf Intermediate 1. Definition A Pseudo-element ( ::selector ) styles specific parts of an element: inserting decorative content without extra HTML ( ::before , ...",
     "topic": "02. Pseudo-elements (::before, ::after, ::placeholder, ::marker)",
-    "keywords": "css, 02 pseudo elements, reference, definition, content:, ::selector, ::placeholder, ::marker, multilingual, related, coding, advanced, limitations, code, pitfalls, pseudo-elements, terminal, practice"
+    "keywords": "css, 02 pseudo elements, works, advanced, multilingual, topics, pseudo-elements, output, browser, pitfalls, limitations, hindi, related, definition, 02-pseudo-elements, practical, ::file-selector-button, code"
   },
   {
     "title": "01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face` - CSS3 Curriculum",
@@ -346,7 +346,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/20-typography-and-fonts/01-font-family-and-web-fonts.html",
     "snippet": "01. Font Family &amp; Web Fonts - CSS3 Learn Coding Menu 01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face` \u25cf Difficulty: Beginner | System Font Stacks, Web Font Integration &amp; `@font-face` Custom Fonts Definition The font-family property specifies a fallback lis...",
     "topic": "01. Font Stacks (`font-family`), Google Fonts &amp; `@font-face`",
-    "keywords": "css, 01 font family and web fonts, example:, font, definition, stack, sans-serif, multilingual, coding, stacks, script, breadcrumbs, practical, google, font-face, inter system-ui sans-serif, 01-font-family-and-web-fonts, line-by-line"
+    "keywords": "css, 01 font family and web fonts, multilingual, declaration, stacks, example:, font-face, breadcrumbs, hindi, definition, fonts, practical, sans-serif, explanation:, english, navigation, body, 01-font-family-and-web-fonts"
   },
   {
     "title": "02. Font Size (`rem`), Weight (`font-weight`) &amp; Line Height - CSS3 Curriculum",
@@ -356,7 +356,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/20-typography-and-fonts/02-font-size-weight-style.html",
     "snippet": "02. Font Size, Weight &amp; Style - CSS3 Learn Coding Menu 02. Font Size (`rem`), Weight (`font-weight`) &amp; Line Height \u25cf Difficulty: Beginner | Relative Sizing, Numeric Font Weights &amp; Readable Line Spacing Definition font-size sets text dimensions (using relative units li...",
     "topic": "02. Font Size (`rem`), Weight (`font-weight`) &amp; Line Height",
-    "keywords": "css, 02 font size weight style, example:, font, definition, 700, 02-font-size-weight-style, em, multilingual, coding, line-height, size, script, breadcrumbs, line-height: 1 6, practical, lt html gt, line"
+    "keywords": "css, 02 font size weight style, multilingual, font-size, example:, hierarchy, lt html gt, line, line-height: 1 6, rem, breadcrumbs, hindi, definition, practical, font-weight, explanation:, english, navigation"
   },
   {
     "title": "03. Text Alignment, Letter Spacing &amp; Text Transformations - CSS3 Curriculum",
@@ -366,7 +366,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/20-typography-and-fonts/03-text-alignment-spacing.html",
     "snippet": "03. Text Alignment &amp; Spacing - CSS3 Learn Coding Menu 03. Text Alignment, Letter Spacing &amp; Text Transformations \u25cf Difficulty: Beginner | `text-align`, `letter-spacing`, `text-transform` &amp; `text-decoration` Definition CSS provides properties to control text alignment (...",
     "topic": "03. Text Alignment, Letter Spacing &amp; Text Transformations",
-    "keywords": "css, 03 text alignment spacing, example:, letter, definition, multilingual, text-decoration, coding, text-transform, letter-spacing, script, formatting, breadcrumbs, practical, spacing, text-transform: uppercase, 03-text-alignment-spacing, text"
+    "keywords": "css, 03 text alignment spacing, heading, multilingual, 03-text-alignment-spacing, example:, alignment, breadcrumbs, hindi, definition, practical, explanation:, english, navigation, text-align, transformations, challenge, coding"
   },
   {
     "title": "01. CSS Transitions (property, duration, timing-function, cubic-bezier) - CSS3 Curriculum",
@@ -376,7 +376,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/21-transitions-and-transforms/01-css-transitions.html",
     "snippet": "01. CSS Transitions - CSS3 Curriculum Learn Coding Menu 01. CSS Transitions (property, duration, timing-function, cubic-bezier) \u25cf Beginner 1. Definition CSS Transitions interpolate property values smoothly over time (e.g., transition: background-color 0.3s cubic-bezier(0.4, 0, 0....",
     "topic": "01. CSS Transitions (property, duration, timing-function, cubic-bezier)",
-    "keywords": "css, 01 css transitions, 01-css-transitions, cubic-bezier, definition, :hover, multilingual, related, coding, advanced, limitations, property, timing, code, pitfalls, ease, terminal, transitions"
+    "keywords": "css, 01 css transitions, works, advanced, function, multilingual, topics, ease, output, browser, transition, linear, pitfalls, limitations, multi-property, hindi, related, 01-css-transitions"
   },
   {
     "title": "02. CSS Transforms (2D Translate, Scale, Rotate, 3D &amp; Perspective) - CSS3 Curriculum",
@@ -386,7 +386,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/21-transitions-and-transforms/02-2d-3d-transforms.html",
     "snippet": "02. 2D & 3D Transforms - CSS3 Curriculum Learn Coding Menu 02. CSS Transforms (2D Translate, Scale, Rotate, 3D &amp; Perspective) \u25cf Intermediate 1. Definition CSS Transforms modify element visual rendering geometry without affecting document layout flow: translate(x, y) , scale(r...",
     "topic": "02. CSS Transforms (2D Translate, Scale, Rotate, 3D &amp; Perspective)",
-    "keywords": "css, 02 2d 3d transforms, card, reference, definition, multilingual, perspective, related, scale3d, coding, advanced, limitations, code, pitfalls, skew, terminal, practice, translate3d"
+    "keywords": "css, 02 2d 3d transforms, scale, works, scale3d, advanced, function, translate, multilingual, topics, rotate deg, translate3d, output, browser, scale ratio, rotatey, 02-2d-3d-transforms, pitfalls"
   },
   {
     "title": "01. CSS Keyframe Animations (@keyframes, direction, fill-mode) - CSS3 Curriculum",
@@ -396,7 +396,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/22-animations/01-keyframes-animations.html",
     "snippet": "01. Keyframe Animations - CSS3 Curriculum Learn Coding Menu 01. CSS Keyframe Animations (@keyframes, direction, fill-mode) \u25cf Intermediate 1. Definition @keyframes rules define multi-step animation keyframes (from 0% to 100% ) controlled by properties like animation-name , duratio...",
     "topic": "01. CSS Keyframe Animations (@keyframes, direction, fill-mode)",
-    "keywords": "css, 01 keyframes animations, keyframe, reference, definition, animation-fill-mode, multilingual, related, coding, advanced, limitations, code, pitfalls, terminal, forwards, practice, 50, script"
+    "keywords": "css, 01 keyframes animations, 50, works, advanced, multilingual, topics, output, browser, fill-mode, backwards, pitfalls, limitations, hindi, related, iteration-count, keyframes, definition"
   },
   {
     "title": "02. Animation Performance &amp; GPU Layer Acceleration (will-change) - CSS3 Curriculum",
@@ -406,7 +406,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/22-animations/02-animation-performance.html",
     "snippet": "02. Animation Performance - CSS3 Curriculum Learn Coding Menu 02. Animation Performance &amp; GPU Layer Acceleration (will-change) \u25cf Intermediate 1. Definition Smooth 60fps web animations require animating GPU-composite properties ( transform and opacity ) without triggering CPU ...",
     "topic": "02. Animation Performance &amp; GPU Layer Acceleration (will-change)",
-    "keywords": "css, 02 animation performance, definition, pipeline, accessibility, multilingual, related, will-change, render, coding, advanced, limitations, code, pitfalls, terminal, practice, margin, script"
+    "keywords": "css, 02 animation performance, works, advanced, multilingual, topics, acceleration, output, gpu, browser, pipeline, pitfalls, motion, limitations, performance, hindi, related, reduced"
   },
   {
     "title": "01. CSS Custom Properties (--variable-name, var(), Fallbacks &amp; Scoping) - CSS3 Curriculum",
@@ -416,7 +416,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/23-variables-and-functions/01-custom-properties.html",
     "snippet": "01. Custom Properties - CSS3 Curriculum Learn Coding Menu 01. CSS Custom Properties (--variable-name, var(), Fallbacks &amp; Scoping) \u25cf Beginner 1. Definition CSS Custom Properties (CSS Variables) store reusable design tokens prefixed with -- (e.g. --primary-color: #2563eb ) and ...",
     "topic": "01. CSS Custom Properties (--variable-name, var(), Fallbacks &amp; Scoping)",
-    "keywords": "css, 01 custom properties, definition, var --primary-color fallback, multilingual, related, --, coding, advanced, limitations, code, pitfalls, terminal, --variable-name, practice, script, token, table"
+    "keywords": "css, 01 custom properties, works, advanced, multilingual, :root, topics, output, browser, custom, var --primary-color, token, pitfalls, limitations, hindi, related, var primary-color, --btn-bg: ef4444"
   },
   {
     "title": "02. Mathematical Calculations &amp; Fluid Math (calc, min, max, clamp, env) - CSS3 Curriculum",
@@ -426,7 +426,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/23-variables-and-functions/02-css-functions.html",
     "snippet": "02. CSS Functions - CSS3 Curriculum Learn Coding Menu 02. Mathematical Calculations &amp; Fluid Math (calc, min, max, clamp, env) \u25cf Intermediate 1. Definition Mathematical CSS functions perform dynamic calculations: calc() (mixes different units), min() (selects smallest value), ...",
     "topic": "02. Mathematical Calculations &amp; Fluid Math (calc, min, max, clamp, env)",
-    "keywords": "css, 02 css functions, functions, reference, definition, 2 5vw, safe, multilingual, related, coding, advanced, limitations, code, pitfalls, terminal, practice, area, script"
+    "keywords": "css, 02 css functions, works, advanced, multilingual, topics, clamp 1rem 2 5vw 2rem, 02-css-functions, output, clamp, calc, area, browser, inset, 2rem, clamp min preferred max, pitfalls, limitations"
   },
   {
     "title": "24. Logical Properties &amp; Writing Modes (margin-inline, padding-block) - CSS3 Curriculum",
@@ -436,7 +436,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/24-logical-properties-and-direction.html",
     "snippet": "24. Logical Properties - CSS3 Curriculum Learn Coding Menu 24. Logical Properties &amp; Writing Modes (margin-inline, padding-block) \u25cf Intermediate 1. Definition CSS Logical Properties ( margin-inline , padding-block , inset-inline , border-block ) control layout spacing relative...",
     "topic": "24. Logical Properties &amp; Writing Modes (margin-inline, padding-block)",
-    "keywords": "css, 24 logical properties and direction, definition, width, inline-size, modes, multilingual, related, coding, advanced, limitations, code, pitfalls, terminal, practice, script, padding-block, layout"
+    "keywords": "css, 24 logical properties and direction, works, mapping, advanced, multilingual, topics, padding-top, output, margin-inline, block-size, browser, pitfalls, limitations, hindi, related, definition, inset-inline"
   },
   {
     "title": "25. CSS Filters (backdrop-filter), Masks &amp; Clip-Paths - CSS3 Curriculum",
@@ -446,7 +446,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/25-filters-masks-and-clipping.html",
     "snippet": "25. Filters & Masks - CSS3 Curriculum Learn Coding Menu 25. CSS Filters (backdrop-filter), Masks &amp; Clip-Paths \u25cf Intermediate 1. Definition CSS filters ( blur() , brightness() , contrast() , drop-shadow() ) apply graphical effects. backdrop-filter applies blurred frosted-glass...",
     "topic": "25. CSS Filters (backdrop-filter), Masks &amp; Clip-Paths",
-    "keywords": "css, 25 filters masks and clipping, functions, definition, backdrop-filter: blur 10px, multilingual, related, masks, coding, advanced, limitations, code, pitfalls, terminal, clip-path, practice, script, table"
+    "keywords": "css, 25 filters masks and clipping, works, advanced, filter, multilingual, topics, output, browser, graphical, clip-path, pitfalls, header, limitations, hindi, related, drop-shadow, definition"
   },
   {
     "title": "26. The !important Rule &amp; Browser DevTools Inspection Debugging - CSS3 Curriculum",
@@ -456,7 +456,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/26-cascade-control-and-devtools.html",
     "snippet": "26. !important & DevTools - CSS3 Curriculum Learn Coding Menu 26. The !important Rule &amp; Browser DevTools Inspection Debugging \u25cf Beginner 1. Definition The !important flag overrides normal specificity scoring. Browser Developer Tools (opened via F12 ) allow inspecting computed...",
     "topic": "26. The !important Rule &amp; Browser DevTools Inspection Debugging",
-    "keywords": "css, 26 cascade control and devtools, definition, features, ctrl shift i, main-article p, multilingual, related, coding, advanced, limitations, code, pitfalls, terminal, f12, practice, script, panels"
+    "keywords": "css, 26 cascade control and devtools, works, advanced, multilingual, topics, output, browser, debugging, features, overridden, devtools, inspection, pitfalls, limitations, hindi, related, definition"
   },
   {
     "title": "01. Styling Forms, Inputs &amp; Custom Focus Rings - CSS3 Curriculum",
@@ -466,7 +466,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/27-ui-components/01-forms-and-inputs.html",
     "snippet": "01. Forms & Inputs - CSS3 Curriculum Learn Coding Menu 01. Styling Forms, Inputs &amp; Custom Focus Rings \u25cf Beginner 1. Definition Styling form inputs ( input , textarea , select ) ensures visual consistency across operating systems while maintaining accessibility using :focus-vi...",
     "topic": "01. Styling Forms, Inputs &amp; Custom Focus Rings",
-    "keywords": "css, 01 forms and inputs, definition, place-content: center, form, multilingual, related, inputs, coding, advanced, limitations, styling, code, pitfalls, terminal, practice, script, id"
+    "keywords": "css, 01 forms and inputs, id, works, form, appearance: none, advanced, inputs, multilingual, topics, textarea, output, browser, custom, rings, focus, place-content: center, pitfalls"
   },
   {
     "title": "02. Card Layout Components &amp; Elevation Shadows - CSS3 Curriculum",
@@ -476,7 +476,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/27-ui-components/02-cards-and-elevation.html",
     "snippet": "02. Cards & Elevation - CSS3 Curriculum Learn Coding Menu 02. Card Layout Components &amp; Elevation Shadows \u25cf Beginner 1. Definition Card Components encapsulate related media, titles, text descriptions, and action buttons into self-contained container blocks with subtle border r...",
     "topic": "02. Card Layout Components &amp; Elevation Shadows",
-    "keywords": "css, 02 cards and elevation, card, reference, definition, 02-cards-and-elevation, multilingual, related, coding, shadows, advanced, limitations, border-radius, code, pitfalls, components, terminal, practice"
+    "keywords": "css, 02 cards and elevation, works, advanced, multilingual, topics, shadows, output, browser, border-radius, display: grid, pitfalls, limitations, hindi, related, grid-template-rows: subgrid, definition, display: flex"
   },
   {
     "title": "03. Responsive Navigation Bars &amp; Drawer Menus - CSS3 Curriculum",
@@ -486,7 +486,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/27-ui-components/03-navigation-bars.html",
     "snippet": "03. Navigation Bars - CSS3 Curriculum Learn Coding Menu 03. Responsive Navigation Bars &amp; Drawer Menus \u25cf Intermediate 1. Definition Navigation Bars align brand logos, link lists, and search controls horizontally using Flexbox on desktop viewports, transforming into mobile togg...",
     "topic": "03. Responsive Navigation Bars &amp; Drawer Menus",
-    "keywords": "css, 03 navigation bars, backdrop-filter: blur 12px, definition, position: sticky, multilingual, related, coding, advanced, limitations, code, pitfalls, terminal, practice, off-canvas, transform: translatex -100, nav-header, script"
+    "keywords": "css, 03 navigation bars, works, patterns, advanced, multilingual, topics, backdrop-filter: blur 12px, 03-navigation-bars, output, position: sticky, browser, pitfalls, limitations, hindi, related, active, z-index"
   },
   {
     "title": "28. Advanced Selectors (:is(), :where(), :has() Relational Parent Selector) - CSS3 Curriculum",
@@ -496,7 +496,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/28-advanced-selectors.html",
     "snippet": "28. Advanced Relational Selectors - CSS3 Curriculum Learn Coding Menu 28. Advanced Selectors (:is(), :where(), :has() Relational Parent Selector) \u25cf Advanced 1. Definition Modern CSS introduces powerful relational pseudo-classes: :is() (groups selectors taking the highest specific...",
     "topic": "28. Advanced Selectors (:is(), :where(), :has() Relational Parent Selector)",
-    "keywords": "css, 28 advanced selectors, card, reference, definition, :where, parent, multilingual, related, coding, advanced, limitations, :where s1 s2, state, code, pitfalls, terminal, practice"
+    "keywords": "css, 28 advanced selectors, works, advanced, multilingual, topics, output, browser, 28-advanced-selectors, :has, :is s1 s2, nav-list, pitfalls, limitations, hindi, related, :has selector, :is"
   },
   {
     "title": "01. Modern Features (object-fit, object-position, aspect-ratio, Scroll Snap) - CSS3 Curriculum",
@@ -506,7 +506,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/29-modern-css/01-modern-features.html",
     "snippet": "01. Modern Features - CSS3 Curriculum Learn Coding Menu 01. Modern Features (object-fit, object-position, aspect-ratio, Scroll Snap) \u25cf Intermediate 1. Definition object-fit: cover scales images proportionally inside aspect containers without distortion. aspect-ratio: 16 / 9 prese...",
     "topic": "01. Modern Features (object-fit, object-position, aspect-ratio, Scroll Snap)",
-    "keywords": "css, 01 modern features, reference, definition, object, object-fit, features, multilingual, related, coding, options, advanced, limitations, code, pitfalls, 01-modern-features, terminal, scroll"
+    "keywords": "css, 01 modern features, works, touch, contain, advanced, multilingual, topics, output, browser, object-position, object, features, pitfalls, limitations, scroll-snap-align: center, hindi, related"
   },
   {
     "title": "02. Native CSS Nesting, Cascade Layers (@layer) &amp; @property Registration - CSS3 Curriculum",
@@ -516,7 +516,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/29-modern-css/02-css-nesting-and-layers.html",
     "snippet": "02. CSS Nesting & Layers - CSS3 Curriculum Learn Coding Menu 02. Native CSS Nesting, Cascade Layers (@layer) &amp; @property Registration \u25cf Advanced 1. Definition Native CSS Nesting allows nesting child rules inside parent blocks using &amp; . Cascade Layers ( @layer ) control st...",
     "topic": "02. Native CSS Nesting, Cascade Layers (@layer) &amp; @property Registration",
-    "keywords": "css, 02 css nesting and layers, definition, features, cascade, multilingual, layers, related, coding, advanced, limitations, property, code, pitfalls, terminal, layer reset base components, practice, property --var-name"
+    "keywords": "css, 02 css nesting and layers, works, property --gradient-angle, advanced, multilingual, topics, output, native, browser, features, registration, 0deg, pitfalls, limitations, hindi, related, modern"
   },
   {
     "title": "03. View Transitions API, @starting-style &amp; CSS Anchor Positioning - CSS3 Curriculum",
@@ -526,7 +526,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/29-modern-css/03-view-transitions-and-anchors.html",
     "snippet": "03. View Transitions & Anchors - CSS3 Curriculum Learn Coding Menu 03. View Transitions API, @starting-style &amp; CSS Anchor Positioning \u25cf Advanced 1. Definition The View Transitions API ( view-transition-name ) animates DOM state changes smoothly across page navigation. @starti...",
     "topic": "03. View Transitions API, @starting-style &amp; CSS Anchor Positioning",
-    "keywords": "css, 03 view transitions and anchors, definition, living, top: anchor bottom, features, multilingual, related, api, coding, advanced, positioning, popover, limitations, code, pitfalls, position-anchor, terminal"
+    "keywords": "css, 03 view transitions and anchors, api, works, advanced, multilingual, topics, output, browser, position-anchor, features, pitfalls, limitations, hindi, related, modern, starting-style opacity: 0, definition"
   },
   {
     "title": "01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`) - CSS3 Curriculum",
@@ -536,7 +536,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/30-architecture-and-dark-mode/01-css-methodologies-bem.html",
     "snippet": "01. BEM Methodology - CSS3 Learn Coding Menu 01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`) \u25cf Difficulty: Intermediate | Scalable Naming Conventions, Component Isolation &amp; BEM Rules Definition BEM (Block Element Modifier) is a popular component-based...",
     "topic": "01. CSS Architecture &amp; BEM Methodology (`.block__element--modifier`)",
-    "keywords": "css, 01 css methodologies bem, card, example:, definition, methodology, button--primary, multilingual, architecture, coding, --, card--featured, card__title--featured, script, bem, structure, button__icon, 01-css-methodologies-bem"
+    "keywords": "css, 01 css methodologies bem, multilingual, button__icon, block__element--modifier, example:, architecture, breadcrumbs, methodology, hindi, card__title, definition, 01-css-methodologies-bem, practical, structure, explanation:, button--primary, card--featured"
   },
   {
     "title": "02. Dark Mode Theming with CSS Custom Properties &amp; `prefers-color-scheme` - CSS3 Curriculum",
@@ -546,7 +546,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/30-architecture-and-dark-mode/02-dark-mode-color-schemes.html",
     "snippet": "02. Dark Mode Theming - CSS3 Learn Coding Menu 02. Dark Mode Theming with CSS Custom Properties &amp; `prefers-color-scheme` \u25cf Difficulty: Intermediate | Responsive Dark Mode, Color Variables &amp; System Preferences Definition Dark Mode Theming adapts webpage colors based on use...",
     "topic": "02. Dark Mode Theming with CSS Custom Properties &amp; `prefers-color-scheme`",
-    "keywords": "css, 02 dark mode color schemes, example:, definition, multilingual, coding, prefers-color-scheme, theme, script, 02-dark-mode-color-schemes, with, mode, breadcrumbs, custom, theming, properties, practical, line-by-line"
+    "keywords": "css, 02 dark mode color schemes, multilingual, theming, example:, custom, with, breadcrumbs, hindi, definition, practical, 02-dark-mode-color-schemes, explanation:, english, navigation, mode, variables, challenge"
   },
   {
     "title": "31. Overflow, Text Truncation, Lists &amp; Table Styling - CSS3 Curriculum",
@@ -556,7 +556,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/31-overflow-lists-tables.html",
     "snippet": "31. Overflow, Lists & Tables - CSS3 Curriculum Learn Coding Menu 31. Overflow, Text Truncation, Lists &amp; Table Styling \u25cf Beginner 1. Definition overflow ( visible , hidden , scroll , auto ) controls box clipping. Text truncation ( text-overflow: ellipsis ) truncates long strin...",
     "topic": "31. Overflow, Text Truncation, Lists &amp; Table Styling",
-    "keywords": "css, 31 overflow lists tables, reference, definition, visible, 31-overflow-lists-tables, multilingual, related, coding, advanced, limitations, styling, code, pitfalls, terminal, practice, scroll, -webkit-line-clamp: 3"
+    "keywords": "css, 31 overflow lists tables, text-overflow: ellipsis, works, advanced, multilingual, topics, output, multi-line, browser, pitfalls, limitations, hindi, related, definition, 31-overflow-lists-tables, practical, code"
   },
   {
     "title": "01. Capstone Project: Responsive SaaS Landing Page - CSS3 Curriculum",
@@ -566,7 +566,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/32-mini-projects/01-responsive-landing-page.html",
     "snippet": "01. Responsive Landing Page - CSS3 Capstone Learn Coding Menu 01. Capstone Project: Responsive SaaS Landing Page \u25cf Advanced 1. Definition This capstone project guides you through building a complete, production-grade Mobile-First Responsive SaaS Product Landing Page incorporating...",
     "topic": "01. Capstone Project: Responsive SaaS Landing Page",
-    "keywords": "css, 01 responsive landing page, definition, position: sticky, multilingual, related, 01-responsive-landing-page, saas, coding, advanced, limitations, page, capstone, code, pitfalls, terminal, practice, script"
+    "keywords": "css, 01 responsive landing page, hero-cta-group, works, advanced, multilingual, topics, minmax, 01-responsive-landing-page, page, output, clamp, position: sticky, browser, pitfalls, limitations, project:, hindi"
   },
   {
     "title": "02. Capstone Project: Analytics Dashboard Card UI Grid - CSS3 Curriculum",
@@ -576,7 +576,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/32-mini-projects/02-dashboard-card-ui.html",
     "snippet": "02. Dashboard Card UI - CSS3 Capstone Learn Coding Menu 02. Capstone Project: Analytics Dashboard Card UI Grid \u25cf Advanced 1. Definition This capstone project guides you through building a 2D Auto-Responsive Analytics Dashboard Card UI Grid featuring 2D CSS Grid track sizing, subg...",
     "topic": "02. Capstone Project: Analytics Dashboard Card UI Grid",
-    "keywords": "css, 02 dashboard card ui, card, dashboard, widget, reference, definition, 02-dashboard-card-ui, multilingual, related, coding, advanced, limitations, capstone, code, pitfalls, grid-column: span 2, terminal"
+    "keywords": "css, 02 dashboard card ui, works, grid-column: span 2, advanced, multilingual, topics, minmax, 02-dashboard-card-ui, output, browser, pitfalls, limitations, project:, grid, widget, hindi, related"
   },
   {
     "title": "03. Capstone Project: Dark Mode Developer Portfolio - CSS3 Curriculum",
@@ -586,7 +586,7 @@ if (!window.SEARCH_INDEX_COURSES['css']) {
     "url": "CSS/32-mini-projects/03-dark-mode-portfolio.html",
     "snippet": "03. Dark Mode Portfolio - CSS3 Capstone Learn Coding Menu 03. Capstone Project: Dark Mode Developer Portfolio \u25cf Advanced 1. Definition This capstone project guides you through building a Modern Developer Portfolio featuring light/dark theme switching using CSS custom properties, ...",
     "topic": "03. Capstone Project: Dark Mode Developer Portfolio",
-    "keywords": "css, 03 dark mode portfolio, var --text-primary, definition, portfolio-hero__avatar, multilingual, related, architecture, coding, advanced, limitations, capstone, code, pitfalls, theme, terminal, practice, script"
+    "keywords": "css, 03 dark mode portfolio, works, projects, advanced, multilingual, :root, topics, output, project-card--featured, 03-dark-mode-portfolio, browser, architecture, pitfalls, limitations, project:, portfolio, hindi"
   }
 ]);
 }
