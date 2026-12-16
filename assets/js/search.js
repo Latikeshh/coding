@@ -66,17 +66,17 @@
   }
 
   function getRootPrefix() {
-    if (window.ComponentLoader && typeof window.ComponentLoader.getRootPrefix === 'function') {
+    if (window.ComponentLoader && typeof window.ComponentLoader.getRootPrefix === 'function' && window.ComponentLoader.getRootPrefix !== getRootPrefix) {
       return window.ComponentLoader.getRootPrefix();
     }
     const path = window.location.pathname.replace(/\\/g, '/');
     const parts = path.split('/').filter(Boolean);
-    const systemFolders = ['assets', '_components', 'node_modules', 'scripts', 'scratch', '_pages'];
-    for (let i = parts.length - 1; i >= 0; i--) {
-      const p = parts[i];
-      if (systemFolders.indexOf(p) === -1 && !p.endsWith('.html')) {
+    const knownCourses = ['c', 'cpp', 'html', 'css', 'js', 'python', 'java', 'sql', 'mongodb', 'git-and-github'];
+    for (let i = 0; i < parts.length; i++) {
+      const p = parts[i].toLowerCase();
+      if (knownCourses.indexOf(p) !== -1) {
         const depth = parts.length - i - 1;
-        return '../'.repeat(depth);
+        return depth > 0 ? '../'.repeat(depth) : './';
       }
     }
     return './';

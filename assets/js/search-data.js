@@ -13,11 +13,12 @@
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ["C", "CPP", "CSS", "Git-and-GitHub", "HTML", "Java", "JS", "MongoDB", "Python", "SQL", "_pages"];
-    for (var i = parts.length - 1; i >= 0; i--) {
-      if (courses.indexOf(parts[i]) !== -1) {
+    var knownCourses = ["c", "cpp", "css", "git-and-github", "html", "java", "js", "mongodb", "python", "sql"];
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i].toLowerCase();
+      if (knownCourses.indexOf(p) !== -1) {
         var depth = parts.length - i - 1;
-        return '../'.repeat(depth);
+        return depth > 0 ? '../'.repeat(depth) : './';
       }
     }
     return './';

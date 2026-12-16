@@ -386,6 +386,8 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
         if write_if_changed(search_file_path, search_js_content):
             search_modified += 1
 
+    all_courses_json = json.dumps([c.lower() for c in COURSES.keys()])
+
     # 2. Generate Lightweight Router assets/js/sidebar-data.js
     sidebar_router_js = """/**
  * Lightweight Router for Sidebar Data - Learn Coding Developer Hub
@@ -399,11 +401,12 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = ['Python', 'C', 'CPP', 'HTML', 'CSS', 'JS', 'Java', 'SQL', 'MongoDB', 'Git-and-GitHub', '_pages'];
-    for (var i = parts.length - 1; i >= 0; i--) {
-      if (courses.indexOf(parts[i]) !== -1) {
+    var knownCourses = __KNOWN_COURSES__;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i].toLowerCase();
+      if (knownCourses.indexOf(p) !== -1) {
         var depth = parts.length - i - 1;
-        return '../'.repeat(depth);
+        return depth > 0 ? '../'.repeat(depth) : './';
       }
     }
     return './';
@@ -422,13 +425,10 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
     }
   }
 })();
-"""
+""".replace("__KNOWN_COURSES__", all_courses_json)
     sidebar_router_path = os.path.join(ROOT_DIR, "assets", "js", "sidebar-data.js")
     if write_if_changed(sidebar_router_path, sidebar_router_js):
         sidebar_modified += 1
-
-    all_courses_json = json.dumps([c.lower() for c in COURSES.keys()])
-    courses_json = json.dumps(list(COURSES.keys()) + ['_pages'])
 
     # 3. Generate Lightweight Router & Lazy-Loader assets/js/search-data.js
     search_router_js = """/**
@@ -441,16 +441,17 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
   window.SEARCH_INDEX = window.SEARCH_INDEX || [];
   window.SEARCH_INDEX_COURSES = window.SEARCH_INDEX_COURSES || {};
 
-  var ALL_COURSES = __ALL_COURSES__;
+  var ALL_COURSES = __KNOWN_COURSES__;
 
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var courses = __COURSES__;
-    for (var i = parts.length - 1; i >= 0; i--) {
-      if (courses.indexOf(parts[i]) !== -1) {
+    var knownCourses = __KNOWN_COURSES__;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i].toLowerCase();
+      if (knownCourses.indexOf(p) !== -1) {
         var depth = parts.length - i - 1;
-        return '../'.repeat(depth);
+        return depth > 0 ? '../'.repeat(depth) : './';
       }
     }
     return './';
@@ -510,7 +511,7 @@ if (!window.SEARCH_INDEX_COURSES['{course_dir.lower()}']) {{
     });
   };
 })();
-""".replace("__ALL_COURSES__", all_courses_json).replace("__COURSES__", courses_json)
+""".replace("__KNOWN_COURSES__", all_courses_json)
     search_router_path = os.path.join(ROOT_DIR, "assets", "js", "search-data.js")
     if write_if_changed(search_router_path, search_router_js):
         search_modified += 1
