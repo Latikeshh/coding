@@ -13,7 +13,7 @@
   function getRootPrefix() {
     var path = window.location.pathname.replace(/\\/g, '/');
     var parts = path.split('/').filter(Boolean);
-    var knownCourses = ["c", "cpp", "css", "git-and-github", "html", "java", "js", "mongodb", "python", "sql", "_pages"];
+    var knownCourses = ["c", "cpp", "css", "git-and-github", "html", "java", "js", "mongodb", "python", "sql"];
     for (var i = 0; i < parts.length; i++) {
       var p = parts[i].toLowerCase();
       if (knownCourses.indexOf(p) !== -1) {
