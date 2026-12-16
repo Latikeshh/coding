@@ -173,10 +173,11 @@
     var lessonsMenu = sidebarEl.querySelector('#course-lessons-menu') || sidebarEl.querySelector('.course-lessons-menu');
     var lessonsHtml = '';
     var lessons = courseTree.lessons || [];
+    var courseRoot = rootPrefix + courseKey + '/';
 
     for (var i = 0; i < lessons.length; i++) {
       var item = lessons[i];
-      var itemHref = prefix + item.href;
+      var itemHref = courseRoot + item.href;
       var isActive = (pageRelPath === item.href);
       var hasSubItems = item.subItems && item.subItems.length > 0;
 
@@ -215,7 +216,7 @@
         lessonsHtml += '      <ul class="nav-sub-menu"' + subMenuDisplay + '>';
         for (var j = 0; j < item.subItems.length; j++) {
           var sub = item.subItems[j];
-          var subHref = prefix + sub.href;
+          var subHref = courseRoot + sub.href;
           var isSubActive = (pageRelPath === sub.href);
           var subActiveClass = isSubActive ? ' active' : '';
           var subAriaCurrent = isSubActive ? ' aria-current="page"' : '';
